@@ -1,0 +1,57 @@
+Introducing Slack Connector on Manus
+
+Source: Manus
+URL: https://manus.im/blog/manus-slack-connector
+Published: 2025-12-31
+
+---
+
+Product·Wednesday, December 31
+
+Introducing Slack Connector on Manus
+
+Your team's most valuable insights live in Slack. It is where ideas are born, decisions are made, and work is coordinated. But accessing that knowledge when you need it most often means scrolling through endless messages. You end up manually copying and pasting conversations into Manus to create to-do lists, or exporting reports from Manus back into Slack. It's slow, repetitive, and full of friction.
+
+With the Slack Connector on Manus, that friction disappears. Your Slack workspace becomes a live, queryable knowledge base. Manus can read your channels, extract key insights, turn discussions into action items, and share results back with your team—all through simple, natural language commands.
+
+Read: Turn Conversations into Action
+
+Imagine you're part of a marketing team. Your #team-marketing Slack channel is a constant stream of ideas, feedback, and job divided work. Instead of manually scrolling through hundreds of messages to figure out your action items, you can now connect Manus to the channel and let it do the heavy lifting. Simply ask it to read the conversation and synthesize what matters.
+
+For example, a single prompt "Summarize #team-marketing and give me a to-do list" transforms that overwhelming flow of information into a clean, prioritized list of your personal action items, saving you from the cognitive load of separating what matters from noise.
+
+Send: Share Insights Directly to Your Team
+
+Now, imagine you've just used Manus to complete a complex task, like conducting wide research on the top 100 AI startups. Instead of breaking your focus to format and send an update, you can simply instruct Manus to share the final report to Slack. Your team will see a message in the designated Slack channel, ensuring everyone is informed instantly and without manual effort.
+
+Other powerful scenarios you can try today include:
+
+Automated Daily Competitor News Report Prompt: Schedule a recurring task named "Daily AI News Report". Every weekday at 9:00 AM, use My Browser to find the top 5 most important AI news articles from the past 24 hours. Summarize each article in one sentence, include the title and source link, and post the compiled report to the #team-marketing Slack channel
+
+Instant KOL Campaign Analysis Prompt: Connect to the "KOL Campaign Q4" Airtable base. Analyze the content performance data, focusing on engagement rates and audience growth. Provide a summary that identifies the top 3 performing KOLs and one key insight about our best content format. Post the analysis in the #team-marketing channel.
+
+Share Meeting Insights Instantly Prompt: Please obtain the meeting notes and summary from the tl;dv recording titled "Project Q4 Kick-off Call" and post them in the #project-q4 channel for the team to review.
+
+How to Add Slack Connector
+
+1.Navigate to the Connectors section and Add connectors
+
+2.Select Slack from the list and click Connect
+
+3.Click Allow to authorize Manus to access your Slack workspace.
+
+Common Question(s)
+
+Q: Do I need a paid Slack plan to use this app? A paid Slack plan is required to access the AI features within the app.
+
+Q: Is it 100% accurate? While Manus is designed for accuracy, AI-generated responses can sometimes be incomplete or contain inaccuracies. We recommend verifying any critical information.
+
+Availability
+
+Slack Connector is available today for all Manus users.
+
+The Slack Connector bridges the gap between your team's conversations and your workflows, turning discussions into action. Connect your Slack workspace today and start building smarter, faster workflows!
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

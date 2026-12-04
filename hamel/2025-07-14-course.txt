@@ -1,0 +1,25 @@
+Course
+
+Source: Hamel Husain
+URL: https://hamel.dev/notes/prompt-eng/course/index.html
+Published: 2025-07-14
+
+---
+
+| Title | Description
+
+| Guidelines for Prompting | Practice two prompting principles and their related tactics in order to write effective prompts…
+
+| Iterative Prompt Development | Iteratively analyze and refine your prompts to generate marketing copy from a product fact sheet.
+
+| Expanding | Generate customer service emails that are tailored to each customer’s review.
+
+| Inferring | Infer sentiment and topics from product reviews and news articles.
+
+| Summarizing | Summarize text with a focus on specific topics.
+
+| The Chat Format | Utilize the chat format to have extended conversations with chatbots personalized or specialized…
+
+| Transforming | Use Large Language Models for text transformation tasks such as language translation, spelling and…
+
+No matching items

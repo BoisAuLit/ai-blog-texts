@@ -1,0 +1,127 @@
+Redis
+
+Source: OpenAI Cookbook
+URL: https://developers.openai.com/cookbook/examples/vector_databases/redis/readme
+Published: unknown
+
+---
+
+What is Redis?
+
+Most developers from a web services background are probably familiar with Redis. At it’s core, Redis is an open-source key-value store that can be used as a cache, message broker, and database. Developers choice Redis because it is fast, has a large ecosystem of client libraries, and has been deployed by major enterprises for years.
+
+In addition to the traditional uses of Redis. Redis also provides Redis Modules which are a way to extend Redis with new capabilities, commands and data types. Example modules include RedisJSON, RedisTimeSeries, RedisBloom and RediSearch.
+
+Deployment options
+
+There are a number of ways to deploy Redis. For local development, the quickest method is to use the Redis Stack docker container which we will use here. Redis Stack contains a number of Redis modules that can be used together to create a fast, multi-model data store and query engine.
+
+For production use cases, The easiest way to get started is to use the Redis Cloud service. Redis Cloud is a fully managed Redis service. You can also deploy Redis on your own infrastructure using Redis Enterprise. Redis Enterprise is a fully managed Redis service that can be deployed in kubernetes, on-premises or in the cloud.
+
+Additionally, every major cloud provider (AWS Marketplace, Google Marketplace, or Azure Marketplace) offers Redis Enterprise in a marketplace offering.
+
+What is RediSearch?
+
+RediSearch is a Redis module that provides querying, secondary indexing, full-text search and vector search for Redis. To use RediSearch, you first declare indexes on your Redis data. You can then use the RediSearch clients to query that data. For more information on the feature set of RediSearch, see the RediSearch documentation.
+
+Features
+
+RediSearch uses compressed, inverted indexes for fast indexing with a low memory footprint. RediSearch indexes enhance Redis by providing exact-phrase matching, fuzzy search, and numeric filtering, among many other features. Such as:
+
+- Full-Text indexing of multiple fields in Redis hashes
+
+- Incremental indexing without performance loss
+
+- Vector similarity search
+
+- Document ranking (using tf-idf, with optional user-provided weights)
+
+- Field weighting
+
+- Complex boolean queries with AND, OR, and NOT operators
+
+- Prefix matching, fuzzy matching, and exact-phrase queries
+
+- Support for double-metaphone phonetic matching
+
+- Auto-complete suggestions (with fuzzy prefix suggestions)
+
+- Stemming-based query expansion in many languages (using Snowball)
+
+- Support for Chinese-language tokenization and querying (using Friso)
+
+- Numeric filters and ranges
+
+- Geospatial searches using Redis geospatial indexing
+
+- A powerful aggregations engine
+
+- Supports for all utf-8 encoded text
+
+- Retrieve full documents, selected fields, or only the document IDs
+
+- Sorting results (for example, by creation date)
+
+- JSON support through RedisJSON
+
+Clients
+
+Given the large ecosystem around Redis, there are most likely client libraries in the language you need. You can use any standard Redis client library to run RediSearch commands, but it’s easiest to use a library that wraps the RediSearch API. Below are a few examples, but you can find more client libraries here.
+
+| Project | Language | License | Author | Stars
+
+| jedis | Java | MIT | Redis |
+
+| redis-py | Python | MIT | Redis |
+
+| node-redis | Node.js | MIT | Redis |
+
+| nredisstack | .NET | MIT | Redis |
+
+Deployment Options
+
+There are many ways to deploy Redis with RediSearch. The easiest way to get started is to use Docker, but there are are many potential options for deployment such as
+
+- Redis Cloud
+
+- Cloud marketplaces: AWS Marketplace, Google Marketplace, or Azure Marketplace
+
+- On-premise: Redis Enterprise Software
+
+- Kubernetes: Redis Enterprise Software on Kubernetes
+
+- Docker (RediSearch)
+
+- Docker (Redis Stack)
+
+Cluster support
+
+RediSearch has a distributed cluster version that scales to billions of documents across hundreds of servers. At the moment, distributed RediSearch is available as part of Redis Enterprise Cloud and Redis Enterprise Software.
+
+See RediSearch on Redis Enterprise for more information.
+
+Examples
+
+- Product Search - eCommerce product search (with image and text)
+
+- Product Recommendations with DocArray / Jina - Content-based product recommendations example with Redis and DocArray.
+
+- Redis VSS in RecSys - 3 end-to-end Redis & NVIDIA Merlin Recommendation System Architectures.
+
+- Azure OpenAI Embeddings Q&A - OpenAI and Redis as a Q&A service on Azure.
+
+- ArXiv Paper Search - Semantic search over arXiv scholarly papers
+
+More Resources
+
+For more information on how to use Redis as a vector database, check out the following resources:
+
+- Redis Vector Similarity Docs - Redis official docs for Vector Search.
+
+- Redis-py Search Docs - Redis-py client library docs for RediSearch.
+
+- Vector Similarity Search: From Basics to Production - Introductory blog post to VSS and Redis as a VectorDB.
+
+- AI-Powered Document Search - Blog post covering AI Powered Document Search Use Cases & Architectures.
+
+- Vector Database Benchmarks - Jina AI VectorDB benchmarks comparing Redis against others.

@@ -1,0 +1,73 @@
+# Customer Delivery / FDE（客户交付）
+
+69 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+
+- 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
+- 2026-09-22 · A · [The Reliability Layer for Healthcare AI: Common LangSmith Use Cases](../langchain/2026-09-22-the-reliability-layer-for-healthcare-ai-common-langsmith-use-cases.txt) · LangChain
+- 2026-09-17 · A · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
+- 2026-09-17 · A · [Q: Can I help with evals if I’m not a domain expert?](../hamel/2026-09-17-q-can-i-help-with-evals-if-i-m-not-a-domain-expert.txt) · Hamel Husain
+- 2026-09-14 · A · [Q: How can I do evals when traces contain sensitive data?](../hamel/2026-09-14-q-how-can-i-do-evals-when-traces-contain-sensitive-data.txt) · Hamel Husain
+- 2026-08-26 · C · [How Podium optimized agent behavior and reduced engineering intervention by 90% with LangSmith](../langchain/2026-08-26-how-podium-optimized-agent-behavior-and-reduced-engineering-interventi.txt) · LangChain
+- 2026-08-04 · A · [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](../langchain/2026-08-04-customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone.txt) · LangChain
+- 2026-07-28 · A · [How LangChain Built an Agent-First Data Stack](../langchain/2026-07-28-how-langchain-built-an-agent-first-data-stack.txt) · LangChain
+- 2026-07-22 · C · [7 Best AI Agents for Customer Service in 2026: Reviewed and Compared](../manus/2026-07-22-7-best-ai-agents-for-customer-service-in-2026-reviewed-and-compared.txt) · Manus
+- 2026-07-07 · C · [How Schneider Electric Built Their LLMOps Foundations With LangSmith](../langchain/2026-07-07-how-schneider-electric-built-their-llmops-foundations-with-langsmith.txt) · LangChain
+- 2026-06-29 · A · [“It’s Hard to Eval” Is a Product Smell](../hamel/2026-06-29-it-s-hard-to-eval-is-a-product-smell.txt) · Hamel Husain
+- 2026-06-18 · A · [Build a Speaker-Aware Meeting Intelligence Pipeline with Audio Diarization](../openai-cookbook/2026-06-18-build-a-speaker-aware-meeting-intelligence-pipeline-with-audio-diariza.txt) · OpenAI Cookbook
+- 2026-05-27 · A · [How Lyft Built a Self-Serve AI Agent Platform with LangGraph and LangSmith](../langchain/2026-05-27-how-lyft-built-a-self-serve-ai-agent-platform-with-langgraph-and-langs.txt) · LangChain
+- 2026-01-25 · A · [Realtime Eval Guide](../openai-cookbook/2026-01-25-realtime-eval-guide.txt) · OpenAI Cookbook
+- 2025-12-16 · A · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
+- 2025-09-11 · A · [Domain Experts: The Lever for Vertical AI](../jxnl/2025-09-11-domain-experts-the-lever-for-vertical-ai.txt) · Jason Liu
+- 2025-09-11 · A · [How Extend Achieves 95%+ Document Automation (Lessons from Eli Badgio)](../jxnl/2025-09-11-how-extend-achieves-95-document-automation-lessons-from-eli-badgio.txt) · Jason Liu
+- 2025-09-11 · A · [Why Most Document Parsing Sucks (Adit, Reducto)](../jxnl/2025-09-11-why-most-document-parsing-sucks-adit-reducto.txt) · Jason Liu
+- 2025-09-11 · A · [Why Your AI Is Failing in Production (Ben & Sidhant)](../jxnl/2025-09-11-why-your-ai-is-failing-in-production-ben-sidhant.txt) · Jason Liu
+- 2025-08-16 · A · [Q: How do I make the case for investing in evaluations to my team?](../hamel/2025-08-16-q-how-do-i-make-the-case-for-investing-in-evaluations-to-my-team.txt) · Hamel Husain
+- 2025-08-10 · A · [Frequently Asked Questions](../jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
+- 2025-07-27 · A · [Q: Should product managers and engineers collaborate on error analysis? How?](../hamel/2025-07-27-q-should-product-managers-and-engineers-collaborate-on-error-analysis.txt) · Hamel Husain
+- 2025-07-24 · A · [Q: Should I outsource annotation & labeling to a third party?](../hamel/2025-07-24-q-should-i-outsource-annotation-labeling-to-a-third-party.txt) · Hamel Husain
+- 2025-06-12 · C · [Lovable, Monetization, and the Vibe Coder Economy](../jxnl/2025-06-12-lovable-monetization-and-the-vibe-coder-economy.txt) · Jason Liu
+- 2025-06-09 · B · [How to invest in AI w/ MCPS and Data Analytics](../jxnl/2025-06-09-how-to-invest-in-ai-w-mcps-and-data-analytics.txt) · Jason Liu
+- 2025-05-20 · C · [Pricing AI Agents, Headcount, and the Economic Reality](../jxnl/2025-05-20-pricing-ai-agents-headcount-and-the-economic-reality.txt) · Jason Liu
+- 2025-03-24 · S · [A Field Guide to Rapidly Improving AI Products](../hamel/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.txt) · Hamel Husain
+- 2025-03-05 · A · [Hard Truths From the AI Trenches](../jxnl/2025-03-05-hard-truths-from-the-ai-trenches.txt) · Jason Liu
+- 2024-10-31 · C · [How to Get Started in AI Consulting:](../jxnl/2024-10-31-how-to-get-started-in-ai-consulting.txt) · Jason Liu
+- 2024-10-29 · S · [Using LLM-as-a-Judge For Evaluation: A Complete Guide](../hamel/2024-10-29-using-llm-as-a-judge-for-evaluation-a-complete-guide.txt) · Hamel Husain
+- 2024-10-25 · C · [Running Effective AI Standups](../jxnl/2024-10-25-running-effective-ai-standups.txt) · Jason Liu
+- 2024-10-15 · A · [Effective Communication in AI Engineering: Moving Beyond Vague Updates](../jxnl/2024-10-15-effective-communication-in-ai-engineering-moving-beyond-vague-updates.txt) · Jason Liu
+- 2024-09-27 · C · [Why Freelancers Will Win the AI Gold Rush](../jxnl/2024-09-27-why-freelancers-will-win-the-ai-gold-rush.txt) · Jason Liu
+- 2024-09-17 · C · [A surprising reason to not list your consulting prices](../jxnl/2024-09-17-a-surprising-reason-to-not-list-your-consulting-prices.txt) · Jason Liu
+- 2024-08-26 · C · [Everything I Learned from AI Consulting](../jxnl/2024-08-26-everything-i-learned-from-ai-consulting.txt) · Jason Liu
+- 2024-07-07 · A · [How to Interview and Hire ML/AI Engineers](../eugeneyan/2024-07-07-how-to-interview-and-hire-ml-ai-engineers.txt) · Eugene Yan
+- 2024-06-05 · B · [Predictions for the Future of RAG](../jxnl/2024-06-05-predictions-for-the-future-of-rag.txt) · Jason Liu
+- 2024-05-29 · C · [Thoughts on Marketing, Positioning, and Scaling my Consulting](../jxnl/2024-05-29-thoughts-on-marketing-positioning-and-scaling-my-consulting.txt) · Jason Liu
+- 2024-02-18 · A · [A feat of strength MVP for AI Apps](../jxnl/2024-02-18-a-feat-of-strength-mvp-for-ai-apps.txt) · Jason Liu
+- 2024-02-14 · C · [Rakuten Group builds with LangChain and LangSmith to deliver premium products for its business clients and employees](../langchain/2024-02-14-rakuten-group-builds-with-langchain-and-langsmith-to-deliver-premium-p.txt) · LangChain
+- 2024-01-30 · C · [LangChain partners with Elastic to launch the Elastic AI Assistant](../langchain/2024-01-30-langchain-partners-with-elastic-to-launch-the-elastic-ai-assistant.txt) · LangChain
+- 2024-01-22 · C · [Indie Consulting](../jxnl/2024-01-22-indie-consulting.txt) · Jason Liu
+- 2023-10-23 · B · [Beyond Text: Making GenAI Applications Accessible to All](../langchain/2023-10-23-beyond-text-making-genai-applications-accessible-to-all.txt) · LangChain
+- 2023-01-22 · A · [Mechanisms for Effective Machine Learning Projects](../eugeneyan/2023-01-22-mechanisms-for-effective-machine-learning-projects.txt) · Eugene Yan
+- 2023-01-08 · C · [What To Do If Dependency Teams Can’t Help](../eugeneyan/2023-01-08-what-to-do-if-dependency-teams-can-t-help.txt) · Eugene Yan
+- 2022-05-22 · C · [What I Wish I Knew About Onboarding Effectively](../eugeneyan/2022-05-22-what-i-wish-i-knew-about-onboarding-effectively.txt) · Eugene Yan
+- 2022-03-20 · C · [Traversing High-Level Intent and Low-Level Requirements](../eugeneyan/2022-03-20-traversing-high-level-intent-and-low-level-requirements.txt) · Eugene Yan
+- 2022-03-06 · A · [Data Science Project Quick-Start](../eugeneyan/2022-03-06-data-science-project-quick-start.txt) · Eugene Yan
+- 2021-07-04 · A · [Influencing without Authority for Data Scientists](../eugeneyan/2021-07-04-influencing-without-authority-for-data-scientists.txt) · Eugene Yan
+- 2021-05-02 · A · [The Metagame of Applying Machine Learning](../eugeneyan/2021-05-02-the-metagame-of-applying-machine-learning.txt) · Eugene Yan
+- 2021-03-21 · A · [Choosing Problems in Data Science and Machine Learning](../eugeneyan/2021-03-21-choosing-problems-in-data-science-and-machine-learning.txt) · Eugene Yan
+- 2021-03-07 · A · [How to Write Design Docs for Machine Learning Systems](../eugeneyan/2021-03-07-how-to-write-design-docs-for-machine-learning-systems.txt) · Eugene Yan
+- 2021-02-28 · C · [How to Write Better with The Why, What, How Framework](../eugeneyan/2021-02-28-how-to-write-better-with-the-why-what-how-framework.txt) · Eugene Yan
+- 2020-11-29 · C · [Alexey Grigorev on His Career, Data Science, and Writing](../eugeneyan/2020-11-29-alexey-grigorev-on-his-career-data-science-and-writing.txt) · Eugene Yan
+- 2020-10-11 · A · [How Prototyping Can Help You to Get Buy-In](../eugeneyan/2020-10-11-how-prototyping-can-help-you-to-get-buy-in.txt) · Eugene Yan
+- 2020-10-04 · A · [Is Writing as Important as Coding?](../eugeneyan/2020-10-04-is-writing-as-important-as-coding.txt) · Eugene Yan
+- 2020-08-09 · A · [Unpopular Opinion: Data Scientists Should be More End-to-End](../eugeneyan/2020-08-09-unpopular-opinion-data-scientists-should-be-more-end-to-end.txt) · Eugene Yan
+- 2020-07-12 · C · [What I Do During A Data Science Project To Deliver Success](../eugeneyan/2020-07-12-what-i-do-during-a-data-science-project-to-deliver-success.txt) · Eugene Yan
+- 2020-06-21 · C · [Mailbag: Qns on the Intersection of Data Science and Business](../eugeneyan/2020-06-21-mailbag-qns-on-the-intersection-of-data-science-and-business.txt) · Eugene Yan
+- 2020-06-15 · A · [What I Do Before a Data Science Project to Ensure Success](../eugeneyan/2020-06-15-what-i-do-before-a-data-science-project-to-ensure-success.txt) · Eugene Yan
+- 2020-06-07 · C · [What I Love about Scrum for Data Science](../eugeneyan/2020-06-07-what-i-love-about-scrum-for-data-science.txt) · Eugene Yan
+- 2020-05-03 · C · [A Hackathon Where the Dinkiest Idea Won. Why?](../eugeneyan/2020-05-03-a-hackathon-where-the-dinkiest-idea-won-why.txt) · Eugene Yan
+- 2020-02-27 · C · [My Journey from Psych Grad to Leading Data Science at Lazada](../eugeneyan/2020-02-27-my-journey-from-psych-grad-to-leading-data-science-at-lazada.txt) · Eugene Yan
+- 2019-02-02 · C · [Data Science and Agile (Frameworks for Effectiveness)](../eugeneyan/2019-02-02-data-science-and-agile-frameworks-for-effectiveness.txt) · Eugene Yan
+- undated · S · [Eval Driven System Design - From Prototype to Production](../openai-cookbook/undated-eval-driven-system-design-from-prototype-to-production.txt) · OpenAI Cookbook
+- undated · B · [GPT Actions library - Salesforce & Gong](../openai-cookbook/undated-gpt-actions-library-salesforce-gong.txt) · OpenAI Cookbook
+- undated · B · [GPT Actions library - Salesforce](../openai-cookbook/undated-gpt-actions-library-salesforce.txt) · OpenAI Cookbook
+- undated · B · [GPT Actions library - Sharepoint (Return Docs)](../openai-cookbook/undated-gpt-actions-library-sharepoint-return-docs.txt) · OpenAI Cookbook
+- undated · A · [Selecting a Model Based on Stripe Conversion – A Practical Eval for Startups](../openai-cookbook/undated-selecting-a-model-based-on-stripe-conversion-a-practical-eval-for-star.txt) · OpenAI Cookbook

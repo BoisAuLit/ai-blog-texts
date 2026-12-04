@@ -1,0 +1,421 @@
+Manus Partners with Similarweb for Digital Marketing Expertise
+
+Source: Manus
+URL: https://manus.im/blog/similarweb-manus
+Published: 2026-01-13
+
+---
+
+Product·Tuesday, January 13
+
+Manus Partners with Similarweb for Digital Marketing Expertise
+
+Today, we're thrilled to announce our first official data partnership with Similarweb, a leader in digital intelligence. This integration embeds Similarweb's comprehensive web traffic and market analysis data directly into Manus, transforming your research from a manual chore into a simple conversation.
+
+Why This Partnership Matters
+
+This isn't just about adding another data source; it's about fundamentally changing how you interact with data. By grounding your AI agent in authoritative, real-world data from Similarweb, you get answers you can trust—reducing the risk of misinformation or AI "hallucinations" in your business planning and analysis. Here's what makes this partnership so powerful:
+
+•Go Beyond Raw Data with 12-Month Historical Insights: While many platforms offer limited historical data, our integration gives you access to 12 months of historical traffic and engagement data. This is a game-changer for tracking long-term growth, identifying seasonal trends, and understanding a company's trajectory with a depth that even some paid Similarweb users don't get.
+
+•From Data to Actionable Insights, Instantly: Manus doesn't just fetch data; it helps you understand it. Your AI agent can analyze the information, perform extensive research, and automatically convert it into a slide deck, an interactive dashboard, or a detailed report. What used to take hours of analysis now takes seconds.
+
+Who Will Benefit?
+
+This integration is designed for anyone who needs to make data-driven decisions, including:
+
+•Founders researching new markets and validating ideas.
+
+•Market Researchers tracking industry trends and competitive landscapes.
+
+•Marketers deconstructing competitor strategies and identifying new channels.
+
+•SEO Specialists uncovering keyword opportunities and backlink sources.
+
+•Investors evaluating the digital footprint and growth potential of companies.
+
+Actionable Use Cases
+
+Here are a few ways you can leverage this partnership:
+
+1.Overall Market & Vertical Research: Identify which companies are dominating a specific vertical, spot emerging players, and discover untapped regional markets.
+
+2.In-Depth Competitor Analysis: Investigate your competitors' marketing channel mix, track their traffic growth over the past year, and analyze their regional breakdown to see where they're winning.
+
+3.Investment Opportunity Evaluation: Quickly identify companies with rapid and sustained traffic growth, a key indicator of product-market fit and investment potential.
+
+Available Metrics
+
+You can now access a wide range of Similarweb's data points, including:
+
+•Traffic & Engagement: Total Visits, Unique Visitors, Bounce Rate, Pages per Visit, Average Visit Duration
+
+•Rankings: Global Rank, Country Rank, Industry Rank
+
+•Traffic Sources: Marketing Channels (Direct, Search, Social, etc.), Referrals
+
+•Geography: Traffic by Country
+
+How to Use Similarweb in Manus
+
+1. Start a Conversation
+
+Simply start a conversation with Manus. There's no setup required. Ask for the market or competitive insights you need, and Manus will recognize when to leverage the Similarweb data source.
+
+2. Manus Fetches the Data
+
+Manus automatically connects to Similarweb and retrieves the exact metrics needed to answer your question, using your account credits. The results appear in seconds, formatted and ready for analysis.
+
+3. Analyze and Act
+
+This is where the magic happens. Don't stop at the first answer. Review the insights, ask follow-up questions to explore further, and seamlessly convert your data into visualizations, dashboards, or presentation-ready reports.
+
+Here are a few examples of prompts to get you started:
+
+•For monthly traffic analysis:
+
+"Show me website.com's monthly traffic for the past 6 months, including bounce rate and unique visitors."
+
+•For traffic channel breakdown:
+
+"What's the traffic channel breakdown for website.com? Show organic search vs paid ads."
+
+•For regional traffic comparison:
+
+"Compare US traffic for website1.com and website2.com over the past 12 months."
+
+Availability
+
+All Manus users can now access Similarweb data on-demand using their Manus credits. We're also integrating with Similarweb's MCP, which will soon allow current Similarweb users to connect their own key to unlock even more insights in Manus, with no limits on metrics.
+
+Understanding Credit Consumption
+
+Available Endpoints:
+
+|
+
+Type
+
+|
+
+Endpoint
+
+|
+
+Unit Cost
+
+|
+
+Regional Scope
+
+|
+
+Description
+
+|
+
+A
+
+|
+
+Unique Visitors
+
+|
+
+8 Credits
+
+|
+
+Worldwide
+
+|
+
+Unique visitors with desktop/mobile breakdown
+
+|
+
+A
+
+|
+
+Global Rank
+
+|
+
+8 Credits
+
+|
+
+Worldwide
+
+|
+
+Website's global ranking (Desktop + Mobile Web)
+
+|
+
+A
+
+|
+
+Total Visits
+
+|
+
+8 Credits
+
+|
+
+Worldwide
+
+|
+
+Total visits across desktop and mobile web
+
+|
+
+A
+
+|
+
+Bounce Rate
+
+|
+
+8 Credits
+
+|
+
+Worldwide
+
+|
+
+Percentage of single-page sessions
+
+|
+
+B
+
+|
+
+Traffic by Country
+
+|
+
+56 Credits
+
+|
+
+By Country
+
+|
+
+Traffic share, visits, and engagement by country
+
+|
+
+B
+
+|
+
+Traffic Sources - Desktop
+
+|
+
+56 Credits
+
+|
+
+Worldwide
+
+|
+
+Desktop traffic by channel (Search, Direct, Social, etc.)
+
+|
+
+B
+
+|
+
+Traffic Sources - Mobile
+
+|
+
+56 Credits
+
+|
+
+Worldwide
+
+|
+
+Mobile traffic by channel (Search, Direct, Social, etc.)
+
+Note: Type A endpoints provide worldwide data only. Maximum 12 months of historical data available.
+
+Pricing Factors:
+
+|
+
+Factor
+
+|
+
+Description
+
+|
+
+Multiplier
+
+|
+
+Domains
+
+|
+
+Number of unique domains requested
+
+|
+
+1x per domain
+
+|
+
+Granularity
+
+|
+
+Data resolution (monthly data only)
+
+|
+
+1x
+
+|
+
+Countries
+
+|
+
+Number of countries queried (global = 1x)
+
+|
+
+1x per country
+
+|
+
+Time Span
+
+|
+
+Historical data range (max: 12 months)
+
+|
+
+1x per month
+
+|
+
+Unit Cost
+
+|
+
+Base cost varies by endpoint
+
+|
+
+See table above
+
+Calculation Formula:
+
+Cost = Domains × Granularity × Countries × Time Span × Unit Cost
+
+Example Calculations:
+
+|
+
+Endpoint
+
+|
+
+Prompt
+
+|
+
+Calculation
+
+|
+
+Total
+
+|
+
+Unique Visitors
+
+|
+
+"Show me unique visitors change for example.com over the last year"
+
+|
+
+1 Domain × 1 Country × 12 Months × 8 Unit Cost
+
+|
+
+96 Credits
+
+|
+
+Traffic by Country
+
+|
+
+"Get traffic breakdown by country for example.com in the past month, return only the top 5 countries"
+
+|
+
+1 Domain × 5 Countries × 1 Month × 56 Unit Cost
+
+|
+
+280 Credits
+
+|
+
+Traffic Sources (Mobile)
+
+|
+
+"Compare organic search traffic on mobile web for <website A> and <website B> in the past 3 months"
+
+|
+
+2 Domains × 1 Country × 3 Months × 56 Unit Cost
+
+|
+
+336 Credits
+
+Manus automatically optimizes queries to minimize costs while delivering accurate results. Session credit usage is tracked in your dashboard.
+
+Note: The above calculations reflect Data API costs only. Total session credits include additional charges for AI processing, computation, and other features used during the session. Data accuracy depends on Similarweb's estimation algorithms and may vary by website size and visibility.
+
+The Future of AI-Powered Research
+
+The integration of Similarweb's digital intelligence into the Manus platform represents a significant step forward in our mission to build a truly intelligent and autonomous AI agent. By combining world-class data with powerful analytical capabilities, we are empowering our users to make smarter, faster, and more data-driven decisions. This is just the beginning.
+
+Common Questions
+
+Q: Do I need a Similarweb subscription to use this data source?
+
+A: No, a Similarweb subscription is not required to get started. All Manus users can access key data points using their Manus credits.
+
+Q: How are credits consumed for Similarweb data?
+
+A: Your Manus credits are used when fetching Similarweb data. See the "Understanding Credit Consumption" section below for details on how costs are calculated.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

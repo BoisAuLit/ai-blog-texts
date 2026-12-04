@@ -1,0 +1,111 @@
+Introducing Zoom Connector: Turn Every Zoom Meeting Into Your Next Workflow
+
+Source: Manus
+URL: https://manus.im/blog/manus-zoom
+Published: 2026-06-09
+
+---
+
+Zoom meetings hold decisions, customer feedback, objections, and follow-ups. The Zoom connector helps Manus turn the meetings you can access into answers, recurring updates, and shared team knowledge.
+
+The useful part of a meeting often comes later
+
+A meeting rarely ends when the call ends. Someone still needs to find the customer quote, confirm the decision, write the follow-up, or explain what changed to the rest of the team.
+
+That work is usually slow because meeting context is scattered. A transcript may have the quote. Notes may have the decision. The recording may have the nuance. The follow-up may depend on someone remembering the right moment.
+
+The Zoom connector gives Manus a clearer place to start. When Zoom is connected, Manus can work with meetings and meeting assets your connected account can access, then help you summarize, search, organize, and reuse that context after the call.
+
+Start with one meeting
+
+The simplest use case is also the most common: you know a meeting happened, but you do not want to rewatch it or scan the notes.
+
+Ask Manus a direct question about a meeting you can access. It can summarize the call, list follow-ups, pull out key quotes, or help you draft the next message.
+
+1.Connect Zoom to Manus.
+
+2.Choose a meeting or describe the meeting you want Manus to review.
+
+3.Ask for the output you need, such as a summary, follow-up list, customer quote, or product request.
+
+Example prompt:
+
+“Summarize my last customer call from Zoom. List the main pain points, follow-ups, and product requests. Include source links if they are available.”
+
+Make repeated review automatic
+
+Some meeting work repeats every week. Product teams review customer calls. Sales teams look for objections. Customer success teams track risks and follow-ups. The question is not new each time; only the meetings are.
+
+For recurring work, ask Manus to review a defined set of accessible meetings on a schedule and prepare an update. You can choose the meeting scope, timing, and destination, then review the first outputs before sharing them broadly.
+
+1.Define the scope, such as customer calls, sales demos, onboarding calls, or project meetings.
+
+2.Choose the rhythm, such as every weekday afternoon or every Friday morning.
+
+3.Choose the destination, such as Slack, email, a Zoom Doc, or a project note.
+
+4.Review the early outputs and refine the prompt if needed.
+
+Example prompt:
+
+“Every Friday, review the accessible Zoom calls from this week that mention onboarding. Summarize repeated themes, include useful customer quotes, and draft a short update for the product and growth teams.”
+
+Let patterns surface across calls
+
+One meeting can answer a question. Many meetings can show a trend.
+
+When your team has enough calls, Manus can help group repeated requests, objections, decisions, and themes. That makes Zoom useful not only as a record of what happened, but as a source for trackers, charts, documents, and project knowledge.
+
+1.Pick a question worth tracking over time, such as feature requests, sales objections, support risks, or open project decisions.
+
+2.Ask Manus to review the relevant accessible meetings.
+
+3.Group repeated themes and include source links when available.
+
+4.Save the result as a tracker, chart, document, or project knowledge base.
+
+What Manus can work with
+
+Manus can use meeting assets that exist and that the connected Zoom account can access. Depending on the meeting, that may include summaries, transcripts, recordings, notes, Zoom Docs, agendas, whiteboards, participant information, or basic meeting metadata.
+
+This access boundary matters. Manus cannot use assets that do not exist, were not generated, or have not been shared with the connected account.
+
+With the right context available, Manus can help you:
+
+•Find the important moment: Search for a topic, quote, decision, or follow-up.
+
+•Turn context into action: Draft follow-up emails, team updates, trackers, charts, or documents.
+
+•Keep teams aligned: Bring customer feedback, sales objections, and project decisions into a shared workflow.
+
+•Make recurring work easier: Convert repeated meeting review into a daily or weekly update.
+
+Available where your workspace enables it
+
+The Zoom connector is available when it is enabled for your Manus workspace and connected to a Zoom account. Results depend on the connected account’s permissions and on which meeting assets exist for each call.
+
+Common Questions / FAQ
+
+Q: Can Manus access all of my team’s Zoom meetings?
+
+A: No. Manus can only work with meetings and assets that the connected Zoom account is allowed to access.
+
+Q: Does every Zoom meeting have a transcript or summary?
+
+A: No. Availability depends on how the meeting was set up and what Zoom generated.
+
+Q: Can Manus summarize meetings automatically every day or every week?
+
+A: Yes. You can set up a recurring workflow to review accessible meetings and create a daily or weekly update.
+
+Q: Can I review the output before it is shared?
+
+A: Yes. Review-before-posting is the safest default for new workflows.
+
+Meetings should become shared memory
+
+The Zoom connector starts from a practical idea: meetings should stay useful after they happen. By bringing meeting context into Manus, teams can turn calls into searchable records, recurring updates, and knowledge that keeps improving over time.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

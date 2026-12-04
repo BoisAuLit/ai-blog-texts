@@ -1,0 +1,9 @@
+OpenAI
+
+Source: Hamel Husain
+URL: https://hamel.dev/notes/llm/openai/index.html
+Published: 2025-07-14
+
+---
+
+NotesLLMsOpenAI Notes on using OpenAI Title Description Function prompts How is OpenAI formatting its prompt for function calls? No matching items

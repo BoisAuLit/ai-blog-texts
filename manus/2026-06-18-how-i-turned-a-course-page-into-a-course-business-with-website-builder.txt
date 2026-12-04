@@ -1,0 +1,105 @@
+How I Turned a Course Page Into a Course Business With Website Builder
+
+Source: Manus
+URL: https://manus.im/blog/build-a-course-business-with-manus-web-builder
+Published: 2026-06-18
+
+---
+
+Academy·Thursday, June 18
+
+How I Turned a Course Page Into a Course Business With Website Builder
+
+I built a working course business with payments, protected lessons, AI practice, scheduled follow-ups, and traffic analytics in one Website Builder project.
+
+I started with a familiar problem. I had a course idea and needed a page where people could understand the offer, see the curriculum, and decide whether to join.
+
+The landing page was the easy part to picture. The harder question was what would happen after someone clicked the button. If a student paid, they needed the right access. If they came back later, the site needed to recognize them. If they got stuck in a lesson, they needed help without waiting for me to answer the same question again.
+
+So I built the course as a working business from the beginning. This is how I thought through it.
+
+I started with the moments that happen after someone signs up
+
+The first useful decision was to stop thinking only about the page layout. A course business has a sequence of moments: someone joins the waitlist, someone pays, someone opens the first lesson, someone needs a reminder, and someone asks for help halfway through the material.
+
+Those moments told me what the site had to keep track of. I needed a way to see leads, students, payment status, lesson access, and admin notes from the same place. If that information lived in a spreadsheet, the business would depend on me constantly checking and updating things by hand.
+
+Website Builder helped me turn those data points into part of the product. The dashboard was no longer an afterthought. It became the place where I could understand what was happening in the course.
+
+I connected payment to the student experience
+
+Payment was the first place where the course needed to feel real. A visitor could like the page, but the business only worked if that interest could become access without a manual handoff.
+
+That decision made the course feel less like a campaign and more like a product. The same site that introduced the course could also deliver it.
+
+I gave the course a place people could trust
+
+A preview link is fine while something is still being shaped. Once I had the offer, checkout, and member experience in place, I needed the course to feel credible enough to share.
+
+This mattered more than I expected. The domain changed how the project felt. I could send people to one destination and know they were seeing the course as a real business with a stable home.
+
+I added AI where students would actually feel the difference
+
+The AI part had to earn its place. The course needed help at the exact moments where students usually slow down: practicing a concept, reviewing a lesson, or figuring out what to do next.
+
+With built-in AI capabilities, I added an AI speaking coach inside the lesson experience. The goal was simple. A student should be able to practice against the course material and keep moving without waiting for me to reply.
+
+This is the part that made the course feel different from a static lesson library. The product could guide students inside the learning flow, while I could spend less time repeating the same support responses.
+
+I automated the work that should keep moving
+
+A course loses momentum when every next step depends on the creator being online. I wanted the course to keep nudging students forward after launch.
+
+Schedules gave me a way to make recurring work part of the product. For this course, that meant a weekly digest when new lessons were added and study reminders that a student could control for their own plan.
+
+The reminder mattered because it gave the course a rhythm. Students could come back on a cadence, and updates could happen without me manually pushing every next step.
+
+I used traffic analytics to decide what to improve first
+
+After the course was live, I needed a simple way to understand whether people were finding it. The goal was the basic traffic picture first.
+
+Built-in analytics gave me that view. I could see page views, visits, visitors, average duration, bounce rate, viewed pages, referrers, regions, and devices.
+
+That was enough to guide the first round of improvements. If I later wanted reporting for enrollment funnels, lesson engagement, conversion by source, or assistant question history, I would ask for that as custom logic instead of assuming it came with the default analytics dashboard.
+
+I treated the first course as a base for the next one
+
+The final decision was about reuse. Once I had the public page, checkout, student access, AI coach, scheduled follow-ups, analytics, and admin dashboard working together, I wanted the next course to start from what already worked.
+
+With Make a Copy, the project can become a reusable base. The next course can begin from the same structure and adapt the content, offer, and student experience.
+
+That changed how I thought about the work. The first course was no longer a one-off launch. It became a system I could learn from and build on.
+
+What I learned from building it
+
+The biggest lesson was that the course page should come after the business flow. Before polishing the design, I had to define what should happen when someone signs up, pays, studies, asks a question, or returns later.
+
+That order made the product clearer. Payments were connected to access. AI was placed where students needed help. Schedules were used to keep the course moving. Analytics stayed focused on traffic, with deeper reporting left for custom requests.
+
+This is the practical value of Website Builder. You can start with a page, then keep describing the business around it until the site becomes something people can use, pay for, return to, and learn from.
+
+Common Questions / FAQ
+
+Q: Can I use Website Builder for a course business instead of only a landing page?
+
+A: Yes. This example shows how a course site can include the public page, checkout, protected lessons, student data, AI learning support, scheduled follow-ups, analytics, and admin views in one project.
+
+Q: Are enrollment funnels, lesson engagement, and assistant question history included in the default analytics dashboard?
+
+A: No. Built-in analytics cover traffic-level metrics such as page views, visits, visitors, average duration, bounce rate, viewed pages, referrers, regions, and devices. Product-specific reporting should be requested as custom logic.
+
+Q: Can the AI assistant answer from course materials?
+
+A: Yes. With built-in AI capabilities, you can create learning experiences such as an AI speaking coach, a lesson assistant, or a course-material search experience, depending on what you ask the site to support.
+
+Q: Can I reuse this setup for another course?
+
+A: Yes. Make a Copy lets you use the first course project as a starting point for the next one, then update the content, offer, and student experience.
+
+Try it yourself
+
+If you are building a course, start by writing the business flow before you write the page copy. Define what should happen after signup, after payment, during a lesson, and after a student leaves the site.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

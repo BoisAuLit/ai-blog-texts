@@ -1,0 +1,95 @@
+Mobbin connector on Manus: Turn Proven App Designs Into Finished Work
+
+Source: Manus
+URL: https://manus.im/blog/manus-mobbin-connector
+Published: 2026-06-30
+
+---
+
+Resources·Tuesday, June 30
+
+Mobbin connector on Manus: Turn Proven App Designs Into Finished Work
+
+Mobbin + Manus: Turn Proven App Designs Into Finished Work
+
+Building an app, a deck, or a design critique from a prompt is no longer the hard part. The harder question comes right before that: what should the checkout screen look like, where does the pricing toggle go, how do the apps people already trust handle their onboarding?
+
+See What Works. Manus Builds It.
+
+On its own, a research library shows you the screens, flows, and sections that real apps have shipped. What it does not do is build the thing. You still have to take what you learned and turn it into a coded app, a deck, an analysis, or a critique somewhere else. That handoff is where the connector pays off. Manus picks up exactly where the research ends.
+
+4 Ways to Put the Mobbin Connector to Work
+
+The connector exposes three search tools inside Manus: searching single screens, analyzing multi-step user flows, and reviewing specific website sections. The point is not the tools themselves, but what happens when the references they return flow straight into the work. Here is how that plays out across a slide deck, a mobile app, an industry analysis, and a design you already have.
+
+1. Turn KYC Research Into a Stakeholder Deck
+
+If you are presenting to a product or compliance team, the hard part is not the slides, it is the evidence behind them. Saying a sign-up flow should feel reassuring lands better when you can show how the apps people already trust actually handle it.
+
+•Researches real KYC screens from leading global fintech and cryptocurrency platforms through the connector, reading what each one does.
+
+•Builds the deck with its Slides Generation capability, annotating each screenshot with the pattern, its strength, and its trade-off, and closing on recommendations tied back to the apps that use them.
+
+•Delivers a deck that exports to PowerPoint, PDF, or Google Slides, so it is ready to present, not just to read.
+
+Prompt: "Create a stakeholder-ready slide deck titled 'How the top apps in fintech handle KYC onboarding,' using the Mobbin connector for research. Research how around ten leading fintech apps handle KYC onboarding, capture representative screenshots, and identify the key patterns, strengths, and trade-offs. Build a deck with a title slide, individual slides for each app or pattern with annotated screenshots, a synthesis slide, and a recommendations slide. Include speaker-note rationale and Mobbin deep links."
+
+2. Research Patterns and Build the App in One Pass
+
+The same handoff works for mobile. Instead of generating an app from a blank slate, you can have Manus study how similar apps handle their core screens first, then build on top of those findings.
+
+•Researches camera app patterns through the connector, looking at how top-tier photography and social media applications handle the viewfinder, the capture controls, and the gallery grid.
+
+•Builds the app on top of that research, generating the artwork and a working camera screen with a film-stock filter dial, a film rolls tab with a develop timer, unlockable skins, and an achievements tab.
+
+•Delivers a working prototype, not a moodboard, that you publish straight from Manus and open on your phone in Expo Go, the testing app that runs a build before it goes to any store.
+
+Prompt: "Using the Mobbin connector, research the best UI and UX of photo camera apps. Then build a cross-platform mobile app: a retro keychain digicam that captures lo-fi photos with grain, auto-flash, an orange date stamp, twelve vintage filters, and a small washed-out LCD viewfinder. Add a blind-box onboarding that unlocks seven collectible camera skins, plus a gallery, sharing, achievements, and a film roll develop-delay mode. Make it charmingly imperfect and uniquely differentiated."
+
+3. Turn a Category Into a Pattern Atlas
+
+Not every job ends in a build. Sometimes the deliverable is a decision, and you need to see how a whole category handles one journey, across many apps, with the numbers behind what is common and what is rare.
+
+•Researches the top ten apps through the connector, then runs Wide Research to study every flow across all of them in parallel, dozens of analyses at once.
+
+•Builds the findings into two outputs: an Excel spreadsheet with one row per app and flow via its Data and Spreadsheets capability, and a hosted site via its Web Development capability that groups the apps by pattern.
+
+•Delivers a category teardown with receipts, including how often each pattern appears, without downloading a single app.
+
+Prompt: "Build a 10-competitor pattern atlas for the language learning category using the Mobbin connector. Use the connector to pick the top ten apps, then use Wide Research to analyze their onboarding, checkout, and paywall flows. For each app and flow, record the pattern type, the number of steps, two to three notable UX choices, a representative screenshot, and the Mobbin deep link. Compute the frequency of each pattern per flow. Deliver a spreadsheet with one row per app and flow, and a visual website that groups the apps by pattern, shows the frequency stats and screenshots, and ends with a 'So what' section of the top takeaways tied to the evidence."
+
+4. Critique a Figma Mockup, Then Mark Up the Fixes
+
+Sometimes you already have a design, but you need to know if it holds up against what is shipping now. Instead of relying on subjective feedback, you can have Manus compare your draft against real, proven pricing pages.
+
+•Researches pricing sections through the connector, pulling real references from industry-leading design, project management, and web development tools.
+
+•Builds a structured critique against your Figma mockup, calling out what to keep, like a clear monthly and annual toggle, and what to fix, like a missing comparison table, no FAQ, and no social proof near the toggle.
+
+•Delivers notes you can act on in plain language, and a short follow-up turns those written notes into a visual:
+
+Prompt: "Using the Mobbin connector, research the best practices of pricing page design, then critique this Figma mockup: [your Figma link]. Search the connector for web pricing page sections with plan comparison, review my mockup against what you find, and deliver a report covering what works and the specific areas to improve."Follow-up prompt: "Using image generation, annotate these recommendations onto the Figma screenshot in a hand-drawn style, and crop out the footer."Manus marks the fixes directly onto your design, circling the plan to highlight, pointing an arrow to where a 'Most Popular' badge should sit, and noting where to add the comparison table, the FAQ, and the customer logos. You end up with both a written critique and a marked-up image your team can act on at a glance.
+
+Setting Up Your Mobbin Connection
+
+Connecting Mobbin to Manus requires a paid Mobbin plan (Pro or Team) and takes just a few clicks.
+
+1.Open your Manus workspace and navigate to the Connectors tab.
+
+2.Select the Mobbin connector and click "Connect."
+
+3.Follow the prompts to sign in and authorize secure access to your Mobbin account.Your credentials and data remain under your control. Manus only accesses the Mobbin library when you explicitly authorize it for a task. The connector is strictly read-only. It cannot edit, delete, or manage your saved collections. You can monitor or revoke access at any time from your Manus Connectors settings.
+
+Common Questions
+
+Q: What do I need to connect Mobbin to Manus?A: A paid Mobbin plan (Pro or Team). Once that is in place, you connect and authorize access from the Connectors tab in your Manus workspace.Q: Can Manus change or delete anything in my Mobbin account?A: No. The connection is strictly read-only. Manus can read screens, flows, and sections, but it cannot edit, delete, or manage your saved collections, and you can revoke access at any time.Q: What can Manus actually build from the research?A: Whatever you ask for, including a coded app, a stakeholder slide deck, an industry analysis with a spreadsheet and a hosted site, or a marked-up critique of a design you already have.Q: Which apps does Manus pull references from?A: It surfaces real, shipped screens from leading apps across the categories you research. References returned through the connector link back to their source for verification.Q: Who can use this connector?A: Any Manus user who connects an eligible paid Mobbin plan. Manus only accesses the connector after you explicitly authorize it for a task.
+
+Stop Guessing What Works
+
+On its own, Mobbin answers the design question, and Manus on its own can build whatever you describe. Connecting them puts the research and the work in one place, so the proven screen you found becomes the app you ship, the deck you present, or the critique you hand back, without a handoff in between. You decide what to make and which patterns to trust, Mobbin supplies the credible references, and Manus turns them into the finished thing. Your data stays yours, the connector reads from the Mobbin library only when you authorize a task and never writes to it, and you can revoke access at any time. Connect your account and start building from what already works.
+
+Manus only accesses 3rd party connectors you have already authorized. No new permissions are granted automatically.AI-generated outputs may contain errors. Users should independently verify any data, screenshots, or recommendations before finalizing designs or deployments.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

@@ -1,0 +1,9 @@
+Free course on Weights and Biases
+
+Source: Jason Liu
+URL: https://jxnl.co/writing/2024/02/14/weights-and-biases-course/
+Published: 2024-02-14
+
+---
+
+I just released a free course on weights and biases. Check it out at wandb.courses its free and open to everyone and just under an hour long! Click the image to access the course

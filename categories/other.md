@@ -1,0 +1,343 @@
+# Other（其他）
+
+339 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+
+- 2026-10-13 · C · [How This Boston Startup Is Giving Demolition Waste a Second Life](../manus/2026-10-13-how-this-boston-startup-is-giving-demolition-waste-a-second-life.txt) · Manus
+- 2026-10-13 · C · [Manus Partners with OPPO to Bring Agentic AI Experiences to Smartphones](../manus/2026-10-13-manus-partners-with-oppo-to-bring-agentic-ai-experiences-to-smartphone.txt) · Manus
+- 2026-10-09 · C · [How to build great out-of-the-box user experiences with Managed Deep Agents](../langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
+- 2026-10-01 · C · [Introducing Video Editor in Manus 2.0: Anyone Can Now Make A Video Worth Posting](../manus/2026-10-01-introducing-video-editor-in-manus-2-0-anyone-can-now-make-a-video-wort.txt) · Manus
+- 2026-10-01 · C · [Introducing Game Dev: Enabling Everyone to Make the Games They Want to Play](../manus/2026-10-01-introducing-game-dev-enabling-everyone-to-make-the-games-they-want-to.txt) · Manus
+- 2026-09-29 · C · [Introducing Manus Flex: Use your own API key in the Manus workspace](../manus/2026-09-29-introducing-manus-flex-use-your-own-api-key-in-the-manus-workspace.txt) · Manus
+- 2026-09-28 · C · [Introducing Manus 2.0](../manus/2026-09-28-introducing-manus-2-0.txt) · Manus
+- 2026-09-19 · C · [Release ChatGPT usage budgets hourly, daily, or weekly](../openai-cookbook/2026-09-19-release-chatgpt-usage-budgets-hourly-daily-or-weekly.txt) · OpenAI Cookbook
+- 2026-09-16 · C · [Expanding Access to Practical AI Learning](../manus/2026-09-16-expanding-access-to-practical-ai-learning.txt) · Manus
+- 2026-09-09 · C · [She Built Her Brother a Voice After Cancer Took His Vocal Cords](../manus/2026-09-09-she-built-her-brother-a-voice-after-cancer-took-his-vocal-cords.txt) · Manus
+- 2026-09-01 · C · [Manus Resumes Independent Operations](../manus/2026-09-01-manus-resumes-independent-operations.txt) · Manus
+- 2026-08-31 · C · [Evals Memes](../hamel/2026-08-31-evals-memes.txt) · Hamel Husain
+- 2026-08-27 · C · [Manage SharePoint site access with the ChatGPT Admin API](../openai-cookbook/2026-08-27-manage-sharepoint-site-access-with-the-chatgpt-admin-api.txt) · OpenAI Cookbook
+- 2026-08-26 · C · [Introducing Interrupt: The AI Agent Conference by LangChain](../langchain/2026-08-26-introducing-interrupt-the-ai-agent-conference-by-langchain.txt) · LangChain
+- 2026-08-26 · C · [LangChain raises $125M to build the platform for agent engineering](../langchain/2026-08-26-langchain-raises-125m-to-build-the-platform-for-agent-engineering.txt) · LangChain
+- 2026-08-26 · C · [Eden AI x LangChain: Harnessing LLMs, Embeddings, and AI](../langchain/2026-08-26-eden-ai-x-langchain-harnessing-llms-embeddings-and-ai.txt) · LangChain
+- 2026-08-26 · C · [Announcing our $10M seed round led by Benchmark](../langchain/2026-08-26-announcing-our-10m-seed-round-led-by-benchmark.txt) · LangChain
+- 2026-08-20 · C · [Generate Transparent Image Assets for Campaigns and Presentations](../openai-cookbook/2026-08-20-generate-transparent-image-assets-for-campaigns-and-presentations.txt) · OpenAI Cookbook
+- 2026-08-11 · C · [A Note to Our Users](../manus/2026-08-11-a-note-to-our-users.txt) · Manus
+- 2026-08-03 · C · [Introducing ElevenLabs on Manus: Give Your Ideas a Voice From One Chat](../manus/2026-08-03-introducing-elevenlabs-on-manus-give-your-ideas-a-voice-from-one-chat.txt) · Manus
+- 2026-07-24 · C · [10 Best AI Agents for Enterprise in 2026: Reviewed and Compared](../manus/2026-07-24-10-best-ai-agents-for-enterprise-in-2026-reviewed-and-compared.txt) · Manus
+- 2026-07-21 · C · [10 Best AI Agents in 2026: Reviewed and Compared](../manus/2026-07-21-10-best-ai-agents-in-2026-reviewed-and-compared.txt) · Manus
+- 2026-07-15 · C · [New in Fleet: Deploy AI agents to Slack in one click](../langchain/2026-07-15-new-in-fleet-deploy-ai-agents-to-slack-in-one-click.txt) · LangChain
+- 2026-07-14 · C · [Introducing PowerPoint Slides on Manus](../manus/2026-07-14-introducing-powerpoint-slides-on-manus.txt) · Manus
+- 2026-07-13 · C · [Introducing Auto-Publish: Build Once, Ship Continuously](../manus/2026-07-13-introducing-auto-publish-build-once-ship-continuously.txt) · Manus
+- 2026-07-05 · C · [If You Want Taste, You're Gonna Have to Eat](../jxnl/2026-07-05-if-you-want-taste-you-re-gonna-have-to-eat.txt) · Jason Liu
+- 2026-06-30 · C · [Mobbin connector on Manus: Turn Proven App Designs Into Finished Work](../manus/2026-06-30-mobbin-connector-on-manus-turn-proven-app-designs-into-finished-work.txt) · Manus
+- 2026-06-24 · C · [Introducing Hosting Modes: Match Your Server to Your Project](../manus/2026-06-24-introducing-hosting-modes-match-your-server-to-your-project.txt) · Manus
+- 2026-06-18 · C · [How I Turned a Course Page Into a Course Business With Website Builder](../manus/2026-06-18-how-i-turned-a-course-page-into-a-course-business-with-website-builder.txt) · Manus
+- 2026-06-12 · C · [Turn Manus Into Your Design Department With the Canva Connector](../manus/2026-06-12-turn-manus-into-your-design-department-with-the-canva-connector.txt) · Manus
+- 2026-06-11 · C · [How Heicoders Academy Built a 12,000-Student Operation with Fewer Than 20 People](../manus/2026-06-11-how-heicoders-academy-built-a-12-000-student-operation-with-fewer-than.txt) · Manus
+- 2026-06-09 · C · [Introducing Zoom Connector: Turn Every Zoom Meeting Into Your Next Workflow](../manus/2026-06-09-introducing-zoom-connector-turn-every-zoom-meeting-into-your-next-work.txt) · Manus
+- 2026-06-08 · C · [Connect Multiple Gmail and Google Calendar Accounts on Manus](../manus/2026-06-08-connect-multiple-gmail-and-google-calendar-accounts-on-manus.txt) · Manus
+- 2026-06-04 · C · [This Pharmacist Created A Fitness Tracker that Adapts As Your Body Changes](../manus/2026-06-04-this-pharmacist-created-a-fitness-tracker-that-adapts-as-your-body-cha.txt) · Manus
+- 2026-06-03 · C · [A HubSpot-powered CRM inside Gmail changed how one sales team follows up](../manus/2026-06-03-a-hubspot-powered-crm-inside-gmail-changed-how-one-sales-team-follows.txt) · Manus
+- 2026-05-29 · C · [This Father Raised Over $50 Million to Make the Internet a Safer Place for Children](../manus/2026-05-29-this-father-raised-over-50-million-to-make-the-internet-a-safer-place.txt) · Manus
+- 2026-05-27 · – · [Redirecting…](../eugeneyan/2026-05-27-redirecting.txt) · Eugene Yan
+- 2026-05-26 · C · [Mission Control for Self-Hosted LangSmith on Kubernetes](../langchain/2026-05-26-mission-control-for-self-hosted-langsmith-on-kubernetes.txt) · LangChain
+- 2026-05-25 · C · [Introducing Shopify on Manus: Build, Run, and Grow Your Store From One Chat](../manus/2026-05-25-introducing-shopify-on-manus-build-run-and-grow-your-store-from-one-ch.txt) · Manus
+- 2026-05-19 · C · [Introducing Higgsfield MCP Connector: More Creative Choices for Professional Creators](../manus/2026-05-19-introducing-higgsfield-mcp-connector-more-creative-choices-for-profess.txt) · Manus
+- 2026-05-18 · C · [Introducing Scheduled Tasks 2.0](../manus/2026-05-18-introducing-scheduled-tasks-2-0.txt) · Manus
+- 2026-05-15 · C · [The Quietest Power Move in Competitive Research: Plugging Similarweb into Manus](../manus/2026-05-15-the-quietest-power-move-in-competitive-research-plugging-similarweb-in.txt) · Manus
+- 2026-05-15 · C · [Google Drive Holds the Context. Manus Executes All the Steps That Come After.](../manus/2026-05-15-google-drive-holds-the-context-manus-executes-all-the-steps-that-come.txt) · Manus
+- 2026-05-14 · C · [Manus Goes Deeper With Similarweb: Analyze the Keywords, Referrals, and Pages Behind Competitor Growth](../manus/2026-05-14-manus-goes-deeper-with-similarweb-analyze-the-keywords-referrals-and-p.txt) · Manus
+- 2026-05-13 · C · [The App that Teaches Social Skills–How 2 Parents Are Changing Autism Care](../manus/2026-05-13-the-app-that-teaches-social-skills-how-2-parents-are-changing-autism-c.txt) · Manus
+- 2026-05-12 · C · [Introducing Preferred Browser: Add a Custom Browser to Your Manus Automation Process](../manus/2026-05-12-introducing-preferred-browser-add-a-custom-browser-to-your-manus-autom.txt) · Manus
+- 2026-05-11 · C · [Running a BBQ Smokehouse Out of His Home with AI](../manus/2026-05-11-running-a-bbq-smokehouse-out-of-his-home-with-ai.txt) · Manus
+- 2026-05-11 · C · [Make A Copy of your Manus Built Websites](../manus/2026-05-11-make-a-copy-of-your-manus-built-websites.txt) · Manus
+- 2026-05-05 · C · [Building Applications](../applied-llms/2026-05-05-building-applications.txt) · Applied LLMs
+- 2026-05-05 · C · [New: Manus Now Recommends Connectors For You](../manus/2026-05-05-new-manus-now-recommends-connectors-for-you.txt) · Manus
+- 2026-04-30 · C · [Introducing Cloud Computer: Lowering the Barrier to Building](../manus/2026-04-30-introducing-cloud-computer-lowering-the-barrier-to-building.txt) · Manus
+- 2026-04-30 · C · [I Turned My Inbox Into Pitch Decks and Visual Dashboards Using Manus. Here’s How.](../manus/2026-04-30-i-turned-my-inbox-into-pitch-decks-and-visual-dashboards-using-manus-h.txt) · Manus
+- 2026-04-30 · C · [5 Best Replit Alternatives in 2026: My Honest Experience Testing AI App Builders](../manus/2026-04-30-5-best-replit-alternatives-in-2026-my-honest-experience-testing-ai-app.txt) · Manus
+- 2026-04-29 · C · [Introducing GPT Image 2 on Manus Slides](../manus/2026-04-29-introducing-gpt-image-2-on-manus-slides.txt) · Manus
+- 2026-04-28 · C · [Interrupt Preview: Meet the MC](../langchain/2026-04-28-interrupt-preview-meet-the-mc.txt) · LangChain
+- 2026-04-24 · C · [I Tested 5 AI Agents for Small Businesses (Here is What Actually Works)](../manus/2026-04-24-i-tested-5-ai-agents-for-small-businesses-here-is-what-actually-works.txt) · Manus
+- 2026-04-09 · C · [Previewing Interrupt 2026: Agents at Enterprise Scale](../langchain/2026-04-09-previewing-interrupt-2026-agents-at-enterprise-scale.txt) · LangChain
+- 2026-04-09 · C · [How to Write AI Image Prompts for Your Brand Photoshoot](../manus/2026-04-09-how-to-write-ai-image-prompts-for-your-brand-photoshoot.txt) · Manus
+- 2026-04-06 · C · [Manus for Slack: Turn Your Workspace into an Autonomous Engine](../manus/2026-04-06-manus-for-slack-turn-your-workspace-into-an-autonomous-engine.txt) · Manus
+- 2026-04-06 · C · [The 5 Best AI Agents for Your Desktop in 2026](../manus/2026-04-06-the-5-best-ai-agents-for-your-desktop-in-2026.txt) · Manus
+- 2026-04-02 · C · [Which AI Agent Should You Choose: OpenClaw vs. Manus Desktop](../manus/2026-04-02-which-ai-agent-should-you-choose-openclaw-vs-manus-desktop.txt) · Manus
+- 2026-04-02 · C · [What Music Do You Listen To?](../jxnl/2026-04-02-what-music-do-you-listen-to.txt) · Jason Liu
+- 2026-03-23 · C · [Join LangChain at Google Cloud Next 2026](../langchain/2026-03-23-join-langchain-at-google-cloud-next-2026.txt) · LangChain
+- 2026-03-18 · C · [Connect with Meta Ads Manager Using Manus Connectors](../manus/2026-03-18-connect-with-meta-ads-manager-using-manus-connectors.txt) · Manus
+- 2026-03-18 · C · [Connect with Instagram Using Manus Connectors](../manus/2026-03-18-connect-with-instagram-using-manus-connectors.txt) · Manus
+- 2026-03-18 · C · [Connect with Instagram Creator Marketplace Using Manus Connectors](../manus/2026-03-18-connect-with-instagram-creator-marketplace-using-manus-connectors.txt) · Manus
+- 2026-03-12 · C · [The First Annual Letter - Mens et Manus. Ep. 1](../manus/2026-03-12-the-first-annual-letter-mens-et-manus-ep-1.txt) · Manus
+- 2026-03-10 · C · [The 9 Best AI Ecommerce Website Builders](../manus/2026-03-10-the-9-best-ai-ecommerce-website-builders.txt) · Manus
+- 2026-03-06 · C · [The Best AI App Builders in 2026– We Tested 7 Platforms With the Same Prompt](../manus/2026-03-06-the-best-ai-app-builders-in-2026-we-tested-7-platforms-with-the-same-p.txt) · Manus
+- 2026-03-06 · C · [10 Best AI Video Editing Software in 2026](../manus/2026-03-06-10-best-ai-video-editing-software-in-2026.txt) · Manus
+- 2026-03-06 · C · [We Tested 8 Tools to Find the Best Free AI Portfolio Makers in 2026](../manus/2026-03-06-we-tested-8-tools-to-find-the-best-free-ai-portfolio-makers-in-2026.txt) · Manus
+- 2026-03-06 · C · [The 12 Best Text-to-Video AI Tools in 2026 (Ranked and Tested)](../manus/2026-03-06-the-12-best-text-to-video-ai-tools-in-2026-ranked-and-tested.txt) · Manus
+- 2026-03-06 · C · [I Tested Google Veo 3 and Here's My Honest Review](../manus/2026-03-06-i-tested-google-veo-3-and-here-s-my-honest-review.txt) · Manus
+- 2026-02-23 · C · [Build Your Own AI Email Support Agent in 30 Minutes](../manus/2026-02-23-build-your-own-ai-email-support-agent-in-30-minutes.txt) · Manus
+- 2026-02-16 · C · [Introducing Manus in Your Chat : Your Personal Agent, Everywhere You Are](../manus/2026-02-16-introducing-manus-in-your-chat-your-personal-agent-everywhere-you-are.txt) · Manus
+- 2026-02-13 · C · [Top 8 Free PDF to PPT Converters 2026 (Tested & Compared)](../manus/2026-02-13-top-8-free-pdf-to-ppt-converters-2026-tested-compared.txt) · Manus
+- 2026-02-13 · C · [Manus vs Synthesia: Which Video Generator Is Right For You?](../manus/2026-02-13-manus-vs-synthesia-which-video-generator-is-right-for-you.txt) · Manus
+- 2026-02-13 · C · [12 Best AI Productivity Tools You Can't Miss in 2026](../manus/2026-02-13-12-best-ai-productivity-tools-you-can-t-miss-in-2026.txt) · Manus
+- 2026-02-12 · C · [Join us for Interrupt: The Agent Conference](../langchain/2026-02-12-join-us-for-interrupt-the-agent-conference.txt) · LangChain
+- 2026-02-11 · C · [Beginner Prompts to Get Started with Manus](../manus/2026-02-11-beginner-prompts-to-get-started-with-manus.txt) · Manus
+- 2026-02-10 · C · [LangSmith is Now Available in Google Cloud Marketplace](../langchain/2026-02-10-langsmith-is-now-available-in-google-cloud-marketplace.txt) · LangChain
+- 2026-02-06 · C · [7 Best AI Landing Page Generators in 2026 (Tested & Compared)](../manus/2026-02-06-7-best-ai-landing-page-generators-in-2026-tested-compared.txt) · Manus
+- 2026-02-06 · C · [Best AI Tools for B2B Sales Presentations in 2026 (Tested & Compared)](../manus/2026-02-06-best-ai-tools-for-b2b-sales-presentations-in-2026-tested-compared.txt) · Manus
+- 2026-02-03 · C · [12 Best Free AI Presentation Makers in 2026 (Tested & Ranked)](../manus/2026-02-03-12-best-free-ai-presentation-makers-in-2026-tested-ranked.txt) · Manus
+- 2026-02-01 · C · [The 5 Best AI Image Generators of 2026 (I Tested Them All)](../manus/2026-02-01-the-5-best-ai-image-generators-of-2026-i-tested-them-all.txt) · Manus
+- 2026-01-24 · C · [Things](../jxnl/2026-01-24-things.txt) · Jason Liu
+- 2026-01-23 · C · [10 Best Vibe Coding Tools in 2026](../manus/2026-01-23-10-best-vibe-coding-tools-in-2026.txt) · Manus
+- 2026-01-22 · C · [What Email Automation and AI Writing Tools Actually Do Well](../manus/2026-01-22-what-email-automation-and-ai-writing-tools-actually-do-well.txt) · Manus
+- 2026-01-22 · C · [I Tried 5 Vibe Coding Tools as a Non-Coder. Here’s My Honest Experience.](../manus/2026-01-22-i-tried-5-vibe-coding-tools-as-a-non-coder-here-s-my-honest-experience.txt) · Manus
+- 2026-01-22 · C · [Can AI Website Builders Help You Create a Professional Website Quickly?](../manus/2026-01-22-can-ai-website-builders-help-you-create-a-professional-website-quickly.txt) · Manus
+- 2026-01-21 · C · [Deploy agents instantly with Agent Builder templates](../langchain/2026-01-21-deploy-agents-instantly-with-agent-builder-templates.txt) · LangChain
+- 2026-01-19 · C · [Introducing App Sharing and Testing: Your Path to Google Play Store and App Store](../manus/2026-01-19-introducing-app-sharing-and-testing-your-path-to-google-play-store-and.txt) · Manus
+- 2026-01-16 · C · [6 Best Website Builders for 2026: Which One is Right for You](../manus/2026-01-16-6-best-website-builders-for-2026-which-one-is-right-for-you.txt) · Manus
+- 2026-01-16 · C · [7 Best ChatGPT Alternatives in 2026](../manus/2026-01-16-7-best-chatgpt-alternatives-in-2026.txt) · Manus
+- 2026-01-16 · C · [Best 10 AI Tools for Coding: A Developer's Ultimate Toolkit for 2026](../manus/2026-01-16-best-10-ai-tools-for-coding-a-developer-s-ultimate-toolkit-for-2026.txt) · Manus
+- 2026-01-14 · C · [Top 10 Best AI Video Generators of 2026 (Tested & Compared)](../manus/2026-01-14-top-10-best-ai-video-generators-of-2026-tested-compared.txt) · Manus
+- 2026-01-13 · C · [Now GA: LangSmith Agent Builder](../langchain/2026-01-13-now-ga-langsmith-agent-builder.txt) · LangChain
+- 2026-01-13 · C · [Manus Partners with Similarweb for Digital Marketing Expertise](../manus/2026-01-13-manus-partners-with-similarweb-for-digital-marketing-expertise.txt) · Manus
+- 2026-01-12 · C · [Introducing Meeting Minutes](../manus/2026-01-12-introducing-meeting-minutes.txt) · Manus
+- 2026-01-08 · C · [The 8 Best AI Text Generators for Every Writing Task in 2026 (Tried & Tested)](../manus/2026-01-08-the-8-best-ai-text-generators-for-every-writing-task-in-2026-tried-tes.txt) · Manus
+- 2025-12-31 · C · [Introducing Slack Connector on Manus](../manus/2025-12-31-introducing-slack-connector-on-manus.txt) · Manus
+- 2025-12-29 · C · [Manus Joins Meta for Next Era of Innovation](../manus/2025-12-29-manus-joins-meta-for-next-era-of-innovation.txt) · Manus
+- 2025-12-22 · C · [Introducing Manus Design View](../manus/2025-12-22-introducing-manus-design-view.txt) · Manus
+- 2025-12-19 · C · [Lovable vs. Replit vs. Manus: The Ultimate AI Website Builder Comparison (2026)](../manus/2025-12-19-lovable-vs-replit-vs-manus-the-ultimate-ai-website-builder-comparison.txt) · Manus
+- 2025-12-19 · C · [Manus Academy Launch](../manus/2025-12-19-manus-academy-launch.txt) · Manus
+- 2025-12-19 · C · [Manus Projects Just Got Smarter with Connectors](../manus/2025-12-19-manus-projects-just-got-smarter-with-connectors.txt) · Manus
+- 2025-12-18 · C · [Slides Created with Nano Banana Pro Are Now Editable—A First for AI Presentations](../manus/2025-12-18-slides-created-with-nano-banana-pro-are-now-editable-a-first-for-ai-pr.txt) · Manus
+- 2025-12-17 · C · [Manus Update: $100M ARR, $125M revenue run-rate](../manus/2025-12-17-manus-update-100m-arr-125m-revenue-run-rate.txt) · Manus
+- 2025-12-15 · C · [Introducing Manus 1.6: Max Performance, Mobile Dev, and Design View](../manus/2025-12-15-introducing-manus-1-6-max-performance-mobile-dev-and-design-view.txt) · Manus
+- 2025-12-14 · C · [2025 Year in Review](../eugeneyan/2025-12-14-2025-year-in-review.txt) · Eugene Yan
+- 2025-12-10 · C · [Get Your Manus App to Rank on Search Engines: Introducing Built-in SEO](../manus/2025-12-10-get-your-manus-app-to-rank-on-search-engines-introducing-built-in-seo.txt) · Manus
+- 2025-12-08 · C · [Google Drive Connector on Manus](../manus/2025-12-08-google-drive-connector-on-manus.txt) · Manus
+- 2025-12-08 · C · [Introducing Custom Domains: Your App, Your Address](../manus/2025-12-08-introducing-custom-domains-your-app-your-address.txt) · Manus
+- 2025-12-05 · C · [Manus Slides Just Got More Powerful: Studio-Quality Presentations with Nano Banana Pro](../manus/2025-12-05-manus-slides-just-got-more-powerful-studio-quality-presentations-with.txt) · Manus
+- 2025-12-01 · C · [Introducing Manus Projects](../manus/2025-12-01-introducing-manus-projects.txt) · Manus
+- 2025-11-24 · C · [How Florist Noelle Fleur Built an AI Bouquet Visualizer with No-Code](../manus/2025-11-24-how-florist-noelle-fleur-built-an-ai-bouquet-visualizer-with-no-code.txt) · Manus
+- 2025-11-19 · C · [Manus Announces Collaboration with Microsoft to Unlock Broader Applications for its Personal AI](../manus/2025-11-19-manus-announces-collaboration-with-microsoft-to-unlock-broader-applica.txt) · Manus
+- 2025-11-14 · C · [Can AI Make PowerPoint Slides? How Manus Builds Presentations With Context](../manus/2025-11-14-can-ai-make-powerpoint-slides-how-manus-builds-presentations-with-cont.txt) · Manus
+- 2025-11-14 · C · [AI Presentation Tools for Education: Top 5 Tools Every Teacher Should Try](../manus/2025-11-14-ai-presentation-tools-for-education-top-5-tools-every-teacher-should-t.txt) · Manus
+- 2025-11-13 · C · [Manus AI vs. Gamma AI: 2025 Comparison of AI Presentation Tools](../manus/2025-11-13-manus-ai-vs-gamma-ai-2025-comparison-of-ai-presentation-tools.txt) · Manus
+- 2025-11-13 · C · [Manus vs Canva: AI Agent for Slides vs. Visual Design Tool](../manus/2025-11-13-manus-vs-canva-ai-agent-for-slides-vs-visual-design-tool.txt) · Manus
+- 2025-11-11 · C · [Manus with Stripe: Set Up Payments and Go Live](../manus/2025-11-11-manus-with-stripe-set-up-payments-and-go-live.txt) · Manus
+- 2025-11-11 · C · [Join LangChain at AWS re:Invent 2025](../langchain/2025-11-11-join-langchain-at-aws-re-invent-2025.txt) · LangChain
+- 2025-10-31 · C · [Manus for Slack : Collaborate smarter](../manus/2025-10-31-manus-for-slack-collaborate-smarter.txt) · Manus
+- 2025-10-19 · C · [Advice for New Principal Tech ICs (i.e., Notes to Myself)](../eugeneyan/2025-10-19-advice-for-new-principal-tech-ics-i-e-notes-to-myself.txt) · Eugene Yan
+- 2025-10-16 · C · [Introducing Manus 1.5](../manus/2025-10-16-introducing-manus-1-5.txt) · Manus
+- 2025-09-11 · C · [Do Your Engineers Know How to Leverage AI?](../jxnl/2025-09-11-do-your-engineers-know-how-to-leverage-ai.txt) · Jason Liu
+- 2025-08-10 · C · [RAG Office Hours — Preview and Next Cohort](../jxnl/2025-08-10-rag-office-hours-preview-and-next-cohort.txt) · Jason Liu
+- 2025-07-16 · C · [LangSmith and LangGraph Platform are now available in AWS Marketplace](../langchain/2025-07-16-langsmith-and-langgraph-platform-are-now-available-in-aws-marketplace.txt) · LangChain
+- 2025-07-14 · C · [Course](../hamel/2025-07-14-course.txt) · Hamel Husain
+- 2025-07-14 · – · [Prompt engineering](../hamel/2025-07-14-prompt-engineering.txt) · Hamel Husain
+- 2025-07-14 · – · [Function Calling](../hamel/2025-07-14-function-calling.txt) · Hamel Husain
+- 2025-07-14 · – · [OpenAI](../hamel/2025-07-14-openai.txt) · Hamel Husain
+- 2025-07-14 · – · [Inference](../hamel/2025-07-14-inference.txt) · Hamel Husain
+- 2025-07-14 · – · [Fine-tuning](../hamel/2025-07-14-fine-tuning.txt) · Hamel Husain
+- 2025-07-14 · – · [LLMs](../hamel/2025-07-14-llms.txt) · Hamel Husain
+- 2025-06-26 · C · [What we saw in the past three months. And what we see in the future.](../manus/2025-06-26-what-we-saw-in-the-past-three-months-and-what-we-see-in-the-future.txt) · Manus
+- 2025-06-24 · C · [How Captide agents running on LangGraph Platform compress investment research from days to seconds](../langchain/2025-06-24-how-captide-agents-running-on-langgraph-platform-compress-investment-r.txt) · LangChain
+- 2025-05-18 · C · [Exceptional Leadership: Some Qualities, Behaviors, and Styles](../eugeneyan/2025-05-18-exceptional-leadership-some-qualities-behaviors-and-styles.txt) · Eugene Yan
+- 2025-05-09 · C · [Free Lightning Lessons to Advance Your RAG Implementations](../jxnl/2025-05-09-free-lightning-lessons-to-advance-your-rag-implementations.txt) · Jason Liu
+- 2025-05-07 · C · [LangSmith Incident on May 1, 2025](../langchain/2025-05-07-langsmith-incident-on-may-1-2025.txt) · LangChain
+- 2025-04-04 · C · [Creating Content That Converts: My Guide for AI Consultants](../jxnl/2025-04-04-creating-content-that-converts-my-guide-for-ai-consultants.txt) · Jason Liu
+- 2025-03-30 · C · [Frequently Asked Questions about My Writing Process](../eugeneyan/2025-03-30-frequently-asked-questions-about-my-writing-process.txt) · Eugene Yan
+- 2025-01-07 · C · [Making Money is Negative Margin](../jxnl/2025-01-07-making-money-is-negative-margin.txt) · Jason Liu
+- 2025-01-06 · C · [Structured Report Generation Blueprint with NVIDIA AI](../langchain/2025-01-06-structured-report-generation-blueprint-with-nvidia-ai.txt) · LangChain
+- 2024-12-27 · C · [No One Has Potential But Yourself](../jxnl/2024-12-27-no-one-has-potential-but-yourself.txt) · Jason Liu
+- 2024-12-22 · C · [2024 Year in Review](../eugeneyan/2024-12-22-2024-year-in-review.txt) · Eugene Yan
+- 2024-12-19 · C · [Legal Office Hours for AI Consultants](../jxnl/2024-12-19-legal-office-hours-for-ai-consultants.txt) · Jason Liu
+- 2024-12-08 · C · [A Spark of the Anti-AI Backlash (on Bluesky)](../eugeneyan/2024-12-08-a-spark-of-the-anti-ai-backlash-on-bluesky.txt) · Eugene Yan
+- 2024-12-01 · C · [Seemingly Paradoxical Rules of Writing](../eugeneyan/2024-12-01-seemingly-paradoxical-rules-of-writing.txt) · Eugene Yan
+- 2024-11-30 · C · [Building an Audience Through Technical Writing: Strategies and Mistakes](../hamel/2024-11-30-building-an-audience-through-technical-writing-strategies-and-mistakes.txt) · Hamel Husain
+- 2024-11-24 · C · [How to Run a Weekly Paper Club (and Build a Learning Community)](../eugeneyan/2024-11-24-how-to-run-a-weekly-paper-club-and-build-a-learning-community.txt) · Eugene Yan
+- 2024-11-17 · C · [My Minimal MacBook Pro Setup Guide](../eugeneyan/2024-11-17-my-minimal-macbook-pro-setup-guide.txt) · Eugene Yan
+- 2024-11-12 · C · [Introducing Prompt Canvas: a Novel UX for Developing Prompts](../langchain/2024-11-12-introducing-prompt-canvas-a-novel-ux-for-developing-prompts.txt) · LangChain
+- 2024-11-11 · C · [Those Who Can Do, Must Teach: Why Teaching Makes You Better](../jxnl/2024-11-11-those-who-can-do-must-teach-why-teaching-makes-you-better.txt) · Jason Liu
+- 2024-10-31 · C · [Consulting writing](../jxnl/2024-10-31-consulting-writing.txt) · Jason Liu
+- 2024-10-31 · C · [Who am I?](../jxnl/2024-10-31-who-am-i.txt) · Jason Liu
+- 2024-10-29 · C · [How to Lead AI Engineering Teams](../jxnl/2024-10-29-how-to-lead-ai-engineering-teams.txt) · Jason Liu
+- 2024-10-04 · C · [Dear Future AI Consultant](../jxnl/2024-10-04-dear-future-ai-consultant.txt) · Jason Liu
+- 2024-10-01 · C · [Content Creation Mastery: From Tweets to Long-Form](../jxnl/2024-10-01-content-creation-mastery-from-tweets-to-long-form.txt) · Jason Liu
+- 2024-09-25 · C · [Introducing Assistant Editor for configuring agents in LangGraph Studio](../langchain/2024-09-25-introducing-assistant-editor-for-configuring-agents-in-langgraph-studi.txt) · LangChain
+- 2024-09-21 · C · [Chasing Chase: Why I'll Never Trust Chase Bank Again, A Yuppie Nightmare](../jxnl/2024-09-21-chasing-chase-why-i-ll-never-trust-chase-bank-again-a-yuppie-nightmare.txt) · Jason Liu
+- 2024-09-13 · C · [Affective Consulting: Referrals](../jxnl/2024-09-13-affective-consulting-referrals.txt) · Jason Liu
+- 2024-09-07 · C · [Content Creation Mastery: 9 Strategies to 10x Your Impact](../jxnl/2024-09-07-content-creation-mastery-9-strategies-to-10x-your-impact.txt) · Jason Liu
+- 2024-08-23 · C · [Best Tools for Indie Consultants](../jxnl/2024-08-23-best-tools-for-indie-consultants.txt) · Jason Liu
+- 2024-08-14 · C · [LangChain Integration Docs: Find information faster with revamped pages & API references](../langchain/2024-08-14-langchain-integration-docs-find-information-faster-with-revamped-pages.txt) · LangChain
+- 2024-06-30 · C · [How I want you to write](../jxnl/2024-06-30-how-i-want-you-to-write.txt) · Jason Liu
+- 2024-06-30 · C · [Living My Best Life: A $20 Million Daydream](../jxnl/2024-06-30-living-my-best-life-a-20-million-daydream.txt) · Jason Liu
+- 2024-06-30 · C · [On Getting Recognized: The Unexpected Price of Online Success](../jxnl/2024-06-30-on-getting-recognized-the-unexpected-price-of-online-success.txt) · Jason Liu
+- 2024-06-15 · C · [My Self-Reflection on Success and Growth](../jxnl/2024-06-15-my-self-reflection-on-success-and-growth.txt) · Jason Liu
+- 2024-06-13 · C · [Workspaces in LangSmith for improved collaboration and organization](../langchain/2024-06-13-workspaces-in-langsmith-for-improved-collaboration-and-organization.txt) · LangChain
+- 2024-06-01 · C · [Advice to Young People, The Lies I Tell Myself](../jxnl/2024-06-01-advice-to-young-people-the-lies-i-tell-myself.txt) · Jason Liu
+- 2024-05-29 · C · [Losing My Hands Pt. 2: The Two Jasons](../jxnl/2024-05-29-losing-my-hands-pt-2-the-two-jasons.txt) · Jason Liu
+- 2024-05-27 · C · [Losing my Hands, Advice and Tips for RSI](../jxnl/2024-05-27-losing-my-hands-advice-and-tips-for-rsi.txt) · Jason Liu
+- 2024-05-20 · C · [Documentation Refresh for LangChain v0.2](../langchain/2024-05-20-documentation-refresh-for-langchain-v0-2.txt) · LangChain
+- 2024-05-12 · – · [Redirecting…](../eugeneyan/2024-05-12-redirecting.txt) · Eugene Yan
+- 2024-05-08 · C · [Role Based Access Control (RBAC) for LangSmith](../langchain/2024-05-08-role-based-access-control-rbac-for-langsmith.txt) · LangChain
+- 2024-04-29 · C · [Losing My Hands](../jxnl/2024-04-29-losing-my-hands.txt) · Jason Liu
+- 2024-04-24 · C · [Announcing LangSmith is now a transactable offering in the Azure Marketplace](../langchain/2024-04-24-announcing-langsmith-is-now-a-transactable-offering-in-the-azure-marke.txt) · LangChain
+- 2024-04-20 · C · [Picking Metrics and Setting Goals](../jxnl/2024-04-20-picking-metrics-and-setting-goals.txt) · Jason Liu
+- 2024-04-08 · C · [Hiring MLEs at early stage companies](../jxnl/2024-04-08-hiring-mles-at-early-stage-companies.txt) · Jason Liu
+- 2024-04-07 · C · [Building an AI Coach to Help Tame My Monkey Mind](../eugeneyan/2024-04-07-building-an-ai-coach-to-help-tame-my-monkey-mind.txt) · Eugene Yan
+- 2024-04-05 · C · [Rethinking Our Documentation](../langchain/2024-04-05-rethinking-our-documentation.txt) · LangChain
+- 2024-03-20 · C · [Unraveling the History of Technological Skepticism](../jxnl/2024-03-20-unraveling-the-history-of-technological-skepticism.txt) · Jason Liu
+- 2024-02-16 · C · [Winning in AI means mastering the new stack](../langchain/2024-02-16-winning-in-ai-means-mastering-the-new-stack.txt) · LangChain
+- 2024-02-14 · – · [Free course on Weights and Biases](../jxnl/2024-02-14-free-course-on-weights-and-biases.txt) · Jason Liu
+- 2024-02-07 · C · [How to ask for Referrals (Among other things)](../jxnl/2024-02-07-how-to-ask-for-referrals-among-other-things.txt) · Jason Liu
+- 2024-02-03 · C · [My year at 1100ng/dL](../jxnl/2024-02-03-my-year-at-1100ng-dl.txt) · Jason Liu
+- 2024-01-20 · C · [A Critique on Couches](../jxnl/2024-01-20-a-critique-on-couches.txt) · Jason Liu
+- 2024-01-18 · C · [Public Baths](../jxnl/2024-01-18-public-baths.txt) · Jason Liu
+- 2024-01-11 · C · [Anatomy of a Tweet](../jxnl/2024-01-11-anatomy-of-a-tweet.txt) · Jason Liu
+- 2024-01-09 · C · [Dokku: my favorite personal serverless platform](../hamel/2024-01-09-dokku-my-favorite-personal-serverless-platform.txt) · Hamel Husain
+- 2024-01-09 · C · [I used to hate rich people.](../jxnl/2024-01-09-i-used-to-hate-rich-people.txt) · Jason Liu
+- 2024-01-08 · C · [Learning to Learn](../jxnl/2024-01-08-learning-to-learn.txt) · Jason Liu
+- 2023-12-31 · C · [2023 Year in Review](../eugeneyan/2023-12-31-2023-year-in-review.txt) · Eugene Yan
+- 2023-11-15 · C · [LangChain Expands Collaboration with Microsoft](../langchain/2023-11-15-langchain-expands-collaboration-with-microsoft.txt) · LangChain
+- 2023-11-14 · C · [Morningstar Intelligence Engine puts personalized investment insights at analysts' fingertips](../langchain/2023-11-14-morningstar-intelligence-engine-puts-personalized-investment-insights.txt) · LangChain
+- 2023-11-02 · C · [AI Engineer Keynote: Pydantic is all you need](../jxnl/2023-11-02-ai-engineer-keynote-pydantic-is-all-you-need.txt) · Jason Liu
+- 2023-10-31 · C · [LangChain Templates](../langchain/2023-10-31-langchain-templates.txt) · LangChain
+- 2023-10-24 · C · [LangChain's First Birthday](../langchain/2023-10-24-langchain-s-first-birthday.txt) · LangChain
+- 2023-10-22 · C · [Robocorp’s code generation assistant makes building Python automation easy for developers](../langchain/2023-10-22-robocorp-s-code-generation-assistant-makes-building-python-automation.txt) · LangChain
+- 2023-10-19 · C · [LangServe Playground and Configurability](../langchain/2023-10-19-langserve-playground-and-configurability.txt) · LangChain
+- 2023-10-02 · C · [Bringing Free OSS Models to the Playground with Fireworks AI](../langchain/2023-10-02-bringing-free-oss-models-to-the-playground-with-fireworks-ai.txt) · LangChain
+- 2023-09-21 · C · [LangChain and Scrimba Partner to help Web Devs become AI Engineers](../langchain/2023-09-21-langchain-and-scrimba-partner-to-help-web-devs-become-ai-engineers.txt) · LangChain
+- 2023-09-19 · C · [TED AI Hackathon Kickoff (and projects we’d love to see)](../langchain/2023-09-19-ted-ai-hackathon-kickoff-and-projects-we-d-love-to-see.txt) · LangChain
+- 2023-09-06 · C · [Announcing our Student Hacker in Residence Program, Fall '23 Semester](../langchain/2023-09-06-announcing-our-student-hacker-in-residence-program-fall-23-semester.txt) · LangChain
+- 2023-09-05 · C · [Streamlit LLM Hackathon Kickoff (and projects we’d love to see)](../langchain/2023-09-05-streamlit-llm-hackathon-kickoff-and-projects-we-d-love-to-see.txt) · LangChain
+- 2023-08-30 · C · [TitanTakeoff x LangChain: Supercharged Local Inference for LLMs](../langchain/2023-08-30-titantakeoff-x-langchain-supercharged-local-inference-for-llms.txt) · LangChain
+- 2023-08-17 · C · [Langchain x Predibase: The easiest way to fine-tune and productionize OSS LLMs](../langchain/2023-08-17-langchain-x-predibase-the-easiest-way-to-fine-tune-and-productionize-o.txt) · LangChain
+- 2023-08-15 · C · [MultiOn x LangChain: Powering Next-Gen Web Automation & Navigation with AI](../langchain/2023-08-15-multion-x-langchain-powering-next-gen-web-automation-navigation-with-a.txt) · LangChain
+- 2023-07-24 · C · [Lepton x LangChain: Earning Sage, How to Transform AI into a Savvy CFO](../langchain/2023-07-24-lepton-x-langchain-earning-sage-how-to-transform-ai-into-a-savvy-cfo.txt) · LangChain
+- 2023-07-11 · C · [LangChain 🤝 Streamlit](../langchain/2023-07-11-langchain-streamlit.txt) · LangChain
+- 2023-06-26 · C · [🎉 Prem Challenge🎉](../langchain/2023-06-26-prem-challenge.txt) · LangChain
+- 2023-06-06 · C · [LangChain + Vectara: better together](../langchain/2023-06-06-langchain-vectara-better-together.txt) · LangChain
+- 2023-06-01 · C · [Kojima's Philosophy in LLMs: From Sticks to Ropes](../jxnl/2023-06-01-kojima-s-philosophy-in-llms-from-sticks-to-ropes.txt) · Jason Liu
+- 2023-05-30 · C · [On commercializing nbdev](../hamel/2023-05-30-on-commercializing-nbdev.txt) · Hamel Husain
+- 2023-05-07 · C · [Open-LLMs - A list of LLMs for Commercial Use](../eugeneyan/2023-05-07-open-llms-a-list-of-llms-for-commercial-use.txt) · Eugene Yan
+- 2023-04-22 · C · [RecAlign - The smart content filter for social media feed](../langchain/2023-04-22-recalign-the-smart-content-filter-for-social-media-feed.txt) · LangChain
+- 2023-04-17 · C · [AI-Powered Medical Knowledge: Revolutionizing Care for Rare Conditions](../langchain/2023-04-17-ai-powered-medical-knowledge-revolutionizing-care-for-rare-conditions.txt) · LangChain
+- 2023-04-16 · C · [Raspberry-LLM - Making My Raspberry Pico a Little Smarter](../eugeneyan/2023-04-16-raspberry-llm-making-my-raspberry-pico-a-little-smarter.txt) · Eugene Yan
+- 2023-04-11 · C · [Announcing LangChainJS Support for Multiple JS Environments](../langchain/2023-04-11-announcing-langchainjs-support-for-multiple-js-environments.txt) · LangChain
+- 2023-02-17 · C · [TypeScript Support](../langchain/2023-02-17-typescript-support.txt) · LangChain
+- 2023-02-13 · C · [LangChain + Chroma](../langchain/2023-02-13-langchain-chroma.txt) · LangChain
+- 2023-02-13 · C · [Chat-Your-Data Submissions](../langchain/2023-02-13-chat-your-data-submissions.txt) · LangChain
+- 2023-02-06 · C · [Chat-Your-Data Challenge](../langchain/2023-02-06-chat-your-data-challenge.txt) · LangChain
+- 2023-02-05 · C · [Mechanisms for Effective Technical Teams](../eugeneyan/2023-02-05-mechanisms-for-effective-technical-teams.txt) · Eugene Yan
+- 2023-02-05 · C · [Freediving under ice](../jxnl/2023-02-05-freediving-under-ice.txt) · Jason Liu
+- 2023-01-24 · C · [LangChainHub](../langchain/2023-01-24-langchainhub.txt) · LangChain
+- 2023-01-16 · C · [Why Should ML Engineers Learn Kubernetes?](../hamel/2023-01-16-why-should-ml-engineers-learn-kubernetes.txt) · Hamel Husain
+- 2023-01-15 · C · [Goodbye Roam Research, Hello Obsidian](../eugeneyan/2023-01-15-goodbye-roam-research-hello-obsidian.txt) · Eugene Yan
+- 2022-12-24 · C · [2022 in Review & 2023 Goals](../eugeneyan/2022-12-24-2022-in-review-2023-goals.txt) · Eugene Yan
+- 2022-10-02 · C · [RecSys 2022: Recap, Favorite Papers, and Lessons](../eugeneyan/2022-10-02-recsys-2022-recap-favorite-papers-and-lessons.txt) · Eugene Yan
+- 2022-09-04 · C · [Writing Robust Tests for Data & Machine Learning Pipelines](../eugeneyan/2022-09-04-writing-robust-tests-for-data-machine-learning-pipelines.txt) · Eugene Yan
+- 2022-08-14 · C · [Simplicity is An Advantage but Sadly Complexity Sells Better](../eugeneyan/2022-08-14-simplicity-is-an-advantage-but-sadly-complexity-sells-better.txt) · Eugene Yan
+- 2022-07-31 · C · [Uncommon Uses of Python in Commonly Used Libraries](../eugeneyan/2022-07-31-uncommon-uses-of-python-in-commonly-used-libraries.txt) · Eugene Yan
+- 2022-06-26 · C · [Why You Should Write Weekly 15-5s](../eugeneyan/2022-06-26-why-you-should-write-weekly-15-5s.txt) · Eugene Yan
+- 2022-05-08 · C · [Bandits for Recommender Systems](../eugeneyan/2022-05-08-bandits-for-recommender-systems.txt) · Eugene Yan
+- 2022-02-18 · C · [Mailbag: How to Define a Data Team's Vision and Roadmap](../eugeneyan/2022-02-18-mailbag-how-to-define-a-data-team-s-vision-and-roadmap.txt) · Eugene Yan
+- 2022-02-13 · C · [Red Flags to Look Out for When Joining a Data Team](../eugeneyan/2022-02-13-red-flags-to-look-out-for-when-joining-a-data-team.txt) · Eugene Yan
+- 2022-01-19 · C · [How to Keep Learning about Machine Learning](../eugeneyan/2022-01-19-how-to-keep-learning-about-machine-learning.txt) · Eugene Yan
+- 2021-11-28 · C · [2021 Year in Review](../eugeneyan/2021-11-28-2021-year-in-review.txt) · Eugene Yan
+- 2021-11-25 · C · [Informal Mentors Grew into ApplyingML.com!](../eugeneyan/2021-11-25-informal-mentors-grew-into-applyingml-com.txt) · Eugene Yan
+- 2021-11-07 · C · [5 Lessons I Learned from Writing Online (Guest post by Susan Shu)](../eugeneyan/2021-11-07-5-lessons-i-learned-from-writing-online-guest-post-by-susan-shu.txt) · Eugene Yan
+- 2021-10-17 · C · [What I Learned from Writing Online - For Fellow Non-Writers](../eugeneyan/2021-10-17-what-i-learned-from-writing-online-for-fellow-non-writers.txt) · Eugene Yan
+- 2021-04-18 · C · [My Impostor Syndrome Stories (Guest Post by Susan Shu)](../eugeneyan/2021-04-18-my-impostor-syndrome-stories-guest-post-by-susan-shu.txt) · Eugene Yan
+- 2021-04-11 · C · [How to Live with Chronic Imposter Syndrome](../eugeneyan/2021-04-11-how-to-live-with-chronic-imposter-syndrome.txt) · Eugene Yan
+- 2021-04-04 · C · [Planning Your Career: Values and Superpowers](../eugeneyan/2021-04-04-planning-your-career-values-and-superpowers.txt) · Eugene Yan
+- 2021-03-14 · C · [Seven Habits that Shaped My Last Decade](../eugeneyan/2021-03-14-seven-habits-that-shaped-my-last-decade.txt) · Eugene Yan
+- 2021-02-14 · C · [How to Win a Data Hackathon (Hacklytics 2021)](../eugeneyan/2021-02-14-how-to-win-a-data-hackathon-hacklytics-2021.txt) · Eugene Yan
+- 2021-01-31 · C · [Growing and Running Your Data Science Team](../eugeneyan/2021-01-31-growing-and-running-your-data-science-team.txt) · Eugene Yan
+- 2021-01-24 · C · [You Don't Really Need Another MOOC](../eugeneyan/2021-01-24-you-don-t-really-need-another-mooc.txt) · Eugene Yan
+- 2021-01-16 · C · [Mailbag: How to Get Experienced DS Resume Noticed by Recruiters?](../eugeneyan/2021-01-16-mailbag-how-to-get-experienced-ds-resume-noticed-by-recruiters.txt) · Eugene Yan
+- 2021-01-03 · C · [2021 Roadmap: Sharing, Helping, and Living More](../eugeneyan/2021-01-03-2021-roadmap-sharing-helping-and-living-more.txt) · Eugene Yan
+- 2020-12-20 · C · [2020 Retrospective: New Country, New Role, New Habit](../eugeneyan/2020-12-20-2020-retrospective-new-country-new-role-new-habit.txt) · Eugene Yan
+- 2020-12-11 · C · [Catch the Flying Daggers](../eugeneyan/2020-12-11-catch-the-flying-daggers.txt) · Eugene Yan
+- 2020-12-06 · C · [How I’m Reflecting on 2020 and Planning for 2021](../eugeneyan/2020-12-06-how-i-m-reflecting-on-2020-and-planning-for-2021.txt) · Eugene Yan
+- 2020-11-24 · C · [Mailbag: What's the Architecture for your Blog?](../eugeneyan/2020-11-24-mailbag-what-s-the-architecture-for-your-blog.txt) · Eugene Yan
+- 2020-11-22 · C · [What Machine Learning Can Teach Us About Life - 7 Lessons](../eugeneyan/2020-11-22-what-machine-learning-can-teach-us-about-life-7-lessons.txt) · Eugene Yan
+- 2020-11-15 · C · [How to Prevent or Deal with a Data Science Role or Title Mismatch](../eugeneyan/2020-11-15-how-to-prevent-or-deal-with-a-data-science-role-or-title-mismatch.txt) · Eugene Yan
+- 2020-11-08 · C · [Applied / Research Scientist, ML Engineer: What’s the Difference?](../eugeneyan/2020-11-08-applied-research-scientist-ml-engineer-what-s-the-difference.txt) · Eugene Yan
+- 2020-11-01 · C · [Chip Huyen on Her Career, Writing, and Machine Learning](../eugeneyan/2020-11-01-chip-huyen-on-her-career-writing-and-machine-learning.txt) · Eugene Yan
+- 2020-10-25 · B · [Data Discovery Platforms and Their Open Source Solutions](../eugeneyan/2020-10-25-data-discovery-platforms-and-their-open-source-solutions.txt) · Eugene Yan
+- 2020-10-21 · C · [Why I switched from Netlify back to GitHub Pages](../eugeneyan/2020-10-21-why-i-switched-from-netlify-back-to-github-pages.txt) · Eugene Yan
+- 2020-10-18 · C · [Why Have a Data Science Portfolio and What It Shows](../eugeneyan/2020-10-18-why-have-a-data-science-portfolio-and-what-it-shows.txt) · Eugene Yan
+- 2020-10-14 · C · [How to Install Google Scalable Nearest Neighbors (ScaNN) on Mac](../eugeneyan/2020-10-14-how-to-install-google-scalable-nearest-neighbors-scann-on-mac.txt) · Eugene Yan
+- 2020-09-26 · C · [Appreciating the Present](../eugeneyan/2020-09-26-appreciating-the-present.txt) · Eugene Yan
+- 2020-09-20 · C · [Routines and Tools to Optimize My Day (Guest Post by Susan Shu)](../eugeneyan/2020-09-20-routines-and-tools-to-optimize-my-day-guest-post-by-susan-shu.txt) · Eugene Yan
+- 2020-09-13 · C · [How to Accomplish More with Less - Useful Tools & Routines](../eugeneyan/2020-09-13-how-to-accomplish-more-with-less-useful-tools-routines.txt) · Eugene Yan
+- 2020-09-07 · C · [Migrating Site Comments to Utterances](../eugeneyan/2020-09-07-migrating-site-comments-to-utterances.txt) · Eugene Yan
+- 2020-08-30 · C · [How Reading Papers Helps You Be a More Effective Data Scientist](../eugeneyan/2020-08-30-how-reading-papers-helps-you-be-a-more-effective-data-scientist.txt) · Eugene Yan
+- 2020-08-27 · C · [Mailbag: I'm Now a Senior DS—How should I Approach this?](../eugeneyan/2020-08-27-mailbag-i-m-now-a-senior-ds-how-should-i-approach-this.txt) · Eugene Yan
+- 2020-08-23 · C · [Embrace Beginner's Mind; Avoid The Wrong Way To Be An Expert](../eugeneyan/2020-08-23-embrace-beginner-s-mind-avoid-the-wrong-way-to-be-an-expert.txt) · Eugene Yan
+- 2020-08-05 · C · [Adding a Checkbox & Download Button to a FastAPI-HTML app](../eugeneyan/2020-08-05-adding-a-checkbox-download-button-to-a-fastapi-html-app.txt) · Eugene Yan
+- 2020-08-02 · C · [What I Did Not Learn About Writing In School](../eugeneyan/2020-08-02-what-i-did-not-learn-about-writing-in-school.txt) · Eugene Yan
+- 2020-07-26 · C · [Georgia Tech's OMSCS FAQ (based on my experience)](../eugeneyan/2020-07-26-georgia-tech-s-omscs-faq-based-on-my-experience.txt) · Eugene Yan
+- 2020-07-23 · C · [How to Set Up a HTML App with FastAPI, Jinja, Forms & Templates](../eugeneyan/2020-07-23-how-to-set-up-a-html-app-with-fastapi-jinja-forms-templates.txt) · Eugene Yan
+- 2020-07-19 · C · [Why You Need to Follow Up After Your Data Science Project](../eugeneyan/2020-07-19-why-you-need-to-follow-up-after-your-data-science-project.txt) · Eugene Yan
+- 2020-07-11 · C · [How to Update a GitHub Profile README Automatically](../eugeneyan/2020-07-11-how-to-update-a-github-profile-readme-automatically.txt) · Eugene Yan
+- 2020-07-09 · C · [The 85% Rule: When Giving It Your 100% Gets You Less than 85%](../eugeneyan/2020-07-09-the-85-rule-when-giving-it-your-100-gets-you-less-than-85.txt) · Eugene Yan
+- 2020-06-21 · B · [How to Set Up a Python Project For Automation and Collaboration](../eugeneyan/2020-06-21-how-to-set-up-a-python-project-for-automation-and-collaboration.txt) · Eugene Yan
+- 2020-06-17 · C · [Why Are My Airflow Jobs Running “One Day Late”?](../eugeneyan/2020-06-17-why-are-my-airflow-jobs-running-one-day-late.txt) · Eugene Yan
+- 2020-06-07 · B · [Exploration Strategies in Deep Reinforcement Learning](../lilianweng/2020-06-07-exploration-strategies-in-deep-reinforcement-learning.txt) · Lilian Weng
+- 2020-05-31 · C · [How to Apply Crocker's Law for Feedback and Growth](../eugeneyan/2020-05-31-how-to-apply-crocker-s-law-for-feedback-and-growth.txt) · Eugene Yan
+- 2020-05-09 · C · [How to Write: Advice from David Perell and Sahil Lavingia](../eugeneyan/2020-05-09-how-to-write-advice-from-david-perell-and-sahil-lavingia.txt) · Eugene Yan
+- 2020-04-18 · C · [How to Give a Kick-Ass Data Science Talk](../eugeneyan/2020-04-18-how-to-give-a-kick-ass-data-science-talk.txt) · Eugene Yan
+- 2020-04-12 · C · [Commando, Soldier, Police and Your Career Choices](../eugeneyan/2020-04-12-commando-soldier-police-and-your-career-choices.txt) · Eugene Yan
+- 2020-04-05 · C · [Stop Taking Regular Notes; Use a Zettelkasten Instead](../eugeneyan/2020-04-05-stop-taking-regular-notes-use-a-zettelkasten-instead.txt) · Eugene Yan
+- 2020-03-28 · C · [Writing is Learning: How I Learned an Easier Way to Write](../eugeneyan/2020-03-28-writing-is-learning-how-i-learned-an-easier-way-to-write.txt) · Eugene Yan
+- 2019-12-15 · C · [OMSCS CS6200 (Introduction to OS) Review and Tips](../eugeneyan/2019-12-15-omscs-cs6200-introduction-to-os-review-and-tips.txt) · Eugene Yan
+- 2019-09-03 · C · [OMSCS CS6750 (Human Computer Interaction) Review and Tips](../eugeneyan/2019-09-03-omscs-cs6750-human-computer-interaction-review-and-tips.txt) · Eugene Yan
+- 2019-08-25 · C · [Goodbye Wordpress, Hello Jekyll!](../eugeneyan/2019-08-25-goodbye-wordpress-hello-jekyll.txt) · Eugene Yan
+- 2019-08-04 · C · [OMSCS CS6440 (Intro to Health Informatics) Review and Tips](../eugeneyan/2019-08-04-omscs-cs6440-intro-to-health-informatics-review-and-tips.txt) · Eugene Yan
+- 2019-05-11 · C · [OMSCS CS7646 (Machine Learning for Trading) Review and Tips](../eugeneyan/2019-05-11-omscs-cs7646-machine-learning-for-trading-review-and-tips.txt) · Eugene Yan
+- 2019-05-05 · C · [Domain Randomization for Sim2Real Transfer](../lilianweng/2019-05-05-domain-randomization-for-sim2real-transfer.txt) · Lilian Weng
+- 2019-04-30 · C · [What does a Data Scientist really do?](../eugeneyan/2019-04-30-what-does-a-data-scientist-really-do.txt) · Eugene Yan
+- 2019-01-26 · C · [Data Science and Agile (What Works, and What Doesn't)](../eugeneyan/2019-01-26-data-science-and-agile-what-works-and-what-doesn-t.txt) · Eugene Yan
+- 2018-12-27 · C · [Object Detection Part 4: Fast Detection Models](../lilianweng/2018-12-27-object-detection-part-4-fast-detection-models.txt) · Lilian Weng
+- 2018-12-20 · C · [OMSCS CS6601 (Artificial Intelligence) Review and Tips](../eugeneyan/2018-12-20-omscs-cs6601-artificial-intelligence-review-and-tips.txt) · Eugene Yan
+- 2018-08-25 · C · [OMSCS CS6460 (Education Technology) Review and Tips](../eugeneyan/2018-08-25-omscs-cs6460-education-technology-review-and-tips.txt) · Eugene Yan
+- 2018-07-30 · C · [OMSCS CS7642 (Reinforcement Learning) Review and Tips](../eugeneyan/2018-07-30-omscs-cs7642-reinforcement-learning-review-and-tips.txt) · Eugene Yan
+- 2018-05-12 · C · [Building a Strong Data Science Team Culture](../eugeneyan/2018-05-12-building-a-strong-data-science-team-culture.txt) · Eugene Yan
+- 2018-01-23 · C · [The Multi-Armed Bandit Problem and Its Solutions](../lilianweng/2018-01-23-the-multi-armed-bandit-problem-and-its-solutions.txt) · Lilian Weng
+- 2017-12-31 · C · [Object Detection for Dummies Part 3: R-CNN Family](../lilianweng/2017-12-31-object-detection-for-dummies-part-3-r-cnn-family.txt) · Lilian Weng
+- 2017-12-27 · C · [OMSCS CS7641 (Machine Learning) Review and Tips](../eugeneyan/2017-12-27-omscs-cs7641-machine-learning-review-and-tips.txt) · Eugene Yan
+- 2017-10-29 · C · [Object Detection for Dummies Part 1: Gradient Vector, HOG, and SS](../lilianweng/2017-10-29-object-detection-for-dummies-part-1-gradient-vector-hog-and-ss.txt) · Lilian Weng
+- 2017-09-25 · C · [My first 100 days as Data Science Lead](../eugeneyan/2017-09-25-my-first-100-days-as-data-science-lead.txt) · Eugene Yan
+- 2017-08-13 · C · [OMSCS CS6300 (Software Development Process) Review and Tips](../eugeneyan/2017-08-13-omscs-cs6300-software-development-process-review-and-tips.txt) · Eugene Yan
+- 2017-07-22 · C · [Predict Stock Prices Using RNN: Part 2](../lilianweng/2017-07-22-predict-stock-prices-using-rnn-part-2.txt) · Lilian Weng
+- 2017-06-25 · C · [How to get started in Data Science](../eugeneyan/2017-06-25-how-to-get-started-in-data-science.txt) · Eugene Yan
+- 2017-05-15 · C · [OMSCS CS6476 (Computer Vision) Review and Tips](../eugeneyan/2017-05-15-omscs-cs6476-computer-vision-review-and-tips.txt) · Eugene Yan
+- 2017-02-19 · C · [One way to help a data science team innovate successfully](../eugeneyan/2017-02-19-one-way-to-help-a-data-science-team-innovate-successfully.txt) · Eugene Yan
+- 2017-02-13 · C · [Product Categorization API Part 3: Creating an API](../eugeneyan/2017-02-13-product-categorization-api-part-3-creating-an-api.txt) · Eugene Yan
+- 2017-01-14 · C · [Image search is now live!](../eugeneyan/2017-01-14-image-search-is-now-live.txt) · Eugene Yan
+- 2016-12-11 · B · [Product Classification API Part 2: Data Preparation](../eugeneyan/2016-12-11-product-classification-api-part-2-data-preparation.txt) · Eugene Yan
+- 2016-11-27 · C · [Image classification API is now live!](../eugeneyan/2016-11-27-image-classification-api-is-now-live.txt) · Eugene Yan
+- 2016-11-02 · C · [I'm going back to school](../eugeneyan/2016-11-02-i-m-going-back-to-school.txt) · Eugene Yan
+- 2016-10-23 · C · [SortMySkills is now live!](../eugeneyan/2016-10-23-sortmyskills-is-now-live.txt) · Eugene Yan
+- 2016-10-11 · C · [Product Classification API Part 1: Data Acquisition](../eugeneyan/2016-10-11-product-classification-api-part-1-data-acquisition.txt) · Eugene Yan
+- 2016-07-31 · C · [Thoughts on Functional Programming in Scala Course (Coursera)](../eugeneyan/2016-07-31-thoughts-on-functional-programming-in-scala-course-coursera.txt) · Eugene Yan
+- 2016-07-06 · C · [First post!](../eugeneyan/2016-07-06-first-post.txt) · Eugene Yan
+- 2015-09-17 · C · [DataKind Singapore’s Latest Project Accelerator](../eugeneyan/2015-09-17-datakind-singapore-s-latest-project-accelerator.txt) · Eugene Yan
+- undated · C · [Cassandra / Astra DB](../openai-cookbook/undated-cassandra-astra-db.txt) · OpenAI Cookbook
+- undated · C · [Creating slides with the Assistants API and DALL·E 3](../openai-cookbook/undated-creating-slides-with-the-assistants-api-and-dall-e-3.txt) · OpenAI Cookbook
+- undated · C · [ElatoAI - Realtime Speech AI Agents for ESP32 on Arduino](../openai-cookbook/undated-elatoai-realtime-speech-ai-agents-for-esp32-on-arduino.txt) · OpenAI Cookbook
+- undated · C · [Enhancing Whisper transcriptions: pre- & post-processing techniques](../openai-cookbook/undated-enhancing-whisper-transcriptions-pre-post-processing-techniques.txt) · OpenAI Cookbook
+- undated · C · [Generate images with GPT Image](../openai-cookbook/undated-generate-images-with-gpt-image.txt) · OpenAI Cookbook
+- undated · C · [Generate images with high input fidelity](../openai-cookbook/undated-generate-images-with-high-input-fidelity.txt) · OpenAI Cookbook
+- undated · C · [GPT Actions library - Tray.ai APIM](../openai-cookbook/undated-gpt-actions-library-tray-ai-apim.txt) · OpenAI Cookbook
+- undated · C · [How to create dynamic masks with DALL·E and Segment Anything](../openai-cookbook/undated-how-to-create-dynamic-masks-with-dall-e-and-segment-anything.txt) · OpenAI Cookbook
+- undated · C · [How to use the DALL·E API](../openai-cookbook/undated-how-to-use-the-dall-e-api.txt) · OpenAI Cookbook
+- undated · C · [MongoDB Atlas Vector Search](../openai-cookbook/undated-mongodb-atlas-vector-search.txt) · OpenAI Cookbook
+- undated · C · [OpenAI Compliance Logs Platform quickstart](../openai-cookbook/undated-openai-compliance-logs-platform-quickstart.txt) · OpenAI Cookbook
+- undated · C · [Pinecone vector database](../openai-cookbook/undated-pinecone-vector-database.txt) · OpenAI Cookbook
+- undated · C · [SingleStoreDB](../openai-cookbook/undated-singlestoredb.txt) · OpenAI Cookbook
+- undated · C · [Sora 2 Prompting Guide](../openai-cookbook/undated-sora-2-prompting-guide.txt) · OpenAI Cookbook
+- undated · C · [Steering Text-to-Speech for more dynamic audio generation](../openai-cookbook/undated-steering-text-to-speech-for-more-dynamic-audio-generation.txt) · OpenAI Cookbook
+- undated · C · [Vector databases](../openai-cookbook/undated-vector-databases.txt) · OpenAI Cookbook
+- undated · B · [What makes documentation good](../openai-cookbook/undated-what-makes-documentation-good.txt) · OpenAI Cookbook
+- undated · C · [What's new with DALL·E 3?](../openai-cookbook/undated-what-s-new-with-dall-e-3.txt) · OpenAI Cookbook

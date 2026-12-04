@@ -1,0 +1,19 @@
+SingleStoreDB
+
+Source: OpenAI Cookbook
+URL: https://developers.openai.com/cookbook/examples/vector_databases/singlestoredb/readme
+Published: unknown
+
+---
+
+SingleStoreDB has first-class support for vector search through our Vector Functions. Our vector database subsystem, first made available in 2017 and subsequently enhanced, allows extremely fast nearest-neighbor search to find objects that are semantically similar, easily using SQL.
+
+SingleStoreDB supports vectors and vector similarity search using dot_product (for cosine similarity) and euclidean_distance functions. These functions are used by our customers for applications including face recognition, visual product photo search and text-based semantic search. With the explosion of generative AI technology, these capabilities form a firm foundation for text-based AI chatbots.
+
+But remember, SingleStoreDB is a high-performance, scalable, modern SQL DBMS that supports multiple data models including structured data, semi-structured data based on JSON, time-series, full text, spatial, key-value and of course vector data. Start powering your next intelligent application with SingleStoreDB today!
+
+This folder contains examples of using SingleStoreDB and OpenAI together. We will keep adding more scenarios so stay tuned!
+
+| Name | Description
+
+| OpenAI wikipedia semantic search | Improve ChatGPT accuracy through SingleStoreDB semantic Search in QA

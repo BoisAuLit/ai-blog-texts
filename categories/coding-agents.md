@@ -1,0 +1,123 @@
+# Coding Agents（编码 Agent）
+
+119 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+
+- 2026-10-29 · A · [How We Built Our Design Agent](../langchain/2026-10-29-how-we-built-our-design-agent.txt) · LangChain
+- 2026-10-26 · A · [The five components of building a "company harness"](../langchain/2026-10-26-the-five-components-of-building-a-company-harness.txt) · LangChain
+- 2026-10-23 · B · [Run OpenAI agents on a Databricks Sandbox](../openai-cookbook/2026-10-23-run-openai-agents-on-a-databricks-sandbox.txt) · OpenAI Cookbook
+- 2026-10-13 · A · [Context Management for Deep Agents](../langchain/2026-10-13-context-management-for-deep-agents.txt) · LangChain
+- 2026-10-13 · B · [How We Made Our Docs Test Themselves](../langchain/2026-10-13-how-we-made-our-docs-test-themselves.txt) · LangChain
+- 2026-10-13 · A · [Improving Deep Agents with harness engineering](../langchain/2026-10-13-improving-deep-agents-with-harness-engineering.txt) · LangChain
+- 2026-10-13 · A · [Open SWE: An Open-Source Framework for Internal Coding Agents](../langchain/2026-10-13-open-swe-an-open-source-framework-for-internal-coding-agents.txt) · LangChain
+- 2026-10-13 · A · [Redesigning source control at Anthropic](../anthropic/2026-10-13-redesigning-source-control-at-anthropic.txt) · Anthropic Engineering
+- 2026-10-09 · A · [How to Build a Model Router in the Harness](../langchain/2026-10-09-how-to-build-a-model-router-in-the-harness.txt) · LangChain
+- 2026-09-30 · A · [Claude’s new auto eval tool](../hamel/2026-09-30-claude-s-new-auto-eval-tool.txt) · Hamel Husain
+- 2026-09-29 · B · [Run Agents API sandboxes on AWS Lambda MicroVMs](../openai-cookbook/2026-09-29-run-agents-api-sandboxes-on-aws-lambda-microvms.txt) · OpenAI Cookbook
+- 2026-09-19 · A · [Q: How should I evaluate a coding agent?](../hamel/2026-09-19-q-how-should-i-evaluate-a-coding-agent.txt) · Hamel Husain
+- 2026-09-18 · S · [AI Evals: Everything You Need to Know](../hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
+- 2026-09-14 · C · [How Credit Genie keeps codebase docs fresh with OpenWiki](../langchain/2026-09-14-how-credit-genie-keeps-codebase-docs-fresh-with-openwiki.txt) · LangChain
+- 2026-09-10 · B · [Build a Slack bot with the Agents API](../openai-cookbook/2026-09-10-build-a-slack-bot-with-the-agents-api.txt) · OpenAI Cookbook
+- 2026-09-08 · A · [Organizing Context in a Multi-Agent Harness](../langchain/2026-09-08-organizing-context-in-a-multi-agent-harness.txt) · LangChain
+- 2026-08-25 · A · [How We Build Agent Environments & Tasks](../langchain/2026-08-25-how-we-build-agent-environments-tasks.txt) · LangChain
+- 2026-08-14 · A · [The Case for Agent Sandboxes](../hamel/2026-08-14-the-case-for-agent-sandboxes.txt) · Hamel Husain
+- 2026-08-05 · A · [Combining security scanners with the Agents SDK](../openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook
+- 2026-08-03 · A · [Iterating Development Workflows with Codex](../openai-cookbook/2026-08-03-iterating-development-workflows-with-codex.txt) · OpenAI Cookbook
+- 2026-07-31 · A · [Evaluating code review agents with ReviewBench](../langchain/2026-07-31-evaluating-code-review-agents-with-reviewbench.txt) · LangChain
+- 2026-07-23 · A · [How We Benchmark Deep Agents](../langchain/2026-07-23-how-we-benchmark-deep-agents.txt) · LangChain
+- 2026-07-22 · A · [Eval Engineering Skill: Build Evals From Repo Context and Traces](../langchain/2026-07-22-eval-engineering-skill-build-evals-from-repo-context-and-traces.txt) · LangChain
+- 2026-07-22 · A · [3 Years of Graph Engineering with LangGraph](../langchain/2026-07-22-3-years-of-graph-engineering-with-langgraph.txt) · LangChain
+- 2026-07-15 · C · [Agents need their own computer. Here's how to give them one safely.](../langchain/2026-07-15-agents-need-their-own-computer-here-s-how-to-give-them-one-safely.txt) · LangChain
+- 2026-07-14 · C · [How to Debug Coding Agents with LangSmith Traces](../langchain/2026-07-14-how-to-debug-coding-agents-with-langsmith-traces.txt) · LangChain
+- 2026-07-08 · C · [Deep Agents Code on NVIDIA NemoClaw](../langchain/2026-07-08-deep-agents-code-on-nvidia-nemoclaw.txt) · LangChain
+- 2026-07-04 · A · [Harness Engineering for Self-Improvement](../lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
+- 2026-07-01 · B · [OpenWiki: Open Source Repo Documentation for Coding Agents](../langchain/2026-07-01-openwiki-open-source-repo-documentation-for-coding-agents.txt) · LangChain
+- 2026-06-30 · A · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
+- 2026-06-29 · A · [Introducing Dynamic Subagents in Deep Agents](../langchain/2026-06-29-introducing-dynamic-subagents-in-deep-agents.txt) · LangChain
+- 2026-06-12 · C · [How to Choose the Right Sandbox for AI Agents](../langchain/2026-06-12-how-to-choose-the-right-sandbox-for-ai-agents.txt) · LangChain
+- 2026-06-05 · C · [Give your agent its own computer](../langchain/2026-06-05-give-your-agent-its-own-computer.txt) · LangChain
+- 2026-06-02 · A · [Introducing Rubrics: Build Agents that Evaluate and Correct Their Work](../langchain/2026-06-02-introducing-rubrics-build-agents-that-evaluate-and-correct-their-work.txt) · LangChain
+- 2026-05-21 · A · [How Auth Proxy secures LangSmith agent sandboxes](../langchain/2026-05-21-how-auth-proxy-secures-langsmith-agent-sandboxes.txt) · LangChain
+- 2026-05-13 · C · [LangSmith Sandboxes are Generally Available](../langchain/2026-05-13-langsmith-sandboxes-are-generally-available.txt) · LangChain
+- 2026-05-12 · A · [Build an Agent Improvement Loop with Traces, Evals, and Codex](../openai-cookbook/2026-05-12-build-an-agent-improvement-loop-with-traces-evals-and-codex.txt) · OpenAI Cookbook
+- 2026-05-11 · A · [Build iterative repair loops with Codex](../openai-cookbook/2026-05-11-build-iterative-repair-loops-with-codex.txt) · OpenAI Cookbook
+- 2026-05-10 · B · [Codex-maxxing](../jxnl/2026-05-10-codex-maxxing.txt) · Jason Liu
+- 2026-05-09 · A · [Using Goals in Codex](../openai-cookbook/2026-05-09-using-goals-in-codex.txt) · OpenAI Cookbook
+- 2026-05-07 · A · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
+- 2026-05-03 · A · [How to Work and Compound with AI](../eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan
+- 2026-04-29 · A · [Tuning Deep Agents to Work Well with Different Models](../langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
+- 2026-04-23 · A · [An update on recent Claude Code quality reports](../anthropic/2026-04-23-an-update-on-recent-claude-code-quality-reports.txt) · Anthropic Engineering
+- 2026-04-17 · A · [Agentic Engineering: How Swarms of AI Agents Are Redefining Software Engineering](../langchain/2026-04-17-agentic-engineering-how-swarms-of-ai-agents-are-redefining-software-en.txt) · LangChain
+- 2026-04-07 · A · [Migrate a Legacy Codebase with Sandbox Agents](../openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents.txt) · OpenAI Cookbook
+- 2026-04-03 · A · [How My Agents Self-Heal in Production](../langchain/2026-04-03-how-my-agents-self-heal-in-production.txt) · LangChain
+- 2026-03-27 · S · [Agent Evaluation Readiness Checklist](../langchain/2026-03-27-agent-evaluation-readiness-checklist.txt) · LangChain
+- 2026-03-26 · S · [How we build evals for Deep Agents](../langchain/2026-03-26-how-we-build-evals-for-deep-agents.txt) · LangChain
+- 2026-03-25 · C · [Skills in LangSmith Fleet](../langchain/2026-03-25-skills-in-langsmith-fleet.txt) · LangChain
+- 2026-03-25 · S · [How we built Claude Code auto mode: a safer way to skip permissions](../anthropic/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.txt) · Anthropic Engineering
+- 2026-03-24 · A · [Harness design for long-running application development](../anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
+- 2026-03-17 · C · [Introducing LangSmith Sandboxes: Secure Code Execution for Agents](../langchain/2026-03-17-introducing-langsmith-sandboxes-secure-code-execution-for-agents.txt) · LangChain
+- 2026-03-16 · C · [Introducing My Computer: When Manus Meets Your Desktop](../manus/2026-03-16-introducing-my-computer-when-manus-meets-your-desktop.txt) · Manus
+- 2026-03-11 · A · [Autonomous context compression](../langchain/2026-03-11-autonomous-context-compression.txt) · LangChain
+- 2026-03-11 · A · [The Anatomy of an Agent Harness](../langchain/2026-03-11-the-anatomy-of-an-agent-harness.txt) · LangChain
+- 2026-03-10 · B · [How Coding Agents Are Reshaping Engineering, Product and Design](../langchain/2026-03-10-how-coding-agents-are-reshaping-engineering-product-and-design.txt) · LangChain
+- 2026-03-05 · A · [Evaluating Skills](../langchain/2026-03-05-evaluating-skills.txt) · LangChain
+- 2026-03-04 · C · [LangSmith CLI & Skills](../langchain/2026-03-04-langsmith-cli-skills.txt) · LangChain
+- 2026-03-04 · C · [LangChain Skills](../langchain/2026-03-04-langchain-skills.txt) · LangChain
+- 2026-03-02 · A · [Evals Skills for Coding Agents](../hamel/2026-03-02-evals-skills-for-coding-agents.txt) · Hamel Husain
+- 2026-02-25 · A · [Codex Prompting Guide](../openai-cookbook/2026-02-25-codex-prompting-guide.txt) · OpenAI Cookbook
+- 2026-02-13 · C · [Best AI Code Review Tools in 2026](../manus/2026-02-13-best-ai-code-review-tools-in-2026.txt) · Manus
+- 2026-02-10 · A · [The two patterns by which agents connect sandboxes](../langchain/2026-02-10-the-two-patterns-by-which-agents-connect-sandboxes.txt) · LangChain
+- 2026-02-05 · A · [Building a C compiler with a team of parallel Claudes](../anthropic/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.txt) · Anthropic Engineering
+- 2026-02-05 · S · [Quantifying infrastructure noise in agentic coding evals](../anthropic/2026-02-05-quantifying-infrastructure-noise-in-agentic-coding-evals.txt) · Anthropic Engineering
+- 2026-01-21 · A · [Building Multi-Agent Applications with Deep Agents](../langchain/2026-01-21-building-multi-agent-applications-with-deep-agents.txt) · LangChain
+- 2026-01-21 · A · [Designing AI-resistant technical evaluations](../anthropic/2026-01-21-designing-ai-resistant-technical-evaluations.txt) · Anthropic Engineering
+- 2026-01-18 · B · [Why I Stopped Using nbdev](../hamel/2026-01-18-why-i-stopped-using-nbdev.txt) · Hamel Husain
+- 2026-01-09 · S · [Demystifying evals for AI agents](../anthropic/2026-01-09-demystifying-evals-for-ai-agents.txt) · Anthropic Engineering
+- 2025-12-10 · C · [Introducing LangSmith Fetch: Debug agents from your terminal](../langchain/2025-12-10-introducing-langsmith-fetch-debug-agents-from-your-terminal.txt) · LangChain
+- 2025-12-05 · A · [Evaluating Deep Agents CLI on Terminal Bench 2.0](../langchain/2025-12-05-evaluating-deep-agents-cli-on-terminal-bench-2-0.txt) · LangChain
+- 2025-12-03 · S · [Evaluating Deep Agents: Our Learnings](../langchain/2025-12-03-evaluating-deep-agents-our-learnings.txt) · LangChain
+- 2025-11-26 · S · [Effective harnesses for long-running agents](../anthropic/2025-11-26-effective-harnesses-for-long-running-agents.txt) · Anthropic Engineering
+- 2025-11-25 · A · [Using skills with Deep Agents](../langchain/2025-11-25-using-skills-with-deep-agents.txt) · LangChain
+- 2025-11-19 · A · [Modernizing your Codebase with Codex](../openai-cookbook/2025-11-19-modernizing-your-codebase-with-codex.txt) · OpenAI Cookbook
+- 2025-11-13 · B · [Execute Code with Sandboxes for Deep Agents](../langchain/2025-11-13-execute-code-with-sandboxes-for-deep-agents.txt) · LangChain
+- 2025-10-30 · C · [Introducing Deep Agents CLI](../langchain/2025-10-30-introducing-deep-agents-cli.txt) · LangChain
+- 2025-10-20 · A · [Beyond permission prompts: making Claude Code more secure and autonomous](../anthropic/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomou.txt) · Anthropic Engineering
+- 2025-10-16 · A · [Equipping agents for the real world with Agent Skills](../anthropic/2025-10-16-equipping-agents-for-the-real-world-with-agent-skills.txt) · Anthropic Engineering
+- 2025-09-11 · A · [How to turn Claude Code into a domain specific coding agent](../langchain/2025-09-11-how-to-turn-claude-code-into-a-domain-specific-coding-agent.txt) · LangChain
+- 2025-09-11 · A · [Coding Agents Speaker Series: Lessons from Industry Leaders](../jxnl/2025-09-11-coding-agents-speaker-series-lessons-from-industry-leaders.txt) · Jason Liu
+- 2025-09-11 · A · [Rethinking RAG Architecture for the Age of Agents](../jxnl/2025-09-11-rethinking-rag-architecture-for-the-age-of-agents.txt) · Jason Liu
+- 2025-09-11 · A · [Why Cognition does not use multi-agent systems](../jxnl/2025-09-11-why-cognition-does-not-use-multi-agent-systems.txt) · Jason Liu
+- 2025-09-11 · A · [Why Grep Beat Embeddings in Our SWE-Bench Agent (Lessons from Augment)](../jxnl/2025-09-11-why-grep-beat-embeddings-in-our-swe-bench-agent-lessons-from-augment.txt) · Jason Liu
+- 2025-09-11 · A · [Why I Stopped Using RAG for Coding Agents (And You Should Too)](../jxnl/2025-09-11-why-i-stopped-using-rag-for-coding-agents-and-you-should-too.txt) · Jason Liu
+- 2025-09-04 · A · [Context Engineering: Rapid Agent Prototyping](../jxnl/2025-09-04-context-engineering-rapid-agent-prototyping.txt) · Jason Liu
+- 2025-08-29 · A · [Slash Commands vs Subagents: How to Keep AI Tools Focused](../jxnl/2025-08-29-slash-commands-vs-subagents-how-to-keep-ai-tools-focused.txt) · Jason Liu
+- 2025-08-29 · B · [Automating Code Quality and Security Fixes with Codex CLI on GitLab](../openai-cookbook/2025-08-29-automating-code-quality-and-security-fixes-with-codex-cli-on-gitlab.txt) · OpenAI Cookbook
+- 2025-08-06 · A · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain
+- 2025-07-30 · A · [Deep Agents](../langchain/2025-07-30-deep-agents.txt) · LangChain
+- 2025-06-19 · B · [RAG for Coding Agents Lightning Series](../jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
+- 2025-05-28 · A · [Q: Is RAG dead?](../hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
+- 2025-04-18 · A · [Claude Code: Best practices for agentic coding](../anthropic/2025-04-18-claude-code-best-practices-for-agentic-coding.txt) · Anthropic Engineering
+- 2025-03-18 · B · [Version Control for the Vibe Coder (Part 1)](../jxnl/2025-03-18-version-control-for-the-vibe-coder-part-1.txt) · Jason Liu
+- 2025-03-18 · B · [Version Control for the Vibe Coder (Part 2)](../jxnl/2025-03-18-version-control-for-the-vibe-coder-part-2.txt) · Jason Liu
+- 2025-01-06 · A · [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](../anthropic/2025-01-06-raising-the-bar-on-swe-bench-verified-with-claude-3-5-sonnet.txt) · Anthropic Engineering
+- 2024-12-31 · C · [Top 5 LangGraph Agents in Production 2024](../langchain/2024-12-31-top-5-langgraph-agents-in-production-2024.txt) · LangChain
+- 2024-12-19 · S · [Building effective agents](../anthropic/2024-12-19-building-effective-agents.txt) · Anthropic Engineering
+- 2024-12-01 · A · [Systematically Improving RAG Applications Speaker Series](../jxnl/2024-12-01-systematically-improving-rag-applications-speaker-series.txt) · Jason Liu
+- 2024-11-11 · C · [Composio’s SWE agent advances open-source on SweBench with a 48.6% score using LangGraph and LangSmith](../langchain/2024-11-11-composio-s-swe-agent-advances-open-source-on-swebench-with-a-48-6-scor.txt) · LangChain
+- 2024-09-08 · C · [Building the Same App Using Various Web Frameworks](../eugeneyan/2024-09-08-building-the-same-app-using-various-web-frameworks.txt) · Eugene Yan
+- 2024-02-27 · A · [LangGraph for Code Generation](../langchain/2024-02-27-langgraph-for-code-generation.txt) · LangChain
+- 2024-02-21 · A · [Reflection Agents](../langchain/2024-02-21-reflection-agents.txt) · LangChain
+- 2023-11-21 · C · [Introducing Dream – an AI no-code tool to build fully functional web apps and components with natural language](../langchain/2023-11-21-introducing-dream-an-ai-no-code-tool-to-build-fully-functional-web-app.txt) · LangChain
+- undated · B · [Automate Jira ↔ GitHub with Codex](../openai-cookbook/undated-automate-jira-github-with-codex.txt) · OpenAI Cookbook
+- undated · A · [Build a coding agent with GPT 5.1](../openai-cookbook/undated-build-a-coding-agent-with-gpt-5-1.txt) · OpenAI Cookbook
+- undated · A · [Build Code Review with the Codex SDK](../openai-cookbook/undated-build-code-review-with-the-codex-sdk.txt) · OpenAI Cookbook
+- undated · A · [Build Your Own Code Interpreter - Dynamic Tool Generation and Execution With o3-mini](../openai-cookbook/undated-build-your-own-code-interpreter-dynamic-tool-generation-and-execution.txt) · OpenAI Cookbook
+- undated · B · [Building Consistent Workflows with Codex CLI & Agents SDK](../openai-cookbook/undated-building-consistent-workflows-with-codex-cli-agents-sdk.txt) · OpenAI Cookbook
+- undated · C · [Frontend coding with GPT-5](../openai-cookbook/undated-frontend-coding-with-gpt-5.txt) · OpenAI Cookbook
+- undated · A · [GPT-4.1 Prompting Guide](../openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook
+- undated · A · [GPT-5.1 Prompting Guide](../openai-cookbook/undated-gpt-5-1-prompting-guide.txt) · OpenAI Cookbook
+- undated · A · [GPT-5 prompting guide](../openai-cookbook/undated-gpt-5-prompting-guide.txt) · OpenAI Cookbook
+- undated · A · [GPT-5 Troubleshooting Guide](../openai-cookbook/undated-gpt-5-troubleshooting-guide.txt) · OpenAI Cookbook
+- undated · B · [Reasoning over Code Quality and Security in GitHub Pull Requests](../openai-cookbook/undated-reasoning-over-code-quality-and-security-in-github-pull-requests.txt) · OpenAI Cookbook
+- undated · B · [Unit test writing using a multi-step prompt](../openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt.txt) · OpenAI Cookbook
+- undated · B · [Use Codex CLI to automatically fix CI failures](../openai-cookbook/undated-use-codex-cli-to-automatically-fix-ci-failures.txt) · OpenAI Cookbook
+- undated · A · [Using PLANS.md for multi-hour problem solving](../openai-cookbook/undated-using-plans-md-for-multi-hour-problem-solving.txt) · OpenAI Cookbook

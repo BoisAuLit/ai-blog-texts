@@ -1,0 +1,13 @@
+AI Engineer Keynote: Pydantic is all you need
+
+Source: Jason Liu
+URL: https://jxnl.co/writing/2023/11/02/ai-engineer-keynote-pydantic-is-all-you-need/
+Published: 2023-11-02
+
+---
+
+Click here to watch the full talk
+
+Last month, I ventured back onto the speaking circuit at the inaugural AI Engineer Summit, sharing insights on leveraging Pydantic for effective prompt engineering. I dove deep into what is covered in our documentation and standard blog posts,
+
+I'd genuinely appreciate any feedback on the talk – every bit helps in refining the art. So, take a moment to check out the full talk here, and let's continue pushing the boundaries of what's possible.

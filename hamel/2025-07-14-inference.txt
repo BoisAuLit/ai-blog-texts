@@ -1,0 +1,9 @@
+Inference
+
+Source: Hamel Husain
+URL: https://hamel.dev/notes/llm/inference/index.html
+Published: 2025-07-14
+
+---
+
+Title Description Max Inference Engine Attempting to load Mistral-7b in Modular’s new Max Inference Engine Optimizing latency An exploration of ways to optimize on latency. vLLM & large models Using tensor parallelism w/ vLLM & Modal to run Llama 70b No matching items

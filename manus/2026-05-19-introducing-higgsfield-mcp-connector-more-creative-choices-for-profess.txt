@@ -1,0 +1,79 @@
+Introducing Higgsfield MCP Connector: More Creative Choices for Professional Creators
+
+Source: Manus
+URL: https://manus.im/blog/manus-higgsfield-connector
+Published: 2026-05-19
+
+---
+
+The Higgsfield MCP connector is now available in Manus. It gives creators a way to keep using the Higgsfield workflows they already trust, while bringing their visual work into the broader creation, website, automation, and review process inside Manus.
+
+For professional content creators, AI generation is rarely just a matter of writing one prompt and waiting for an output. A usable asset often depends on more specific choices: which model to use, what references to include, how the aspect ratio or duration should be set, and which details need to remain consistent across iterations. Higgsfield has become popular with creators because it gives them room to make those choices.
+
+That is the reason this connector matters. Manus already has native image and video generation, so Higgsfield is not here to replace it or fill a missing capability. It adds another path. When users want a fast result, they can keep using Manus’ native generation. When they want the control, models, references, or production habits they already rely on in Higgsfield, they can now bring that workflow into the same Manus workspace.
+
+Not a replacement, but a different way to create and work
+
+Higgsfield is a professional creation platform for AI images and videos. Through the MCP connector, Manus can work with Higgsfield inside a task and use the surrounding context that already exists there. Creators do not need to restate the same brief, product context, or creative direction across separate tools.
+
+The value is control. Users can choose the image or video model that fits the job, add reference material, and define production details such as output count, aspect ratio, or video duration. For advertising and product work, Higgsfield can also start from product pages, brand context, or specific ad formats. Manus does not take over every creative decision. It helps turn those decisions into a clearer, more usable workflow.
+
+More importantly, Higgsfield and Manus serve different parts of the work. Higgsfield gives creators specialized control over visual generation. Manus helps connect the result to what happens next. An ads team, for example, can ask Manus to read a product page and campaign brief, decide which creative angle is worth testing, and then use Higgsfield to generate assets for that direction.
+
+After generation, the work does not have to stop at the first output. Users can continue in Manus Design View to refine an image, keep the parts that work, adjust the parts that do not, and prepare a version that is ready for team review.
+
+From website draft to motion design
+
+Website work is a natural place for Higgsfield and Manus to come together. When a user has already drafted a website in Manus, the page can become the starting point for motion design. Instead of asking for a generic product video, the user can ask Manus to read the site copy and visual direction, then use Higgsfield to create a motion concept that fits the page.
+
+The video below shows that kind of workflow. The model visuals rotate together while the website text changes, turning a static page idea into a video-led presentation that is easier to share and evaluate.
+
+Bringing creative updates into team workflows
+
+Projects make this kind of work easier to repeat. Teams can keep brand materials, reference examples, and recurring instructions in Manus Projects. When a new topic or creative angle comes up, Manus can turn it into a Higgsfield video idea. After generation, Manus can continue the process by adding intro and outro frames and sending the assets to the Ads team in Slack for review.
+
+This is especially useful for teams that already use Higgsfield. Visual generation, website presentation, asset preparation, and team review often happen in separate places. With the connector, Higgsfield can remain the creation tool creators know, while Manus helps move the output toward something the team can publish, review, and reuse.
+
+From one generation to a deliverable asset
+
+The point of the Higgsfield MCP connector is not that Manus “can now generate visuals.” Manus could already do that. The more important shift is that a professional visual tool can become an optional part of a Manus workflow.
+
+When creators want to explore quickly, they can generate directly in Manus. When they need more control over models, references, or established Higgsfield production habits, they can keep using Higgsfield. These paths are not competing with each other. They serve different moments in the same creative process, and both can flow back into Manus for the next step.
+
+That makes visual content easier to turn into real work. A generated image can become part of a website. A video concept can become campaign material. A finished asset can move into team review. Creators no longer need to rebuild the bridge between “we made something good” and “we turned it into something usable.”
+
+Getting started with Higgsfield MCP
+
+1.Connect Higgsfield: Enable the Higgsfield MCP connector from the connector options in Manus and follow the setup instructions.
+
+2.Prepare the creative context: Open a Manus task with the brief, product page, website draft, or reference material. Keep the information that should guide creative decisions.
+
+3.Describe the production goal: Tell Manus what you want to make, such as ad assets, website motion, or a video direction for a campaign.
+
+4.Generate and move forward: Use Manus to call Higgsfield and generate the assets, then continue into Design View, website development, or team review as needed.
+
+Current availability
+
+The Higgsfield MCP connector is available now in Manus for users with access to MCP connectors. Availability may depend on workspace configuration and the connected Higgsfield account.
+
+Three details to confirm beyond the main workflow
+
+Q: Can I estimate the cost before generating with Higgsfield?
+
+A: For supported image and video generation tasks, cost estimation is available before submission. Availability may depend on the selected model and generation method.
+
+Q: Can assets previously generated in Higgsfield still be used in Manus?
+
+A: Yes. The connector supports access to historical generations and related assets, so Manus can help organize, revise, or continue work from existing content.
+
+Q: Can teams switch between multiple Higgsfield workspaces?
+
+A: Workspace-related operations are supported. The exact scope depends on account permissions and connector configuration.
+
+Bringing creative choice into the full process
+
+The Higgsfield MCP connector gives Manus users more creative freedom without turning visual generation into a separate destination. It connects professional creation tools with website presentation, automation, and team workflows, helping creators move from a visual idea to an asset that is ready to publish, review, and reuse.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

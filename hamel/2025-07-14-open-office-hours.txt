@@ -1,0 +1,21 @@
+Open Office Hours
+
+Source: Hamel Husain
+URL: https://hamel.dev/notes/llm/officehours/index.html
+Published: 2025-07-14
+
+---
+
+These are notes from open office hours, where I answer questions about LLMs. It’s open to everyone.
+
+| Title | Description
+
+| Evals: Doing Error Analysis Before Writing Tests | The importance of starting with error analysis before writing tests when evaluating LLMs
+
+| Multi-Turn Chat Evals | Office hours discussion on multi-turn chat evals
+
+| Observability in LLM Applications | Office hours discussion on LLM observability and evaluation
+
+| Tame Complexity By Scoping LLM Evals | Office hours discussion on managing evaluation complexity through proper scoping
+
+No matching items

@@ -1,0 +1,21 @@
+Automating Error Analysis
+
+Source: Hamel Husain
+URL: https://hamel.dev/notes/llm/ai-product-engineering/evals-error-analysis.html
+Published: 2026-08-16
+
+---
+
+This note covers Shreya Shankar’s session in the AI Product Engineering series.
+
+Before creating any evals its important to perform data analysis of your logs so you know which errors occur. A common mistake is writing a rubric up front before looking at any data.
+
+This process is called error analysis. It is the most human-intensive part of evals because it requires you to read and annotate traces.
+
+The Error Discovery skill removes much of this friction. It updates a failure-mode taxonomy as you annotate and checks earlier records for each new pattern. It uses active learning to choose the next examples based on what you have already labeled.
+
+The Error Discovery skill workflow. A human reviewer annotates in a local review app while an AI agent updates the failure-mode taxonomy and picks the next samples to look at.
+
+Watch Shreya’s Error Discovery walkthrough, which shows how to use the Error Discovery skill.
+
+Want to learn more about AI Evals? Check out our AI Evals course. It’s a live cohort with hands on exercises and office hours.

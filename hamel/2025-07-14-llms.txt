@@ -1,0 +1,9 @@
+LLMs
+
+Source: Hamel Husain
+URL: https://hamel.dev/notes/llm/index.html
+Published: 2025-07-14
+
+---
+
+Title Description AI Product Engineering Notes Notes from 13 sessions on evals, context, and systems. Inference Notes on inference for LLMs OpenAI Notes on using OpenAI AI evals resources Browse AI evals articles, videos, FAQs, skills, and course materials, or choose a reading guide… Fine-tuning Notes on fine-tuning LLMs Function Calling Notes on function calling with LLMs RAG Notes on Retrieval Augmented Generation (RAG) Open Office Hours Notes from LLM Office Hours No matching items

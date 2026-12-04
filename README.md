@@ -1,0 +1,33 @@
+# AI blog texts
+
+Plain text of every article collected by AI Blog Viewer, one folder per source.
+Each file in `categories/` lists the articles in that category, linking to their text files.
+An article can be in several categories. Articles still waiting for analysis are in no category yet.
+
+## Sources
+
+- [Anthropic Engineering](anthropic/) · 29 articles
+- [Applied LLMs](applied-llms/) · 3 articles
+- [Eugene Yan](eugeneyan/) · 183 articles
+- [Hamel Husain](hamel/) · 145 articles
+- [Jason Liu](jxnl/) · 125 articles
+- [LangChain](langchain/) · 568 articles
+- [Lilian Weng](lilianweng/) · 52 articles
+- [Manus](manus/) · 122 articles
+- [OpenAI Cookbook](openai-cookbook/) · 325 articles
+
+## Categories
+
+- [Evaluation（评估）](categories/evaluation.md) · 478 articles
+- [Agent Architecture（Agent 架构）](categories/agent-architecture.md) · 439 articles
+- [Context Engineering（上下文工程）](categories/context-engineering.md) · 275 articles
+- [RAG & Retrieval（检索增强）](categories/rag-retrieval.md) · 305 articles
+- [Tools & MCP（工具与 MCP）](categories/tools-mcp.md) · 263 articles
+- [Coding Agents（编码 Agent）](categories/coding-agents.md) · 119 articles
+- [Browser Agents & Testing（浏览器 Agent）](categories/browser-agents-testing.md) · 12 articles
+- [Guardrails & Security（安全）](categories/guardrails-security.md) · 172 articles
+- [Observability & Production（可观测性与上线）](categories/observability-production.md) · 326 articles
+- [Cost & Latency（成本与延迟）](categories/cost-latency.md) · 197 articles
+- [LLM Fundamentals（LLM 基础）](categories/llm-fundamentals.md) · 268 articles
+- [Customer Delivery / FDE（客户交付）](categories/customer-delivery-fde.md) · 69 articles
+- [Other（其他）](categories/other.md) · 339 articles

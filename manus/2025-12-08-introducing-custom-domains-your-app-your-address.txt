@@ -1,0 +1,61 @@
+Introducing Custom Domains: Your App, Your Address
+
+Source: Manus
+URL: https://manus.im/blog/manus-custom-domains
+Published: 2025-12-08
+
+---
+
+Product·Monday, December 08
+
+Introducing Custom Domains: Your App, Your Address
+
+It's a familiar story. You’ve spent weeks, maybe months, bringing an idea to life. The application is built, the user experience is polished, and the final product is ready. You’re at the one-yard line, about to go live. All that’s left is giving it a home—a clean, professional domain name. And that’s when the momentum stops.
+
+This is the friction we’re eliminating today. We’re introducing Custom Domains, a new, fully integrated way to give your application a memorable and professional address without ever leaving the Manus builder.
+
+One Workflow, From Idea to Live
+
+Custom Domains transform a fragmented process into a seamless one. Instead of juggling browser tabs and wrestling with technical settings, you can now secure your brand’s home in the same place you built it. Whether you’re connecting a domain you already own or purchasing a new one, the entire experience happens in a single, consistent flow.
+
+This means the path from prototype to a public, branded site is now minutes long. It’s a small change that makes a big difference, keeping you in a state of flow and turning the act of launching into a celebration, not a configuration headache.
+
+Key Capabilities
+
+•Connect Your Domain in Seconds: Already own the perfect domain? Simply tell Manus where to point it. We’ll give you a single record to add to your registrar, and we’ll handle the rest.
+
+•Buy Your Domain Instantly: Find and purchase a new domain directly within the builder. Search for the right name, buy it, and watch it go live—all from the same page.
+
+•Secure Your Site Automatically: Every custom domain connected to Manus is automatically secured with a free SSL/TLS certificate. Your application gets the lock icon, your users get peace of mind, and you don’t have to do a thing.
+
+Why It Matters
+
+•Launch with Confidence: A professional domain isn’t just an address; it’s a statement of credibility. It shows you’re serious about your work.
+
+•Stay in the Creative Flow: By removing the technical busywork, we keep you focused on what you do best: building.
+
+•Unify Your Brand: Your application’s address is the first piece of your brand users interact with. Now, it’s an integrated part of your product, not a technical footnote.
+
+How to Use It
+
+Getting started is as simple as telling Manus what you want to do.
+
+1.To connect a domain you own, just say: "Publish this site to my custom domain, www.example.com." We’ll provide the simple record to update at your registrar.
+
+2.To purchase a new domain, head to your site’s publishing settings, search for a name, and buy it on the spot.
+
+Availability
+
+Custom Domains are rolling out today and are available to all users.
+
+Common Questions
+
+Q: Can I connect a domain I bought from GoDaddy, Namecheap, or another registrar? A: Yes. You can connect any domain you own. We’ll provide a simple CNAME or A record for you to add to your provider’s DNS settings.
+
+Q: Is SSL really free? A: Yes. A free SSL/TLS certificate is automatically provisioned and renewed for every domain on Manus, ensuring your site is always secure.
+
+We believe that the tools you use should get out of your way, especially when you’re sharing your work with the world. Custom Domains are another step toward our goal of building a platform where great ideas can go from concept to live, seamlessly. This isn’t just about domains; it’s about removing the final barrier between your creation and its audience.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

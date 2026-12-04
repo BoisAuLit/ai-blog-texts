@@ -1,0 +1,97 @@
+Connect with Instagram Creator Marketplace Using Manus Connectors
+
+Source: Manus
+URL: https://manus.im/blog/manus-instagram-creator-marketplace
+Published: 2026-03-18
+
+---
+
+Product·Wednesday, March 18
+
+Connect with Instagram Creator Marketplace Using Manus Connectors
+
+We're excited to introduce an early beta of Manus Connectors for Instagram Creator Marketplace, bringing Meta's official creator discovery tool directly into your Manus workflows.
+
+Manus Connectors represent a critical step in our mission to build a more intelligent and integrated system for work. By connecting authoritative sources of information directly to automated execution, we're removing the friction between insight and action. This is just the beginning.
+
+What the Feature Does
+
+Finding the right Instagram creators for your business has traditionally been a cycle of manual effort and uncertainty. By adding a connector to Instagram Creator Marketplace, you can access over 2M creators with authenticated, first-party insights to streamline your creator discovery workflow. Businesses can use the creator marketplace to find creators from 18 markets today: Argentina, Australia, Brazil, Canada, France, Germany, India, Indonesia, Israel, Japan, Mexico, Netherlands, New Zealand, South Korea, Spain, Turkey, United Kingdom, & United States.
+
+About Instagram Creator Marketplace
+
+Instagram Creator Marketplace is the official Meta platform where businesses can discover, evaluate and connect with Instagram creators. It provides access to creators who have opted in to be discoverable for partnerships. Unlike public information or third-party analytics tools, the marketplace provides access to authenticated, first-party insights including detailed audience demographics and performance metrics, directly from Meta.
+
+Key Capabilities
+
+By connecting with Instagram Creator Marketplace, you enable Manus to:
+
+•Access a rich pool of creators: Search and filter over 2M creators directly from the Meta database. Go beyond public data and use specific attributes, including creator interests, audience demographics (age, gender, location), and past collaborations to find the perfect fit.
+
+•Vet creators with authenticated insights: Make decisions with confidence using authenticated performance metrics. Evaluate creators based on true reach, engagement rates, and audience analytics, ensuring your message lands with the right people.
+
+•Streamline creator outreach: Integrate creator discovery into a larger workflow. Go from identifying a list of ideal creators and drafting outreach emails, all in a single, automated sequence.
+
+Why It Matters
+
+Using the Manus Connector for Instagram Creator Marketplace changes how you approach your partnerships:
+
+•Eliminate guesswork: Move from making decisions based on vanity metrics to using verified, first-party data and actionable insights directly from the source.
+
+•Achieve hyper-targeted reach: Find partners by filtering on their audience attributes and ensure your campaign connects with your ideal customer profile.
+
+•Integrating your workflows: Condense your creator search process from manual research to data-backed recommendations and prepare your business concept brief for creators on slides, docs and more with other Manus Connectors (e.g. Canva, Google Suite).
+
+Prompts to Get You Started
+
+Not sure where to begin? Here are a few ready-to-use prompts that showcase the range of what the connector can do. Copy one into Manus and adjust it to fit your business. Try it now!
+
+•"Find 10 creators specializing in promoting beauty products in Southeast Asia. Create a slide deck for my product and draft emails to send them the slide deck."
+
+•"Search for fitness creators in the US with an audience that is primarily male, aged 25-44, and has over 50k followers. Build a comparison table of their engagement rates and audience breakdown."
+
+•"Find creators who have previously partnered with [competitor brands] and are interested in food and lifestyle content. Add them to a list called 'Summer Campaign' and create an invite-only campaign with a fixed offer for two Reels."
+
+•"Upload my existing creator list and find 20 similar profiles in Europe. Draft a personalized outreach email to each one introducing our new product line."
+
+•"Identify micro-creators (10k–50k followers) in Japan who focus on tech and gaming. Create a pitch deck highlighting our product specs and draft partnership proposals for each."
+
+How to Get Started
+
+1.Navigate to the Connectors tab in your Manus workspace.
+
+2.Select Instagram Creator Marketplace from the list of available connectors.
+
+3.Click "Connect" and follow the instructions to authorize secure, read-only access to your account.
+
+4.Provide a prompt detailing your creator requirements and the subsequent actions you want to take.
+
+Availability
+
+This feature is currently in the beta testing phase, available in all Manus markets excluding EU countries.
+
+Eligibility
+
+In order to be able to access creator marketplace, businesses and agencies must meet the following criteria:
+
+•Be based in a country where creator marketplace is currently available
+
+•Have a sales-managed or verified business portfolio. Instructions for how to create a business portfolio are linked here. Instructions for how to verify a business portfolio are here.
+
+•Have an eligible Instagram account linked to a Facebook page. Eligibility requirements for a business or agency Instagram account can be found here.
+
+Frequently Asked Questions
+
+Q: Are these insights scraped from Instagram? A: No. The connector uses Instagram Creator Marketplace API, providing direct access to authenticated information from Meta. This ensures the insights are accurate, up-to-date, and compliant with Meta terms of service.
+
+Q: Can I manage my existing creator relationships with this? A: Yes. You can upload a CSV of your existing creator partners' Instagram handles to find similar creators and manage them in lists within your Manus workflow.
+
+Q: Do I need a Meta business profile to use this connector? A: Yes. Access to Instagram Creator Marketplace requires a verified business within the Meta ecosystem, including an Instagram Business Account linked to a Facebook Page. This verification is handled by Meta and ensures that only legitimate businesses can access creator information.
+
+Q: Where can I find out more about Instagram Creator Marketplace? Instagram Creator Marketplace helps creators connect with businesses and partner on branded content and partnership ads. Learn more about branded content and partnership ads on Instagram. All branded content must be disclosed with the paid partnership label in Feed, Stories, Live, Reels, and Instagram videos. Find out more here.
+
+Q: Is the Creator Marketplace available globally? Creator marketplace is available for businesses in all countries globally, with the exception of 6 countries: Crimea, Cuba, Iran, North Korea, Syria and Russia. Businesses can use the creator marketplace to find creators from 18 markets today: Argentina, Australia, Brazil, Canada, France, Germany, India, Indonesia, Israel, Japan, Mexico, Netherlands, New Zealand, South Korea, Spain, Turkey, United Kingdom, & United States.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

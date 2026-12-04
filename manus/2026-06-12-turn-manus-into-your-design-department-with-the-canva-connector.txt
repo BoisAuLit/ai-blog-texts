@@ -1,0 +1,135 @@
+Turn Manus Into Your Design Department With the Canva Connector
+
+Source: Manus
+URL: https://manus.im/blog/deep-dive-canva-connector
+Published: 2026-06-12
+
+---
+
+Resources·Friday, June 12
+
+Turn Manus Into Your Design Department With the Canva Connector
+
+For most non-designers, creating visual assets involves juggling multiple steps. You start with an idea in a document, search for inspiration, open a design tool, hunt for a template, and then spend time manually placing text and adjusting layouts. If you need to turn a blog post into a social media carousel or generate event invitations for multiple clients, getting those assets ready across different platforms takes dedicated time and attention.
+
+The Canva connector changes that reality. By linking your Canva workspace directly to Manus, you bring core design capabilities into your chat window. Manus can generate new designs from scratch, repurpose written content into multi-slide visuals, and even turn repeatable design tasks into reusable Skills you call with a single command.
+
+Once you connect and authorize access, Manus can assist with creating, editing, resizing, and organizing your visual library within your Canva workspace. You stay in control of what it can access, and you can revoke permissions at any time.
+
+How You Normally Do It vs. How You Can Do It With Manus
+
+|
+
+The Workflow
+
+|
+
+How You Normally Do It
+
+|
+
+How You Can Do It With Manus
+
+|
+
+Content Repurposing
+
+|
+
+You copy-paste blog excerpts into text boxes, manually hunting for icons and images for each slide of a carousel.
+
+|
+
+Manus reads your blog, extracts the key points, and generates a fully designed, multi-slide carousel.
+
+|
+
+Repeatable Design Tasks
+
+|
+
+Each new invitation requires providing the full brief again, including event details, style preferences, and color choices.
+
+|
+
+You call a saved Manus Skill, fill in the details once, and receive 3 design options with editable Canva links.
+
+|
+
+Format Adaptation
+
+|
+
+You redesign a square social post into a vertical story and a horizontal banner, adjusting layouts each time.
+
+|
+
+Manus resizes the original design into multiple platform-specific dimensions and organizes them in a new folder.
+
+What the Connector Can Actually Do
+
+The Canva connector exposes a full set of design tools inside Manus. Understanding what is available helps you write better prompts and build more ambitious workflows.
+
+Design Generation. Manus can generate entirely new designs from a text description. You describe the visual you want, including format, color palette, and text, and Canva produces an editable design you can refine further. Available on all Canva plans.
+
+Editing Transactions. Manus can apply targeted modifications to existing designs through natural language commands. You can ask it to translate text across every page, change the tone of a deck, add recurring elements like page numbers, or update specific sections. The edits are applied programmatically while preserving your layout and formatting. Available on all Canva plans.
+
+Template and Design Discovery. Manus can search your Canva workspace by title or keyword and retrieve the full content of any design. For Enterprise users, it can also search and retrieve brand templates that your Canva role has permission to access, presenting the options directly in the chat so you can choose before proceeding. Available on all plans for general search; Enterprise for brand template search.
+
+Resize and Reformat. A single design can be resized into preset or custom dimensions. This is the fastest path from one asset to many: a square post becomes a story, a banner, and a presentation slide without manual layout work. Available on Pro plans and above.
+
+Import and Export. Manus can import external files (PDFs, PowerPoints, Word documents) into Canva as editable designs, and export finished designs as PNG, PDF, MP4, or PowerPoint files. Available on all plans.
+
+2 Ways to Put the Canva Connector to Work
+
+1. The Full Loop: Research, Write, and Repurpose
+
+The most powerful workflows connect multiple capabilities. Instead of treating design as an isolated step, you can chain it to the content creation process. In this workflow, you ask Manus to research a topic, write a blog post, and immediately repurpose that post into a visual social media carousel for distribution.
+
+Use Case Playback:
+
+Prompt: "I want to create a content package about 'The Impact of Autonomous AI on Retail.' First, use Wide Research to find the latest trends and statistics on this topic. Second, write a 600-word blog post based on those findings. Finally, act as my design team: read the blog post you just wrote, extract the 5 most compelling points, and use the Canva connector to generate a 7-slide LinkedIn carousel (1 title slide, 5 content slides, 1 CTA slide). Use a modern, dark-mode tech aesthetic with neon green accents. Generate the design and send me the link so I can review it."
+
+Manus assists across the content pipeline. It gathers the facts, drafts the narrative, and translates the written word into a structured, editable visual asset. You skip past the blank canvas phase and start your work at the review stage, with the Canva link ready for final tweaks.
+
+2. Create a Reusable Invitation Generator Skill
+
+If you regularly produce event designs for clients, you can turn the entire workflow into a reusable Manus Skill. Once created, anyone on your team can call it with a single command, fill in the event details, and receive three distinct invitation options with direct Canva links to edit and finalize each one.
+
+Use Case Playback:
+
+Prompt (to create the skill): "Create a Manus Skill called /invitation-generator. When called, it should ask the user for: Event Type, Names, Date, Venue, Style Keywords (with examples like 'romantic, floral, minimalist, bold'), and Color Preferences. Once the user provides the details, use the Canva connector to generate 3 different invitation designs based on those inputs. Export each design as a PNG preview and provide the editable Canva link for each one so the user can open their favorite directly in Canva to refine and finalize."
+
+Once the skill is saved, calling /invitation-generator walks you through the inputs and delivers three design options, each with a direct link to open and edit in Canva. You pick the direction you like best, click through to Canva, and make any final adjustments there. It turns a repeatable creative task into a two-minute conversation.
+
+Save the skill below, and upload it on Manus to try it out yourself!
+
+Cross-Capability Pairings
+
+The Canva connector is most powerful when you combine it with other Manus capabilities and connectors. Here is how Canva fits into broader workflows.
+
+Connecting Your Canva Account
+
+Getting started requires just a few clicks to authorize the connection.
+
+1.Open your Manus workspace and navigate to the Connectors tab.
+
+2.Select the Canva connector and click "Connect."
+
+3.Follow the prompts to authorize secure access to your Canva account.
+
+Your credentials and data remain under your control. Manus accesses only the Canva assets you explicitly authorize for each task. Your design files and workspace data are encrypted in transit and at rest, and are not retained after task completion. You can monitor, manage, or revoke access at any time from your Manus Connectors settings.
+
+From Copy-Paste to Creative Direction
+
+The Canva connector changes your role in the creative process. Instead of spending your time on text placement, template searches, and repeating the same brief for each new project, you step into the role of creative director. You define the message, the audience, and the format. Manus handles the execution layer: researching the content, generating the initial designs, and running the repeatable workflows that make your team faster. Your visual library grows faster, stays more consistent, and costs less effort to maintain. Connect your account and start your design process faster than ever.
+
+Disclaimers
+
+1.Connector Permissions: Manus only accesses third-party connectors and workspaces that you have explicitly authorized. No new permissions or data access rights are granted automatically.
+
+2.Output Verification: AI-generated designs, layouts, and translations may contain errors. Users should independently verify any generated assets before publishing or sharing them publicly.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

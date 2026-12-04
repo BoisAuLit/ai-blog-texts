@@ -1,0 +1,657 @@
+Evals: What to test
+
+Source: Hamel Husain
+URL: https://hamel.dev/notes/llm/evals/start/getting-started/index.html
+Published: 2026-09-25
+
+---
+
+-
+
+Notes
+
+-
+
+Python Concurrency
+
+-
+
+CUDA Version Management
+
+-
+
+GitHub Actions
+
+-
+
+dbt
+
+-
+
+Docker
+
+-
+
+How to learn
+
+-
+
+pandoc filters
+
+-
+
+programming languages
+
+-
+
+Video Editing
+
+-
+
+Coding Agents
+
+-
+
+Amp
+
+-
+
+fastai
+
+-
+
+Fundamentals
+
+-
+
+Image Classification
+
+-
+
+Data
+
+-
+
+FastHTML
+
+-
+
+Building Annotation Apps with FastHTML
+
+-
+
+Concurrency For Starlette Apps (e.g FastAPI / FastHTML)
+
+-
+
+Jupyter
+
+-
+
+Fix Jupyter CUDA cache
+
+-
+
+K8s
+
+-
+
+Basics
+
+-
+
+Secrets
+
+-
+
+Storage
+
+-
+
+Storage Basics
+
+-
+
+Dynamic Provisioning
+
+-
+
+Scaling
+
+-
+
+ReplicaSets
+
+-
+
+Scaling
+
+-
+
+StatefulSet
+
+-
+
+Jobs & CronJobs
+
+-
+
+Rollouts
+
+-
+
+Helm
+
+-
+
+Creating Helm Charts
+
+-
+
+Testing With Helm
+
+-
+
+Multi-Container Pods
+
+-
+
+Multi-Container Pods
+
+-
+
+Ambassador Sidecars
+
+-
+
+Restart Conditions
+
+-
+
+Sharing Processes in MC Pods
+
+-
+
+Developer tips
+
+-
+
+Pod restart vs. replacement
+
+-
+
+Probes
+
+-
+
+Resource Limits
+
+-
+
+Requesting resources
+
+-
+
+Logging
+
+-
+
+Monitoring
+
+-
+
+Ingress
+
+-
+
+Cluster Components
+
+-
+
+Security
+
+-
+
+Network Security
+
+-
+
+Securing Containers
+
+-
+
+Webhooks
+
+-
+
+Updating a K8s Cluster
+
+-
+
+RBAC
+
+-
+
+Workload Placement
+
+-
+
+Auto Scaling
+
+-
+
+Preemption
+
+-
+
+Random TILs
+
+-
+
+Linux
+
+-
+
+Cheatsheet
+
+-
+
+Cookbook
+
+-
+
+Misc Utilities
+
+-
+
+OSX Shell Tips
+
+-
+
+Processes, Permissions and Moving Data
+
+-
+
+LLMs
+
+-
+
+AI Product Engineering Notes
+
+-
+
+Automating Error Analysis
+
+-
+
+Case Study: Putting Evals Into Production
+
+-
+
+Evals for Data Agents
+
+-
+
+Cut Classification Costs With a Model Cascade
+
+-
+
+An Intro to Multivector Retrieval
+
+-
+
+How to Improve Search Agents
+
+-
+
+How to Optimize Retrieval Embeddings
+
+-
+
+How to Choose an OCR Model
+
+-
+
+Steer AI Writing With Footnotes for Agents
+
+-
+
+Debugging Inference Latency
+
+-
+
+Open Weight Model Economics
+
+-
+
+The Case for Agent Sandboxes
+
+-
+
+Turn Eval Results Into a Better Model
+
+-
+
+Inference
+
+-
+
+Optimizing latency
+
+-
+
+Max Inference Engine
+
+-
+
+vLLM & large models
+
+-
+
+OpenAI
+
+-
+
+Function prompts
+
+-
+
+AI evals resources
+
+-
+
+AI evals: Start here
+
+-
+
+Evals: Getting started
+
+-
+
+Evals: What to test
+
+-
+
+Evals: Can I trust my scores?
+
+-
+
+Evals: Hard-to-evaluate products
+
+-
+
+Evals: Reducing time and cost
+
+-
+
+Inspect AI, An OSS Python Library For LLM Evals
+
+-
+
+Evals Flashcards
+
+-
+
+Evals Memes
+
+-
+
+Fine-tuning
+
+-
+
+Dataset Basics
+
+-
+
+LangChain DocumentLoaders
+
+-
+
+Estimating vRAM
+
+-
+
+Curating LLM data
+
+-
+
+Tokenization Gotchas
+
+-
+
+Template-free axolotl
+
+-
+
+Function Calling
+
+-
+
+Llama-3 Func Calling
+
+-
+
+RAG
+
+-
+
+Stop Saying RAG Is Dead
+
+-
+
+P1: I don’t use RAG, I just retrieve documents
+
+-
+
+P2: Modern IR Evals For RAG
+
+-
+
+P3: Optimizing Retrieval with Reasoning Models
+
+-
+
+P4: Late Interaction Models For RAG
+
+-
+
+P5: RAG with Multiple Representations
+
+-
+
+P6: Context Rot
+
+-
+
+P7: You Don’t Need a Graph DB (Probably)
+
+-
+
+Open Office Hours
+
+-
+
+Evals: Doing Error Analysis Before Writing Tests
+
+-
+
+Multi-Turn Chat Evals
+
+-
+
+Observability in LLM Applications
+
+-
+
+Tame Complexity By Scoping LLM Evals
+
+-
+
+Data Processing
+
+-
+
+How to Process Documents at Scale with LLMs
+
+-
+
+Prompt engineering
+
+-
+
+Course
+
+-
+
+Guidelines for Prompting
+
+-
+
+Iterative Prompt Development
+
+-
+
+Summarizing
+
+-
+
+Inferring
+
+-
+
+Transforming
+
+-
+
+Expanding
+
+-
+
+The Chat Format
+
+-
+
+Quarto
+
+-
+
+Syntax Highlighting
+
+-
+
+Listings from data
+
+-
+
+Merge listings
+
+-
+
+ML Serving
+
+-
+
+TF Serving
+
+-
+
+Basics
+
+-
+
+GPUs & Batching
+
+-
+
+TorchServe
+
+-
+
+Basics
+
+-
+
+Serving Your Own Model
+
+-
+
+FastAPI
+
+-
+
+Web Scraping
+
+-
+
+Browser requests to code
+
+-
+
+Transcribe & Diarize Videos
+
+- Notes
+
+- LLMs
+
+- AI evals resources
+
+- AI evals: Start here
+
+- Evals: What to test
+
+For teams building an AI product who aren’t sure what their evals should check.
+
+Overview
+
+Start by reading A Field Guide to Rapidly Improving AI Products for an overview of the process you can use to figure out what to test.
+
+Then watch Intro to Error Analysis With Just Spreadsheets for a walkthrough of error analysis, or read the short FAQ, Why is "error analysis" so important in AI evals, and how is it performed?. Evals skills can help you do this work with a coding agent.
+
+Watch Shreya’s How to Automate AI Evals (Correctly) to see the Error Discovery skill in action.
+
+Common questions
+
+Sampling and generating data
+
+- How can I efficiently sample production traces for review?
+
+- How many examples do I need for an eval?
+
+- How do I surface problematic traces for review beyond user feedback?
+
+- How can I collect traces when my plugin runs inside someone else’s harness?
+
+- What is the best approach for generating synthetic data?
+
+- Are there scenarios where synthetic data may not be reliable?
+
+Reviewing and labeling outputs
+
+- How can I do evals when traces contain sensitive data?
+
+- How do I approach evaluation when my system handles diverse user queries?
+
+- Do I need a reference answer or rubric before annotating data?
+
+- How many people should annotate my LLM outputs?
+
+- Should I record problems that aren’t the model’s fault?
+
+- Should product managers and engineers collaborate on error analysis? How?
+
+- Can I help with evals if I’m not a domain expert?
+
+- How do I evaluate outputs in a language I don’t speak?
+
+Deciding what to test
+
+- What model or LLM should I use to build automated evals?
+
+- How should I evaluate a coding agent?
+
+- Should I build automated evaluators for every failure mode I find?
+
+- Should I practice eval-driven development?
+
+← See all the guides

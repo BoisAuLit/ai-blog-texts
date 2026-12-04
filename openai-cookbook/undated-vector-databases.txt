@@ -1,0 +1,71 @@
+Vector databases
+
+Source: OpenAI Cookbook
+URL: https://developers.openai.com/cookbook/examples/vector_databases/readme
+Published: unknown
+
+---
+
+Jun 28, 2023
+
+This recipe is archived and may reference outdated models or APIs.
+
+CJ MO
+
+Colin Jarvis (OpenAI) , moizsajid
+
+View on GitHub Download raw
+
+This section of the OpenAI Cookbook showcases many of the vector databases available to support your semantic search use cases.
+
+Vector databases can be a great accompaniment for knowledge retrieval applications, which reduce hallucinations by providing the LLM with the relevant context to answer questions.
+
+Each provider has their own named directory, with a standard notebook to introduce you to using our API with their product, and any supplementary notebooks they choose to add to showcase their functionality.
+
+Guides & deep dives
+
+- AnalyticDB
+
+- Cassandra/Astra DB
+
+- Azure AI Search
+
+- Azure SQL Database
+
+- Chroma
+
+- Elasticsearch
+
+- Hologres
+
+- Kusto
+
+- Milvus
+
+- MyScale
+
+- MongoDB
+
+- Neon Postgres
+
+- Pinecone
+
+- PolarDB
+
+- Qdrant
+
+- Redis
+
+- SingleStoreDB
+
+- Supabase
+
+- Tembo
+
+- Typesense
+
+- Vespa AI
+
+- Weaviate
+
+- Zilliz

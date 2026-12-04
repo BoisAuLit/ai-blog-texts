@@ -1,0 +1,309 @@
+# RAG & Retrieval（检索增强）
+
+305 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+
+- 2026-11-21 · S · [How to build a knowledge factory for AI agents](../langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
+- 2026-11-17 · S · [What We’ve Learned Building Proactive Agents](../langchain/2026-11-17-what-we-ve-learned-building-proactive-agents.txt) · LangChain
+- 2026-11-12 · C · [How our GTM Agent builds consistent, high-quality sales artifacts](../langchain/2026-11-12-how-our-gtm-agent-builds-consistent-high-quality-sales-artifacts.txt) · LangChain
+- 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
+- 2026-10-26 · A · [Context Engineering (Agent Memory) for AI Agents Starts with Retrieval](../langchain/2026-10-26-context-engineering-agent-memory-for-ai-agents-starts-with-retrieval.txt) · LangChain
+- 2026-09-18 · S · [AI Evals: Everything You Need to Know](../hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
+- 2026-08-31 · A · [P4: Late Interaction Models For RAG](../hamel/2026-08-31-p4-late-interaction-models-for-rag.txt) · Hamel Husain
+- 2026-08-31 · A · [P5: RAG with Multiple Representations](../hamel/2026-08-31-p5-rag-with-multiple-representations.txt) · Hamel Husain
+- 2026-08-31 · A · [P6: Context Rot](../hamel/2026-08-31-p6-context-rot.txt) · Hamel Husain
+- 2026-08-31 · A · [P7: You Don’t Need a Graph DB (Probably)](../hamel/2026-08-31-p7-you-don-t-need-a-graph-db-probably.txt) · Hamel Husain
+- 2026-08-31 · A · [P2: Modern IR Evals For RAG](../hamel/2026-08-31-p2-modern-ir-evals-for-rag.txt) · Hamel Husain
+- 2026-08-31 · A · [P3: Optimizing Retrieval with Reasoning Models](../hamel/2026-08-31-p3-optimizing-retrieval-with-reasoning-models.txt) · Hamel Husain
+- 2026-08-31 · A · [P1: I don’t use RAG, I just retrieve documents](../hamel/2026-08-31-p1-i-don-t-use-rag-i-just-retrieve-documents.txt) · Hamel Husain
+- 2026-08-31 · A · [How to Process Documents at Scale with LLMs](../hamel/2026-08-31-how-to-process-documents-at-scale-with-llms.txt) · Hamel Husain
+- 2026-08-26 · A · [Why We Rebuilt LangChain’s Chatbot and What We Learned](../langchain/2026-08-26-why-we-rebuilt-langchain-s-chatbot-and-what-we-learned.txt) · LangChain
+- 2026-08-26 · A · [Evaluating OpenWiki with WikiBench](../langchain/2026-08-26-evaluating-openwiki-with-wikibench.txt) · LangChain
+- 2026-08-26 · B · [Applying OpenAI's RAG Strategies](../langchain/2026-08-26-applying-openai-s-rag-strategies.txt) · LangChain
+- 2026-08-26 · A · [Auto-Evaluator Opportunities](../langchain/2026-08-26-auto-evaluator-opportunities.txt) · LangChain
+- 2026-08-26 · A · [Build an Auditable VC Research Agent with Perplexity](../langchain/2026-08-26-build-an-auditable-vc-research-agent-with-perplexity.txt) · LangChain
+- 2026-08-26 · B · [Data-Driven Characters](../langchain/2026-08-26-data-driven-characters.txt) · LangChain
+- 2026-08-26 · C · [Introducing Airbyte sources within LangChain](../langchain/2026-08-26-introducing-airbyte-sources-within-langchain.txt) · LangChain
+- 2026-08-26 · C · [Kay x Cybersyn x LangChain: Embedding SEC Filings for RAG](../langchain/2026-08-26-kay-x-cybersyn-x-langchain-embedding-sec-filings-for-rag.txt) · LangChain
+- 2026-08-26 · C · [LangChain State of AI 2023](../langchain/2026-08-26-langchain-state-of-ai-2023.txt) · LangChain
+- 2026-08-26 · C · [Qdrant x LangChain: Endgame Performance](../langchain/2026-08-26-qdrant-x-langchain-endgame-performance.txt) · LangChain
+- 2026-08-26 · A · [Wiki Memory: File-Based Memory for AI Agents](../langchain/2026-08-26-wiki-memory-file-based-memory-for-ai-agents.txt) · LangChain
+- 2026-08-26 · C · [Xata x LangChain: new vector store and memory store integrations](../langchain/2026-08-26-xata-x-langchain-new-vector-store-and-memory-store-integrations.txt) · LangChain
+- 2026-08-26 · C · [Automating Web Research](../langchain/2026-08-26-automating-web-research.txt) · LangChain
+- 2026-08-26 · A · [Benchmarking Question/Answering Over CSV Data](../langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain
+- 2026-08-26 · C · [Making Data Ingestion Production Ready: a LangChain-Powered Airbyte Destination](../langchain/2026-08-26-making-data-ingestion-production-ready-a-langchain-powered-airbyte-des.txt) · LangChain
+- 2026-08-26 · C · [Retrieval](../langchain/2026-08-26-retrieval.txt) · LangChain
+- 2026-08-26 · C · [Timescale Vector x LangChain: Making PostgreSQL A Better Vector Database for AI Applications](../langchain/2026-08-26-timescale-vector-x-langchain-making-postgresql-a-better-vector-databas.txt) · LangChain
+- 2026-08-25 · A · [Building Self-Correcting Memory in OpenWiki](../langchain/2026-08-25-building-self-correcting-memory-in-openwiki.txt) · LangChain
+- 2026-08-24 · C · [Toyota Scales Enterprise AI with Deep Agents and LangSmith](../langchain/2026-08-24-toyota-scales-enterprise-ai-with-deep-agents-and-langsmith.txt) · LangChain
+- 2026-08-16 · A · [AI Product Engineering Notes](../hamel/2026-08-16-ai-product-engineering-notes.txt) · Hamel Husain
+- 2026-08-14 · A · [How to Improve Search Agents](../hamel/2026-08-14-how-to-improve-search-agents.txt) · Hamel Husain
+- 2026-08-14 · A · [An Intro to Multivector Retrieval](../hamel/2026-08-14-an-intro-to-multivector-retrieval.txt) · Hamel Husain
+- 2026-08-14 · A · [How to Choose an OCR Model](../hamel/2026-08-14-how-to-choose-an-ocr-model.txt) · Hamel Husain
+- 2026-08-14 · A · [How to Optimize Retrieval Embeddings](../hamel/2026-08-14-how-to-optimize-retrieval-embeddings.txt) · Hamel Husain
+- 2026-08-10 · A · [Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../openai-cookbook/2026-08-10-build-a-prior-authorization-review-assistant-with-the-openai-agents-sd.txt) · OpenAI Cookbook
+- 2026-08-04 · A · [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](../langchain/2026-08-04-customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone.txt) · LangChain
+- 2026-07-28 · A · [How LangChain Built an Agent-First Data Stack](../langchain/2026-07-28-how-langchain-built-an-agent-first-data-stack.txt) · LangChain
+- 2026-07-20 · B · [LangChain DocumentLoaders](../hamel/2026-07-20-langchain-documentloaders.txt) · Hamel Husain
+- 2026-07-16 · B · [OpenWiki 0.2 brings OKF to codebase documentation](../langchain/2026-07-16-openwiki-0-2-brings-okf-to-codebase-documentation.txt) · LangChain
+- 2026-06-25 · C · [How we built SmithDB’s inverted index for full-text search](../langchain/2026-06-25-how-we-built-smithdb-s-inverted-index-for-full-text-search.txt) · LangChain
+- 2026-06-12 · A · [How Box AI built enterprise content agents with Deep Agents](../langchain/2026-06-12-how-box-ai-built-enterprise-content-agents-with-deep-agents.txt) · LangChain
+- 2026-06-10 · C · [Full Text Search in SmithDB: Designing an Inverted Index for Object Storage](../langchain/2026-06-10-full-text-search-in-smithdb-designing-an-inverted-index-for-object-sto.txt) · LangChain
+- 2026-06-05 · A · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook
+- 2026-05-05 · A · [LLMs on the command line](../applied-llms/2026-05-05-llms-on-the-command-line.txt) · Applied LLMs
+- 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
+- 2026-04-27 · A · [Stop Saying RAG Is Dead](../hamel/2026-04-27-stop-saying-rag-is-dead.txt) · Hamel Husain
+- 2026-03-31 · C · [Announcing the LangChain + MongoDB Partnership: The AI Agent Stack That Runs On The Database You Already Trust](../langchain/2026-03-31-announcing-the-langchain-mongodb-partnership-the-ai-agent-stack-that-r.txt) · LangChain
+- 2026-03-02 · A · [Evals Skills for Coding Agents](../hamel/2026-03-02-evals-skills-for-coding-agents.txt) · Hamel Husain
+- 2026-02-02 · B · [Sunsetting 567 Labs and Open Sourcing the Course Content](../jxnl/2026-02-02-sunsetting-567-labs-and-open-sourcing-the-course-content.txt) · Jason Liu
+- 2026-01-13 · B · [Build your own content fact checker with gpt-oss-120B, Cerebras, and Parallel](../openai-cookbook/2026-01-13-build-your-own-content-fact-checker-with-gpt-oss-120b-cerebras-and-par.txt) · OpenAI Cookbook
+- 2025-12-16 · A · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
+- 2025-11-21 · A · [How agents can use filesystems for context engineering](../langchain/2025-11-21-how-agents-can-use-filesystems-for-context-engineering.txt) · LangChain
+- 2025-09-29 · S · [Effective context engineering for AI agents](../anthropic/2025-09-29-effective-context-engineering-for-ai-agents.txt) · Anthropic Engineering
+- 2025-09-14 · C · [Training an LLM-RecSys Hybrid for Steerable Recs with Semantic IDs](../eugeneyan/2025-09-14-training-an-llm-recsys-hybrid-for-steerable-recs-with-semantic-ids.txt) · Eugene Yan
+- 2025-09-11 · A · [Coding Agents Speaker Series: Lessons from Industry Leaders](../jxnl/2025-09-11-coding-agents-speaker-series-lessons-from-industry-leaders.txt) · Jason Liu
+- 2025-09-11 · A · [Data Organization and Query Routing for RAG Systems](../jxnl/2025-09-11-data-organization-and-query-routing-for-rag-systems.txt) · Jason Liu
+- 2025-09-11 · A · [Domain Experts: The Lever for Vertical AI](../jxnl/2025-09-11-domain-experts-the-lever-for-vertical-ai.txt) · Jason Liu
+- 2025-09-11 · A · [Encoder Stacking and Multi-Modal Retrieval (Daniel, Superlinked)](../jxnl/2025-09-11-encoder-stacking-and-multi-modal-retrieval-daniel-superlinked.txt) · Jason Liu
+- 2025-09-11 · A · [Lexical Search in RAG Applications](../jxnl/2025-09-11-lexical-search-in-rag-applications.txt) · Jason Liu
+- 2025-09-11 · A · [RAG Master Series: Complete Guide to Retrieval-Augmented Generation](../jxnl/2025-09-11-rag-master-series-complete-guide-to-retrieval-augmented-generation.txt) · Jason Liu
+- 2025-09-11 · A · [Rethinking RAG Architecture for the Age of Agents](../jxnl/2025-09-11-rethinking-rag-architecture-for-the-age-of-agents.txt) · Jason Liu
+- 2025-09-11 · A · [Stop Trusting MTEB Rankings (Kelly Hong, Chroma)](../jxnl/2025-09-11-stop-trusting-mteb-rankings-kelly-hong-chroma.txt) · Jason Liu
+- 2025-09-11 · A · [Text Chunking Strategies for RAG Applications](../jxnl/2025-09-11-text-chunking-strategies-for-rag-applications.txt) · Jason Liu
+- 2025-09-11 · A · [The 12% RAG Performance Boost You're Missing (Ayush, LanceDB)](../jxnl/2025-09-11-the-12-rag-performance-boost-you-re-missing-ayush-lancedb.txt) · Jason Liu
+- 2025-09-11 · A · [The RAG Mistakes That Are Killing Your AI (Skylar Payne)](../jxnl/2025-09-11-the-rag-mistakes-that-are-killing-your-ai-skylar-payne.txt) · Jason Liu
+- 2025-09-11 · A · [TurboPuffer: Object Storage-First Vector Database Architecture](../jxnl/2025-09-11-turbopuffer-object-storage-first-vector-database-architecture.txt) · Jason Liu
+- 2025-09-11 · A · [Why Glean Builds Custom Embedding Models for Every Customer](../jxnl/2025-09-11-why-glean-builds-custom-embedding-models-for-every-customer.txt) · Jason Liu
+- 2025-09-11 · B · [Why Google Search Sucks for AI (Will Bryk, Exa)](../jxnl/2025-09-11-why-google-search-sucks-for-ai-will-bryk-exa.txt) · Jason Liu
+- 2025-09-11 · A · [Why Grep Beat Embeddings in Our SWE-Bench Agent (Lessons from Augment)](../jxnl/2025-09-11-why-grep-beat-embeddings-in-our-swe-bench-agent-lessons-from-augment.txt) · Jason Liu
+- 2025-09-11 · A · [Why I Stopped Using RAG for Coding Agents (And You Should Too)](../jxnl/2025-09-11-why-i-stopped-using-rag-for-coding-agents-and-you-should-too.txt) · Jason Liu
+- 2025-09-11 · A · [Why Most Document Parsing Sucks (Adit, Reducto)](../jxnl/2025-09-11-why-most-document-parsing-sucks-adit-reducto.txt) · Jason Liu
+- 2025-08-28 · A · [Context Engineering Series: Building Better Agentic RAG Systems](../jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
+- 2025-08-27 · A · [Beyond Chunks: Why Context Engineering is the Future of RAG](../jxnl/2025-08-27-beyond-chunks-why-context-engineering-is-the-future-of-rag.txt) · Jason Liu
+- 2025-08-10 · A · [Frequently Asked Questions](../jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
+- 2025-07-29 · C · [How Bertelsmann Built a Multi-Agent System to Empower Creatives](../langchain/2025-07-29-how-bertelsmann-built-a-multi-agent-system-to-empower-creatives.txt) · LangChain
+- 2025-07-22 · A · [Temporal Agents with Knowledge Graphs](../openai-cookbook/2025-07-22-temporal-agents-with-knowledge-graphs.txt) · OpenAI Cookbook
+- 2025-07-14 · A · [RAG](../hamel/2025-07-14-rag.txt) · Hamel Husain
+- 2025-07-04 · A · [Q: Are similarity metrics (BERTScore, ROUGE, etc.) useful for evaluating LLM outputs?](../hamel/2025-07-04-q-are-similarity-metrics-bertscore-rouge-etc-useful-for-evaluating-llm.txt) · Hamel Husain
+- 2025-07-02 · A · [Context Engineering](../langchain/2025-07-02-context-engineering.txt) · LangChain
+- 2025-06-22 · S · [Evaluating Long-Context Question & Answer Systems](../eugeneyan/2025-06-22-evaluating-long-context-question-answer-systems.txt) · Eugene Yan
+- 2025-06-19 · B · [RAG for Coding Agents Lightning Series](../jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
+- 2025-06-11 · A · [RAG Anti-Patterns with Skylar Payne](../jxnl/2025-06-11-rag-anti-patterns-with-skylar-payne.txt) · Jason Liu
+- 2025-06-10 · S · [Q: How should I approach evaluating my RAG system?](../hamel/2025-06-10-q-how-should-i-approach-evaluating-my-rag-system.txt) · Hamel Husain
+- 2025-05-29 · A · [Systematically Improving RAG with Raindrop and Oleve](../jxnl/2025-05-29-systematically-improving-rag-with-raindrop-and-oleve.txt) · Jason Liu
+- 2025-05-28 · A · [Q: Is RAG dead?](../hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
+- 2025-05-19 · A · [There Are Only 6 RAG Evals](../jxnl/2025-05-19-there-are-only-6-rag-evals.txt) · Jason Liu
+- 2025-03-24 · C · [Vodafone transforms data operations with AI using LangChain and LangGraph](../langchain/2025-03-24-vodafone-transforms-data-operations-with-ai-using-langchain-and-langgr.txt) · LangChain
+- 2025-03-16 · A · [Improving Recommendation Systems & Search in the Age of LLMs](../eugeneyan/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.txt) · Eugene Yan
+- 2025-03-06 · A · [Authority in RAG Systems: The Missing Piece in Your Retrieval Strategy](../jxnl/2025-03-06-authority-in-rag-systems-the-missing-piece-in-your-retrieval-strategy.txt) · Jason Liu
+- 2025-03-06 · A · [Fine-Tuning Embedding Models for Enterprise RAG: Lessons from Glean](../jxnl/2025-03-06-fine-tuning-embedding-models-for-enterprise-rag-lessons-from-glean.txt) · Jason Liu
+- 2025-03-05 · A · [Hard Truths From the AI Trenches](../jxnl/2025-03-05-hard-truths-from-the-ai-trenches.txt) · Jason Liu
+- 2025-02-27 · C · [How MUFG Bank increased sales efficiency by 10x with LangChain](../langchain/2025-02-27-how-mufg-bank-increased-sales-efficiency-by-10x-with-langchain.txt) · LangChain
+- 2025-02-22 · A · [Beyond RAG: Implementing Agent Search with LangGraph for Smarter Knowledge Retrieval](../langchain/2025-02-22-beyond-rag-implementing-agent-search-with-langgraph-for-smarter-knowle.txt) · LangChain
+- 2025-02-18 · C · [LangMem SDK for agent long-term memory](../langchain/2025-02-18-langmem-sdk-for-agent-long-term-memory.txt) · LangChain
+- 2025-02-06 · C · [How Infor is Transforming Enterprise AI using LangGraph and LangSmith](../langchain/2025-02-06-how-infor-is-transforming-enterprise-ai-using-langgraph-and-langsmith.txt) · LangChain
+- 2025-01-29 · A · [Two-Stage Triage System](../jxnl/2025-01-29-two-stage-triage-system.txt) · Jason Liu
+- 2025-01-24 · A · [Systematically Improving RAG Applications](../jxnl/2025-01-24-systematically-improving-rag-applications.txt) · Jason Liu
+- 2024-12-05 · C · [Semantic Search for LangGraph Memory](../langchain/2024-12-05-semantic-search-for-langgraph-memory.txt) · LangChain
+- 2024-12-01 · A · [Systematically Improving RAG Applications Speaker Series](../jxnl/2024-12-01-systematically-improving-rag-applications-speaker-series.txt) · Jason Liu
+- 2024-11-18 · A · [Decomposing RAG Systems to Identify Bottlenecks](../jxnl/2024-11-18-decomposing-rag-systems-to-identify-bottlenecks.txt) · Jason Liu
+- 2024-11-07 · B · [What is Retrieval Augmented Generation?](../jxnl/2024-11-07-what-is-retrieval-augmented-generation.txt) · Jason Liu
+- 2024-11-04 · A · [How to Improve RAG Applications; 6 Proven Strategies](../jxnl/2024-11-04-how-to-improve-rag-applications-6-proven-strategies.txt) · Jason Liu
+- 2024-10-26 · B · [FAQ on Improving RAG Applications](../jxnl/2024-10-26-faq-on-improving-rag-applications.txt) · Jason Liu
+- 2024-10-15 · A · [Effective Communication in AI Engineering: Moving Beyond Vague Updates](../jxnl/2024-10-15-effective-communication-in-ai-engineering-moving-beyond-vague-updates.txt) · Jason Liu
+- 2024-09-19 · S · [Introducing Contextual Retrieval](../anthropic/2024-09-19-introducing-contextual-retrieval.txt) · Anthropic Engineering
+- 2024-09-12 · B · [Building a Data Visualization Agent with LangGraph Cloud](../langchain/2024-09-12-building-a-data-visualization-agent-with-langgraph-cloud.txt) · LangChain
+- 2024-08-21 · A · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu
+- 2024-08-19 · A · [The RAG Playbook](../jxnl/2024-08-19-the-rag-playbook.txt) · Jason Liu
+- 2024-07-29 · A · [An Open Course on LLMs, Led by Practitioners](../hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
+- 2024-07-09 · C · [LangSmith for the full product lifecycle: How Wordsmith quickly builds, debugs, and evaluates LLM performance in production](../langchain/2024-07-09-langsmith-for-the-full-product-lifecycle-how-wordsmith-quickly-builds.txt) · LangChain
+- 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
+- 2024-07-02 · C · [Improving Memory Retrieval: How New Computer achieved 50% higher recall with LangSmith](../langchain/2024-07-02-improving-memory-retrieval-how-new-computer-achieved-50-higher-recall.txt) · LangChain
+- 2024-06-29 · A · [Art of Looking at RAG Data](../jxnl/2024-06-29-art-of-looking-at-rag-data.txt) · Jason Liu
+- 2024-06-05 · B · [Predictions for the Future of RAG](../jxnl/2024-06-05-predictions-for-the-future-of-rag.txt) · Jason Liu
+- 2024-05-22 · A · [Systematically Improving Your RAG](../jxnl/2024-05-22-systematically-improving-your-rag.txt) · Jason Liu
+- 2024-05-11 · A · [Low-Hanging Fruit for RAG Search](../jxnl/2024-05-11-low-hanging-fruit-for-rag-search.txt) · Jason Liu
+- 2024-05-02 · A · [How Dosu Used LangSmith to Achieve a 30% Accuracy Improvement with No Prompt Engineering](../langchain/2024-05-02-how-dosu-used-langsmith-to-achieve-a-30-accuracy-improvement-with-no-p.txt) · LangChain
+- 2024-04-25 · B · [Graph-based metadata filtering for improving vector search in RAG applications](../langchain/2024-04-25-graph-based-metadata-filtering-for-improving-vector-search-in-rag-appl.txt) · LangChain
+- 2024-04-22 · C · [Empowering Development with FlowTestAI: Bridging APIs and LLMs for Enhanced Testing and Privacy](../langchain/2024-04-22-empowering-development-with-flowtestai-bridging-apis-and-llms-for-enha.txt) · LangChain
+- 2024-03-27 · A · [Is Fine-Tuning Still Valuable?](../hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
+- 2024-03-18 · C · [LangChain Integrates NVIDIA NIM for GPU-optimized LLM Inference in RAG](../langchain/2024-03-18-langchain-integrates-nvidia-nim-for-gpu-optimized-llm-inference-in-rag.txt) · LangChain
+- 2024-03-15 · A · [Enhancing RAG-based application accuracy by constructing and leveraging knowledge graphs](../langchain/2024-03-15-enhancing-rag-based-application-accuracy-by-constructing-and-leveragin.txt) · LangChain
+- 2024-03-15 · A · [Benchmarking Query Analysis in High Cardinality Situations](../langchain/2024-03-15-benchmarking-query-analysis-in-high-cardinality-situations.txt) · LangChain
+- 2024-03-13 · A · [Multi Needle in a Haystack](../langchain/2024-03-13-multi-needle-in-a-haystack.txt) · LangChain
+- 2024-02-28 · A · [Levels of Complexity: RAG Applications](../jxnl/2024-02-28-levels-of-complexity-rag-applications.txt) · Jason Liu
+- 2024-02-18 · A · [A feat of strength MVP for AI Apps](../jxnl/2024-02-18-a-feat-of-strength-mvp-for-ai-apps.txt) · Jason Liu
+- 2024-02-14 · C · [How Dataherald Makes Natural Language to SQL Easy](../langchain/2024-02-14-how-dataherald-makes-natural-language-to-sql-easy.txt) · LangChain
+- 2024-02-08 · C · [LangChain Partners with CommandBar on their Copilot User Assistant](../langchain/2024-02-08-langchain-partners-with-commandbar-on-their-copilot-user-assistant.txt) · LangChain
+- 2024-02-07 · A · [Self-Reflective RAG with LangGraph](../langchain/2024-02-07-self-reflective-rag-with-langgraph.txt) · LangChain
+- 2024-02-05 · A · [Stop using LGTM@Few as a metric (Better RAG)](../jxnl/2024-02-05-stop-using-lgtm-few-as-a-metric-better-rag.txt) · Jason Liu
+- 2024-01-31 · B · [OpenGPTs](../langchain/2024-01-31-opengpts.txt) · LangChain
+- 2024-01-19 · A · [Tips for probabilistic software](../jxnl/2024-01-19-tips-for-probabilistic-software.txt) · Jason Liu
+- 2024-01-16 · C · [Build and deploy a RAG app with Pinecone Serverless](../langchain/2024-01-16-build-and-deploy-a-rag-app-with-pinecone-serverless.txt) · LangChain
+- 2024-01-08 · C · [LangChain v0.1.0](../langchain/2024-01-08-langchain-v0-1-0.txt) · LangChain
+- 2024-01-07 · A · [How to build a terrible RAG system](../jxnl/2024-01-07-how-to-build-a-terrible-rag-system.txt) · Jason Liu
+- 2023-12-13 · A · [Benchmarking RAG on tables](../langchain/2023-12-13-benchmarking-rag-on-tables.txt) · LangChain
+- 2023-12-06 · C · [Multi-modal RAG on slide decks](../langchain/2023-12-06-multi-modal-rag-on-slide-decks.txt) · LangChain
+- 2023-12-05 · C · [Transforming Mortgage Ops with LangChain & LangSmith](../langchain/2023-12-05-transforming-mortgage-ops-with-langchain-langsmith.txt) · LangChain
+- 2023-11-30 · A · [Deconstructing RAG](../langchain/2023-11-30-deconstructing-rag.txt) · LangChain
+- 2023-11-28 · C · [LLMs accelerate Adyen's support team through smart-ticket routing and support agent copilot](../langchain/2023-11-28-llms-accelerate-adyen-s-support-team-through-smart-ticket-routing-and.txt) · LangChain
+- 2023-11-22 · A · [Sharing LangSmith Benchmarks](../langchain/2023-11-22-sharing-langsmith-benchmarks.txt) · LangChain
+- 2023-11-21 · C · [Introducing Dream – an AI no-code tool to build fully functional web apps and components with natural language](../langchain/2023-11-21-introducing-dream-an-ai-no-code-tool-to-build-fully-functional-web-app.txt) · LangChain
+- 2023-11-21 · B · [Introducing Tuna - A Tool for Rapidly Generating Synthetic Fine-Tuning Datasets](../langchain/2023-11-21-introducing-tuna-a-tool-for-rapidly-generating-synthetic-fine-tuning-d.txt) · LangChain
+- 2023-11-16 · C · ["Research Assistant": Exploring UXs Besides Chat](../langchain/2023-11-16-research-assistant-exploring-uxs-besides-chat.txt) · LangChain
+- 2023-11-14 · B · [Query Construction](../langchain/2023-11-14-query-construction.txt) · LangChain
+- 2023-11-07 · B · [Implementing advanced RAG strategies with Neo4j](../langchain/2023-11-07-implementing-advanced-rag-strategies-with-neo4j.txt) · LangChain
+- 2023-11-02 · C · [Embeddings Drive the Quality of RAG: Voyage AI in Chat LangChain](../langchain/2023-11-02-embeddings-drive-the-quality-of-rag-voyage-ai-in-chat-langchain.txt) · LangChain
+- 2023-10-24 · B · [Query Transformations](../langchain/2023-10-24-query-transformations.txt) · LangChain
+- 2023-10-20 · A · [Multi-Vector Retriever for RAG on tables, text, and images](../langchain/2023-10-20-multi-vector-retriever-for-rag-on-tables-text-and-images.txt) · LangChain
+- 2023-10-19 · B · [Constructing knowledge graphs from text using OpenAI functions: Leveraging knowledge graphs to power LangChain Applications](../langchain/2023-10-19-constructing-knowledge-graphs-from-text-using-openai-functions-leverag.txt) · LangChain
+- 2023-10-18 · A · [A Chunk by Any Other Name: Structured Text Splitting and Metadata-enhanced RAG](../langchain/2023-10-18-a-chunk-by-any-other-name-structured-text-splitting-and-metadata-enhan.txt) · LangChain
+- 2023-10-18 · C · [You.com x LangChain](../langchain/2023-10-18-you-com-x-langchain.txt) · LangChain
+- 2023-10-15 · A · [Reflections on AI Engineer Summit 2023](../eugeneyan/2023-10-15-reflections-on-ai-engineer-summit-2023.txt) · Eugene Yan
+- 2023-10-13 · B · [Building LLM-Powered Web Apps with Client-Side Technology](../langchain/2023-10-13-building-llm-powered-web-apps-with-client-side-technology.txt) · LangChain
+- 2023-10-04 · A · [Using a Knowledge Graph to implement a DevOps RAG application](../langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
+- 2023-10-04 · A · [Building (and Breaking) WebLangChain](../langchain/2023-10-04-building-and-breaking-weblangchain.txt) · LangChain
+- 2023-09-27 · A · [Building Chat LangChain](../langchain/2023-09-27-building-chat-langchain.txt) · LangChain
+- 2023-09-20 · C · [LangChain + Docugami Webinar: Lessons from Deploying LLMs with LangSmith](../langchain/2023-09-20-langchain-docugami-webinar-lessons-from-deploying-llms-with-langsmith.txt) · LangChain
+- 2023-09-17 · A · [RAG is more than just embedding search](../jxnl/2023-09-17-rag-is-more-than-just-embedding-search.txt) · Jason Liu
+- 2023-09-07 · C · [Neo4j x LangChain: Deep dive into the new Vector index implementation](../langchain/2023-09-07-neo4j-x-langchain-deep-dive-into-the-new-vector-index-implementation.txt) · LangChain
+- 2023-09-06 · A · [Syncing data sources to vector stores](../langchain/2023-09-06-syncing-data-sources-to-vector-stores.txt) · LangChain
+- 2023-09-05 · A · [Incorporating domain specific knowledge in SQL-LLM solutions](../langchain/2023-09-05-incorporating-domain-specific-knowledge-in-sql-llm-solutions.txt) · LangChain
+- 2023-08-24 · C · [Summarizing and Querying Data from Excel Spreadsheets Using eparse and a Large Language Model](../langchain/2023-08-24-summarizing-and-querying-data-from-excel-spreadsheets-using-eparse-and.txt) · LangChain
+- 2023-08-24 · A · [Evaluating RAG pipelines with Ragas + LangSmith](../langchain/2023-08-24-evaluating-rag-pipelines-with-ragas-langsmith.txt) · LangChain
+- 2023-08-23 · C · [Cube x LangChain: Building AI experiences with LLMs and the semantic layer](../langchain/2023-08-23-cube-x-langchain-building-ai-experiences-with-llms-and-the-semantic-la.txt) · LangChain
+- 2023-08-23 · C · [Epsilla x LangChain: Retrieval Augmented Generation (RAG) in LLM-Powered Question-Answering Pipelines](../langchain/2023-08-23-epsilla-x-langchain-retrieval-augmented-generation-rag-in-llm-powered.txt) · LangChain
+- 2023-08-23 · C · [Tavrn x LangChain: Integrating Noah: ChatGPT with Google Drive and Notion data](../langchain/2023-08-23-tavrn-x-langchain-integrating-noah-chatgpt-with-google-drive-and-notio.txt) · LangChain
+- 2023-08-17 · B · [Zep x LangSmith: Foundations of LLM app development with LangChain.js and Zep](../langchain/2023-08-17-zep-x-langsmith-foundations-of-llm-app-development-with-langchain-js-a.txt) · LangChain
+- 2023-08-14 · B · [Label Studio x LangChain: From Foundation Models to Fine-Tuned Applications Using Label Studio](../langchain/2023-08-14-label-studio-x-langchain-from-foundation-models-to-fine-tuned-applicat.txt) · LangChain
+- 2023-08-13 · B · [How to Match LLM Patterns to Problems](../eugeneyan/2023-08-13-how-to-match-llm-patterns-to-problems.txt) · Eugene Yan
+- 2023-08-09 · C · [NeumAI x LangChain: Efficiently maintaining context in sync for AI applications](../langchain/2023-08-09-neumai-x-langchain-efficiently-maintaining-context-in-sync-for-ai-appl.txt) · LangChain
+- 2023-08-08 · B · [Chat with your data using OpenAI, Pinecone, Airbyte and Langchain](../langchain/2023-08-08-chat-with-your-data-using-openai-pinecone-airbyte-and-langchain.txt) · LangChain
+- 2023-08-03 · B · [Conversational Retrieval Agents](../langchain/2023-08-03-conversational-retrieval-agents.txt) · LangChain
+- 2023-07-30 · A · [Patterns for Building LLM-based Systems & Products](../eugeneyan/2023-07-30-patterns-for-building-llm-based-systems-products.txt) · Eugene Yan
+- 2023-07-13 · B · [Analyzing User Interactions with LLMs to Improve our Documentation](../langchain/2023-07-13-analyzing-user-interactions-with-llms-to-improve-our-documentation.txt) · LangChain
+- 2023-07-12 · C · [Neon x LangChain: HNSW in Postgres with pg_embedding](../langchain/2023-07-12-neon-x-langchain-hnsw-in-postgres-with-pg-embedding.txt) · LangChain
+- 2023-06-23 · A · [LLM Powered Autonomous Agents](../lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
+- 2023-06-22 · C · [LangChain <> MongoDB Atlas](../langchain/2023-06-22-langchain-mongodb-atlas.txt) · LangChain
+- 2023-06-11 · A · [Obsidian-Copilot: An Assistant for Writing & Reflecting](../eugeneyan/2023-06-11-obsidian-copilot-an-assistant-for-writing-reflecting.txt) · Eugene Yan
+- 2023-05-16 · B · [Auto-Evaluation of Anthropic 100k Context Window](../langchain/2023-05-16-auto-evaluation-of-anthropic-100k-context-window.txt) · LangChain
+- 2023-04-21 · B · [Improving Document Retrieval with Contextual Compression](../langchain/2023-04-21-improving-document-retrieval-with-contextual-compression.txt) · LangChain
+- 2023-04-16 · B · [Auto-Eval of Question-Answering Tasks](../langchain/2023-04-16-auto-eval-of-question-answering-tasks.txt) · LangChain
+- 2023-04-09 · A · [Experimenting with LLMs to Research, Reflect, and Plan](../eugeneyan/2023-04-09-experimenting-with-llms-to-research-reflect-and-plan.txt) · Eugene Yan
+- 2023-04-08 · C · [LangChain x Supabase](../langchain/2023-04-08-langchain-x-supabase.txt) · LangChain
+- 2023-03-15 · A · [Prompt Engineering](../lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
+- 2023-03-13 · B · [LLMs and SQL](../langchain/2023-03-13-llms-and-sql.txt) · LangChain
+- 2023-03-08 · C · [Origin Web Browser](../langchain/2023-03-08-origin-web-browser.txt) · LangChain
+- 2023-03-02 · C · [Using the ChatGPT API to evaluate the ChatGPT API](../langchain/2023-03-02-using-the-chatgpt-api-to-evaluate-the-chatgpt-api.txt) · LangChain
+- 2023-02-06 · B · [Tutorial: ChatGPT Over Your Data](../langchain/2023-02-06-tutorial-chatgpt-over-your-data.txt) · LangChain
+- 2023-02-06 · C · [LangChain <> Unstructured](../langchain/2023-02-06-langchain-unstructured.txt) · LangChain
+- 2023-01-16 · A · [LangChain Chat](../langchain/2023-01-16-langchain-chat.txt) · LangChain
+- 2021-09-05 · C · [Reinforcement Learning for Recommendations and Search](../eugeneyan/2021-09-05-reinforcement-learning-for-recommendations-and-search.txt) · Eugene Yan
+- 2021-07-20 · B · [Mailbag: How to Bootstrap Labels for Relevant Docs in Search](../eugeneyan/2021-07-20-mailbag-how-to-bootstrap-labels-for-relevant-docs-in-search.txt) · Eugene Yan
+- 2021-06-27 · A · [System Design for Recommendations and Search](../eugeneyan/2021-06-27-system-design-for-recommendations-and-search.txt) · Eugene Yan
+- 2021-06-13 · C · [Patterns for Personalization in Recommendations and Search](../eugeneyan/2021-06-13-patterns-for-personalization-in-recommendations-and-search.txt) · Eugene Yan
+- 2021-05-31 · A · [Contrastive Representation Learning](../lilianweng/2021-05-31-contrastive-representation-learning.txt) · Lilian Weng
+- 2021-04-25 · A · [Search: Query Matching via Lexical, Graph, and Embedding Methods](../eugeneyan/2021-04-25-search-query-matching-via-lexical-graph-and-embedding-methods.txt) · Eugene Yan
+- 2021-01-10 · C · [Real-time Machine Learning For Recommendations](../eugeneyan/2021-01-10-real-time-machine-learning-for-recommendations.txt) · Eugene Yan
+- 2020-10-29 · A · [How to Build an Open-Domain Question Answering System?](../lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
+- 2020-01-13 · C · [Beating the Baseline Recommender with Graph & NLP in Pytorch](../eugeneyan/2020-01-13-beating-the-baseline-recommender-with-graph-nlp-in-pytorch.txt) · Eugene Yan
+- 2017-10-15 · C · [Learning Word Embedding](../lilianweng/2017-10-15-learning-word-embedding.txt) · Lilian Weng
+- undated · B · [Azure AI Search as a vector database for OpenAI embeddings](../openai-cookbook/undated-azure-ai-search-as-a-vector-database-for-openai-embeddings.txt) · OpenAI Cookbook
+- undated · B · [Azure AI Search with Azure Functions and GPT Actions in ChatGPT](../openai-cookbook/undated-azure-ai-search-with-azure-functions-and-gpt-actions-in-chatgpt.txt) · OpenAI Cookbook
+- undated · C · [Azure Chat Completion models with your own data (preview)](../openai-cookbook/undated-azure-chat-completion-models-with-your-own-data-preview.txt) · OpenAI Cookbook
+- undated · C · [Building a Bring Your Own Browser (BYOB) Tool for Web Browsing and Summarization](../openai-cookbook/undated-building-a-bring-your-own-browser-byob-tool-for-web-browsing-and-summa.txt) · OpenAI Cookbook
+- undated · B · [Building a Deep Research MCP Server](../openai-cookbook/undated-building-a-deep-research-mcp-server.txt) · OpenAI Cookbook
+- undated · C · [CLIP embeddings to improve multimodal RAG with GPT-4 Vision](../openai-cookbook/undated-clip-embeddings-to-improve-multimodal-rag-with-gpt-4-vision.txt) · OpenAI Cookbook
+- undated · B · [Clustering for transaction classification](../openai-cookbook/undated-clustering-for-transaction-classification.txt) · OpenAI Cookbook
+- undated · B · [Clustering](../openai-cookbook/undated-clustering.txt) · OpenAI Cookbook
+- undated · B · [Code search using embeddings](../openai-cookbook/undated-code-search-using-embeddings.txt) · OpenAI Cookbook
+- undated · A · [Customizing embeddings](../openai-cookbook/undated-customizing-embeddings.txt) · OpenAI Cookbook
+- undated · A · [Doing RAG on PDFs using File Search in the Responses API](../openai-cookbook/undated-doing-rag-on-pdfs-using-file-search-in-the-responses-api.txt) · OpenAI Cookbook
+- undated · C · [Elasticsearch](../openai-cookbook/undated-elasticsearch.txt) · OpenAI Cookbook
+- undated · B · [Embedding texts that are longer than the model's maximum context length](../openai-cookbook/undated-embedding-texts-that-are-longer-than-the-model-s-maximum-context-lengt.txt) · OpenAI Cookbook
+- undated · B · [Embedding Wikipedia articles for search](../openai-cookbook/undated-embedding-wikipedia-articles-for-search.txt) · OpenAI Cookbook
+- undated · A · [Evaluate RAG with LlamaIndex](../openai-cookbook/undated-evaluate-rag-with-llamaindex.txt) · OpenAI Cookbook
+- undated · B · [Filtered search with Milvus and OpenAI](../openai-cookbook/undated-filtered-search-with-milvus-and-openai.txt) · OpenAI Cookbook
+- undated · B · [Filtered Search with Zilliz and OpenAI](../openai-cookbook/undated-filtered-search-with-zilliz-and-openai.txt) · OpenAI Cookbook
+- undated · B · [Financial document analysis with LlamaIndex](../openai-cookbook/undated-financial-document-analysis-with-llamaindex.txt) · OpenAI Cookbook
+- undated · B · [Fine-Tuned Q&A - collect data](../openai-cookbook/undated-fine-tuned-q-a-collect-data.txt) · OpenAI Cookbook
+- undated · B · [Fine-Tuned Q&A - create Q&A](../openai-cookbook/undated-fine-tuned-q-a-create-q-a.txt) · OpenAI Cookbook
+- undated · B · [Fine-Tuned Q&A - train](../openai-cookbook/undated-fine-tuned-q-a-train.txt) · OpenAI Cookbook
+- undated · A · [Fine-Tuning for retrieval augmented generation (RAG) with Qdrant](../openai-cookbook/undated-fine-tuning-for-retrieval-augmented-generation-rag-with-qdrant.txt) · OpenAI Cookbook
+- undated · B · [GCP BigQuery Vector Search with GCP Functions and GPT Actions in ChatGPT](../openai-cookbook/undated-gcp-bigquery-vector-search-with-gcp-functions-and-gpt-actions-in-chatg.txt) · OpenAI Cookbook
+- undated · C · [Get embeddings from dataset](../openai-cookbook/undated-get-embeddings-from-dataset.txt) · OpenAI Cookbook
+- undated · B · [Getting started with Milvus and OpenAI](../openai-cookbook/undated-getting-started-with-milvus-and-openai.txt) · OpenAI Cookbook
+- undated · C · [Getting Started with Zilliz and OpenAI](../openai-cookbook/undated-getting-started-with-zilliz-and-openai.txt) · OpenAI Cookbook
+- undated · B · [GPT Actions library - Sharepoint (Return Docs)](../openai-cookbook/undated-gpt-actions-library-sharepoint-return-docs.txt) · OpenAI Cookbook
+- undated · B · [GPT Actions library - Sharepoint (Return Text)](../openai-cookbook/undated-gpt-actions-library-sharepoint-return-text.txt) · OpenAI Cookbook
+- undated · C · [How to build a tool-using agent with LangChain](../openai-cookbook/undated-how-to-build-a-tool-using-agent-with-langchain.txt) · OpenAI Cookbook
+- undated · B · [How to combine GPT4o mini with RAG to create a clothing matchmaker app](../openai-cookbook/undated-how-to-combine-gpt4o-mini-with-rag-to-create-a-clothing-matchmaker-app.txt) · OpenAI Cookbook
+- undated · A · [How to parse PDF docs for RAG](../openai-cookbook/undated-how-to-parse-pdf-docs-for-rag.txt) · OpenAI Cookbook
+- undated · B · [How to use functions with a knowledge base](../openai-cookbook/undated-how-to-use-functions-with-a-knowledge-base.txt) · OpenAI Cookbook
+- undated · C · [Image Understanding with RAG](../openai-cookbook/undated-image-understanding-with-rag.txt) · OpenAI Cookbook
+- undated · C · [Kusto as a vector database for embeddings](../openai-cookbook/undated-kusto-as-a-vector-database-for-embeddings.txt) · OpenAI Cookbook
+- undated · C · [Kusto as a vector database](../openai-cookbook/undated-kusto-as-a-vector-database.txt) · OpenAI Cookbook
+- undated · C · [Long document content extraction](../openai-cookbook/undated-long-document-content-extraction.txt) · OpenAI Cookbook
+- undated · B · [MCP-Powered Agentic Voice Framework](../openai-cookbook/undated-mcp-powered-agentic-voice-framework.txt) · OpenAI Cookbook
+- undated · B · [Multi-Tool Orchestration with RAG approach using OpenAI's Responses API](../openai-cookbook/undated-multi-tool-orchestration-with-rag-approach-using-openai-s-responses-ap.txt) · OpenAI Cookbook
+- undated · B · [Multiclass Classification for Transactions](../openai-cookbook/undated-multiclass-classification-for-transactions.txt) · OpenAI Cookbook
+- undated · C · [Neon as a vector database](../openai-cookbook/undated-neon-as-a-vector-database.txt) · OpenAI Cookbook
+- undated · B · [Optimizing Retrieval-Augmented Generation using GPT-4o Vision Modality](../openai-cookbook/undated-optimizing-retrieval-augmented-generation-using-gpt-4o-vision-modality.txt) · OpenAI Cookbook
+- undated · B · [Philosophy with vector embeddings, OpenAI and Cassandra / Astra DB](../openai-cookbook/undated-philosophy-with-vector-embeddings-openai-and-cassandra-astra-db-1468.txt) · OpenAI Cookbook
+- undated · C · [Philosophy with vector embeddings, OpenAI and Cassandra / Astra DB](../openai-cookbook/undated-philosophy-with-vector-embeddings-openai-and-cassandra-astra-db.txt) · OpenAI Cookbook
+- undated · C · [Pinecone Vector Database and Retool Workflow with GPT Actions](../openai-cookbook/undated-pinecone-vector-database-and-retool-workflow-with-gpt-actions.txt) · OpenAI Cookbook
+- undated · A · [Practical Guide for Model Selection for Real‑World Use Cases](../openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
+- undated · C · [Question Answering in Weaviate with OpenAI Q&A module](../openai-cookbook/undated-question-answering-in-weaviate-with-openai-q-a-module.txt) · OpenAI Cookbook
+- undated · A · [Question answering using a search API and re-ranking](../openai-cookbook/undated-question-answering-using-a-search-api-and-re-ranking.txt) · OpenAI Cookbook
+- undated · A · [Question answering using embeddings-based search](../openai-cookbook/undated-question-answering-using-embeddings-based-search.txt) · OpenAI Cookbook
+- undated · B · [Question answering with Langchain, AnalyticDB and OpenAI](../openai-cookbook/undated-question-answering-with-langchain-analyticdb-and-openai.txt) · OpenAI Cookbook
+- undated · C · [Question answering with LangChain, Deep Lake, & OpenAI](../openai-cookbook/undated-question-answering-with-langchain-deep-lake-openai.txt) · OpenAI Cookbook
+- undated · B · [Question answering with Langchain, Qdrant and OpenAI](../openai-cookbook/undated-question-answering-with-langchain-qdrant-and-openai.txt) · OpenAI Cookbook
+- undated · C · [Question answering with Langchain, Tair and OpenAI](../openai-cookbook/undated-question-answering-with-langchain-tair-and-openai.txt) · OpenAI Cookbook
+- undated · B · [RAG with a Graph database](../openai-cookbook/undated-rag-with-a-graph-database.txt) · OpenAI Cookbook
+- undated · B · [Recommendation using embeddings and nearest neighbor search](../openai-cookbook/undated-recommendation-using-embeddings-and-nearest-neighbor-search.txt) · OpenAI Cookbook
+- undated · B · [Redis as a context store with Chat Completions](../openai-cookbook/undated-redis-as-a-context-store-with-chat-completions.txt) · OpenAI Cookbook
+- undated · C · [Redis vectors as JSON with OpenAI](../openai-cookbook/undated-redis-vectors-as-json-with-openai.txt) · OpenAI Cookbook
+- undated · B · [Redis](../openai-cookbook/undated-redis.txt) · OpenAI Cookbook
+- undated · B · [Retrieval augmentation for GPT-4 using Pinecone](../openai-cookbook/undated-retrieval-augmentation-for-gpt-4-using-pinecone.txt) · OpenAI Cookbook
+- undated · B · [Retrieval augmented generation using Elasticsearch and OpenAI](../openai-cookbook/undated-retrieval-augmented-generation-using-elasticsearch-and-openai.txt) · OpenAI Cookbook
+- undated · B · [Retrieval augmented generative question answering with Pinecone](../openai-cookbook/undated-retrieval-augmented-generative-question-answering-with-pinecone.txt) · OpenAI Cookbook
+- undated · A · [Robust question answering with Chroma and OpenAI](../openai-cookbook/undated-robust-question-answering-with-chroma-and-openai.txt) · OpenAI Cookbook
+- undated · B · [Running hybrid VSS queries with Redis and OpenAI](../openai-cookbook/undated-running-hybrid-vss-queries-with-redis-and-openai.txt) · OpenAI Cookbook
+- undated · B · [Search reranking with cross-encoders](../openai-cookbook/undated-search-reranking-with-cross-encoders.txt) · OpenAI Cookbook
+- undated · B · [Semantic search using Elasticsearch and OpenAI](../openai-cookbook/undated-semantic-search-using-elasticsearch-and-openai.txt) · OpenAI Cookbook
+- undated · B · [Semantic search using MongoDB Atlas Vector Search and OpenAI](../openai-cookbook/undated-semantic-search-using-mongodb-atlas-vector-search-and-openai.txt) · OpenAI Cookbook
+- undated · B · [Semantic search using Supabase Vector](../openai-cookbook/undated-semantic-search-using-supabase-vector.txt) · OpenAI Cookbook
+- undated · B · [Semantic search with Pinecone and OpenAI](../openai-cookbook/undated-semantic-search-with-pinecone-and-openai.txt) · OpenAI Cookbook
+- undated · B · [Semantic search with SingleStoreDB](../openai-cookbook/undated-semantic-search-with-singlestoredb.txt) · OpenAI Cookbook
+- undated · B · [Semantic text search using embeddings](../openai-cookbook/undated-semantic-text-search-using-embeddings.txt) · OpenAI Cookbook
+- undated · B · [Supabase Vector Database](../openai-cookbook/undated-supabase-vector-database.txt) · OpenAI Cookbook
+- undated · C · [Typesense](../openai-cookbook/undated-typesense.txt) · OpenAI Cookbook
+- undated · B · [Use cases for embeddings](../openai-cookbook/undated-use-cases-for-embeddings.txt) · OpenAI Cookbook
+- undated · C · [Using AnalyticDB as a vector database for OpenAI embeddings](../openai-cookbook/undated-using-analyticdb-as-a-vector-database-for-openai-embeddings.txt) · OpenAI Cookbook
+- undated · B · [Using Chroma for embeddings search](../openai-cookbook/undated-using-chroma-for-embeddings-search.txt) · OpenAI Cookbook
+- undated · C · [Using embeddings](../openai-cookbook/undated-using-embeddings.txt) · OpenAI Cookbook
+- undated · C · [Using GPT4o mini to tag and caption images](../openai-cookbook/undated-using-gpt4o-mini-to-tag-and-caption-images.txt) · OpenAI Cookbook
+- undated · C · [Using Hologres as a vector database for OpenAI embeddings](../openai-cookbook/undated-using-hologres-as-a-vector-database-for-openai-embeddings.txt) · OpenAI Cookbook
+- undated · A · [Using logprobs](../openai-cookbook/undated-using-logprobs.txt) · OpenAI Cookbook
+- undated · C · [Using MyScale as a vector database for OpenAI embeddings](../openai-cookbook/undated-using-myscale-as-a-vector-database-for-openai-embeddings.txt) · OpenAI Cookbook
+- undated · C · [Using MyScale for embeddings search](../openai-cookbook/undated-using-myscale-for-embeddings-search.txt) · OpenAI Cookbook
+- undated · B · [Using Pinecone for embeddings search](../openai-cookbook/undated-using-pinecone-for-embeddings-search.txt) · OpenAI Cookbook
+- undated · C · [Using PolarDB-PG as a vector database for OpenAI embeddings](../openai-cookbook/undated-using-polardb-pg-as-a-vector-database-for-openai-embeddings.txt) · OpenAI Cookbook
+- undated · B · [Using Qdrant as a vector database for OpenAI embeddings](../openai-cookbook/undated-using-qdrant-as-a-vector-database-for-openai-embeddings.txt) · OpenAI Cookbook
+- undated · B · [Using Qdrant for embeddings search](../openai-cookbook/undated-using-qdrant-for-embeddings-search.txt) · OpenAI Cookbook
+- undated · B · [Using Redis as a vector database with OpenAI](../openai-cookbook/undated-using-redis-as-a-vector-database-with-openai.txt) · OpenAI Cookbook
+- undated · B · [Using Redis for embeddings search](../openai-cookbook/undated-using-redis-for-embeddings-search.txt) · OpenAI Cookbook
+- undated · C · [Using Tair as a vector database for OpenAI embeddings](../openai-cookbook/undated-using-tair-as-a-vector-database-for-openai-embeddings.txt) · OpenAI Cookbook
+- undated · B · [Using Typesense for embeddings search](../openai-cookbook/undated-using-typesense-for-embeddings-search.txt) · OpenAI Cookbook
+- undated · B · [Using Weaviate for embeddings search](../openai-cookbook/undated-using-weaviate-for-embeddings-search.txt) · OpenAI Cookbook
+- undated · C · [Using Weaviate with generative OpenAI module for generative search](../openai-cookbook/undated-using-weaviate-with-generative-openai-module-for-generative-search.txt) · OpenAI Cookbook
+- undated · B · [Using Weaviate with OpenAI vectorize module for embeddings search](../openai-cookbook/undated-using-weaviate-with-openai-vectorize-module-for-embeddings-search.txt) · OpenAI Cookbook
+- undated · B · [Using Weaviate with OpenAI vectorize module for hybrid search](../openai-cookbook/undated-using-weaviate-with-openai-vectorize-module-for-hybrid-search.txt) · OpenAI Cookbook
+- undated · B · [Vector similarity search using Neon Postgres](../openai-cookbook/undated-vector-similarity-search-using-neon-postgres.txt) · OpenAI Cookbook
+- undated · C · [Visualizing embeddings in 3D](../openai-cookbook/undated-visualizing-embeddings-in-3d.txt) · OpenAI Cookbook
+- undated · C · [Visualizing embeddings in Atlas](../openai-cookbook/undated-visualizing-embeddings-in-atlas.txt) · OpenAI Cookbook
+- undated · B · [Visualizing embeddings in Weights and Biases](../openai-cookbook/undated-visualizing-embeddings-in-weights-and-biases.txt) · OpenAI Cookbook
+- undated · C · [Visualizing the embeddings in 2D](../openai-cookbook/undated-visualizing-the-embeddings-in-2d.txt) · OpenAI Cookbook
+- undated · C · [Visualizing the embeddings in Kangas](../openai-cookbook/undated-visualizing-the-embeddings-in-kangas.txt) · OpenAI Cookbook
+- undated · C · [Weaviate <> OpenAI](../openai-cookbook/undated-weaviate-openai.txt) · OpenAI Cookbook
+- undated · C · [Zero-shot classification with embeddings](../openai-cookbook/undated-zero-shot-classification-with-embeddings.txt) · OpenAI Cookbook

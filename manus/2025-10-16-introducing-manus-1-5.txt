@@ -1,0 +1,133 @@
+Introducing Manus 1.5
+
+Source: Manus
+URL: https://manus.im/blog/manus-1.5-release
+Published: 2025-10-16
+
+---
+
+Product·Thursday, October 16
+
+Introducing Manus 1.5
+
+We're introducing Manus 1.5, our most capable agent system to date. Manus 1.5 delivers significant improvements in speed, reliability, and quality across all task types — from research and data analysis to web development and presentation creation.
+
+This release features two new agents: Manus-1.5 offers the full power of our latest architecture, while Manus-1.5-Lite provides a streamlined experience optimized for cost efficiency.
+
+What's Improved
+
+Manus 1.5 is built on a re-architected engine that makes everything faster and more reliable. On average, tasks now complete nearly four times faster — dropping from 15 minutes in April to just under 4 minutes today. For more complex tasks, Manus can now allocate additional reasoning time and computational power to deliver deeper, higher-quality results.
+
+This performance boost is matched by significant improvements in intelligence. Tasks that once failed due to complexity now succeed, and deliverables are consistently of higher quality. In our internal benchmarks, the Manus 1.5 architecture achieved a 15% improvement in task quality compared to earlier versions, and we've seen a 6% increase in user satisfaction.
+
+In addition to speed and intelligence, Manus 1.5 can now handle larger and more complex problems thanks to an expanded context window for single tasks. This allows the agent to maintain coherence across longer conversations and more intricate workflows, ensuring no important detail is lost.
+
+Building Complete Web Applications
+
+One of the major enhancements in this release is full-stack web application development. You can now build and deploy production-ready web apps entirely through conversation with Manus — no need to leave the platform to set up hosting, configure backends, or debug deployment issues. This goes far beyond generating static pages: Manus can create sophisticated applications with persistent backends, databases, user authentication, and embedded AI capabilities.
+
+What sets this apart is that web development in Manus isn't an isolated feature. As a general AI agent, Manus leverages its full range of capabilities to support web development — from conducting deep research and generating images to autonomously installing tools or packages that enhance the development process. Unlike typical "AI website builders", Manus can execute an entire value chain within a single context: researching and producing in-depth content, building the website, analyzing user interaction data, and generating insights or presentation slides based on those findings.
+
+The table below provides an overview of the core capabilities available for web application development in Manus 1.5:
+
+|
+
+Feature
+
+|
+
+Description
+
+|
+
+Full-Stack Scaffolding
+
+|
+
+Complete backend server infrastructure, not just frontend code.
+
+|
+
+User Authentication
+
+|
+
+Built-in user registration, login, and management.
+
+|
+
+Integrated Database
+
+|
+
+Persistent data storage for forms, user data, and application state.
+
+|
+
+Embedded AI Capabilities
+
+|
+
+Multimodal LLM and image generation built directly into your application.
+
+|
+
+Event-Driven Notifications
+
+|
+
+Custom email or in-app alerts for user actions and system events.
+
+|
+
+Visual Editing
+
+|
+
+Point to any section of your live preview and describe changes in natural language.
+
+|
+
+Custom Domains
+
+|
+
+Connect your own domain or subdomain to publish your application.
+
+|
+
+Built-in Analytics
+
+|
+
+Track visitors, page views, and traffic sources without external tools.
+
+|
+
+Version Control
+
+|
+
+Roll back to any previous version of your application at any time.
+
+|
+
+Permission Control
+
+|
+
+Configure public, private, or user-specific access to your application.
+
+With its integrated browser, Manus can actively test what it builds — launching the application, interacting with it like a real user, detecting issues, and fixing them autonomously before they reach you.
+
+Collaboration and Library
+
+Manus 1.5 also introduces Collaboration, allowing you to invite team members into a shared session to work together with Manus. The new Library provides a centralized location for all your generated files and artifacts, making it easier to organize and access your work.
+
+Availability
+
+Manus-1.5-Lite is available to all users starting today. Manus-1.5 is available to subscribers. Subscribers receive a 50% discount on Manus-1.5-Lite credits consumption.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

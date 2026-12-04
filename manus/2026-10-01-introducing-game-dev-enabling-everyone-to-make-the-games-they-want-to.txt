@@ -1,0 +1,77 @@
+Introducing Game Dev: Enabling Everyone to Make the Games They Want to Play
+
+Source: Manus
+URL: https://manus.im/blog/introducing-game-developer
+Published: 2026-10-01
+
+---
+
+Product·Thursday, October 01
+
+Introducing Game Dev: Enabling Everyone to Make the Games They Want to Play
+
+by Tao Zhang, co-founder, Manus
+
+On September 28, we launched Manus 2.0. It is the biggest piece of work our team has delivered since we launched Manus 1.0 last year.
+
+Manus 2.0 still has quite a few rough edges, and we will keep refining and iterating on it. But we're excited by its promise and I want to start by sharing one of the features that excites me most: Game Dev.
+
+While building this feature, I was amazed time and again—and kept coming back to this line:
+
+The future is already here — it's just not very evenly distributed.
+
+— William Gibson
+
+Today's models are already sufficiently capable to help build complex games. But we have always believed that a game is more than a collection of code and features. It is a work shaped by feel, aesthetics, and taste, and it requires people to continually infuse it with their own judgment and creativity.
+
+The problem is that the chat-box-based interaction of the past, along with code-centric development and management workflows, has made it difficult for everyday people to shape games in any substantive way. You can tell AI, "Make me a game," but the barrier to developing it into a game you truly love, and would gladly play with your friends again and again, remains high.
+
+So we started from one question:
+
+How can we make it possible for people with no coding experience to use AI to make games they love?
+
+Game Dev in Manus 2.0 seeks to answer this question and offers several essential capabilities:
+
+1. Tweak Panel: Fine-Tune the Experience as You Play
+
+A game's feel, difficulty, and pacing usually come from countless rounds of parameter tweaking. In a traditional workflow, every tweak means digging into the code, changing it, and then jumping back into the game to see the result. The feedback loop is slow, each iteration takes time, and for anyone without a coding background, it is hard to even get started.
+
+When you build a game with Manus 2.0, we generate a tweak panel tailored to that specific game. While you play, you can adjust speed, gravity, damage, spawn rate, and more in real time, and see the impact of every change instantly.
+
+You no longer need to understand every line of code. Just trust your instincts and how the game feels to you, and shape it, bit by bit, into exactly what you have in mind.
+
+2. Assets Management: Turn a Familiar Concept into Your Game
+
+Many games share similar core mechanics and formats. What makes a game yours is usually its characters, visuals, animations and effects, and sound, plus the jokes only you and your friends would get.
+
+When you can easily swap out these assets and bring in familiar characters, a style you love, and ideas of your own, a common gameplay concept becomes something that is uniquely yours.
+
+That is why we have invested heavily in making assets easy to manage, replace, and adjust, including editing them with AI. We don't want you to simply hand over a vague idea and wait for AI to deliver a result. We want you to be involved in the creative process, bringing your own taste and personal expression into the work every step of the way.
+
+3. Multiplayers: Bring Friends into the Game
+
+Many AI tools can already build single-player games. Multiplayer games are a far bigger technical challenge. Beyond building both the game client and its server, they involve deploying servers, handling networking, keeping game state in sync across players, and keeping everything running. Most people don't have the expertise to deploy and manage game servers, and all that complex infrastructure is what keeps a great idea stuck as something only its creator can play.
+
+Just as we have done for building and deploying websites, Manus takes much of the technical complexity behind multiplayer games off your hands. You don't need to know how servers work or handle deployment yourself. You can get a multiplayer server up and running with far less effort, so more people can join and play your game at the same time.
+
+This is something we're really excited about: the game you make no longer has to be a demo you open a few times on your own. It can be a real game you share with your friends and play together.
+
+Human Creativity Still Matters Most
+
+The tweaking panel, assets management, and multiplayers are all part of our effort to open up game development to more people.
+
+But a tool will only ever be a tool.
+
+The mark of a good game is whether it's something you and your friends love to play, over and over. This begins with your sense of how the game should feel, the little details that give it something a bit extra, and the quirky, fun ideas floating around in your head that are brought to life on screen..
+
+AI is rapidly lowering the technical barriers to game development. From here on, what's rare isn't the ability to build, but knowing what you want to build.
+
+Finally, I'd love to show you some of the games our team built while developing Game Dev for Manus 2.0, games they now play themselves every day:
+
+And yes, Manus Studio edited this video on its own, too. It did such a good job that I’ve happily “retired” from editing videos.
+
+Welcome to try the Game Dev and let us know what you think!
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

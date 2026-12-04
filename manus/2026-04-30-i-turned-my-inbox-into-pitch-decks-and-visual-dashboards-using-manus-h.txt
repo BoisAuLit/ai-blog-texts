@@ -1,0 +1,111 @@
+I Turned My Inbox Into Pitch Decks and Visual Dashboards Using Manus. Here’s How.
+
+Source: Manus
+URL: https://manus.im/blog/deep-dive-gmail-gcal-connector
+Published: 2026-04-30
+
+---
+
+Resources·Thursday, April 30
+
+I Turned My Inbox Into Pitch Decks and Visual Dashboards Using Manus. Here’s How.
+
+Your inbox is likely the loudest room in your digital workspace. The constant context switching between reading emails, checking your schedule, and logging action items is a massive drain on your productivity.
+
+The Old Way vs. The Manus Way
+
+Here is a quick look at how integrating Manus changes your daily workflow.
+
+|
+
+The Workflow
+
+|
+
+Gmail & Calendar Alone
+
+|
+
+Gmail & Calendar + Manus
+
+|
+
+Morning Triage
+
+|
+
+Scrolling through 50 unread emails.
+
+|
+
+A clean dashboard of urgent action items.
+
+|
+
+Scheduling Meetings
+
+|
+
+Bouncing between an email thread and your calendar to find a time that works.
+
+|
+
+Manus checks your calendar and drafts the reply.
+
+|
+
+Meeting Prep
+
+|
+
+Searching your inbox for past context.
+
+|
+
+Manus auto-generates a bulleted briefing document.
+
+3 Ways to Put Your Inbox on Autopilot
+
+The true power of these connectors emerges when you apply them to specific, high-friction scenarios. Here is how you can actively use Manus to optimize your communications, starting with simple context gathering and moving to complex, multi-step automations.
+
+1. Context-Aware Meeting Preparation
+
+Let's say you have a discovery call with a new partner. Preparing usually means frantically searching Gmail for previous interactions and checking Google Calendar for the attendee list.
+
+You turn to Manus and ask: "Look at my Google Calendar for today. For my meeting with [Partner Name], scan my Gmail for the last 30 days of correspondence with the attendees. Generate a one-page briefing document summarizing their pain points and our last agreed-upon next steps."
+
+Manus instantly pulls the attendee data from your calendar, cross-references it with your inbox, and builds the briefing docs. You walk into every call fully prepared, without having to manually dig through a single email thread.
+
+2. Turn Pitch Emails into Presentation Decks
+
+Let's say you receive an inbound lead asking for a proposal. Usually, you have to read the email, research the prospect's company, and spend hours building a custom pitch deck.
+
+With Manus, you can automate the entire flow. You instruct Manus: "I just received an email from [Prospect Name] asking for a proposal. Use Wide Research to analyze their company website. Then, generate a 10-slide pitch deck tailored to their specific industry, complete with speaker notes, and draft a reply email attaching the presentation."
+
+Manus reads the email, browses the web to understand the prospect, and uses its native Slides Generation feature to build a fully editable, branded presentation. You review the deck, approve the email draft, and send a highly personalized pitch in minutes.
+
+3. The Automated Morning Briefing Dashboard
+
+Let's say you are juggling multiple projects. Every morning, you spend your first hour just catching up on what happened overnight.
+
+Instead of diving into the inbox, you set up a recurring instruction in Manus: "Scan my unread emails from the last 24 hours. Create a visual dashboard that categorizes emails by project, highlights any urgent blockers, and lists the top 5 action items I need to tackle today."
+
+Manus runs this analysis automatically. When you open your workspace, you are greeted with a clean, prioritized dashboard. You know exactly what needs your attention without getting lost in the noise.
+
+Connect Your Accounts and Start Automating
+
+If you haven't already, integrating Gmail and Google Calendar into your workflow takes only a few clicks.
+
+1.Open your Manus workspace and navigate to the Connectors tab.
+
+2.Select Gmail and Google Calendar, then click "Connect."
+
+3.Follow the prompts to authorize secure access to your accounts.
+
+4.Open a new session and start with a simple automation, such as: "Summarize the unread emails from my team and list the action items."
+
+The goal of the Manus Google Workspace connectors is not just to give you another place to read your emails. It is designed to act as your intelligent assistant. Handling the triage, scheduling, and context-gathering so you can focus entirely on the work that matters. Connect your account today and spend less time doing more!
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

@@ -1,0 +1,247 @@
+Manus Goes Deeper With Similarweb: Analyze the Keywords, Referrals, and Pages Behind Competitor Growth
+
+Source: Manus
+URL: https://manus.im/blog/manus-similarweb-upgrade
+Published: 2026-05-14
+
+---
+
+Today, we are deepening our collaboration with Similarweb to give Manus users a clearer view of what drives digital growth. You can now ask Manus to go beyond traffic totals and explore the keywords, referrals, landing pages, and popular pages behind a website’s performance, making Similarweb-powered research more useful for competitive analysis, SEO planning, content strategy, partnership research, and executive reporting.
+
+Start with a business question in plain language, and Manus can help organize the relevant Similarweb signals into a complete, clearer digital view.
+
+What's New
+
+Traffic numbers are useful, but they rarely tell the full story. If a competitor is growing, teams usually need to know why: which search terms are creating demand, which pages are winning visits, which websites are sending traffic, and where users go next.
+
+With this update, Manus can help users move from a surface-level traffic snapshot to a more practical market read. Similarweb’s public website analysis materials describe its broader traffic and competitor research experience as covering traffic sources, SEO keywords, referring domains, and related performance signals.
+
+•Keywords Overview: Whether a keyword is worth targeting based on demand, difficulty, cost, and intent.
+
+•Website Analysis Keywords: Which search terms drive traffic to a domain, including branded and unbranded demand.
+
+•Incoming Referrals: Which external sites send visitors to a website across desktop and mobile web.
+
+•Outgoing Referrals: Where mobile and web users go after visiting a website
+
+•Landing Pages: Which pages are capturing organic or paid search traffic
+
+•Popular Pages: Which pages on a website receive the most visits overall
+
+Who Will Benefit?
+
+This update is designed for users who need a clearer view of why a company is growing online, not just whether it is growing. It is especially useful for teams that need to turn market signals into decisions, plans, or presentations.
+
+•Founders: Validate a market, understand competitor momentum, and identify which pages or channels deserve attention.
+
+•Marketers: Deconstruct competitor acquisition strategies across search, referrals, and high-performing pages.
+
+•SEO and content teams: Evaluate keywords, compare branded and unbranded search, and study the landing pages that capture demand.
+
+•Partnerships and business development teams: Find referral sources that may signal affiliates, media coverage, communities, or partner ecosystems.
+
+•Analysts and researchers: Package deeper market signals into briefs, reports, charts, and slide decks.
+
+How to Use Similarweb in Manus: Actionable Use Cases
+
+Here are a few ways to use the expanded Similarweb insights in Manus. Each starts with a plain-language prompt and can be refined with follow-up questions.
+
+Availability: Two Ways to Use Similarweb in Manus
+
+Similarweb API usage inside Manus is subject to a monthly allocation of 20,000 credits per Pro user.
+
+Understanding Credit Consumption
+
+The expanded Similarweb metrics follow a unit-based credit model. The examples below use the default coefficient provided for each metric type, so users can understand the approximate data-credit cost of a standard request before running it.
+
+| | | | |
+
+|
+
+Metric
+
+|
+
+Unit Cost
+
+|
+
+Default Count
+
+|
+
+Example Calculation
+
+|
+
+Example Data credits
+
+|
+
+Keywords Overview
+
+|
+
+17 credits per keyword
+
+|
+
+1
+
+|
+
+17 x 1
+
+|
+
+17
+
+|
+
+Website Analysis Keywords
+
+|
+
+0.13 credits per keyword
+
+|
+
+100
+
+|
+
+0.13 x100
+
+|
+
+13
+
+|
+
+Incoming Traffic: Referrals Desktop
+
+|
+
+3 credits per keyword
+
+|
+
+100
+
+|
+
+3 × 100
+
+|
+
+300
+
+|
+
+Incoming Traffic: Referrals Mobile Web
+
+|
+
+3 credits per keyword
+
+|
+
+100
+
+|
+
+3 × 100
+
+|
+
+300
+
+|
+
+Outgoing Traffic: Outgoing Referrals Mobile Web
+
+|
+
+3 credits per keyword
+
+|
+
+100
+
+|
+
+3 × 100
+
+|
+
+300
+
+|
+
+Keywords Landing Pages
+
+|
+
+0.10 credits per keyword
+
+|
+
+100
+
+|
+
+0.10 × 100
+
+|
+
+10
+
+|
+
+Popular Pages
+
+|
+
+3 credits per keyword
+
+|
+
+100
+
+|
+
+3 × 100
+
+|
+
+300
+
+For example, a request that analyzes one keyword through Keywords Overview would use 17 data credits. A request that returns 100 keyword landing pages would use 10 data credits. A request that returns 100 popular page results would use 300 data credits.
+
+Note: Credit usage shown as a range is an approximate estimate based on typical workloads and may vary depending on task complexity, data volume, and runtime behavior. The examples above reflect Similarweb data-credit calculations only. Total session credit usage may also include Manus processing, computation, and other actions used during the session. Actual availability depends on the metric, query, market, time range, and Similarweb data coverage.
+
+Common Questions
+
+Q: Do I need a Similarweb subscription to use these expanded insights?
+
+A: No. Manus Pro users can access supported Similarweb data on-demand using Manus credits. You do not need to be a registered Similarweb user to use the integrated Similarweb data experience.
+
+Q: Who is MCP for?
+
+A: MCP is for existing paid Similarweb users who want to bring their own key. Once available, they will be able to connect Similarweb through Manus and use the metrics included in their Similarweb subscription.
+
+Q: Do I need to know which metric to ask for?
+
+A: No. Start with the business question. For example, ask Manus to build a competitive brief, find a keyword opportunity, map incoming referral sources, or identify which pages on a competitor’s site are getting the most visits.
+
+Q: Can Manus turn the findings into a deck, report, or chart?
+
+A: Yes. After Manus retrieves and organizes the relevant Similarweb signals, you can ask it to turn the findings into a slide deck, written report, table, chart, or executive summary for review.
+
+The Future of Deeper Market Research
+
+This update gives Manus users more ways to understand what is happening beneath the surface of competitor traffic. With new support for keywords, referrals, landing pages, and popular pages, Manus helps users move from a simple traffic snapshot to a clearer view of what is actually driving competitor growth.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

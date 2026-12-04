@@ -1,0 +1,9 @@
+Fine-tuning
+
+Source: Hamel Husain
+URL: https://hamel.dev/notes/llm/finetuning/index.html
+Published: 2025-07-14
+
+---
+
+Title Description Curating LLM data A review of tools Dataset Basics Intro to HuggingFace datasets Estimating vRAM Determining if you have enough GPU memory. LangChain DocumentLoaders Use langchain to get text from any data source. Template-free axolotl Template-free prompt construction in axolotl with the new input_output format. Tokenization Gotchas Footguns with tokenizers and inferencing LLMs No matching items

@@ -1,0 +1,79 @@
+Connect with Instagram Using Manus Connectors
+
+Source: Manus
+URL: https://manus.im/blog/manus-instagram-connector
+Published: 2026-03-18
+
+---
+
+Product·Wednesday, March 18
+
+Connect with Instagram Using Manus Connectors
+
+We're excited to introduce an early beta of Manus Connectors for Instagram - our first step towards a streamlined content workflow right within your Manus workspace. This initial version is designed to help you connect your Instagram professional profile to ideate, generate, publish, and analyze your content, all in one place.
+
+You have an idea for this week's social media campaign. You open a document to sketch it out, switch to a design tool to create the visuals, and then jump to a spreadsheet to plan the posting schedule. When it's finally time to publish, you're airdropping files to your phone, rewriting captions, and manually uploading everything to Instagram. You then note down your engagement numbers for the posts in the campaign and report them. Your workflow is a patchwork of disconnected tools, and the friction is costing you time and creative energy.
+
+What the Feature Does
+
+With this connector for Instagram, you can ideate, generate, publish, and then analyze your Instagram content without leaving your Manus workspace.
+
+Key Capabilities
+
+By adding a connector to Instagram, you enable Manus to:
+
+•Create and publish content at scale: Create content with Manus, publish it with the Instagram connector. Manus natively ideates, writes, and generates your visuals. Once your content is ready, the Instagram connector publishes your post, story, and reel with captions directly to your feed.
+
+•Retrieve data and insights instantly: Get a pulse on your Instagram performance. The Instagram connector gives you immediate access to your key content metrics, including views, reach, likes, comments, shares, and saves. Ask Manus to help you understand what's working and what's not, and even propose a strategy to achieve your goals.
+
+Why It Matters
+
+Connecting with Instagram using connectors changes how you create:
+
+•One workflow: Go from a rough idea in a document to a live Instagram post in a single, continuous flow without switching between numerous apps.
+
+•Eliminate friction, save time: Stop spending hours on the manual logistics of posting and reinvest that time in creativity and strategy.
+
+•Eliminate the guesswork: Use data-backed insights into what drives audience engagement to shape your content strategy and optimize performance.
+
+Prompts to Get You Started
+
+Not sure where to begin? Here are a few ready-to-use prompts that showcase the range of what the connector can do. Copy one into Manus and adjust it to fit your brand.
+
+•"[Upload product photo image] These are 10 photos of my product. For each image, add my company's logo as a small watermark in the bottom right corner. Then, create a carousel post with these 10 images for Instagram."
+
+•"Generate 3 dramatic and intriguing teaser videos for our upcoming product launch. The videos must include a 3-day countdown timer and dramatic background music. Provide an engaging caption and relevant hashtags for Instagram. Submit all options for review before posting to Instagram Reels"
+
+•"Generate a 9-grid mood board for this photo [upload photo]. Publish the 9 images as separate posts to create the grid effect for Instagram. Add a relevant, punchy caption"
+
+•"Review the content from my youtube video at [URL], and summarize it into a 5-part Instagram carousel. For each slide, generate a relevant icon or illustration. The caption should be a summary of the video with a call to action to 'Watch the full video, link in bio!". Use the same trendy graphics, colour palette, style and vibe."
+
+•"Pull my latest content performance data to understand my views, reach, likes, comments, shares, and saves across my recent posts. Based on the data, tell me what's working and what's not — and then propose a content strategy to help me grow my engagement and reach my goals."
+
+How to Get Started
+
+Integrating this connector into your workflow is seamless. Follow these steps:
+
+1.Navigate to the Connectors tab in your Manus workspace settings.
+
+2.Click "Add Connector" and select Instagram from the list.
+
+3.Authenticate with your Instagram professional profile. Manus will guide you if your account needs to be converted from a personal profile.
+
+4.Once connected, you can start building workflows to publish your Instagram content once you've created it using Manus.
+
+Availability
+
+This feature is currently in the beta testing phase and available to all users.
+
+Frequently Asked Questions
+
+Q: Do I need a specific type of Instagram account? A: Yes, the connector requires an Instagram professional (creator or business) account.
+
+Q: What types of content can I publish? A: The initial version supports posts, carousels, stories, and reels. We are actively working to support more advanced formats and features.
+
+Q: What types of data can this connector access? This connector can provide analysis and insights based on content reach, like, comments, shares, and saves.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

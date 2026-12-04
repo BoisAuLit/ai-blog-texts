@@ -1,0 +1,663 @@
+Evals: Can I trust my scores?
+
+Source: Hamel Husain
+URL: https://hamel.dev/notes/llm/evals/start/trust-your-evals/index.html
+Published: 2026-10-26
+
+---
+
+-
+
+Notes
+
+-
+
+Python Concurrency
+
+-
+
+CUDA Version Management
+
+-
+
+GitHub Actions
+
+-
+
+dbt
+
+-
+
+Docker
+
+-
+
+How to learn
+
+-
+
+pandoc filters
+
+-
+
+programming languages
+
+-
+
+Video Editing
+
+-
+
+Coding Agents
+
+-
+
+Amp
+
+-
+
+fastai
+
+-
+
+Fundamentals
+
+-
+
+Image Classification
+
+-
+
+Data
+
+-
+
+FastHTML
+
+-
+
+Building Annotation Apps with FastHTML
+
+-
+
+Concurrency For Starlette Apps (e.g FastAPI / FastHTML)
+
+-
+
+Jupyter
+
+-
+
+Fix Jupyter CUDA cache
+
+-
+
+K8s
+
+-
+
+Basics
+
+-
+
+Secrets
+
+-
+
+Storage
+
+-
+
+Storage Basics
+
+-
+
+Dynamic Provisioning
+
+-
+
+Scaling
+
+-
+
+ReplicaSets
+
+-
+
+Scaling
+
+-
+
+StatefulSet
+
+-
+
+Jobs & CronJobs
+
+-
+
+Rollouts
+
+-
+
+Helm
+
+-
+
+Creating Helm Charts
+
+-
+
+Testing With Helm
+
+-
+
+Multi-Container Pods
+
+-
+
+Multi-Container Pods
+
+-
+
+Ambassador Sidecars
+
+-
+
+Restart Conditions
+
+-
+
+Sharing Processes in MC Pods
+
+-
+
+Developer tips
+
+-
+
+Pod restart vs. replacement
+
+-
+
+Probes
+
+-
+
+Resource Limits
+
+-
+
+Requesting resources
+
+-
+
+Logging
+
+-
+
+Monitoring
+
+-
+
+Ingress
+
+-
+
+Cluster Components
+
+-
+
+Security
+
+-
+
+Network Security
+
+-
+
+Securing Containers
+
+-
+
+Webhooks
+
+-
+
+Updating a K8s Cluster
+
+-
+
+RBAC
+
+-
+
+Workload Placement
+
+-
+
+Auto Scaling
+
+-
+
+Preemption
+
+-
+
+Random TILs
+
+-
+
+Linux
+
+-
+
+Cheatsheet
+
+-
+
+Cookbook
+
+-
+
+Misc Utilities
+
+-
+
+OSX Shell Tips
+
+-
+
+Processes, Permissions and Moving Data
+
+-
+
+LLMs
+
+-
+
+AI Product Engineering Notes
+
+-
+
+Automating Error Analysis
+
+-
+
+Case Study: Putting Evals Into Production
+
+-
+
+Evals for Data Agents
+
+-
+
+Cut Classification Costs With a Model Cascade
+
+-
+
+An Intro to Multivector Retrieval
+
+-
+
+How to Improve Search Agents
+
+-
+
+How to Optimize Retrieval Embeddings
+
+-
+
+How to Choose an OCR Model
+
+-
+
+Steer AI Writing With Footnotes for Agents
+
+-
+
+Debugging Inference Latency
+
+-
+
+Open Weight Model Economics
+
+-
+
+The Case for Agent Sandboxes
+
+-
+
+Turn Eval Results Into a Better Model
+
+-
+
+Inference
+
+-
+
+Optimizing latency
+
+-
+
+Max Inference Engine
+
+-
+
+vLLM & large models
+
+-
+
+OpenAI
+
+-
+
+Function prompts
+
+-
+
+AI evals resources
+
+-
+
+AI evals: Start here
+
+-
+
+Evals: Getting started
+
+-
+
+Evals: What to test
+
+-
+
+Evals: Can I trust my scores?
+
+-
+
+Evals: Hard-to-evaluate products
+
+-
+
+Evals: Reducing time and cost
+
+-
+
+Inspect AI, An OSS Python Library For LLM Evals
+
+-
+
+Evals Flashcards
+
+-
+
+Evals Memes
+
+-
+
+Fine-tuning
+
+-
+
+Dataset Basics
+
+-
+
+LangChain DocumentLoaders
+
+-
+
+Estimating vRAM
+
+-
+
+Curating LLM data
+
+-
+
+Tokenization Gotchas
+
+-
+
+Template-free axolotl
+
+-
+
+Function Calling
+
+-
+
+Llama-3 Func Calling
+
+-
+
+RAG
+
+-
+
+Stop Saying RAG Is Dead
+
+-
+
+P1: I don’t use RAG, I just retrieve documents
+
+-
+
+P2: Modern IR Evals For RAG
+
+-
+
+P3: Optimizing Retrieval with Reasoning Models
+
+-
+
+P4: Late Interaction Models For RAG
+
+-
+
+P5: RAG with Multiple Representations
+
+-
+
+P6: Context Rot
+
+-
+
+P7: You Don’t Need a Graph DB (Probably)
+
+-
+
+Open Office Hours
+
+-
+
+Evals: Doing Error Analysis Before Writing Tests
+
+-
+
+Multi-Turn Chat Evals
+
+-
+
+Observability in LLM Applications
+
+-
+
+Tame Complexity By Scoping LLM Evals
+
+-
+
+Data Processing
+
+-
+
+How to Process Documents at Scale with LLMs
+
+-
+
+Prompt engineering
+
+-
+
+Course
+
+-
+
+Guidelines for Prompting
+
+-
+
+Iterative Prompt Development
+
+-
+
+Summarizing
+
+-
+
+Inferring
+
+-
+
+Transforming
+
+-
+
+Expanding
+
+-
+
+The Chat Format
+
+-
+
+Quarto
+
+-
+
+Syntax Highlighting
+
+-
+
+Listings from data
+
+-
+
+Merge listings
+
+-
+
+ML Serving
+
+-
+
+TF Serving
+
+-
+
+Basics
+
+-
+
+GPUs & Batching
+
+-
+
+TorchServe
+
+-
+
+Basics
+
+-
+
+Serving Your Own Model
+
+-
+
+FastAPI
+
+-
+
+Web Scraping
+
+-
+
+Browser requests to code
+
+-
+
+Transcribe & Diarize Videos
+
+- Notes
+
+- LLMs
+
+- AI evals resources
+
+- AI evals: Start here
+
+- Evals: Can I trust my scores?
+
+For teams whose eval scores don’t match what they see in practice.
+
+Overview
+
+If you use an LLM judge, start by reading Using LLM-as-a-Judge for Evaluation for the process of checking its decisions against human labels.
+
+Do Automated Evals Work? shows why automated review still needs human judgment and product context.
+
+For a production example, read Case Study: Putting Evals Into Production. The Revenge of the Data Scientist covers common eval mistakes, and Evals skills can help you audit your setup.
+
+Common questions
+
+Metrics and judge decisions
+
+- How do I know if I can trust my automated eval?
+
+- What should I do when I can’t get my LLM judge to agree with human reviewers?
+
+- How do I combine my evals into a single metric?
+
+- What does a good eval dashboard look like for sharing with stakeholders?
+
+- What model or LLM should I use to build automated evals?
+
+- Can I use Jev for evals?
+
+- Why do you recommend binary (pass/fail) evaluations instead of 1-5 ratings (Likert scales)?
+
+- Should I use "ready-to-use" evaluation metrics?
+
+- Are similarity metrics (BERTScore, ROUGE, etc.) useful for evaluating LLM outputs?
+
+- Can I use the same model for both the main task and evaluation?
+
+- How much context should I give a LLM judge?
+
+Labels and eval data
+
+- How many people should annotate my LLM outputs?
+
+- How many examples do I need for an eval?
+
+- What should I do when my "gold" eval dataset becomes stale?
+
+- How often should I re-run error analysis on my production system?
+
+Production monitoring and changes
+
+- How often should I run my evals?
+
+- How are evaluations used differently in CI/CD vs. monitoring production?
+
+- How do I surface problematic traces for review beyond user feedback?
+
+- What’s the difference between guardrails & evaluators?
+
+- Can my evaluators also be used to automatically fix or correct outputs in production?
+
+- How should I version and manage prompts?
+
+← See all the guides

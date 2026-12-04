@@ -1,0 +1,9 @@
+Function Calling
+
+Source: Hamel Husain
+URL: https://hamel.dev/notes/llm/tools/index.html
+Published: 2025-07-14
+
+---
+
+NotesLLMsFunction Calling Notes on function calling with LLMs Title Description Llama-3 Func Calling An example of how to use the Llama-3 model to call functions with prompting only. No matching items

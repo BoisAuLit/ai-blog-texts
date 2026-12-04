@@ -1,0 +1,117 @@
+Build, Migrate, and Operate Your Supabase Database with Manus
+
+Source: Manus
+URL: https://manus.im/blog/manus-supabase-connector
+Published: 2026-07-24
+
+---
+
+Resources·Friday, July 24
+
+Build, Migrate, and Operate Your Supabase Database with Manus
+
+Supabase Stores the Data Behind Your App
+
+Every digital product needs a database to store its working information: customer accounts, orders, subscriptions, product activity, and error logs. Supabase is a popular database platform where many apps keep that information.
+
+If your product was built using Supabase, all of its live data already lives there. However, accessing that information or making structural changes usually requires technical tools or help from an engineer.
+
+Manus Can Work Directly with Your Supabase Project
+
+The Supabase connector gives Manus permissioned access to your Supabase project.
+
+Once connected, you can ask a question in plain English. Manus will find the right project, retrieve the relevant data, analyze it, and explain the answer.
+
+Work with Existing Data or Build with Supabase MCP
+
+Use Manus to query and operate data already in Supabase, or use Supabase MCP as the backend while Manus builds a new app.
+
+Move Legacy Data into Supabase in One Session
+
+You need to move customer records from an old CRM spreadsheet into your Supabase database. Normally, an engineer would need to clean the data, write a script to map the columns, and handle the import.
+
+With the Supabase connector, you ask Manus:
+
+“Migrate this attached CRM export into our Supabase customer table. Clean the data, remove duplicates, and show me the proposed schema changes before you begin.”
+
+Manus inspects the file and the current Supabase setup. It proposes the necessary schema updates, waits for your approval, and then executes the migration. It handles the data mapping and validates the result.
+
+You then ask:
+
+“Check the system logs to ensure the new records are syncing correctly with our email marketing tool.”
+
+Manus reviews recent system activity and confirms the integration is working. The team moves from a raw data file to a live, verified database update in one session.
+
+Sync, Enrich, and Build with Your Supabase Data
+
+When you connect Supabase to Manus, you are giving an AI agent the ability to act as your data engineer. Here is how teams are using the connector to move faster:
+
+Sync Data from Other Platforms
+
+Instead of manually exporting spreadsheets or paying for expensive integration tools, you can ask Manus to synchronize data from external sources directly into Supabase. Teams use this to pull in Slack messages for volume tracking, sync ad performance from Meta, or collect daily judicial publications and filter out irrelevant records.
+
+Enrich Your Existing Records
+
+If your database is missing details, Manus can find them and fill in the gaps. Users routinely ask Manus to scrape web sources for missing product specifications, classify sales leads based on their digital footprint, or use AI to generate image descriptions and canonical categories for e-commerce catalogs.
+
+Construct AI Knowledge Bases
+
+Building a system that can answer questions based on your own documents requires a vector database. You can instruct Manus to acquire documents, process them, generate the necessary embeddings, and store them in Supabase so your AI features have the context they need.
+
+Repair and Audit Complex Systems
+
+When things break, finding the cause often requires digging through the database. Education platforms use Manus to identify missing practice-test questions and correct the data. Other teams ask Manus to audit payroll systems or e-commerce repositories, find the security or integrity issues, and apply the fixes.
+
+Manus Handles Database Work from Query to Deployment
+
+•Execute SQL and migrate schemas: Manus can write and execute SQL queries, apply schema migrations, and design database structures based on your instructions.
+
+•Deploy Edge Functions: Build and deploy serverless compute functions directly to Supabase without leaving the conversation.
+
+•Check security and performance: Surface Supabase recommendations that may help protect data or improve how the system runs.
+
+•Investigate errors: Review recent system activity to understand failed requests, sign-in problems, data errors, or other unexpected behavior.
+
+Try these prompts:
+
+Understand your product data: “Show me my Supabase projects and find the one with customer subscriptions. Compare cancellations from the last 30 days by plan tier.”
+
+Improve your setup: “Design a new schema for tracking user feedback, including the necessary SQL migrations, and show them to me before applying.”
+
+Connect Supabase and Describe the Outcome
+
+1.Open Settings → Connectors in Manus.
+
+2.Select Supabase and authorize the organization you want to use.
+
+3.Start a Manus session with the Supabase connector enabled.
+
+4.Describe the result you need.
+
+Available Now in Manus Connectors
+
+The Supabase connector is available through Manus Connectors. You need a Supabase account and permission to access the projects you want Manus to use. The actions available to Manus depend on the access you grant and the features included in your Supabase plan.[2]
+
+Common Questions
+
+Q: Do I need technical database knowledge?
+
+A: No. You can describe the question or outcome in plain English. Manus can find the relevant data, explain the result, and write the necessary SQL.
+
+Q: What can Manus access?
+
+A: Manus can work only with the Supabase organizations and projects covered by the access you authorize. You can revoke the connection from your Manus integrations settings.[1]
+
+Q: Do I need to build my app on Manus to use this?
+
+A: No. The connector works with any Supabase project. You can use it to analyze data, migrate records, or operate the backend for apps built anywhere.
+
+Bring Live Product Data into Every Manus Task
+
+The Supabase connector gives Manus access to the live product context behind your questions. This makes it easier to understand what is happening, design structural improvements, and verify the result without coordinating the work across several tools.
+
+This is part of a broader direction for Manus: bring the data and services behind your work into the same place where decisions and actions happen.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

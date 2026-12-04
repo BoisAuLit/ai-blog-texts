@@ -1,0 +1,41 @@
+Introducing Manus Flex: Use your own API key in the Manus workspace
+
+Source: Manus
+URL: https://manus.im/blog/introducing-manus-flex
+Published: 2026-09-29
+
+---
+
+Product·Tuesday, September 29
+
+Introducing Manus Flex: Use your own API key in the Manus workspace
+
+Manus is launching Manus Flex, a new module that lets users power Manus with their own API key from a supported inference provider.
+
+Since inception, Manus has built a managed agent product that handles model selection, harness, and agent infrastructure, such as web app hosting and databases. Today, we are opening up the Manus harness and agent infrastructure to work with a wider range of inference providers.
+
+With Flex, users can bring an existing provider relationship into Manus. Their API key connects provider inference to the same projects, tools, execution environments, and agent workflows they already use.
+
+Manus continues to provide the agent system that plans the work, uses tools, operates across execution environments, and turns model output into completed tasks. Flex configuration includes a model and a reasoning-effort setting for the connected provider. Model inference is billed directly by that provider. Other services and infrastructure used as part of a Manus task still consume Manus credits.
+
+The Flex Inference Partner Program expands bring-your-own-key access
+
+The Manus Flex Inference Partner Program expands the number of inference providers that users can connect through Flex. It gives builders a clearer path to providers that fit their existing technical and commercial setup.
+
+We are excited to announce OpenRouter, Fireworks, and Modal as our initial inference partners for Manus Flex, providing a wide range of model selections alongside large language model providers.
+
+“OpenRouter is excited to partner with Manus to expand model choice through Manus Flex. Together, we’re making it easier for users to bring their preferred models into a powerful agent experience.” — Alex Atallah, Co-Founder and CEO at OpenRouter
+
+“Manus Flex gives users more choice and control over the models powering their products. We’re excited to partner with Manus to bring Fireworks’ high-performance model capabilities to Manus Flex, making it seamless for teams to choose the right model for the job.” — Pranav Jain, Product Lead at Fireworks
+
+“We're thrilled to partner with Manus on Flex. Connecting Modal's open model ecosystem to Manus gives users more choice in the models powering their agents.” — Adam Azzam, Member of Product Staff
+
+Connect your API key and start building
+
+Manus Flex lets you bring your own API key into the Manus workspace.
+
+Connect a supported inference provider, configure its primary model and effort level, then use your existing provider account in the projects, automations, and agent workflows you are already building.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

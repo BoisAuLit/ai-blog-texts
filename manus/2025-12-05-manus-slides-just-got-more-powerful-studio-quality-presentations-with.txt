@@ -1,0 +1,63 @@
+Manus Slides Just Got More Powerful: Studio-Quality Presentations with Nano Banana Pro
+
+Source: Manus
+URL: https://manus.im/blog/manus-slides-nano-banana-pro
+Published: 2025-12-05
+
+---
+
+Product·Friday, December 05
+
+Manus Slides Just Got More Powerful: Studio-Quality Presentations with Nano Banana Pro
+
+Creating a presentation that captivates your audience requires more than just great ideas—it demands compelling visuals. Yet, the process of finding the right images and designing layouts is often the most time-consuming part of the entire workflow. The result is a compromise: a deck that gets the job done, but fails to deliver the visual impact your message deserves.
+
+Manus Slides now leverages Google's state-of-the-art Nano Banana Pro model to turn your prompts into visually stunning, presentation-ready slide decks.
+
+The Power of Superior Image Generation in Slides
+
+We’ve integrated Nano Banana Pro, one of the most advanced image generation models available, directly into our slide creation workflow. This allows Manus to function as your dedicated visual designer, creating a complete, cohesive presentation where every slide is a unique, high-resolution image.
+
+By leveraging a superior model, we can deliver capabilities that were previously out of reach:
+
+•Studio-Quality Visuals: Generate slides with rich, photorealistic, and contextually relevant imagery that is created specifically for your narrative. Say goodbye to generic stock photos.
+
+•Flawless Text Rendering: A common failure of AI image models is their inability to render text. Nano Banana Pro excels at this, producing crisp, legible text directly on your slides, ensuring they are as informative as they are beautiful.
+
+•Cohesive Artistic Direction: The model understands your prompt and applies a consistent visual style across the entire deck, resulting in a professional, polished look that reinforces your message.
+
+Why It Matters: Your Ideas, Elevated
+
+•Accelerate Your Workflow: Go from a simple idea to a full presentation in minutes, not hours. This frees you to focus on the substance of your content and iterate on your story.
+
+•Democratize Professional Design: You no longer need specialized design skills to create a presentation that looks like it came from a creative agency. High-end visual communication is now accessible to everyone.
+
+•Maximize Your Impact: A strong visual narrative commands attention and makes your message more memorable. Elevate the quality of your work and leave a lasting impression on your audience.
+
+How to Get Started
+
+Creating your first AI-generated presentation is a simple, three-step process:
+
+1.In Manus, navigate to the Slides section to start a new presentation.
+
+2.Select a template marked with the Nano Banana icon or choose the AI generation option from the prompt box.
+
+3.Write a prompt describing your topic and watch as Manus generates a complete, ready-to-use slide deck.
+
+This same powerful Nano Banana Pro model is also available for standalone Image Generation within Manus, allowing you to create stunning visuals for any purpose. Simply select Nano Banana as your model of choice to begin creating.
+
+Availability
+
+Nano Banana Pro with Manus Slides is available to all Manus users.
+
+Common Questions
+
+Q: Are the AI-generated slides editable? A: Because each slide is generated as a single, high-resolution image, the content is embedded to ensure perfect visual fidelity. For fully editable, text-based presentations, our standard HTML slide creation tools remain the best choice.
+
+Q: What makes this different from other AI presentation tools? A: The difference lies in the engine. By integrating a superior image model like Nano Banana Pro, we can achieve a significantly higher level of visual quality, contextual understanding, and text rendering than tools that simply populate predefined templates.
+
+We believe the future of creative work lies in tools that augment, rather than obstruct, human ingenuity. By bringing state-of-the-art image generation directly into your workflow, we're making it easier than ever to share your best ideas. We can't wait to see what you create.
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

@@ -1,0 +1,77 @@
+Introducing PowerPoint Slides on Manus
+
+Source: Manus
+URL: https://manus.im/blog/manus-ppt-slides
+Published: 2026-07-14
+
+---
+
+Generate, edit, and download .pptx files — without conversion.
+
+Manus now generates PowerPoint files directly. Not converted from another format. Not exported from a web preview. The .pptx is the output from the start — with editable charts, structured tables, and AI-generated visuals that open perfectly in Microsoft PowerPoint or Google Slides.
+
+Build PowerPoint Decks Directly in Manus
+
+Manus has always been able to create presentations. Until now, those decks were generated in a web-based format and converted to .pptx on export. Now, Manus authors a native .pptx from the first slide to the last.
+
+This means every element in your deck is structurally real: charts backed by data tables you can click into and edit, tables with proper cells that support merging and resizing, and layouts that follow standard slide masters. It also means you can now directly download any deck built on Manus as a fully functional PowerPoint file, rather than hoping an export step preserves what you see on screen.
+
+Turn Anything Into a PowerPoint Deck
+
+PowerPoint mode works with every input Manus already supports — but now the output is a native .pptx you can download directly.
+
+Spreadsheet data → deck. Connect Google Sheets through the Workspace connector, point Manus at your data, and ask for a presentation. Manus analyzes the numbers, identifies trends, builds editable charts, and outputs a .pptx where every visualization retains its underlying data. Update a cell in PowerPoint and the chart adjusts.
+
+Research topic → deck. Describe a subject and Manus conducts wide research across multiple sources, synthesizes the findings, and generates a slide deck with properly cited content and data-backed visuals — all in native PowerPoint format.
+
+PDF or document → deck. Upload a report, whitepaper, or brief. Manus extracts the key points, structures them into a narrative, and builds a presentation you can hand directly to your audience.
+
+URL → deck. Point Manus at a webpage — a competitor's site, a product page, an article — and get a structured analysis or summary packaged as a .pptx.
+
+Meeting notes → deck. Paste raw notes or a call transcript and Manus turns them into a polished recap deck ready for follow-up distribution.
+
+Edit Your Data Without Leaving Manus
+
+Because PowerPoint mode generates structurally real charts, you can edit them right inside Manus before you ever download the file. Click any chart and a toolbar appears with two controls: Elements and Edit Data.
+
+Elements lets you toggle chart components on and off — axes, data labels, gridlines, legend — so you can customize how your chart looks without rebuilding it. Turn on data labels and every bar segment instantly displays its value. Turn off gridlines for a cleaner look. Each toggle updates the chart in real time.
+
+Edit Data opens a spreadsheet overlay directly on top of your slide. The left side shows your data table — rows, columns, the actual numbers behind the chart. The right side shows a live preview. Change a value in any cell and the chart redraws instantly: the bar grows, the label updates, the proportions shift. When you are done, hit Confirm and the chart on your slide reflects the new data. No round-trip to Excel. No re-importing a CSV. Just click, edit, and see the result.
+
+This is what native PPTX makes possible. The chart is not a flat image — it is a real object with real data behind it. Edit it in Manus, or download and edit it later in PowerPoint. Either way, the data stays live.
+
+How to Use PowerPoint Mode
+
+Open Manus and select the Slides tool. In the mode dropdown, choose PowerPoint (you will see it alongside Standard and Image). Describe your presentation topic, upload data, or connect Google Sheets for live data access. Manus outlines the deck, designs the slides, and generates the .pptx. You can edit charts and tables directly in the Manus viewer before downloading, or download immediately and continue in PowerPoint.
+
+Availability
+
+PowerPoint mode is available today in Beta for users on the 1.6 and Max models.
+
+Common Questions
+
+Q: What is the difference between Standard, Image, and PowerPoint mode?
+
+A: Standard is fast and versatile for general decks. Image creates high-impact visual slides powered by GPT Image 2. PowerPoint generates a native .pptx file optimized for data-dense business presentations with editable charts and tables.
+
+Q: Can I pull data from Google Sheets into my presentation?
+
+A: Yes. Connect your Google Workspace account, point Manus at a spreadsheet, and it will analyze the data and generate a PowerPoint deck with editable charts based on your numbers.
+
+Q: Will my charts be editable after I download the file?
+
+A: Yes. Every chart retains its embedded data table. Click any chart in Microsoft PowerPoint or Google Slides and edit the numbers directly.
+
+Q: Can Manus research a topic and create the deck in one step?
+
+A: Yes. Describe your topic and Manus will conduct research, synthesize findings, design slides, and output a native .pptx — all in a single task.
+
+Q: How is this different from how Manus handled PowerPoint before?
+
+A: Previously, Manus generated slides in a web format and converted them to .pptx on export, which could cause formatting issues. PowerPoint mode skips the web layer entirely and authors the .pptx directly, preserving chart editability, table structure, and layout fidelity.
+
+The best presentations combine sharp thinking with clean delivery. PowerPoint mode means you no longer have to choose between the speed of AI generation and the reliability of a native file. Research, analyze, design, and deliver — all from one place
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.

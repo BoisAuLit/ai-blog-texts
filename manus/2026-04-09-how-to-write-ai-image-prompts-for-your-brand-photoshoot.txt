@@ -1,0 +1,97 @@
+How to Write AI Image Prompts for Your Brand Photoshoot
+
+Source: Manus
+URL: https://manus.im/blog/prompts-for-brands
+Published: 2026-04-09
+
+---
+
+Resources·Thursday, April 09
+
+How to Write AI Image Prompts for Your Brand Photoshoot
+
+The shift in brand photography is undeniable. AI image generation has moved past conceptual art and novelty renders—it is now a practical, scalable tool for building lookbooks, campaigns, and product catalogs. But while the technology has advanced, the way most people use it has not.
+
+When a brand owner types "a nice photo of a shirt on a model" into a generator, the result is inevitably generic. It looks like stock photography because the instruction was a stock thought. To get editorial, high-fashion results that actually sell a product, you have to stop thinking like a software engineer typing a query and start thinking like a creative director briefing a team. You need to specify the camera, the lighting, the model, and the environment.
+
+This guide breaks down the anatomy of a production-ready prompt and provides copy-paste examples you can adapt for your own brand's next campaign. Every image in this article was generated with AI using the exact prompts shown below.
+
+The Anatomy of a Production-Ready Prompt
+
+A successful prompt leaves nothing to chance. If you omit a detail, the AI will fill in the blank with its default aesthetic, which is usually a hyper-smooth, artificial gloss. To counteract that, your prompt needs four distinct layers of instruction.
+
+First, define the subject and wardrobe with obsessive precision. Do not just ask for a "suit." Ask for a "navy unstructured linen blazer, white crew tee, and cream linen trousers." The more specific you are about the fabric weave, the cut, and the styling, the more realistic the drape and texture will appear in the final image.
+
+Second, establish the environment and setting. The background provides context and grounds the subject in reality. "A beach" is vague. "A weathered stone jetty with the calm grey-blue Mediterranean sea behind him" gives the AI specific textures (weathered stone, calm water) and a color palette (grey-blue) to work with.
+
+Third, specify the camera and film stock. This is the secret to avoiding the dreaded "AI look." By requesting a specific film stock and focal length, you force the generator to mimic the grain, color science, and depth of field of real photography. "Shot on Kodak Portra 400 film, 50mm lens" immediately shifts the output from digital rendering to editorial photography.
+
+Finally, dictate the lighting. Lighting sets the mood and defines the shape of the garments. "Strong directional afternoon light" or "warm rim lighting from behind" tells the AI exactly where to place highlights and shadows, adding three-dimensional depth to the clothing.
+
+Copy-Paste Prompt Formulas
+
+The best way to build a cohesive lookbook is to generate a variety of shots within the same "session." Here are the essential shot types every brand needs, with exact prompts you can copy, paste, and modify for your own apparel.
+
+The Wide Shot (Environmental Context)
+
+The wide shot establishes the world your brand lives in. It shows the full outfit from head to toe while providing enough negative space for text overlays or website banners.
+
+The Prompt:
+
+Full body high fashion editorial shot. A young man with short dark curly hair wearing a navy unstructured linen blazer, white crew tee, cream linen trousers. Standing on a weathered stone jetty with calm grey-blue Mediterranean sea behind him. Weight on one leg, intense expression. Shot on Kodak Portra 400, 50mm lens, muted desaturated color grading, strong directional afternoon light.
+
+The Three-Quarter Shot (The Lookbook Staple)
+
+Framed from the mid-thigh up, the three-quarter shot is the bread and butter of e-commerce and social media. It brings the viewer closer to the fit and styling of the garments without losing the context of the location.
+
+The Prompt:
+
+Mid-thigh up high fashion editorial portrait. Young man with tousled brown hair wearing a cream linen blazer and tan trousers. Standing on a stone terrace overlooking the sea, hand in pocket, intense stare into camera. Shot on Kodak Portra 400 film, 85mm lens, shallow depth of field. Muted filmic color grading, dramatic directional side lighting, crisp shadows.
+
+The Side Profile
+
+The side profile adds variety to your lookbook without requiring a new location or wardrobe change. It shifts the viewer's perspective and highlights the silhouette and structure of the garment in a way that front-facing shots cannot.
+
+The Prompt:
+
+High fashion editorial side profile portrait. Young man with tousled brown hair wearing a cream cable-knit sweater over a white collared shirt. Shot against a weathered, peeling stucco wall. Stoic expression, looking away from camera. Shot on Kodak Portra 400 film, 85mm lens. Muted filmic color grading, soft diffused natural light.
+
+The Close-Up (Selling the Texture)
+
+You cannot sell premium apparel if the customer cannot feel the fabric through the screen. The close-up shot focuses entirely on the details: the weave of the linen, the stitching on the lapel, or the hardware on an accessory.
+
+The Prompt:
+
+Extreme close-up high fashion editorial detail shot. Tight crop on a man's face and chest. Wearing a cream linen blazer over a white linen shirt with the top buttons undone. Razor sharp focus on the blazer lapel, fabric weave, and facial features. Intense stare. Shot on Kodak Portra 400, 120mm macro lens. Dramatic shadow play, hard directional light, muted filmic colors.
+
+The Back Angle
+
+The back angle reveals the drape and silhouette of a garment that front-facing shots miss entirely. It adds cinematic depth to a campaign and works particularly well for outerwear, jackets, and anything with interesting back detailing.
+
+The Prompt:
+
+High fashion editorial back angle shot. Young man with tousled brown hair walking away down limestone steps toward the sea. Wearing a cream linen blazer and tan trousers. Glancing back over his shoulder. Strong rim lighting from behind, warm afternoon sun. Shot on Kodak Portra 400 film, 50mm lens. Muted filmic color grading, long dramatic shadows.
+
+The Duo Shot (Showing Range)
+
+A campaign feels more dynamic when it features multiple subjects interacting within the same environment. It shows how different pieces in your collection work together and how the aesthetic translates across different body types and skin tones.
+
+The Prompt:
+
+High fashion editorial duo shot. Two male models on rustic stone steps. Model 1 (sitting): tousled brown hair, cream cable-knit sweater, tan trousers, looking left. Model 2 (standing): short dark hair, navy linen blazer, white tee, cream trousers, looking right. Both have intense, stoic expressions. Shot on Kodak Portra 400 film, 50mm lens. Muted filmic color grading, directional afternoon sunlight.
+
+Maintaining Consistency Across Your Shoot
+
+Generating one great image is easy. Generating ten images that look like they belong in the same magazine spread requires discipline.
+
+To keep your model consistent across different angles, use the exact same physical description in every prompt ("young man with tousled brown hair"). In advanced AI tools, you can use features like character references or seed locking to ensure the face remains identical.
+
+To keep the aesthetic cohesive, lock in your camera, film stock, and lighting descriptors. If your hero shot uses "Kodak Portra 400, muted filmic color grading, directional afternoon sunlight," you must include that exact phrasing in your detail shots and wide angles. The moment you drop the film stock reference, the AI will revert to its default, glossy style, breaking the illusion of a single, continuous photoshoot.
+
+AI gives you access to a world-class studio, any location on earth, and unlimited gear. You just have to provide the vision and the vocabulary to bring it to life.
+
+Ready to build something amazing?
+
+Download desktop & mobile app
+
+Access Manus anytime, anywhere.
