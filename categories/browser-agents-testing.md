@@ -2,15 +2,15 @@
 
 12 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
-- 2026-11-03 · A · [How We Optimized Browser Use for Deep Agents](../langchain/2026-11-03-how-we-optimized-browser-use-for-deep-agents.txt) · LangChain
-- 2026-10-30 · C · [Managed Deep Agents v0.10: Browser Use and Async Subagents](../langchain/2026-10-30-managed-deep-agents-v0-10-browser-use-and-async-subagents.txt) · LangChain
-- 2026-10-29 · C · [Browser Use in Managed Deep Agents](../langchain/2026-10-29-browser-use-in-managed-deep-agents.txt) · LangChain
-- 2026-09-28 · C · [Building Production Agents with Jev and LangGraph](../langchain/2026-09-28-building-production-agents-with-jev-and-langgraph.txt) · LangChain
-- 2026-06-16 · B · [Three Ways Codex Can Use a Computer](../jxnl/2026-06-16-three-ways-codex-can-use-a-computer.txt) · Jason Liu
-- 2026-05-05 · C · [Most People Skip the Browser Operator. Here is How to Go Beyond Surface-Level Research.](../manus/2026-05-05-most-people-skip-the-browser-operator-here-is-how-to-go-beyond-surface.txt) · Manus
-- 2026-04-19 · A · [Computer Use Agents in Daytona Sandboxes](../openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes.txt) · OpenAI Cookbook
-- 2026-03-24 · A · [Harness design for long-running application development](../anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
-- 2026-01-09 · S · [Demystifying evals for AI agents](../anthropic/2026-01-09-demystifying-evals-for-ai-agents.txt) · Anthropic Engineering
-- 2025-11-26 · S · [Effective harnesses for long-running agents](../anthropic/2025-11-26-effective-harnesses-for-long-running-agents.txt) · Anthropic Engineering
-- 2025-11-18 · C · [Introducing Manus Browser Operator](../manus/2025-11-18-introducing-manus-browser-operator.txt) · Manus
-- 2024-11-26 · C · [How Airtop built web-automation for AI agents powered by the LangChain ecosystem](../langchain/2024-11-26-how-airtop-built-web-automation-for-ai-agents-powered-by-the-langchain.txt) · LangChain
+- 2026-11-03 · A · [How We Optimized Browser Use for Deep Agents](../sources/langchain/2026-11-03-how-we-optimized-browser-use-for-deep-agents.txt) · LangChain
+- 2026-10-30 · C · [Managed Deep Agents v0.10: Browser Use and Async Subagents](../sources/langchain/2026-10-30-managed-deep-agents-v0-10-browser-use-and-async-subagents.txt) · LangChain
+- 2026-10-29 · C · [Browser Use in Managed Deep Agents](../sources/langchain/2026-10-29-browser-use-in-managed-deep-agents.txt) · LangChain
+- 2026-09-28 · C · [Building Production Agents with Jev and LangGraph](../sources/langchain/2026-09-28-building-production-agents-with-jev-and-langgraph.txt) · LangChain
+- 2026-06-16 · B · [Three Ways Codex Can Use a Computer](../sources/jxnl/2026-06-16-three-ways-codex-can-use-a-computer.txt) · Jason Liu
+- 2026-05-05 · C · [Most People Skip the Browser Operator. Here is How to Go Beyond Surface-Level Research.](../sources/manus/2026-05-05-most-people-skip-the-browser-operator-here-is-how-to-go-beyond-surface.txt) · Manus
+- 2026-04-19 · A · [Computer Use Agents in Daytona Sandboxes](../sources/openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes.txt) · OpenAI Cookbook
+- 2026-03-24 · A · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
+- 2026-01-09 · S · [Demystifying evals for AI agents](../sources/anthropic/2026-01-09-demystifying-evals-for-ai-agents.txt) · Anthropic Engineering
+- 2025-11-26 · S · [Effective harnesses for long-running agents](../sources/anthropic/2025-11-26-effective-harnesses-for-long-running-agents.txt) · Anthropic Engineering
+- 2025-11-18 · C · [Introducing Manus Browser Operator](../sources/manus/2025-11-18-introducing-manus-browser-operator.txt) · Manus
+- 2024-11-26 · C · [How Airtop built web-automation for AI agents powered by the LangChain ecosystem](../sources/langchain/2024-11-26-how-airtop-built-web-automation-for-ai-agents-powered-by-the-langchain.txt) · LangChain

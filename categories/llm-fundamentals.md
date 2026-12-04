@@ -2,271 +2,271 @@
 
 268 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
-- 2026-11-25 · S · [Migrating our Messages API to Rust](../anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
-- 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
-- 2026-11-17 · S · [What We’ve Learned Building Proactive Agents](../langchain/2026-11-17-what-we-ve-learned-building-proactive-agents.txt) · LangChain
-- 2026-11-16 · S · [From tasks to goals](../langchain/2026-11-16-from-tasks-to-goals.txt) · LangChain
-- 2026-11-14 · A · [Goal Engineering](../langchain/2026-11-14-goal-engineering.txt) · LangChain
-- 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
-- 2026-11-13 · S · [Building strong safety evaluations](../anthropic/2026-11-13-building-strong-safety-evaluations.txt) · Anthropic Engineering
-- 2026-11-09 · S · [What Is Eval-Driven Development? How to Improve AI Agents](../langchain/2026-11-09-what-is-eval-driven-development-how-to-improve-ai-agents.txt) · LangChain
-- 2026-11-06 · S · [The components of agent memory](../anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
-- 2026-11-04 · C · [LangSmith BYOC is now available on AWS, Azure, and Google Cloud](../langchain/2026-11-04-langsmith-byoc-is-now-available-on-aws-azure-and-google-cloud.txt) · LangChain
-- 2026-11-03 · S · [Why human insight is a strategic advantage for building better agents](../langchain/2026-11-03-why-human-insight-is-a-strategic-advantage-for-building-better-agents.txt) · LangChain
-- 2026-11-02 · A · [New context engineering challenges in late 2026](../langchain/2026-11-02-new-context-engineering-challenges-in-late-2026.txt) · LangChain
-- 2026-10-20 · S · [How To Use Decision Models for Evals](../hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
-- 2026-10-08 · A · [Introducing LangSmith Fine-Tuning](../langchain/2026-10-08-introducing-langsmith-fine-tuning.txt) · LangChain
-- 2026-09-19 · S · [Q: How do I know if I can trust my automated eval?](../hamel/2026-09-19-q-how-do-i-know-if-i-can-trust-my-automated-eval.txt) · Hamel Husain
-- 2026-09-01 · S · [Q: How many examples do I need for an eval?](../hamel/2026-09-01-q-how-many-examples-do-i-need-for-an-eval.txt) · Hamel Husain
-- 2026-08-31 · A · [P4: Late Interaction Models For RAG](../hamel/2026-08-31-p4-late-interaction-models-for-rag.txt) · Hamel Husain
-- 2026-08-31 · A · [P6: Context Rot](../hamel/2026-08-31-p6-context-rot.txt) · Hamel Husain
-- 2026-08-31 · A · [P2: Modern IR Evals For RAG](../hamel/2026-08-31-p2-modern-ir-evals-for-rag.txt) · Hamel Husain
-- 2026-08-31 · A · [P3: Optimizing Retrieval with Reasoning Models](../hamel/2026-08-31-p3-optimizing-retrieval-with-reasoning-models.txt) · Hamel Husain
-- 2026-08-31 · A · [P1: I don’t use RAG, I just retrieve documents](../hamel/2026-08-31-p1-i-don-t-use-rag-i-just-retrieve-documents.txt) · Hamel Husain
-- 2026-08-26 · B · [Using LangSmith to Support Fine-tuning](../langchain/2026-08-26-using-langsmith-to-support-fine-tuning.txt) · LangChain
-- 2026-08-14 · A · [Turn Eval Results Into a Better Model](../hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain
-- 2026-08-14 · A · [Debugging Inference Latency](../hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
-- 2026-08-14 · C · [Open Weight Model Economics](../hamel/2026-08-14-open-weight-model-economics.txt) · Hamel Husain
-- 2026-08-01 · A · [What is an AI agent?](../langchain/2026-08-01-what-is-an-ai-agent.txt) · LangChain
-- 2026-07-21 · C · [vLLM & large models](../hamel/2026-07-21-vllm-large-models.txt) · Hamel Husain
-- 2026-07-21 · C · [Optimizing latency](../hamel/2026-07-21-optimizing-latency.txt) · Hamel Husain
-- 2026-07-20 · C · [Estimating vRAM](../hamel/2026-07-20-estimating-vram.txt) · Hamel Husain
-- 2026-06-24 · A · [Scaling Laws, Carefully](../lilianweng/2026-06-24-scaling-laws-carefully.txt) · Lilian Weng
-- 2026-06-15 · A · [Building a 100x Cheaper Trace Judge with Fireworks](../langchain/2026-06-15-building-a-100x-cheaper-trace-judge-with-fireworks.txt) · LangChain
-- 2026-06-02 · A · [Designing Efficient Verifiers for Legal Agents](../langchain/2026-06-02-designing-efficient-verifiers-for-legal-agents.txt) · LangChain
-- 2026-05-31 · B · [Getting Started with OpenAI Models on Amazon Bedrock](../openai-cookbook/2026-05-31-getting-started-with-openai-models-on-amazon-bedrock.txt) · OpenAI Cookbook
-- 2026-05-07 · C · [Build Live Translation Apps with gpt-realtime-translate](../openai-cookbook/2026-05-07-build-live-translation-apps-with-gpt-realtime-translate.txt) · OpenAI Cookbook
-- 2026-05-05 · A · [LLMs on the command line](../applied-llms/2026-05-05-llms-on-the-command-line.txt) · Applied LLMs
-- 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
-- 2026-04-27 · C · [ChatGPT Enterprise Prompting Guide](../openai-cookbook/2026-04-27-chatgpt-enterprise-prompting-guide.txt) · OpenAI Cookbook
-- 2026-03-26 · A · [The Revenge of the Data Scientist](../hamel/2026-03-26-the-revenge-of-the-data-scientist.txt) · Hamel Husain
-- 2026-03-06 · B · [Getting the Most out of GPT-5.4 for Vision and Document Understanding](../openai-cookbook/2026-03-06-getting-the-most-out-of-gpt-5-4-for-vision-and-document-understanding.txt) · OpenAI Cookbook
-- 2026-01-29 · A · [Image Evals for Image Generation and Editing Use Cases](../openai-cookbook/2026-01-29-image-evals-for-image-generation-and-editing-use-cases.txt) · OpenAI Cookbook
-- 2026-01-21 · A · [Designing AI-resistant technical evaluations](../anthropic/2026-01-21-designing-ai-resistant-technical-evaluations.txt) · Anthropic Engineering
-- 2026-01-09 · S · [Demystifying evals for AI agents](../anthropic/2026-01-09-demystifying-evals-for-ai-agents.txt) · Anthropic Engineering
-- 2025-11-23 · S · [Product Evals in Three Simple Steps](../eugeneyan/2025-11-23-product-evals-in-three-simple-steps.txt) · Eugene Yan
-- 2025-10-29 · A · [User guide for gpt-oss-safeguard](../openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook
-- 2025-09-29 · S · [Effective context engineering for AI agents](../anthropic/2025-09-29-effective-context-engineering-for-ai-agents.txt) · Anthropic Engineering
-- 2025-09-17 · A · [A postmortem of three recent issues](../anthropic/2025-09-17-a-postmortem-of-three-recent-issues.txt) · Anthropic Engineering
-- 2025-09-14 · C · [Training an LLM-RecSys Hybrid for Steerable Recs with Semantic IDs](../eugeneyan/2025-09-14-training-an-llm-recsys-hybrid-for-steerable-recs-with-semantic-ids.txt) · Eugene Yan
-- 2025-09-11 · A · [Data Organization and Query Routing for RAG Systems](../jxnl/2025-09-11-data-organization-and-query-routing-for-rag-systems.txt) · Jason Liu
-- 2025-09-11 · A · [Encoder Stacking and Multi-Modal Retrieval (Daniel, Superlinked)](../jxnl/2025-09-11-encoder-stacking-and-multi-modal-retrieval-daniel-superlinked.txt) · Jason Liu
-- 2025-09-03 · C · [Standard message content](../langchain/2025-09-03-standard-message-content.txt) · LangChain
-- 2025-08-11 · C · [Verifying gpt-oss implementations](../openai-cookbook/2025-08-11-verifying-gpt-oss-implementations.txt) · OpenAI Cookbook
-- 2025-08-07 · A · [GPT-5 Prompt Migration and Improvement Using the New Optimizer](../openai-cookbook/2025-08-07-gpt-5-prompt-migration-and-improvement-using-the-new-optimizer.txt) · OpenAI Cookbook
-- 2025-08-05 · C · [Fine-tuning with gpt-oss and Hugging Face Transformers](../openai-cookbook/2025-08-05-fine-tuning-with-gpt-oss-and-hugging-face-transformers.txt) · OpenAI Cookbook
-- 2025-08-05 · C · [How to handle the raw chain of thought in gpt-oss](../openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
-- 2025-08-05 · C · [How to run gpt-oss locally with Ollama](../openai-cookbook/2025-08-05-how-to-run-gpt-oss-locally-with-ollama.txt) · OpenAI Cookbook
-- 2025-08-05 · C · [How to run gpt-oss with Transformers](../openai-cookbook/2025-08-05-how-to-run-gpt-oss-with-transformers.txt) · OpenAI Cookbook
-- 2025-08-05 · C · [OpenAI Harmony Response Format](../openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
-- 2025-07-27 · B · [Q: What should go in the system prompt vs. the user prompt?](../hamel/2025-07-27-q-what-should-go-in-the-system-prompt-vs-the-user-prompt.txt) · Hamel Husain
-- 2025-07-14 · C · [Expanding](../hamel/2025-07-14-expanding.txt) · Hamel Husain
-- 2025-07-14 · C · [Inferring](../hamel/2025-07-14-inferring.txt) · Hamel Husain
-- 2025-07-14 · B · [The Chat Format](../hamel/2025-07-14-the-chat-format.txt) · Hamel Husain
-- 2025-07-14 · C · [Transforming](../hamel/2025-07-14-transforming.txt) · Hamel Husain
-- 2025-07-14 · B · [Guidelines for Prompting](../hamel/2025-07-14-guidelines-for-prompting.txt) · Hamel Husain
-- 2025-07-14 · C · [Iterative Prompt Development](../hamel/2025-07-14-iterative-prompt-development.txt) · Hamel Husain
-- 2025-07-14 · C · [Summarizing](../hamel/2025-07-14-summarizing.txt) · Hamel Husain
-- 2025-07-14 · C · [Llama-3 Func Calling](../hamel/2025-07-14-llama-3-func-calling.txt) · Hamel Husain
-- 2025-07-14 · A · [Function prompts](../hamel/2025-07-14-function-prompts.txt) · Hamel Husain
-- 2025-07-14 · C · [Max Inference Engine](../hamel/2025-07-14-max-inference-engine.txt) · Hamel Husain
-- 2025-07-14 · C · [Template-free axolotl](../hamel/2025-07-14-template-free-axolotl.txt) · Hamel Husain
-- 2025-07-14 · B · [Dataset Basics](../hamel/2025-07-14-dataset-basics.txt) · Hamel Husain
-- 2025-07-14 · A · [Tokenization Gotchas](../hamel/2025-07-14-tokenization-gotchas.txt) · Hamel Husain
-- 2025-06-22 · S · [Evaluating Long-Context Question & Answer Systems](../eugeneyan/2025-06-22-evaluating-long-context-question-answer-systems.txt) · Eugene Yan
-- 2025-06-06 · A · [Q: How do I choose the right chunk size for my document processing tasks?](../hamel/2025-06-06-q-how-do-i-choose-the-right-chunk-size-for-my-document-processing-task.txt) · Hamel Husain
-- 2025-06-01 · S · [Q: What is the best approach for generating synthetic data?](../hamel/2025-06-01-q-what-is-the-best-approach-for-generating-synthetic-data.txt) · Hamel Husain
-- 2025-05-28 · A · [Q: Can I use the same model for both the main task and evaluation?](../hamel/2025-05-28-q-can-i-use-the-same-model-for-both-the-main-task-and-evaluation.txt) · Hamel Husain
-- 2025-05-01 · A · [Why We Think](../lilianweng/2025-05-01-why-we-think.txt) · Lilian Weng
-- 2025-04-20 · A · [An LLM-as-Judge Won't Save The Product—Fixing Your Process Will](../eugeneyan/2025-04-20-an-llm-as-judge-won-t-save-the-product-fixing-your-process-will.txt) · Eugene Yan
-- 2025-03-24 · S · [A Field Guide to Rapidly Improving AI Products](../hamel/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.txt) · Hamel Husain
-- 2025-03-20 · A · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
-- 2025-03-16 · A · [Improving Recommendation Systems & Search in the Age of LLMs](../eugeneyan/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.txt) · Eugene Yan
-- 2025-03-06 · A · [Fine-Tuning Embedding Models for Enterprise RAG: Lessons from Glean](../jxnl/2025-03-06-fine-tuning-embedding-models-for-enterprise-rag-lessons-from-glean.txt) · Jason Liu
-- 2025-01-28 · A · [Exploring Prompt Optimization](../langchain/2025-01-28-exploring-prompt-optimization.txt) · LangChain
-- 2025-01-22 · A · [10 Foot Guns in Fine-Tuning and Few-Shots](../jxnl/2025-01-22-10-foot-guns-in-fine-tuning-and-few-shots.txt) · Jason Liu
-- 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
-- 2024-11-13 · A · [Promptim: an experimental library for prompt optimization](../langchain/2024-11-13-promptim-an-experimental-library-for-prompt-optimization.txt) · LangChain
-- 2024-10-29 · S · [Using LLM-as-a-Judge For Evaluation: A Complete Guide](../hamel/2024-10-29-using-llm-as-a-judge-for-evaluation-a-complete-guide.txt) · Hamel Husain
-- 2024-10-27 · A · [AlignEval: Building an App to Make Evals Easy, Fun, and Automated](../eugeneyan/2024-10-27-aligneval-building-an-app-to-make-evals-easy-fun-and-automated.txt) · Eugene Yan
-- 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan
-- 2024-07-29 · A · [An Open Course on LLMs, Led by Practitioners](../hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
-- 2024-07-07 · A · [How to Interview and Hire ML/AI Engineers](../eugeneyan/2024-07-07-how-to-interview-and-hire-ml-ai-engineers.txt) · Eugene Yan
-- 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
-- 2024-06-02 · B · [10 Ways to Be Data Illiterate (and How to Avoid Them)](../jxnl/2024-06-02-10-ways-to-be-data-illiterate-and-how-to-avoid-them.txt) · Jason Liu
-- 2024-05-26 · A · [Prompting Fundamentals and How to Apply them Effectively](../eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
-- 2024-05-22 · B · [What is prompt optimization?](../jxnl/2024-05-22-what-is-prompt-optimization.txt) · Jason Liu
-- 2024-04-12 · C · [Diffusion Models for Video Generation](../lilianweng/2024-04-12-diffusion-models-for-video-generation.txt) · Lilian Weng
-- 2024-04-11 · C · [Tool Calling with LangChain](../langchain/2024-04-11-tool-calling-with-langchain.txt) · LangChain
-- 2024-03-31 · S · [Task-Specific LLM Evals that Do & Don't Work](../eugeneyan/2024-03-31-task-specific-llm-evals-that-do-don-t-work.txt) · Eugene Yan
-- 2024-03-29 · S · [Your AI Product Needs Evals](../hamel/2024-03-29-your-ai-product-needs-evals.txt) · Hamel Husain
-- 2024-03-27 · A · [Is Fine-Tuning Still Valuable?](../hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
-- 2024-03-26 · C · [Open Source Extraction Service](../langchain/2024-03-26-open-source-extraction-service.txt) · LangChain
-- 2024-03-13 · A · [Multi Needle in a Haystack](../langchain/2024-03-13-multi-needle-in-a-haystack.txt) · LangChain
-- 2024-03-06 · C · [Use Case Accelerant: Extraction Service](../langchain/2024-03-06-use-case-accelerant-extraction-service.txt) · LangChain
-- 2024-02-25 · C · [Don't Mock Machine Learning Models In Unit Tests](../eugeneyan/2024-02-25-don-t-mock-machine-learning-models-in-unit-tests.txt) · Eugene Yan
-- 2024-02-20 · C · [JSON agents with Ollama & LangChain](../langchain/2024-02-20-json-agents-with-ollama-langchain.txt) · LangChain
-- 2024-02-20 · C · [Format your own prompts](../jxnl/2024-02-20-format-your-own-prompts.txt) · Jason Liu
-- 2024-02-14 · A · [Fuck You, Show Me The Prompt.](../hamel/2024-02-14-fuck-you-show-me-the-prompt.txt) · Hamel Husain
-- 2024-02-11 · A · [How to Generate and Use Synthetic Data for Finetuning](../eugeneyan/2024-02-11-how-to-generate-and-use-synthetic-data-for-finetuning.txt) · Eugene Yan
-- 2024-02-05 · A · [Thinking about High-Quality Human Data](../lilianweng/2024-02-05-thinking-about-high-quality-human-data.txt) · Lilian Weng
-- 2024-01-19 · A · [Tips for probabilistic software](../jxnl/2024-01-19-tips-for-probabilistic-software.txt) · Jason Liu
-- 2024-01-11 · C · [How To Debug Axolotl](../hamel/2024-01-11-how-to-debug-axolotl.txt) · Hamel Husain
-- 2024-01-07 · B · [Language Modeling Reading List (to Start Your Paper Club)](../eugeneyan/2024-01-07-language-modeling-reading-list-to-start-your-paper-club.txt) · Eugene Yan
-- 2023-12-20 · A · [Benchmarking Agent Tool Use](../langchain/2023-12-20-benchmarking-agent-tool-use.txt) · LangChain
-- 2023-12-05 · A · [Extraction Benchmarking](../langchain/2023-12-05-extraction-benchmarking.txt) · LangChain
-- 2023-11-21 · B · [Introducing Tuna - A Tool for Rapidly Generating Synthetic Fine-Tuning Datasets](../langchain/2023-11-21-introducing-tuna-a-tool-for-rapidly-generating-synthetic-fine-tuning-d.txt) · LangChain
-- 2023-11-09 · C · [Parallel Function Calling for Structured Data Extraction](../langchain/2023-11-09-parallel-function-calling-for-structured-data-extraction.txt) · LangChain
-- 2023-11-05 · A · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan
-- 2023-10-25 · A · [Adversarial Attacks on LLMs](../lilianweng/2023-10-25-adversarial-attacks-on-llms.txt) · Lilian Weng
-- 2023-10-18 · C · [The Prompt Landscape](../langchain/2023-10-18-the-prompt-landscape.txt) · LangChain
-- 2023-10-16 · C · [Testing Fine Tuned Open Source Models in LangSmith](../langchain/2023-10-16-testing-fine-tuned-open-source-models-in-langsmith.txt) · LangChain
-- 2023-10-10 · A · [Fine-tuning ChatGPT: Surpassing GPT-4 Summarization Performance–A 63% Cost Reduction and 11x Speed Enhancement using Synthetic Data and LangSmith](../langchain/2023-10-10-fine-tuning-chatgpt-surpassing-gpt-4-summarization-performance-a-63-co.txt) · LangChain
-- 2023-09-28 · A · [How "Correct" are LLM Evaluators?](../langchain/2023-09-28-how-correct-are-llm-evaluators.txt) · LangChain
-- 2023-09-26 · C · [Fine-tune your LLMs with LangSmith and Lilac](../langchain/2023-09-26-fine-tune-your-llms-with-langsmith-and-lilac.txt) · LangChain
-- 2023-09-05 · C · [Announcing LangChain Hub](../langchain/2023-09-05-announcing-langchain-hub.txt) · LangChain
-- 2023-09-03 · A · [Evaluation & Hallucination Detection for Abstractive Summaries](../eugeneyan/2023-09-03-evaluation-hallucination-detection-for-abstractive-summaries.txt) · Eugene Yan
-- 2023-08-25 · C · [Chat Loaders: Fine-tune a ChatModel in your Voice](../langchain/2023-08-25-chat-loaders-fine-tune-a-chatmodel-in-your-voice.txt) · LangChain
-- 2023-07-30 · A · [Patterns for Building LLM-based Systems & Products](../eugeneyan/2023-07-30-patterns-for-building-llm-based-systems-products.txt) · Eugene Yan
-- 2023-06-23 · A · [LLM Powered Autonomous Agents](../lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
-- 2023-05-22 · C · [Going Beyond Chatbots: How to Make GPT-4 Output Structured Data Using LangChain](../langchain/2023-05-22-going-beyond-chatbots-how-to-make-gpt-4-output-structured-data-using-l.txt) · LangChain
-- 2023-05-21 · A · [Some Intuition on Attention and the Transformer](../eugeneyan/2023-05-21-some-intuition-on-attention-and-the-transformer.txt) · Eugene Yan
-- 2023-03-19 · C · [LLM-powered Biographies](../eugeneyan/2023-03-19-llm-powered-biographies.txt) · Eugene Yan
-- 2023-03-15 · A · [Prompt Engineering](../lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
-- 2023-03-08 · C · [Prompt Selectors](../langchain/2023-03-08-prompt-selectors.txt) · LangChain
-- 2023-03-06 · C · [Chat Models](../langchain/2023-03-06-chat-models.txt) · LangChain
-- 2023-02-01 · C · [GPTwitter](../langchain/2023-02-01-gptwitter.txt) · LangChain
-- 2023-01-27 · A · [The Transformer Family Version 2.0](../lilianweng/2023-01-27-the-transformer-family-version-2-0.txt) · Lilian Weng
-- 2023-01-10 · A · [Large Transformer Model Inference Optimization](../lilianweng/2023-01-10-large-transformer-model-inference-optimization.txt) · Lilian Weng
-- 2022-12-11 · C · [Autoencoders and Diffusers: A Brief Comparison](../eugeneyan/2022-12-11-autoencoders-and-diffusers-a-brief-comparison.txt) · Eugene Yan
-- 2022-11-27 · C · [Text-to-Image: Diffusion, Text Conditioning, Guidance, Latent Space](../eugeneyan/2022-11-27-text-to-image-diffusion-text-conditioning-guidance-latent-space.txt) · Eugene Yan
-- 2022-09-08 · C · [Some Math behind Neural Tangent Kernel](../lilianweng/2022-09-08-some-math-behind-neural-tangent-kernel.txt) · Lilian Weng
-- 2022-06-09 · C · [Generalized Visual Language Models](../lilianweng/2022-06-09-generalized-visual-language-models.txt) · Lilian Weng
-- 2022-04-15 · B · [Learning with not Enough Data Part 3: Data Generation](../lilianweng/2022-04-15-learning-with-not-enough-data-part-3-data-generation.txt) · Lilian Weng
-- 2022-02-20 · B · [Learning with not Enough Data Part 2: Active Learning](../lilianweng/2022-02-20-learning-with-not-enough-data-part-2-active-learning.txt) · Lilian Weng
-- 2021-12-05 · B · [Learning with not Enough Data Part 1: Semi-Supervised Learning](../lilianweng/2021-12-05-learning-with-not-enough-data-part-1-semi-supervised-learning.txt) · Lilian Weng
-- 2021-09-24 · C · [How to Train Really Large Models on Many GPUs?](../lilianweng/2021-09-24-how-to-train-really-large-models-on-many-gpus.txt) · Lilian Weng
-- 2021-09-19 · A · [The First Rule of Machine Learning: Start without Machine Learning](../eugeneyan/2021-09-19-the-first-rule-of-machine-learning-start-without-machine-learning.txt) · Eugene Yan
-- 2021-08-01 · A · [Bootstrapping Labels via ___ Supervision & Human-In-The-Loop](../eugeneyan/2021-08-01-bootstrapping-labels-via-supervision-human-in-the-loop.txt) · Eugene Yan
-- 2021-07-11 · C · [What are Diffusion Models?](../lilianweng/2021-07-11-what-are-diffusion-models.txt) · Lilian Weng
-- 2021-06-27 · A · [System Design for Recommendations and Search](../eugeneyan/2021-06-27-system-design-for-recommendations-and-search.txt) · Eugene Yan
-- 2021-05-31 · A · [Contrastive Representation Learning](../lilianweng/2021-05-31-contrastive-representation-learning.txt) · Lilian Weng
-- 2021-03-21 · B · [Reducing Toxicity in Language Models](../lilianweng/2021-03-21-reducing-toxicity-in-language-models.txt) · Lilian Weng
-- 2021-01-02 · C · [Controllable Neural Text Generation](../lilianweng/2021-01-02-controllable-neural-text-generation.txt) · Lilian Weng
-- 2020-10-29 · A · [How to Build an Open-Domain Question Answering System?](../lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
-- 2020-09-06 · A · [How to Test Machine Learning Code and Systems](../eugeneyan/2020-09-06-how-to-test-machine-learning-code-and-systems.txt) · Eugene Yan
-- 2020-09-04 · C · [Mailbag: Parsing Fields from PDFs—When to Use Machine Learning?](../eugeneyan/2020-09-04-mailbag-parsing-fields-from-pdfs-when-to-use-machine-learning.txt) · Eugene Yan
-- 2020-08-16 · C · [NLP for Supervised Learning - A Brief Survey](../eugeneyan/2020-08-16-nlp-for-supervised-learning-a-brief-survey.txt) · Eugene Yan
-- 2020-08-06 · C · [Neural Architecture Search](../lilianweng/2020-08-06-neural-architecture-search.txt) · Lilian Weng
-- 2020-06-28 · C · [My Notes From Spark+AI Summit 2020 (Application-Agnostic Talks)](../eugeneyan/2020-06-28-my-notes-from-spark-ai-summit-2020-application-agnostic-talks.txt) · Eugene Yan
-- 2020-04-07 · C · [The Transformer Family](../lilianweng/2020-04-07-the-transformer-family.txt) · Lilian Weng
-- 2020-01-29 · C · [Curriculum for Reinforcement Learning](../lilianweng/2020-01-29-curriculum-for-reinforcement-learning.txt) · Lilian Weng
-- 2020-01-13 · C · [Beating the Baseline Recommender with Graph & NLP in Pytorch](../eugeneyan/2020-01-13-beating-the-baseline-recommender-with-graph-nlp-in-pytorch.txt) · Eugene Yan
-- 2020-01-06 · C · [Building a Strong Baseline Recommender in PyTorch, on a Laptop](../eugeneyan/2020-01-06-building-a-strong-baseline-recommender-in-pytorch-on-a-laptop.txt) · Eugene Yan
-- 2019-11-10 · C · [Self-Supervised Representation Learning](../lilianweng/2019-11-10-self-supervised-representation-learning.txt) · Lilian Weng
-- 2019-09-05 · C · [Evolution Strategies](../lilianweng/2019-09-05-evolution-strategies.txt) · Lilian Weng
-- 2019-06-23 · C · [Meta Reinforcement Learning](../lilianweng/2019-06-23-meta-reinforcement-learning.txt) · Lilian Weng
-- 2019-03-14 · C · [Are Deep Neural Networks Dramatically Overfitted?](../lilianweng/2019-03-14-are-deep-neural-networks-dramatically-overfitted.txt) · Lilian Weng
-- 2019-01-31 · C · [Generalized Language Models](../lilianweng/2019-01-31-generalized-language-models.txt) · Lilian Weng
-- 2018-11-30 · C · [Meta-Learning: Learning to Learn Fast](../lilianweng/2018-11-30-meta-learning-learning-to-learn-fast.txt) · Lilian Weng
-- 2018-10-13 · C · [Flow-based Deep Generative Models](../lilianweng/2018-10-13-flow-based-deep-generative-models.txt) · Lilian Weng
-- 2018-08-12 · C · [From Autoencoder to Beta-VAE](../lilianweng/2018-08-12-from-autoencoder-to-beta-vae.txt) · Lilian Weng
-- 2018-06-24 · A · [Attention? Attention!](../lilianweng/2018-06-24-attention-attention.txt) · Lilian Weng
-- 2018-05-05 · C · [Implementing Deep Reinforcement Learning Models with Tensorflow + OpenAI Gym](../lilianweng/2018-05-05-implementing-deep-reinforcement-learning-models-with-tensorflow-openai.txt) · Lilian Weng
-- 2018-04-08 · C · [Policy Gradient Algorithms](../lilianweng/2018-04-08-policy-gradient-algorithms.txt) · Lilian Weng
-- 2018-02-19 · C · [A (Long) Peek into Reinforcement Learning](../lilianweng/2018-02-19-a-long-peek-into-reinforcement-learning.txt) · Lilian Weng
-- 2017-12-15 · C · [Object Detection for Dummies Part 2: CNN, DPM and Overfeat](../lilianweng/2017-12-15-object-detection-for-dummies-part-2-cnn-dpm-and-overfeat.txt) · Lilian Weng
-- 2017-10-15 · C · [Learning Word Embedding](../lilianweng/2017-10-15-learning-word-embedding.txt) · Lilian Weng
-- 2017-09-28 · C · [Anatomize Deep Learning with Information Theory](../lilianweng/2017-09-28-anatomize-deep-learning-with-information-theory.txt) · Lilian Weng
-- 2017-08-20 · C · [From GAN to WGAN](../lilianweng/2017-08-20-from-gan-to-wgan.txt) · Lilian Weng
-- 2017-08-01 · C · [How to Explain the Prediction of a Machine Learning Model?](../lilianweng/2017-08-01-how-to-explain-the-prediction-of-a-machine-learning-model.txt) · Lilian Weng
-- 2017-07-08 · C · [Predict Stock Prices Using RNN: Part 1](../lilianweng/2017-07-08-predict-stock-prices-using-rnn-part-1.txt) · Lilian Weng
-- 2017-06-21 · C · [An Overview of Deep Learning for Curious People](../lilianweng/2017-06-21-an-overview-of-deep-learning-for-curious-people.txt) · Lilian Weng
-- undated · C · [Addressing transcription misspellings: prompt vs post-processing](../openai-cookbook/undated-addressing-transcription-misspellings-prompt-vs-post-processing.txt) · OpenAI Cookbook
-- undated · C · [Azure embeddings example](../openai-cookbook/undated-azure-embeddings-example.txt) · OpenAI Cookbook
-- undated · C · [Azure functions example](../openai-cookbook/undated-azure-functions-example.txt) · OpenAI Cookbook
-- undated · B · [Batch processing with the Batch API](../openai-cookbook/undated-batch-processing-with-the-batch-api.txt) · OpenAI Cookbook
-- undated · A · [Better performance from reasoning models using the Responses API](../openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
-- undated · S · [Building resilient prompts using an evaluation flywheel](../openai-cookbook/undated-building-resilient-prompts-using-an-evaluation-flywheel.txt) · OpenAI Cookbook
-- undated · C · [Classification using embeddings](../openai-cookbook/undated-classification-using-embeddings.txt) · OpenAI Cookbook
-- undated · B · [Clustering for transaction classification](../openai-cookbook/undated-clustering-for-transaction-classification.txt) · OpenAI Cookbook
-- undated · B · [Clustering](../openai-cookbook/undated-clustering.txt) · OpenAI Cookbook
-- undated · C · [Comparing Speech-to-Text Methods with the OpenAI API](../openai-cookbook/undated-comparing-speech-to-text-methods-with-the-openai-api.txt) · OpenAI Cookbook
-- undated · B · [Context Summarization with Realtime API](../openai-cookbook/undated-context-summarization-with-realtime-api.txt) · OpenAI Cookbook
-- undated · S · [Custom LLM as a Judge to Detect Hallucinations with Braintrust](../openai-cookbook/undated-custom-llm-as-a-judge-to-detect-hallucinations-with-braintrust.txt) · OpenAI Cookbook
-- undated · A · [Customizing embeddings](../openai-cookbook/undated-customizing-embeddings.txt) · OpenAI Cookbook
-- undated · C · [Data Extraction and Transformation in ELT Workflows using GPT-4o as an OCR Alternative](../openai-cookbook/undated-data-extraction-and-transformation-in-elt-workflows-using-gpt-4o-as-an.txt) · OpenAI Cookbook
-- undated · B · [Data preparation and analysis for chat model fine-tuning](../openai-cookbook/undated-data-preparation-and-analysis-for-chat-model-fine-tuning.txt) · OpenAI Cookbook
-- undated · A · [Developing Hallucination Guardrails](../openai-cookbook/undated-developing-hallucination-guardrails.txt) · OpenAI Cookbook
-- undated · B · [Embedding texts that are longer than the model's maximum context length](../openai-cookbook/undated-embedding-texts-that-are-longer-than-the-model-s-maximum-context-lengt.txt) · OpenAI Cookbook
-- undated · B · [Enhance your prompts with meta prompting](../openai-cookbook/undated-enhance-your-prompts-with-meta-prompting.txt) · OpenAI Cookbook
-- undated · A · [Evals API Use-case - Bulk model and prompt experimentation](../openai-cookbook/undated-evals-api-use-case-bulk-model-and-prompt-experimentation.txt) · OpenAI Cookbook
-- undated · A · [Evals API Use-case - Responses Evaluation](../openai-cookbook/undated-evals-api-use-case-responses-evaluation.txt) · OpenAI Cookbook
-- undated · A · [Evals API Use-case - Structured Outputs Evaluation](../openai-cookbook/undated-evals-api-use-case-structured-outputs-evaluation.txt) · OpenAI Cookbook
-- undated · A · [Exploring Model Graders for Reinforcement Fine-Tuning](../openai-cookbook/undated-exploring-model-graders-for-reinforcement-fine-tuning.txt) · OpenAI Cookbook
-- undated · C · [Fine-tune gpt-oss for better Korean language performance](../openai-cookbook/undated-fine-tune-gpt-oss-for-better-korean-language-performance.txt) · OpenAI Cookbook
-- undated · B · [Fine-Tuned Q&A - train](../openai-cookbook/undated-fine-tuned-q-a-train.txt) · OpenAI Cookbook
-- undated · C · [Fine tuning classification example](../openai-cookbook/undated-fine-tuning-classification-example.txt) · OpenAI Cookbook
-- undated · A · [Fine tuning for function calling](../openai-cookbook/undated-fine-tuning-for-function-calling.txt) · OpenAI Cookbook
-- undated · A · [Fine-Tuning for retrieval augmented generation (RAG) with Qdrant](../openai-cookbook/undated-fine-tuning-for-retrieval-augmented-generation-rag-with-qdrant.txt) · OpenAI Cookbook
-- undated · C · [Fine-tuning OpenAI models with Weights & Biases](../openai-cookbook/undated-fine-tuning-openai-models-with-weights-biases.txt) · OpenAI Cookbook
-- undated · A · [Fine-Tuning Techniques - Choosing Between SFT, DPO, and RFT (With a Guide to DPO)](../openai-cookbook/undated-fine-tuning-techniques-choosing-between-sft-dpo-and-rft-with-a-guide-t.txt) · OpenAI Cookbook
-- undated · A · [Getting Started with OpenAI Evals](../openai-cookbook/undated-getting-started-with-openai-evals.txt) · OpenAI Cookbook
-- undated · A · [GPT-4.1 Prompting Guide](../openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook
-- undated · B · [GPT-5.2 Prompting Guide](../openai-cookbook/undated-gpt-5-2-prompting-guide.txt) · OpenAI Cookbook
-- undated · B · [GPT-5 New Params and Tools](../openai-cookbook/undated-gpt-5-new-params-and-tools.txt) · OpenAI Cookbook
-- undated · A · [GPT-5 prompting guide](../openai-cookbook/undated-gpt-5-prompting-guide.txt) · OpenAI Cookbook
-- undated · A · [GPT-5 Troubleshooting Guide](../openai-cookbook/undated-gpt-5-troubleshooting-guide.txt) · OpenAI Cookbook
-- undated · A · [Handling Function Calls with Reasoning Models](../openai-cookbook/undated-handling-function-calls-with-reasoning-models.txt) · OpenAI Cookbook
-- undated · C · [How to automate AWS tasks with function calling](../openai-cookbook/undated-how-to-automate-aws-tasks-with-function-calling.txt) · OpenAI Cookbook
-- undated · C · [How to count tokens with Tiktoken](../openai-cookbook/undated-how-to-count-tokens-with-tiktoken.txt) · OpenAI Cookbook
-- undated · A · [How to evaluate LLMs for SQL generation](../openai-cookbook/undated-how-to-evaluate-llms-for-sql-generation.txt) · OpenAI Cookbook
-- undated · C · [How to fine-tune chat models](../openai-cookbook/undated-how-to-fine-tune-chat-models.txt) · OpenAI Cookbook
-- undated · C · [How to format inputs to ChatGPT models](../openai-cookbook/undated-how-to-format-inputs-to-chatgpt-models.txt) · OpenAI Cookbook
-- undated · B · [How to make your completions outputs consistent with the new seed parameter](../openai-cookbook/undated-how-to-make-your-completions-outputs-consistent-with-the-new-seed-para.txt) · OpenAI Cookbook
-- undated · C · [How to run gpt-oss-20b on Google Colab](../openai-cookbook/undated-how-to-run-gpt-oss-20b-on-google-colab.txt) · OpenAI Cookbook
-- undated · C · [How to run gpt-oss locally with LM Studio](../openai-cookbook/undated-how-to-run-gpt-oss-locally-with-lm-studio.txt) · OpenAI Cookbook
-- undated · C · [How to run gpt-oss with vLLM](../openai-cookbook/undated-how-to-run-gpt-oss-with-vllm.txt) · OpenAI Cookbook
-- undated · B · [How to stream completions](../openai-cookbook/undated-how-to-stream-completions.txt) · OpenAI Cookbook
-- undated · C · [How to work with large language models](../openai-cookbook/undated-how-to-work-with-large-language-models.txt) · OpenAI Cookbook
-- undated · C · [Introduction to GPT-4o and GPT-4o mini](../openai-cookbook/undated-introduction-to-gpt-4o-and-gpt-4o-mini.txt) · OpenAI Cookbook
-- undated · A · [Introduction to Structured Outputs](../openai-cookbook/undated-introduction-to-structured-outputs.txt) · OpenAI Cookbook
-- undated · C · [Leveraging model distillation to fine-tune a model](../openai-cookbook/undated-leveraging-model-distillation-to-fine-tune-a-model.txt) · OpenAI Cookbook
-- undated · C · [Multi-Language One-Way Translation with the Realtime API](../openai-cookbook/undated-multi-language-one-way-translation-with-the-realtime-api.txt) · OpenAI Cookbook
-- undated · B · [Multiclass Classification for Transactions](../openai-cookbook/undated-multiclass-classification-for-transactions.txt) · OpenAI Cookbook
-- undated · C · [Named Entity Recognition to Enrich Text](../openai-cookbook/undated-named-entity-recognition-to-enrich-text.txt) · OpenAI Cookbook
-- undated · A · [o3/o4-mini Function Calling Guide](../openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
-- undated · A · [Optimize Prompts](../openai-cookbook/undated-optimize-prompts.txt) · OpenAI Cookbook
-- undated · A · [Orchestrating Agents: Routines and Handoffs](../openai-cookbook/undated-orchestrating-agents-routines-and-handoffs.txt) · OpenAI Cookbook
-- undated · C · [Philosophy with vector embeddings, OpenAI and Cassandra / Astra DB](../openai-cookbook/undated-philosophy-with-vector-embeddings-openai-and-cassandra-astra-db.txt) · OpenAI Cookbook
-- undated · C · [Processing and narrating a video with GPT-4.1-mini's visual capabilities and GPT-4o TTS API](../openai-cookbook/undated-processing-and-narrating-a-video-with-gpt-4-1-mini-s-visual-capabiliti.txt) · OpenAI Cookbook
-- undated · A · [Prompt Caching 101](../openai-cookbook/undated-prompt-caching-101.txt) · OpenAI Cookbook
-- undated · A · [Prompt Caching 201](../openai-cookbook/undated-prompt-caching-201.txt) · OpenAI Cookbook
-- undated · A · [Prompt Migration Guide](../openai-cookbook/undated-prompt-migration-guide.txt) · OpenAI Cookbook
-- undated · A · [Question answering using a search API and re-ranking](../openai-cookbook/undated-question-answering-using-a-search-api-and-re-ranking.txt) · OpenAI Cookbook
-- undated · A · [Question answering using embeddings-based search](../openai-cookbook/undated-question-answering-using-embeddings-based-search.txt) · OpenAI Cookbook
-- undated · A · [Realtime Prompting Guide](../openai-cookbook/undated-realtime-prompting-guide.txt) · OpenAI Cookbook
-- undated · B · [Recommendation using embeddings and nearest neighbor search](../openai-cookbook/undated-recommendation-using-embeddings-and-nearest-neighbor-search.txt) · OpenAI Cookbook
-- undated · B · [Redis as a context store with Chat Completions](../openai-cookbook/undated-redis-as-a-context-store-with-chat-completions.txt) · OpenAI Cookbook
-- undated · C · [Regression using the embeddings](../openai-cookbook/undated-regression-using-the-embeddings.txt) · OpenAI Cookbook
-- undated · A · [Reinforcement Fine-Tuning for Conversational Reasoning with the OpenAI API](../openai-cookbook/undated-reinforcement-fine-tuning-for-conversational-reasoning-with-the-openai.txt) · OpenAI Cookbook
-- undated · C · [Related resources from around the web](../openai-cookbook/undated-related-resources-from-around-the-web.txt) · OpenAI Cookbook
-- undated · B · [Search reranking with cross-encoders](../openai-cookbook/undated-search-reranking-with-cross-encoders.txt) · OpenAI Cookbook
-- undated · B · [Semantic search with Pinecone and OpenAI](../openai-cookbook/undated-semantic-search-with-pinecone-and-openai.txt) · OpenAI Cookbook
-- undated · B · [Semantic text search using embeddings](../openai-cookbook/undated-semantic-text-search-using-embeddings.txt) · OpenAI Cookbook
-- undated · B · [Synthetic data generation (Part 1)](../openai-cookbook/undated-synthetic-data-generation-part-1.txt) · OpenAI Cookbook
-- undated · A · [Techniques to improve reliability](../openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
-- undated · C · [Transcribing User Audio with a Separate Realtime Request](../openai-cookbook/undated-transcribing-user-audio-with-a-separate-realtime-request.txt) · OpenAI Cookbook
-- undated · C · [Unit test writing using a multi-step prompt with legacy Completions](../openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt-with-legacy-completions.txt) · OpenAI Cookbook
-- undated · B · [Use cases for embeddings](../openai-cookbook/undated-use-cases-for-embeddings.txt) · OpenAI Cookbook
-- undated · C · [User and product embeddings](../openai-cookbook/undated-user-and-product-embeddings.txt) · OpenAI Cookbook
-- undated · C · [Using chained calls for o1 structured outputs](../openai-cookbook/undated-using-chained-calls-for-o1-structured-outputs.txt) · OpenAI Cookbook
-- undated · B · [Using GPT4 Vision with Function Calling](../openai-cookbook/undated-using-gpt4-vision-with-function-calling.txt) · OpenAI Cookbook
-- undated · C · [Using GPT4o mini to tag and caption images](../openai-cookbook/undated-using-gpt4o-mini-to-tag-and-caption-images.txt) · OpenAI Cookbook
-- undated · A · [Using logprobs](../openai-cookbook/undated-using-logprobs.txt) · OpenAI Cookbook
-- undated · C · [Using NVIDIA TensorRT-LLM to run gpt-oss-20b](../openai-cookbook/undated-using-nvidia-tensorrt-llm-to-run-gpt-oss-20b.txt) · OpenAI Cookbook
-- undated · A · [Using reasoning for data validation](../openai-cookbook/undated-using-reasoning-for-data-validation.txt) · OpenAI Cookbook
-- undated · A · [Vision Fine-tuning on GPT-4o for Visual Question Answering](../openai-cookbook/undated-vision-fine-tuning-on-gpt-4o-for-visual-question-answering.txt) · OpenAI Cookbook
-- undated · C · [Web Search and States with Responses API](../openai-cookbook/undated-web-search-and-states-with-responses-api.txt) · OpenAI Cookbook
-- undated · C · [Whisper prompting guide](../openai-cookbook/undated-whisper-prompting-guide.txt) · OpenAI Cookbook
-- undated · C · [Zero-shot classification with embeddings](../openai-cookbook/undated-zero-shot-classification-with-embeddings.txt) · OpenAI Cookbook
+- 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
+- 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
+- 2026-11-17 · S · [What We’ve Learned Building Proactive Agents](../sources/langchain/2026-11-17-what-we-ve-learned-building-proactive-agents.txt) · LangChain
+- 2026-11-16 · S · [From tasks to goals](../sources/langchain/2026-11-16-from-tasks-to-goals.txt) · LangChain
+- 2026-11-14 · A · [Goal Engineering](../sources/langchain/2026-11-14-goal-engineering.txt) · LangChain
+- 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
+- 2026-11-13 · S · [Building strong safety evaluations](../sources/anthropic/2026-11-13-building-strong-safety-evaluations.txt) · Anthropic Engineering
+- 2026-11-09 · S · [What Is Eval-Driven Development? How to Improve AI Agents](../sources/langchain/2026-11-09-what-is-eval-driven-development-how-to-improve-ai-agents.txt) · LangChain
+- 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
+- 2026-11-04 · C · [LangSmith BYOC is now available on AWS, Azure, and Google Cloud](../sources/langchain/2026-11-04-langsmith-byoc-is-now-available-on-aws-azure-and-google-cloud.txt) · LangChain
+- 2026-11-03 · S · [Why human insight is a strategic advantage for building better agents](../sources/langchain/2026-11-03-why-human-insight-is-a-strategic-advantage-for-building-better-agents.txt) · LangChain
+- 2026-11-02 · A · [New context engineering challenges in late 2026](../sources/langchain/2026-11-02-new-context-engineering-challenges-in-late-2026.txt) · LangChain
+- 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
+- 2026-10-08 · A · [Introducing LangSmith Fine-Tuning](../sources/langchain/2026-10-08-introducing-langsmith-fine-tuning.txt) · LangChain
+- 2026-09-19 · S · [Q: How do I know if I can trust my automated eval?](../sources/hamel/2026-09-19-q-how-do-i-know-if-i-can-trust-my-automated-eval.txt) · Hamel Husain
+- 2026-09-01 · S · [Q: How many examples do I need for an eval?](../sources/hamel/2026-09-01-q-how-many-examples-do-i-need-for-an-eval.txt) · Hamel Husain
+- 2026-08-31 · A · [P4: Late Interaction Models For RAG](../sources/hamel/2026-08-31-p4-late-interaction-models-for-rag.txt) · Hamel Husain
+- 2026-08-31 · A · [P6: Context Rot](../sources/hamel/2026-08-31-p6-context-rot.txt) · Hamel Husain
+- 2026-08-31 · A · [P2: Modern IR Evals For RAG](../sources/hamel/2026-08-31-p2-modern-ir-evals-for-rag.txt) · Hamel Husain
+- 2026-08-31 · A · [P3: Optimizing Retrieval with Reasoning Models](../sources/hamel/2026-08-31-p3-optimizing-retrieval-with-reasoning-models.txt) · Hamel Husain
+- 2026-08-31 · A · [P1: I don’t use RAG, I just retrieve documents](../sources/hamel/2026-08-31-p1-i-don-t-use-rag-i-just-retrieve-documents.txt) · Hamel Husain
+- 2026-08-26 · B · [Using LangSmith to Support Fine-tuning](../sources/langchain/2026-08-26-using-langsmith-to-support-fine-tuning.txt) · LangChain
+- 2026-08-14 · A · [Turn Eval Results Into a Better Model](../sources/hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain
+- 2026-08-14 · A · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
+- 2026-08-14 · C · [Open Weight Model Economics](../sources/hamel/2026-08-14-open-weight-model-economics.txt) · Hamel Husain
+- 2026-08-01 · A · [What is an AI agent?](../sources/langchain/2026-08-01-what-is-an-ai-agent.txt) · LangChain
+- 2026-07-21 · C · [vLLM & large models](../sources/hamel/2026-07-21-vllm-large-models.txt) · Hamel Husain
+- 2026-07-21 · C · [Optimizing latency](../sources/hamel/2026-07-21-optimizing-latency.txt) · Hamel Husain
+- 2026-07-20 · C · [Estimating vRAM](../sources/hamel/2026-07-20-estimating-vram.txt) · Hamel Husain
+- 2026-06-24 · A · [Scaling Laws, Carefully](../sources/lilianweng/2026-06-24-scaling-laws-carefully.txt) · Lilian Weng
+- 2026-06-15 · A · [Building a 100x Cheaper Trace Judge with Fireworks](../sources/langchain/2026-06-15-building-a-100x-cheaper-trace-judge-with-fireworks.txt) · LangChain
+- 2026-06-02 · A · [Designing Efficient Verifiers for Legal Agents](../sources/langchain/2026-06-02-designing-efficient-verifiers-for-legal-agents.txt) · LangChain
+- 2026-05-31 · B · [Getting Started with OpenAI Models on Amazon Bedrock](../sources/openai-cookbook/2026-05-31-getting-started-with-openai-models-on-amazon-bedrock.txt) · OpenAI Cookbook
+- 2026-05-07 · C · [Build Live Translation Apps with gpt-realtime-translate](../sources/openai-cookbook/2026-05-07-build-live-translation-apps-with-gpt-realtime-translate.txt) · OpenAI Cookbook
+- 2026-05-05 · A · [LLMs on the command line](../sources/applied-llms/2026-05-05-llms-on-the-command-line.txt) · Applied LLMs
+- 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
+- 2026-04-27 · C · [ChatGPT Enterprise Prompting Guide](../sources/openai-cookbook/2026-04-27-chatgpt-enterprise-prompting-guide.txt) · OpenAI Cookbook
+- 2026-03-26 · A · [The Revenge of the Data Scientist](../sources/hamel/2026-03-26-the-revenge-of-the-data-scientist.txt) · Hamel Husain
+- 2026-03-06 · B · [Getting the Most out of GPT-5.4 for Vision and Document Understanding](../sources/openai-cookbook/2026-03-06-getting-the-most-out-of-gpt-5-4-for-vision-and-document-understanding.txt) · OpenAI Cookbook
+- 2026-01-29 · A · [Image Evals for Image Generation and Editing Use Cases](../sources/openai-cookbook/2026-01-29-image-evals-for-image-generation-and-editing-use-cases.txt) · OpenAI Cookbook
+- 2026-01-21 · A · [Designing AI-resistant technical evaluations](../sources/anthropic/2026-01-21-designing-ai-resistant-technical-evaluations.txt) · Anthropic Engineering
+- 2026-01-09 · S · [Demystifying evals for AI agents](../sources/anthropic/2026-01-09-demystifying-evals-for-ai-agents.txt) · Anthropic Engineering
+- 2025-11-23 · S · [Product Evals in Three Simple Steps](../sources/eugeneyan/2025-11-23-product-evals-in-three-simple-steps.txt) · Eugene Yan
+- 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook
+- 2025-09-29 · S · [Effective context engineering for AI agents](../sources/anthropic/2025-09-29-effective-context-engineering-for-ai-agents.txt) · Anthropic Engineering
+- 2025-09-17 · A · [A postmortem of three recent issues](../sources/anthropic/2025-09-17-a-postmortem-of-three-recent-issues.txt) · Anthropic Engineering
+- 2025-09-14 · C · [Training an LLM-RecSys Hybrid for Steerable Recs with Semantic IDs](../sources/eugeneyan/2025-09-14-training-an-llm-recsys-hybrid-for-steerable-recs-with-semantic-ids.txt) · Eugene Yan
+- 2025-09-11 · A · [Data Organization and Query Routing for RAG Systems](../sources/jxnl/2025-09-11-data-organization-and-query-routing-for-rag-systems.txt) · Jason Liu
+- 2025-09-11 · A · [Encoder Stacking and Multi-Modal Retrieval (Daniel, Superlinked)](../sources/jxnl/2025-09-11-encoder-stacking-and-multi-modal-retrieval-daniel-superlinked.txt) · Jason Liu
+- 2025-09-03 · C · [Standard message content](../sources/langchain/2025-09-03-standard-message-content.txt) · LangChain
+- 2025-08-11 · C · [Verifying gpt-oss implementations](../sources/openai-cookbook/2025-08-11-verifying-gpt-oss-implementations.txt) · OpenAI Cookbook
+- 2025-08-07 · A · [GPT-5 Prompt Migration and Improvement Using the New Optimizer](../sources/openai-cookbook/2025-08-07-gpt-5-prompt-migration-and-improvement-using-the-new-optimizer.txt) · OpenAI Cookbook
+- 2025-08-05 · C · [Fine-tuning with gpt-oss and Hugging Face Transformers](../sources/openai-cookbook/2025-08-05-fine-tuning-with-gpt-oss-and-hugging-face-transformers.txt) · OpenAI Cookbook
+- 2025-08-05 · C · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
+- 2025-08-05 · C · [How to run gpt-oss locally with Ollama](../sources/openai-cookbook/2025-08-05-how-to-run-gpt-oss-locally-with-ollama.txt) · OpenAI Cookbook
+- 2025-08-05 · C · [How to run gpt-oss with Transformers](../sources/openai-cookbook/2025-08-05-how-to-run-gpt-oss-with-transformers.txt) · OpenAI Cookbook
+- 2025-08-05 · C · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
+- 2025-07-27 · B · [Q: What should go in the system prompt vs. the user prompt?](../sources/hamel/2025-07-27-q-what-should-go-in-the-system-prompt-vs-the-user-prompt.txt) · Hamel Husain
+- 2025-07-14 · C · [Expanding](../sources/hamel/2025-07-14-expanding.txt) · Hamel Husain
+- 2025-07-14 · C · [Inferring](../sources/hamel/2025-07-14-inferring.txt) · Hamel Husain
+- 2025-07-14 · B · [The Chat Format](../sources/hamel/2025-07-14-the-chat-format.txt) · Hamel Husain
+- 2025-07-14 · C · [Transforming](../sources/hamel/2025-07-14-transforming.txt) · Hamel Husain
+- 2025-07-14 · B · [Guidelines for Prompting](../sources/hamel/2025-07-14-guidelines-for-prompting.txt) · Hamel Husain
+- 2025-07-14 · C · [Iterative Prompt Development](../sources/hamel/2025-07-14-iterative-prompt-development.txt) · Hamel Husain
+- 2025-07-14 · C · [Summarizing](../sources/hamel/2025-07-14-summarizing.txt) · Hamel Husain
+- 2025-07-14 · C · [Llama-3 Func Calling](../sources/hamel/2025-07-14-llama-3-func-calling.txt) · Hamel Husain
+- 2025-07-14 · A · [Function prompts](../sources/hamel/2025-07-14-function-prompts.txt) · Hamel Husain
+- 2025-07-14 · C · [Max Inference Engine](../sources/hamel/2025-07-14-max-inference-engine.txt) · Hamel Husain
+- 2025-07-14 · C · [Template-free axolotl](../sources/hamel/2025-07-14-template-free-axolotl.txt) · Hamel Husain
+- 2025-07-14 · B · [Dataset Basics](../sources/hamel/2025-07-14-dataset-basics.txt) · Hamel Husain
+- 2025-07-14 · A · [Tokenization Gotchas](../sources/hamel/2025-07-14-tokenization-gotchas.txt) · Hamel Husain
+- 2025-06-22 · S · [Evaluating Long-Context Question & Answer Systems](../sources/eugeneyan/2025-06-22-evaluating-long-context-question-answer-systems.txt) · Eugene Yan
+- 2025-06-06 · A · [Q: How do I choose the right chunk size for my document processing tasks?](../sources/hamel/2025-06-06-q-how-do-i-choose-the-right-chunk-size-for-my-document-processing-task.txt) · Hamel Husain
+- 2025-06-01 · S · [Q: What is the best approach for generating synthetic data?](../sources/hamel/2025-06-01-q-what-is-the-best-approach-for-generating-synthetic-data.txt) · Hamel Husain
+- 2025-05-28 · A · [Q: Can I use the same model for both the main task and evaluation?](../sources/hamel/2025-05-28-q-can-i-use-the-same-model-for-both-the-main-task-and-evaluation.txt) · Hamel Husain
+- 2025-05-01 · A · [Why We Think](../sources/lilianweng/2025-05-01-why-we-think.txt) · Lilian Weng
+- 2025-04-20 · A · [An LLM-as-Judge Won't Save The Product—Fixing Your Process Will](../sources/eugeneyan/2025-04-20-an-llm-as-judge-won-t-save-the-product-fixing-your-process-will.txt) · Eugene Yan
+- 2025-03-24 · S · [A Field Guide to Rapidly Improving AI Products](../sources/hamel/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.txt) · Hamel Husain
+- 2025-03-20 · A · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../sources/anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
+- 2025-03-16 · A · [Improving Recommendation Systems & Search in the Age of LLMs](../sources/eugeneyan/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.txt) · Eugene Yan
+- 2025-03-06 · A · [Fine-Tuning Embedding Models for Enterprise RAG: Lessons from Glean](../sources/jxnl/2025-03-06-fine-tuning-embedding-models-for-enterprise-rag-lessons-from-glean.txt) · Jason Liu
+- 2025-01-28 · A · [Exploring Prompt Optimization](../sources/langchain/2025-01-28-exploring-prompt-optimization.txt) · LangChain
+- 2025-01-22 · A · [10 Foot Guns in Fine-Tuning and Few-Shots](../sources/jxnl/2025-01-22-10-foot-guns-in-fine-tuning-and-few-shots.txt) · Jason Liu
+- 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
+- 2024-11-13 · A · [Promptim: an experimental library for prompt optimization](../sources/langchain/2024-11-13-promptim-an-experimental-library-for-prompt-optimization.txt) · LangChain
+- 2024-10-29 · S · [Using LLM-as-a-Judge For Evaluation: A Complete Guide](../sources/hamel/2024-10-29-using-llm-as-a-judge-for-evaluation-a-complete-guide.txt) · Hamel Husain
+- 2024-10-27 · A · [AlignEval: Building an App to Make Evals Easy, Fun, and Automated](../sources/eugeneyan/2024-10-27-aligneval-building-an-app-to-make-evals-easy-fun-and-automated.txt) · Eugene Yan
+- 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../sources/eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan
+- 2024-07-29 · A · [An Open Course on LLMs, Led by Practitioners](../sources/hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
+- 2024-07-07 · A · [How to Interview and Hire ML/AI Engineers](../sources/eugeneyan/2024-07-07-how-to-interview-and-hire-ml-ai-engineers.txt) · Eugene Yan
+- 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
+- 2024-06-02 · B · [10 Ways to Be Data Illiterate (and How to Avoid Them)](../sources/jxnl/2024-06-02-10-ways-to-be-data-illiterate-and-how-to-avoid-them.txt) · Jason Liu
+- 2024-05-26 · A · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
+- 2024-05-22 · B · [What is prompt optimization?](../sources/jxnl/2024-05-22-what-is-prompt-optimization.txt) · Jason Liu
+- 2024-04-12 · C · [Diffusion Models for Video Generation](../sources/lilianweng/2024-04-12-diffusion-models-for-video-generation.txt) · Lilian Weng
+- 2024-04-11 · C · [Tool Calling with LangChain](../sources/langchain/2024-04-11-tool-calling-with-langchain.txt) · LangChain
+- 2024-03-31 · S · [Task-Specific LLM Evals that Do & Don't Work](../sources/eugeneyan/2024-03-31-task-specific-llm-evals-that-do-don-t-work.txt) · Eugene Yan
+- 2024-03-29 · S · [Your AI Product Needs Evals](../sources/hamel/2024-03-29-your-ai-product-needs-evals.txt) · Hamel Husain
+- 2024-03-27 · A · [Is Fine-Tuning Still Valuable?](../sources/hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
+- 2024-03-26 · C · [Open Source Extraction Service](../sources/langchain/2024-03-26-open-source-extraction-service.txt) · LangChain
+- 2024-03-13 · A · [Multi Needle in a Haystack](../sources/langchain/2024-03-13-multi-needle-in-a-haystack.txt) · LangChain
+- 2024-03-06 · C · [Use Case Accelerant: Extraction Service](../sources/langchain/2024-03-06-use-case-accelerant-extraction-service.txt) · LangChain
+- 2024-02-25 · C · [Don't Mock Machine Learning Models In Unit Tests](../sources/eugeneyan/2024-02-25-don-t-mock-machine-learning-models-in-unit-tests.txt) · Eugene Yan
+- 2024-02-20 · C · [JSON agents with Ollama & LangChain](../sources/langchain/2024-02-20-json-agents-with-ollama-langchain.txt) · LangChain
+- 2024-02-20 · C · [Format your own prompts](../sources/jxnl/2024-02-20-format-your-own-prompts.txt) · Jason Liu
+- 2024-02-14 · A · [Fuck You, Show Me The Prompt.](../sources/hamel/2024-02-14-fuck-you-show-me-the-prompt.txt) · Hamel Husain
+- 2024-02-11 · A · [How to Generate and Use Synthetic Data for Finetuning](../sources/eugeneyan/2024-02-11-how-to-generate-and-use-synthetic-data-for-finetuning.txt) · Eugene Yan
+- 2024-02-05 · A · [Thinking about High-Quality Human Data](../sources/lilianweng/2024-02-05-thinking-about-high-quality-human-data.txt) · Lilian Weng
+- 2024-01-19 · A · [Tips for probabilistic software](../sources/jxnl/2024-01-19-tips-for-probabilistic-software.txt) · Jason Liu
+- 2024-01-11 · C · [How To Debug Axolotl](../sources/hamel/2024-01-11-how-to-debug-axolotl.txt) · Hamel Husain
+- 2024-01-07 · B · [Language Modeling Reading List (to Start Your Paper Club)](../sources/eugeneyan/2024-01-07-language-modeling-reading-list-to-start-your-paper-club.txt) · Eugene Yan
+- 2023-12-20 · A · [Benchmarking Agent Tool Use](../sources/langchain/2023-12-20-benchmarking-agent-tool-use.txt) · LangChain
+- 2023-12-05 · A · [Extraction Benchmarking](../sources/langchain/2023-12-05-extraction-benchmarking.txt) · LangChain
+- 2023-11-21 · B · [Introducing Tuna - A Tool for Rapidly Generating Synthetic Fine-Tuning Datasets](../sources/langchain/2023-11-21-introducing-tuna-a-tool-for-rapidly-generating-synthetic-fine-tuning-d.txt) · LangChain
+- 2023-11-09 · C · [Parallel Function Calling for Structured Data Extraction](../sources/langchain/2023-11-09-parallel-function-calling-for-structured-data-extraction.txt) · LangChain
+- 2023-11-05 · A · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../sources/eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan
+- 2023-10-25 · A · [Adversarial Attacks on LLMs](../sources/lilianweng/2023-10-25-adversarial-attacks-on-llms.txt) · Lilian Weng
+- 2023-10-18 · C · [The Prompt Landscape](../sources/langchain/2023-10-18-the-prompt-landscape.txt) · LangChain
+- 2023-10-16 · C · [Testing Fine Tuned Open Source Models in LangSmith](../sources/langchain/2023-10-16-testing-fine-tuned-open-source-models-in-langsmith.txt) · LangChain
+- 2023-10-10 · A · [Fine-tuning ChatGPT: Surpassing GPT-4 Summarization Performance–A 63% Cost Reduction and 11x Speed Enhancement using Synthetic Data and LangSmith](../sources/langchain/2023-10-10-fine-tuning-chatgpt-surpassing-gpt-4-summarization-performance-a-63-co.txt) · LangChain
+- 2023-09-28 · A · [How "Correct" are LLM Evaluators?](../sources/langchain/2023-09-28-how-correct-are-llm-evaluators.txt) · LangChain
+- 2023-09-26 · C · [Fine-tune your LLMs with LangSmith and Lilac](../sources/langchain/2023-09-26-fine-tune-your-llms-with-langsmith-and-lilac.txt) · LangChain
+- 2023-09-05 · C · [Announcing LangChain Hub](../sources/langchain/2023-09-05-announcing-langchain-hub.txt) · LangChain
+- 2023-09-03 · A · [Evaluation & Hallucination Detection for Abstractive Summaries](../sources/eugeneyan/2023-09-03-evaluation-hallucination-detection-for-abstractive-summaries.txt) · Eugene Yan
+- 2023-08-25 · C · [Chat Loaders: Fine-tune a ChatModel in your Voice](../sources/langchain/2023-08-25-chat-loaders-fine-tune-a-chatmodel-in-your-voice.txt) · LangChain
+- 2023-07-30 · A · [Patterns for Building LLM-based Systems & Products](../sources/eugeneyan/2023-07-30-patterns-for-building-llm-based-systems-products.txt) · Eugene Yan
+- 2023-06-23 · A · [LLM Powered Autonomous Agents](../sources/lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
+- 2023-05-22 · C · [Going Beyond Chatbots: How to Make GPT-4 Output Structured Data Using LangChain](../sources/langchain/2023-05-22-going-beyond-chatbots-how-to-make-gpt-4-output-structured-data-using-l.txt) · LangChain
+- 2023-05-21 · A · [Some Intuition on Attention and the Transformer](../sources/eugeneyan/2023-05-21-some-intuition-on-attention-and-the-transformer.txt) · Eugene Yan
+- 2023-03-19 · C · [LLM-powered Biographies](../sources/eugeneyan/2023-03-19-llm-powered-biographies.txt) · Eugene Yan
+- 2023-03-15 · A · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
+- 2023-03-08 · C · [Prompt Selectors](../sources/langchain/2023-03-08-prompt-selectors.txt) · LangChain
+- 2023-03-06 · C · [Chat Models](../sources/langchain/2023-03-06-chat-models.txt) · LangChain
+- 2023-02-01 · C · [GPTwitter](../sources/langchain/2023-02-01-gptwitter.txt) · LangChain
+- 2023-01-27 · A · [The Transformer Family Version 2.0](../sources/lilianweng/2023-01-27-the-transformer-family-version-2-0.txt) · Lilian Weng
+- 2023-01-10 · A · [Large Transformer Model Inference Optimization](../sources/lilianweng/2023-01-10-large-transformer-model-inference-optimization.txt) · Lilian Weng
+- 2022-12-11 · C · [Autoencoders and Diffusers: A Brief Comparison](../sources/eugeneyan/2022-12-11-autoencoders-and-diffusers-a-brief-comparison.txt) · Eugene Yan
+- 2022-11-27 · C · [Text-to-Image: Diffusion, Text Conditioning, Guidance, Latent Space](../sources/eugeneyan/2022-11-27-text-to-image-diffusion-text-conditioning-guidance-latent-space.txt) · Eugene Yan
+- 2022-09-08 · C · [Some Math behind Neural Tangent Kernel](../sources/lilianweng/2022-09-08-some-math-behind-neural-tangent-kernel.txt) · Lilian Weng
+- 2022-06-09 · C · [Generalized Visual Language Models](../sources/lilianweng/2022-06-09-generalized-visual-language-models.txt) · Lilian Weng
+- 2022-04-15 · B · [Learning with not Enough Data Part 3: Data Generation](../sources/lilianweng/2022-04-15-learning-with-not-enough-data-part-3-data-generation.txt) · Lilian Weng
+- 2022-02-20 · B · [Learning with not Enough Data Part 2: Active Learning](../sources/lilianweng/2022-02-20-learning-with-not-enough-data-part-2-active-learning.txt) · Lilian Weng
+- 2021-12-05 · B · [Learning with not Enough Data Part 1: Semi-Supervised Learning](../sources/lilianweng/2021-12-05-learning-with-not-enough-data-part-1-semi-supervised-learning.txt) · Lilian Weng
+- 2021-09-24 · C · [How to Train Really Large Models on Many GPUs?](../sources/lilianweng/2021-09-24-how-to-train-really-large-models-on-many-gpus.txt) · Lilian Weng
+- 2021-09-19 · A · [The First Rule of Machine Learning: Start without Machine Learning](../sources/eugeneyan/2021-09-19-the-first-rule-of-machine-learning-start-without-machine-learning.txt) · Eugene Yan
+- 2021-08-01 · A · [Bootstrapping Labels via ___ Supervision & Human-In-The-Loop](../sources/eugeneyan/2021-08-01-bootstrapping-labels-via-supervision-human-in-the-loop.txt) · Eugene Yan
+- 2021-07-11 · C · [What are Diffusion Models?](../sources/lilianweng/2021-07-11-what-are-diffusion-models.txt) · Lilian Weng
+- 2021-06-27 · A · [System Design for Recommendations and Search](../sources/eugeneyan/2021-06-27-system-design-for-recommendations-and-search.txt) · Eugene Yan
+- 2021-05-31 · A · [Contrastive Representation Learning](../sources/lilianweng/2021-05-31-contrastive-representation-learning.txt) · Lilian Weng
+- 2021-03-21 · B · [Reducing Toxicity in Language Models](../sources/lilianweng/2021-03-21-reducing-toxicity-in-language-models.txt) · Lilian Weng
+- 2021-01-02 · C · [Controllable Neural Text Generation](../sources/lilianweng/2021-01-02-controllable-neural-text-generation.txt) · Lilian Weng
+- 2020-10-29 · A · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
+- 2020-09-06 · A · [How to Test Machine Learning Code and Systems](../sources/eugeneyan/2020-09-06-how-to-test-machine-learning-code-and-systems.txt) · Eugene Yan
+- 2020-09-04 · C · [Mailbag: Parsing Fields from PDFs—When to Use Machine Learning?](../sources/eugeneyan/2020-09-04-mailbag-parsing-fields-from-pdfs-when-to-use-machine-learning.txt) · Eugene Yan
+- 2020-08-16 · C · [NLP for Supervised Learning - A Brief Survey](../sources/eugeneyan/2020-08-16-nlp-for-supervised-learning-a-brief-survey.txt) · Eugene Yan
+- 2020-08-06 · C · [Neural Architecture Search](../sources/lilianweng/2020-08-06-neural-architecture-search.txt) · Lilian Weng
+- 2020-06-28 · C · [My Notes From Spark+AI Summit 2020 (Application-Agnostic Talks)](../sources/eugeneyan/2020-06-28-my-notes-from-spark-ai-summit-2020-application-agnostic-talks.txt) · Eugene Yan
+- 2020-04-07 · C · [The Transformer Family](../sources/lilianweng/2020-04-07-the-transformer-family.txt) · Lilian Weng
+- 2020-01-29 · C · [Curriculum for Reinforcement Learning](../sources/lilianweng/2020-01-29-curriculum-for-reinforcement-learning.txt) · Lilian Weng
+- 2020-01-13 · C · [Beating the Baseline Recommender with Graph & NLP in Pytorch](../sources/eugeneyan/2020-01-13-beating-the-baseline-recommender-with-graph-nlp-in-pytorch.txt) · Eugene Yan
+- 2020-01-06 · C · [Building a Strong Baseline Recommender in PyTorch, on a Laptop](../sources/eugeneyan/2020-01-06-building-a-strong-baseline-recommender-in-pytorch-on-a-laptop.txt) · Eugene Yan
+- 2019-11-10 · C · [Self-Supervised Representation Learning](../sources/lilianweng/2019-11-10-self-supervised-representation-learning.txt) · Lilian Weng
+- 2019-09-05 · C · [Evolution Strategies](../sources/lilianweng/2019-09-05-evolution-strategies.txt) · Lilian Weng
+- 2019-06-23 · C · [Meta Reinforcement Learning](../sources/lilianweng/2019-06-23-meta-reinforcement-learning.txt) · Lilian Weng
+- 2019-03-14 · C · [Are Deep Neural Networks Dramatically Overfitted?](../sources/lilianweng/2019-03-14-are-deep-neural-networks-dramatically-overfitted.txt) · Lilian Weng
+- 2019-01-31 · C · [Generalized Language Models](../sources/lilianweng/2019-01-31-generalized-language-models.txt) · Lilian Weng
+- 2018-11-30 · C · [Meta-Learning: Learning to Learn Fast](../sources/lilianweng/2018-11-30-meta-learning-learning-to-learn-fast.txt) · Lilian Weng
+- 2018-10-13 · C · [Flow-based Deep Generative Models](../sources/lilianweng/2018-10-13-flow-based-deep-generative-models.txt) · Lilian Weng
+- 2018-08-12 · C · [From Autoencoder to Beta-VAE](../sources/lilianweng/2018-08-12-from-autoencoder-to-beta-vae.txt) · Lilian Weng
+- 2018-06-24 · A · [Attention? Attention!](../sources/lilianweng/2018-06-24-attention-attention.txt) · Lilian Weng
+- 2018-05-05 · C · [Implementing Deep Reinforcement Learning Models with Tensorflow + OpenAI Gym](../sources/lilianweng/2018-05-05-implementing-deep-reinforcement-learning-models-with-tensorflow-openai.txt) · Lilian Weng
+- 2018-04-08 · C · [Policy Gradient Algorithms](../sources/lilianweng/2018-04-08-policy-gradient-algorithms.txt) · Lilian Weng
+- 2018-02-19 · C · [A (Long) Peek into Reinforcement Learning](../sources/lilianweng/2018-02-19-a-long-peek-into-reinforcement-learning.txt) · Lilian Weng
+- 2017-12-15 · C · [Object Detection for Dummies Part 2: CNN, DPM and Overfeat](../sources/lilianweng/2017-12-15-object-detection-for-dummies-part-2-cnn-dpm-and-overfeat.txt) · Lilian Weng
+- 2017-10-15 · C · [Learning Word Embedding](../sources/lilianweng/2017-10-15-learning-word-embedding.txt) · Lilian Weng
+- 2017-09-28 · C · [Anatomize Deep Learning with Information Theory](../sources/lilianweng/2017-09-28-anatomize-deep-learning-with-information-theory.txt) · Lilian Weng
+- 2017-08-20 · C · [From GAN to WGAN](../sources/lilianweng/2017-08-20-from-gan-to-wgan.txt) · Lilian Weng
+- 2017-08-01 · C · [How to Explain the Prediction of a Machine Learning Model?](../sources/lilianweng/2017-08-01-how-to-explain-the-prediction-of-a-machine-learning-model.txt) · Lilian Weng
+- 2017-07-08 · C · [Predict Stock Prices Using RNN: Part 1](../sources/lilianweng/2017-07-08-predict-stock-prices-using-rnn-part-1.txt) · Lilian Weng
+- 2017-06-21 · C · [An Overview of Deep Learning for Curious People](../sources/lilianweng/2017-06-21-an-overview-of-deep-learning-for-curious-people.txt) · Lilian Weng
+- undated · C · [Addressing transcription misspellings: prompt vs post-processing](../sources/openai-cookbook/undated-addressing-transcription-misspellings-prompt-vs-post-processing.txt) · OpenAI Cookbook
+- undated · C · [Azure embeddings example](../sources/openai-cookbook/undated-azure-embeddings-example.txt) · OpenAI Cookbook
+- undated · C · [Azure functions example](../sources/openai-cookbook/undated-azure-functions-example.txt) · OpenAI Cookbook
+- undated · B · [Batch processing with the Batch API](../sources/openai-cookbook/undated-batch-processing-with-the-batch-api.txt) · OpenAI Cookbook
+- undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
+- undated · S · [Building resilient prompts using an evaluation flywheel](../sources/openai-cookbook/undated-building-resilient-prompts-using-an-evaluation-flywheel.txt) · OpenAI Cookbook
+- undated · C · [Classification using embeddings](../sources/openai-cookbook/undated-classification-using-embeddings.txt) · OpenAI Cookbook
+- undated · B · [Clustering for transaction classification](../sources/openai-cookbook/undated-clustering-for-transaction-classification.txt) · OpenAI Cookbook
+- undated · B · [Clustering](../sources/openai-cookbook/undated-clustering.txt) · OpenAI Cookbook
+- undated · C · [Comparing Speech-to-Text Methods with the OpenAI API](../sources/openai-cookbook/undated-comparing-speech-to-text-methods-with-the-openai-api.txt) · OpenAI Cookbook
+- undated · B · [Context Summarization with Realtime API](../sources/openai-cookbook/undated-context-summarization-with-realtime-api.txt) · OpenAI Cookbook
+- undated · S · [Custom LLM as a Judge to Detect Hallucinations with Braintrust](../sources/openai-cookbook/undated-custom-llm-as-a-judge-to-detect-hallucinations-with-braintrust.txt) · OpenAI Cookbook
+- undated · A · [Customizing embeddings](../sources/openai-cookbook/undated-customizing-embeddings.txt) · OpenAI Cookbook
+- undated · C · [Data Extraction and Transformation in ELT Workflows using GPT-4o as an OCR Alternative](../sources/openai-cookbook/undated-data-extraction-and-transformation-in-elt-workflows-using-gpt-4o-as-an.txt) · OpenAI Cookbook
+- undated · B · [Data preparation and analysis for chat model fine-tuning](../sources/openai-cookbook/undated-data-preparation-and-analysis-for-chat-model-fine-tuning.txt) · OpenAI Cookbook
+- undated · A · [Developing Hallucination Guardrails](../sources/openai-cookbook/undated-developing-hallucination-guardrails.txt) · OpenAI Cookbook
+- undated · B · [Embedding texts that are longer than the model's maximum context length](../sources/openai-cookbook/undated-embedding-texts-that-are-longer-than-the-model-s-maximum-context-lengt.txt) · OpenAI Cookbook
+- undated · B · [Enhance your prompts with meta prompting](../sources/openai-cookbook/undated-enhance-your-prompts-with-meta-prompting.txt) · OpenAI Cookbook
+- undated · A · [Evals API Use-case - Bulk model and prompt experimentation](../sources/openai-cookbook/undated-evals-api-use-case-bulk-model-and-prompt-experimentation.txt) · OpenAI Cookbook
+- undated · A · [Evals API Use-case - Responses Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-responses-evaluation.txt) · OpenAI Cookbook
+- undated · A · [Evals API Use-case - Structured Outputs Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-structured-outputs-evaluation.txt) · OpenAI Cookbook
+- undated · A · [Exploring Model Graders for Reinforcement Fine-Tuning](../sources/openai-cookbook/undated-exploring-model-graders-for-reinforcement-fine-tuning.txt) · OpenAI Cookbook
+- undated · C · [Fine-tune gpt-oss for better Korean language performance](../sources/openai-cookbook/undated-fine-tune-gpt-oss-for-better-korean-language-performance.txt) · OpenAI Cookbook
+- undated · B · [Fine-Tuned Q&A - train](../sources/openai-cookbook/undated-fine-tuned-q-a-train.txt) · OpenAI Cookbook
+- undated · C · [Fine tuning classification example](../sources/openai-cookbook/undated-fine-tuning-classification-example.txt) · OpenAI Cookbook
+- undated · A · [Fine tuning for function calling](../sources/openai-cookbook/undated-fine-tuning-for-function-calling.txt) · OpenAI Cookbook
+- undated · A · [Fine-Tuning for retrieval augmented generation (RAG) with Qdrant](../sources/openai-cookbook/undated-fine-tuning-for-retrieval-augmented-generation-rag-with-qdrant.txt) · OpenAI Cookbook
+- undated · C · [Fine-tuning OpenAI models with Weights & Biases](../sources/openai-cookbook/undated-fine-tuning-openai-models-with-weights-biases.txt) · OpenAI Cookbook
+- undated · A · [Fine-Tuning Techniques - Choosing Between SFT, DPO, and RFT (With a Guide to DPO)](../sources/openai-cookbook/undated-fine-tuning-techniques-choosing-between-sft-dpo-and-rft-with-a-guide-t.txt) · OpenAI Cookbook
+- undated · A · [Getting Started with OpenAI Evals](../sources/openai-cookbook/undated-getting-started-with-openai-evals.txt) · OpenAI Cookbook
+- undated · A · [GPT-4.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook
+- undated · B · [GPT-5.2 Prompting Guide](../sources/openai-cookbook/undated-gpt-5-2-prompting-guide.txt) · OpenAI Cookbook
+- undated · B · [GPT-5 New Params and Tools](../sources/openai-cookbook/undated-gpt-5-new-params-and-tools.txt) · OpenAI Cookbook
+- undated · A · [GPT-5 prompting guide](../sources/openai-cookbook/undated-gpt-5-prompting-guide.txt) · OpenAI Cookbook
+- undated · A · [GPT-5 Troubleshooting Guide](../sources/openai-cookbook/undated-gpt-5-troubleshooting-guide.txt) · OpenAI Cookbook
+- undated · A · [Handling Function Calls with Reasoning Models](../sources/openai-cookbook/undated-handling-function-calls-with-reasoning-models.txt) · OpenAI Cookbook
+- undated · C · [How to automate AWS tasks with function calling](../sources/openai-cookbook/undated-how-to-automate-aws-tasks-with-function-calling.txt) · OpenAI Cookbook
+- undated · C · [How to count tokens with Tiktoken](../sources/openai-cookbook/undated-how-to-count-tokens-with-tiktoken.txt) · OpenAI Cookbook
+- undated · A · [How to evaluate LLMs for SQL generation](../sources/openai-cookbook/undated-how-to-evaluate-llms-for-sql-generation.txt) · OpenAI Cookbook
+- undated · C · [How to fine-tune chat models](../sources/openai-cookbook/undated-how-to-fine-tune-chat-models.txt) · OpenAI Cookbook
+- undated · C · [How to format inputs to ChatGPT models](../sources/openai-cookbook/undated-how-to-format-inputs-to-chatgpt-models.txt) · OpenAI Cookbook
+- undated · B · [How to make your completions outputs consistent with the new seed parameter](../sources/openai-cookbook/undated-how-to-make-your-completions-outputs-consistent-with-the-new-seed-para.txt) · OpenAI Cookbook
+- undated · C · [How to run gpt-oss-20b on Google Colab](../sources/openai-cookbook/undated-how-to-run-gpt-oss-20b-on-google-colab.txt) · OpenAI Cookbook
+- undated · C · [How to run gpt-oss locally with LM Studio](../sources/openai-cookbook/undated-how-to-run-gpt-oss-locally-with-lm-studio.txt) · OpenAI Cookbook
+- undated · C · [How to run gpt-oss with vLLM](../sources/openai-cookbook/undated-how-to-run-gpt-oss-with-vllm.txt) · OpenAI Cookbook
+- undated · B · [How to stream completions](../sources/openai-cookbook/undated-how-to-stream-completions.txt) · OpenAI Cookbook
+- undated · C · [How to work with large language models](../sources/openai-cookbook/undated-how-to-work-with-large-language-models.txt) · OpenAI Cookbook
+- undated · C · [Introduction to GPT-4o and GPT-4o mini](../sources/openai-cookbook/undated-introduction-to-gpt-4o-and-gpt-4o-mini.txt) · OpenAI Cookbook
+- undated · A · [Introduction to Structured Outputs](../sources/openai-cookbook/undated-introduction-to-structured-outputs.txt) · OpenAI Cookbook
+- undated · C · [Leveraging model distillation to fine-tune a model](../sources/openai-cookbook/undated-leveraging-model-distillation-to-fine-tune-a-model.txt) · OpenAI Cookbook
+- undated · C · [Multi-Language One-Way Translation with the Realtime API](../sources/openai-cookbook/undated-multi-language-one-way-translation-with-the-realtime-api.txt) · OpenAI Cookbook
+- undated · B · [Multiclass Classification for Transactions](../sources/openai-cookbook/undated-multiclass-classification-for-transactions.txt) · OpenAI Cookbook
+- undated · C · [Named Entity Recognition to Enrich Text](../sources/openai-cookbook/undated-named-entity-recognition-to-enrich-text.txt) · OpenAI Cookbook
+- undated · A · [o3/o4-mini Function Calling Guide](../sources/openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
+- undated · A · [Optimize Prompts](../sources/openai-cookbook/undated-optimize-prompts.txt) · OpenAI Cookbook
+- undated · A · [Orchestrating Agents: Routines and Handoffs](../sources/openai-cookbook/undated-orchestrating-agents-routines-and-handoffs.txt) · OpenAI Cookbook
+- undated · C · [Philosophy with vector embeddings, OpenAI and Cassandra / Astra DB](../sources/openai-cookbook/undated-philosophy-with-vector-embeddings-openai-and-cassandra-astra-db.txt) · OpenAI Cookbook
+- undated · C · [Processing and narrating a video with GPT-4.1-mini's visual capabilities and GPT-4o TTS API](../sources/openai-cookbook/undated-processing-and-narrating-a-video-with-gpt-4-1-mini-s-visual-capabiliti.txt) · OpenAI Cookbook
+- undated · A · [Prompt Caching 101](../sources/openai-cookbook/undated-prompt-caching-101.txt) · OpenAI Cookbook
+- undated · A · [Prompt Caching 201](../sources/openai-cookbook/undated-prompt-caching-201.txt) · OpenAI Cookbook
+- undated · A · [Prompt Migration Guide](../sources/openai-cookbook/undated-prompt-migration-guide.txt) · OpenAI Cookbook
+- undated · A · [Question answering using a search API and re-ranking](../sources/openai-cookbook/undated-question-answering-using-a-search-api-and-re-ranking.txt) · OpenAI Cookbook
+- undated · A · [Question answering using embeddings-based search](../sources/openai-cookbook/undated-question-answering-using-embeddings-based-search.txt) · OpenAI Cookbook
+- undated · A · [Realtime Prompting Guide](../sources/openai-cookbook/undated-realtime-prompting-guide.txt) · OpenAI Cookbook
+- undated · B · [Recommendation using embeddings and nearest neighbor search](../sources/openai-cookbook/undated-recommendation-using-embeddings-and-nearest-neighbor-search.txt) · OpenAI Cookbook
+- undated · B · [Redis as a context store with Chat Completions](../sources/openai-cookbook/undated-redis-as-a-context-store-with-chat-completions.txt) · OpenAI Cookbook
+- undated · C · [Regression using the embeddings](../sources/openai-cookbook/undated-regression-using-the-embeddings.txt) · OpenAI Cookbook
+- undated · A · [Reinforcement Fine-Tuning for Conversational Reasoning with the OpenAI API](../sources/openai-cookbook/undated-reinforcement-fine-tuning-for-conversational-reasoning-with-the-openai.txt) · OpenAI Cookbook
+- undated · C · [Related resources from around the web](../sources/openai-cookbook/undated-related-resources-from-around-the-web.txt) · OpenAI Cookbook
+- undated · B · [Search reranking with cross-encoders](../sources/openai-cookbook/undated-search-reranking-with-cross-encoders.txt) · OpenAI Cookbook
+- undated · B · [Semantic search with Pinecone and OpenAI](../sources/openai-cookbook/undated-semantic-search-with-pinecone-and-openai.txt) · OpenAI Cookbook
+- undated · B · [Semantic text search using embeddings](../sources/openai-cookbook/undated-semantic-text-search-using-embeddings.txt) · OpenAI Cookbook
+- undated · B · [Synthetic data generation (Part 1)](../sources/openai-cookbook/undated-synthetic-data-generation-part-1.txt) · OpenAI Cookbook
+- undated · A · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
+- undated · C · [Transcribing User Audio with a Separate Realtime Request](../sources/openai-cookbook/undated-transcribing-user-audio-with-a-separate-realtime-request.txt) · OpenAI Cookbook
+- undated · C · [Unit test writing using a multi-step prompt with legacy Completions](../sources/openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt-with-legacy-completions.txt) · OpenAI Cookbook
+- undated · B · [Use cases for embeddings](../sources/openai-cookbook/undated-use-cases-for-embeddings.txt) · OpenAI Cookbook
+- undated · C · [User and product embeddings](../sources/openai-cookbook/undated-user-and-product-embeddings.txt) · OpenAI Cookbook
+- undated · C · [Using chained calls for o1 structured outputs](../sources/openai-cookbook/undated-using-chained-calls-for-o1-structured-outputs.txt) · OpenAI Cookbook
+- undated · B · [Using GPT4 Vision with Function Calling](../sources/openai-cookbook/undated-using-gpt4-vision-with-function-calling.txt) · OpenAI Cookbook
+- undated · C · [Using GPT4o mini to tag and caption images](../sources/openai-cookbook/undated-using-gpt4o-mini-to-tag-and-caption-images.txt) · OpenAI Cookbook
+- undated · A · [Using logprobs](../sources/openai-cookbook/undated-using-logprobs.txt) · OpenAI Cookbook
+- undated · C · [Using NVIDIA TensorRT-LLM to run gpt-oss-20b](../sources/openai-cookbook/undated-using-nvidia-tensorrt-llm-to-run-gpt-oss-20b.txt) · OpenAI Cookbook
+- undated · A · [Using reasoning for data validation](../sources/openai-cookbook/undated-using-reasoning-for-data-validation.txt) · OpenAI Cookbook
+- undated · A · [Vision Fine-tuning on GPT-4o for Visual Question Answering](../sources/openai-cookbook/undated-vision-fine-tuning-on-gpt-4o-for-visual-question-answering.txt) · OpenAI Cookbook
+- undated · C · [Web Search and States with Responses API](../sources/openai-cookbook/undated-web-search-and-states-with-responses-api.txt) · OpenAI Cookbook
+- undated · C · [Whisper prompting guide](../sources/openai-cookbook/undated-whisper-prompting-guide.txt) · OpenAI Cookbook
+- undated · C · [Zero-shot classification with embeddings](../sources/openai-cookbook/undated-zero-shot-classification-with-embeddings.txt) · OpenAI Cookbook

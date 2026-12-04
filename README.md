@@ -1,20 +1,20 @@
 # AI blog texts
 
-Plain text of every article collected by AI Blog Viewer, one folder per source.
+Plain text of every article collected by AI Blog Viewer, one folder per source under `sources/`.
 Each file in `categories/` lists the articles in that category, linking to their text files.
 An article can be in several categories. Articles still waiting for analysis are in no category yet.
 
 ## Sources
 
-- [Anthropic Engineering](anthropic/) · 29 articles
-- [Applied LLMs](applied-llms/) · 3 articles
-- [Eugene Yan](eugeneyan/) · 183 articles
-- [Hamel Husain](hamel/) · 145 articles
-- [Jason Liu](jxnl/) · 125 articles
-- [LangChain](langchain/) · 568 articles
-- [Lilian Weng](lilianweng/) · 52 articles
-- [Manus](manus/) · 122 articles
-- [OpenAI Cookbook](openai-cookbook/) · 325 articles
+- [Anthropic Engineering](sources/anthropic/) · 29 articles
+- [Applied LLMs](sources/applied-llms/) · 3 articles
+- [Eugene Yan](sources/eugeneyan/) · 183 articles
+- [Hamel Husain](sources/hamel/) · 145 articles
+- [Jason Liu](sources/jxnl/) · 125 articles
+- [LangChain](sources/langchain/) · 568 articles
+- [Lilian Weng](sources/lilianweng/) · 52 articles
+- [Manus](sources/manus/) · 122 articles
+- [OpenAI Cookbook](sources/openai-cookbook/) · 325 articles
 
 ## Categories
 

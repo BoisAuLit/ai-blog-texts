@@ -2,442 +2,442 @@
 
 439 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
-- 2026-12-03 · C · [Toward goal-oriented agent improvement with LangSmith Engine](../langchain/2026-12-03-toward-goal-oriented-agent-improvement-with-langsmith-engine.txt) · LangChain
-- 2026-11-28 · A · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
-- 2026-11-25 · S · [The Agent Lake](../langchain/2026-11-25-the-agent-lake.txt) · LangChain
-- 2026-11-25 · S · [How We Achieved ISO 42001 with LangSmith](../langchain/2026-11-25-how-we-achieved-iso-42001-with-langsmith.txt) · LangChain
-- 2026-11-25 · S · [Migrating our Messages API to Rust](../anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
-- 2026-11-21 · S · [How to build a knowledge factory for AI agents](../langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
-- 2026-11-20 · S · [Why agent governance starts with observability](../langchain/2026-11-20-why-agent-governance-starts-with-observability.txt) · LangChain
-- 2026-11-19 · A · [LangSmith Tool Gateway: Secure, governed tool use for agents](../langchain/2026-11-19-langsmith-tool-gateway-secure-governed-tool-use-for-agents.txt) · LangChain
-- 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
-- 2026-11-17 · S · [What We’ve Learned Building Proactive Agents](../langchain/2026-11-17-what-we-ve-learned-building-proactive-agents.txt) · LangChain
-- 2026-11-16 · S · [From tasks to goals](../langchain/2026-11-16-from-tasks-to-goals.txt) · LangChain
-- 2026-11-16 · C · [Why we rebuilt LangSmith around the agent](../langchain/2026-11-16-why-we-rebuilt-langsmith-around-the-agent.txt) · LangChain
-- 2026-11-14 · A · [Goal Engineering](../langchain/2026-11-14-goal-engineering.txt) · LangChain
-- 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
-- 2026-11-13 · S · [Building strong safety evaluations](../anthropic/2026-11-13-building-strong-safety-evaluations.txt) · Anthropic Engineering
-- 2026-11-12 · C · [How our GTM Agent builds consistent, high-quality sales artifacts](../langchain/2026-11-12-how-our-gtm-agent-builds-consistent-high-quality-sales-artifacts.txt) · LangChain
-- 2026-11-09 · S · [What Is Eval-Driven Development? How to Improve AI Agents](../langchain/2026-11-09-what-is-eval-driven-development-how-to-improve-ai-agents.txt) · LangChain
-- 2026-11-06 · S · [The components of agent memory](../anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
-- 2026-11-05 · C · [Agents Are Going Async](../langchain/2026-11-05-agents-are-going-async.txt) · LangChain
-- 2026-11-03 · A · [How We Optimized Browser Use for Deep Agents](../langchain/2026-11-03-how-we-optimized-browser-use-for-deep-agents.txt) · LangChain
-- 2026-11-03 · S · [Why human insight is a strategic advantage for building better agents](../langchain/2026-11-03-why-human-insight-is-a-strategic-advantage-for-building-better-agents.txt) · LangChain
-- 2026-11-02 · A · [New context engineering challenges in late 2026](../langchain/2026-11-02-new-context-engineering-challenges-in-late-2026.txt) · LangChain
-- 2026-10-30 · C · [Managed Deep Agents v0.10: Browser Use and Async Subagents](../langchain/2026-10-30-managed-deep-agents-v0-10-browser-use-and-async-subagents.txt) · LangChain
-- 2026-10-29 · C · [Browser Use in Managed Deep Agents](../langchain/2026-10-29-browser-use-in-managed-deep-agents.txt) · LangChain
-- 2026-10-29 · A · [How We Built LangChain’s Paid Media Agent](../langchain/2026-10-29-how-we-built-langchain-s-paid-media-agent.txt) · LangChain
-- 2026-10-29 · A · [How We Built Our Design Agent](../langchain/2026-10-29-how-we-built-our-design-agent.txt) · LangChain
-- 2026-10-29 · C · [The Art of Loop Engineering](../langchain/2026-10-29-the-art-of-loop-engineering.txt) · LangChain
-- 2026-10-28 · A · [Context Engineering with Deep Agents: How To Remember Without Keeping Everything In Context](../langchain/2026-10-28-context-engineering-with-deep-agents-how-to-remember-without-keeping-e.txt) · LangChain
-- 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
-- 2026-10-28 · C · [How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Deep Agents](../langchain/2026-10-28-how-to-build-proactive-always-on-agents-with-the-schedules-sdk-in-mana.txt) · LangChain
-- 2026-10-26 · A · [Context Engineering (Agent Memory) for AI Agents Starts with Retrieval](../langchain/2026-10-26-context-engineering-agent-memory-for-ai-agents-starts-with-retrieval.txt) · LangChain
-- 2026-10-26 · A · [The five components of building a "company harness"](../langchain/2026-10-26-the-five-components-of-building-a-company-harness.txt) · LangChain
-- 2026-10-19 · A · [How Numan Built an Eval-First AI Health Coach with LangGraph and LangSmith](../langchain/2026-10-19-how-numan-built-an-eval-first-ai-health-coach-with-langgraph-and-langs.txt) · LangChain
-- 2026-10-15 · A · [The Most Common Questions About Agent Evals, Answered](../langchain/2026-10-15-the-most-common-questions-about-agent-evals-answered.txt) · LangChain
-- 2026-10-13 · A · [Context Management for Deep Agents](../langchain/2026-10-13-context-management-for-deep-agents.txt) · LangChain
-- 2026-10-13 · C · [Deep Agents Deploy: an open alternative to Claude Managed Agents](../langchain/2026-10-13-deep-agents-deploy-an-open-alternative-to-claude-managed-agents.txt) · LangChain
-- 2026-10-13 · A · [Improving Deep Agents with harness engineering](../langchain/2026-10-13-improving-deep-agents-with-harness-engineering.txt) · LangChain
-- 2026-10-13 · A · [MCP in LangChain: Stateless Protocol, Elicitation, and More!](../langchain/2026-10-13-mcp-in-langchain-stateless-protocol-elicitation-and-more.txt) · LangChain
-- 2026-10-13 · B · [Open Models have crossed a threshold](../langchain/2026-10-13-open-models-have-crossed-a-threshold.txt) · LangChain
-- 2026-10-13 · A · [Open SWE: An Open-Source Framework for Internal Coding Agents](../langchain/2026-10-13-open-swe-an-open-source-framework-for-internal-coding-agents.txt) · LangChain
-- 2026-10-13 · C · [Building Long-Running Agents with ScaleDown and Deep Agents](../langchain/2026-10-13-building-long-running-agents-with-scaledown-and-deep-agents.txt) · LangChain
-- 2026-10-13 · A · [Redesigning source control at Anthropic](../anthropic/2026-10-13-redesigning-source-control-at-anthropic.txt) · Anthropic Engineering
-- 2026-10-09 · A · [How to Build a Model Router in the Harness](../langchain/2026-10-09-how-to-build-a-model-router-in-the-harness.txt) · LangChain
-- 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
-- 2026-10-08 · A · [Agents that can pay: building Restock with Stripe's Link and Managed Deep Agents](../langchain/2026-10-08-agents-that-can-pay-building-restock-with-stripe-s-link-and-managed-de.txt) · LangChain
-- 2026-10-08 · A · [Introducing LangSmith Fine-Tuning](../langchain/2026-10-08-introducing-langsmith-fine-tuning.txt) · LangChain
-- 2026-10-08 · C · [Managed Deep Agents delivers a better user experience for agents in production](../langchain/2026-10-08-managed-deep-agents-delivers-a-better-user-experience-for-agents-in-pr.txt) · LangChain
-- 2026-10-08 · A · [Revamping Skills in Deep Agents](../langchain/2026-10-08-revamping-skills-in-deep-agents.txt) · LangChain
-- 2026-10-07 · C · [What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions](../langchain/2026-10-07-what-s-new-in-managed-deep-agents-schedules-per-run-configuration-and.txt) · LangChain
-- 2026-10-01 · C · [What Is Jev? A Guide to TypeSafe AI’s System One Model](../langchain/2026-10-01-what-is-jev-a-guide-to-typesafe-ai-s-system-one-model.txt) · LangChain
-- 2026-09-29 · B · [Run Agents API sandboxes on AWS Lambda MicroVMs](../openai-cookbook/2026-09-29-run-agents-api-sandboxes-on-aws-lambda-microvms.txt) · OpenAI Cookbook
-- 2026-09-28 · C · [Building Production Agents with Jev and LangGraph](../langchain/2026-09-28-building-production-agents-with-jev-and-langgraph.txt) · LangChain
-- 2026-09-28 · C · [New in LangSmith: Engine v2, Managed Deep Agents, Fine-Tuning, and more](../langchain/2026-09-28-new-in-langsmith-engine-v2-managed-deep-agents-fine-tuning-and-more.txt) · LangChain
-- 2026-09-24 · C · [Trajectories now in LangSmith: A readable view of every agent session](../langchain/2026-09-24-trajectories-now-in-langsmith-a-readable-view-of-every-agent-session.txt) · LangChain
-- 2026-09-23 · A · [Harness-aware evaluation of plugins](../openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook
-- 2026-09-18 · S · [AI Evals: Everything You Need to Know](../hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
-- 2026-09-17 · A · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
-- 2026-09-16 · A · [Scaling Agents in Healthcare & Life Sciences: Lessons from Madrigal Pharmaceuticals, Abridge, and Vizient](../langchain/2026-09-16-scaling-agents-in-healthcare-life-sciences-lessons-from-madrigal-pharm.txt) · LangChain
-- 2026-09-15 · A · [Scaling Agents in Europe & The Middle East: Lessons from Schneider Electric, Vodafone, and monday.com](../langchain/2026-09-15-scaling-agents-in-europe-the-middle-east-lessons-from-schneider-electr.txt) · LangChain
-- 2026-09-14 · A · [How we built LangChain’s GTM Agent](../langchain/2026-09-14-how-we-built-langchain-s-gtm-agent.txt) · LangChain
-- 2026-09-14 · A · [Optimizing Customer Support Agents for Cost and Quality](../openai-cookbook/2026-09-14-optimizing-customer-support-agents-for-cost-and-quality.txt) · OpenAI Cookbook
-- 2026-09-13 · A · [Q: How do you review a trace that is really large?](../hamel/2026-09-13-q-how-do-you-review-a-trace-that-is-really-large.txt) · Hamel Husain
-- 2026-09-10 · B · [Build a data analyst with the Agents API](../openai-cookbook/2026-09-10-build-a-data-analyst-with-the-agents-api.txt) · OpenAI Cookbook
-- 2026-09-10 · B · [Build a Slack bot with the Agents API](../openai-cookbook/2026-09-10-build-a-slack-bot-with-the-agents-api.txt) · OpenAI Cookbook
-- 2026-09-10 · B · [Build an SRE agent for incident response](../openai-cookbook/2026-09-10-build-an-sre-agent-for-incident-response.txt) · OpenAI Cookbook
-- 2026-09-10 · A · [GPT-Live evaluation guide](../openai-cookbook/2026-09-10-gpt-live-evaluation-guide.txt) · OpenAI Cookbook
-- 2026-09-08 · A · [Organizing Context in a Multi-Agent Harness](../langchain/2026-09-08-organizing-context-in-a-multi-agent-harness.txt) · LangChain
-- 2026-09-03 · A · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a.txt) · OpenAI Cookbook
-- 2026-08-31 · A · [P5: RAG with Multiple Representations](../hamel/2026-08-31-p5-rag-with-multiple-representations.txt) · Hamel Husain
-- 2026-08-31 · A · [P6: Context Rot](../hamel/2026-08-31-p6-context-rot.txt) · Hamel Husain
-- 2026-08-31 · A · [Inspect AI, An OSS Python Library For LLM Evals](../hamel/2026-08-31-inspect-ai-an-oss-python-library-for-llm-evals.txt) · Hamel Husain
-- 2026-08-31 · A · [How to Process Documents at Scale with LLMs](../hamel/2026-08-31-how-to-process-documents-at-scale-with-llms.txt) · Hamel Husain
-- 2026-08-26 · C · [Announcing LangGraph v0.1 & LangGraph Cloud: Running agents at scale, reliably](../langchain/2026-08-26-announcing-langgraph-v0-1-langgraph-cloud-running-agents-at-scale-reli.txt) · LangChain
-- 2026-08-26 · C · [LangChain's Second Birthday](../langchain/2026-08-26-langchain-s-second-birthday.txt) · LangChain
-- 2026-08-26 · C · [LangChain State of AI 2024 Report](../langchain/2026-08-26-langchain-state-of-ai-2024-report.txt) · LangChain
-- 2026-08-26 · C · [Reflections on Three Years of Building LangChain](../langchain/2026-08-26-reflections-on-three-years-of-building-langchain.txt) · LangChain
-- 2026-08-26 · A · [Why We Rebuilt LangChain’s Chatbot and What We Learned](../langchain/2026-08-26-why-we-rebuilt-langchain-s-chatbot-and-what-we-learned.txt) · LangChain
-- 2026-08-26 · C · [AI Agent Latency 101: How do I speed up my AI agent?](../langchain/2026-08-26-ai-agent-latency-101-how-do-i-speed-up-my-ai-agent.txt) · LangChain
-- 2026-08-26 · C · [LangGraph Platform is now Generally Available: Deploy & manage long-running, stateful Agents](../langchain/2026-08-26-langgraph-platform-is-now-generally-available-deploy-manage-long-runni.txt) · LangChain
-- 2026-08-26 · A · [Agent observability needs feedback to power learning](../langchain/2026-08-26-agent-observability-needs-feedback-to-power-learning.txt) · LangChain
-- 2026-08-26 · A · [Build an Auditable VC Research Agent with Perplexity](../langchain/2026-08-26-build-an-auditable-vc-research-agent-with-perplexity.txt) · LangChain
-- 2026-08-26 · C · [Building a company due diligence Agent with Deep Agents](../langchain/2026-08-26-building-a-company-due-diligence-agent-with-deep-agents.txt) · LangChain
-- 2026-08-26 · C · [EU Macroeconomic Analysis with Deep Agents and You.com](../langchain/2026-08-26-eu-macroeconomic-analysis-with-deep-agents-and-you-com.txt) · LangChain
-- 2026-08-26 · A · [How Candidly Built State-Aware Agent Harnesses in LangSmith](../langchain/2026-08-26-how-candidly-built-state-aware-agent-harnesses-in-langsmith.txt) · LangChain
-- 2026-08-26 · C · [How Harmonic Rebuilt Scout on Deep Agents and 4x'd Retention](../langchain/2026-08-26-how-harmonic-rebuilt-scout-on-deep-agents-and-4x-d-retention.txt) · LangChain
-- 2026-08-26 · C · [How to design an Agent for Production](../langchain/2026-08-26-how-to-design-an-agent-for-production.txt) · LangChain
-- 2026-08-26 · A · [LangSmith Engine: How We Built an Agent for Improving Agents](../langchain/2026-08-26-langsmith-engine-how-we-built-an-agent-for-improving-agents.txt) · LangChain
-- 2026-08-26 · A · [OpenAI's Bet on a Cognitive Architecture](../langchain/2026-08-26-openai-s-bet-on-a-cognitive-architecture.txt) · LangChain
-- 2026-08-26 · C · [Autonomous Agents & Agent Simulations](../langchain/2026-08-26-autonomous-agents-agent-simulations.txt) · LangChain
-- 2026-08-26 · C · [Automating Web Research](../langchain/2026-08-26-automating-web-research.txt) · LangChain
-- 2026-08-26 · B · [Plan-and-Execute Agents](../langchain/2026-08-26-plan-and-execute-agents.txt) · LangChain
-- 2026-08-25 · A · [How We Build Agent Environments & Tasks](../langchain/2026-08-25-how-we-build-agent-environments-tasks.txt) · LangChain
-- 2026-08-25 · A · [Building Self-Correcting Memory in OpenWiki](../langchain/2026-08-25-building-self-correcting-memory-in-openwiki.txt) · LangChain
-- 2026-08-24 · C · [Toyota Scales Enterprise AI with Deep Agents and LangSmith](../langchain/2026-08-24-toyota-scales-enterprise-ai-with-deep-agents-and-langsmith.txt) · LangChain
-- 2026-08-17 · A · [Build a per-run spending controller with the Responses API](../openai-cookbook/2026-08-17-build-a-per-run-spending-controller-with-the-responses-api.txt) · OpenAI Cookbook
-- 2026-08-14 · A · [Turn Eval Results Into a Better Model](../hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain
-- 2026-08-14 · A · [The Case for Agent Sandboxes](../hamel/2026-08-14-the-case-for-agent-sandboxes.txt) · Hamel Husain
-- 2026-08-14 · B · [Evals for Data Agents](../hamel/2026-08-14-evals-for-data-agents.txt) · Hamel Husain
-- 2026-08-14 · A · [How to Improve Search Agents](../hamel/2026-08-14-how-to-improve-search-agents.txt) · Hamel Husain
-- 2026-08-13 · A · [Controlled Agentic Commerce with AgentCore Payments](../openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments.txt) · OpenAI Cookbook
-- 2026-08-12 · C · [Why managed agents are the next big thing in agent building](../langchain/2026-08-12-why-managed-agents-are-the-next-big-thing-in-agent-building.txt) · LangChain
-- 2026-08-11 · A · [How many of your agent's calls actually need a frontier model?](../langchain/2026-08-11-how-many-of-your-agent-s-calls-actually-need-a-frontier-model.txt) · LangChain
-- 2026-08-11 · A · [Building monday.com Sidekick: why capable agents need more than just tools](../langchain/2026-08-11-building-monday-com-sidekick-why-capable-agents-need-more-than-just-to.txt) · LangChain
-- 2026-08-10 · A · [Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../openai-cookbook/2026-08-10-build-a-prior-authorization-review-assistant-with-the-openai-agents-sd.txt) · OpenAI Cookbook
-- 2026-08-07 · C · [Managed Deep Agents is now in public beta](../langchain/2026-08-07-managed-deep-agents-is-now-in-public-beta.txt) · LangChain
-- 2026-08-06 · C · [Deep Agents vs LangChain vs LangGraph](../langchain/2026-08-06-deep-agents-vs-langchain-vs-langgraph.txt) · LangChain
-- 2026-08-05 · A · [How we built an autonomous SRE agent for Kubernetes](../langchain/2026-08-05-how-we-built-an-autonomous-sre-agent-for-kubernetes.txt) · LangChain
-- 2026-08-05 · A · [Combining security scanners with the Agents SDK](../openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook
-- 2026-08-04 · A · [How to Evaluate Voice Agents with LangSmith](../langchain/2026-08-04-how-to-evaluate-voice-agents-with-langsmith.txt) · LangChain
-- 2026-08-04 · A · [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](../langchain/2026-08-04-customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone.txt) · LangChain
-- 2026-08-03 · A · [How Stripe Built Kai on Deep Agents in 1 Week](../langchain/2026-08-03-how-stripe-built-kai-on-deep-agents-in-1-week.txt) · LangChain
-- 2026-08-03 · A · [Iterating Development Workflows with Codex](../openai-cookbook/2026-08-03-iterating-development-workflows-with-codex.txt) · OpenAI Cookbook
-- 2026-08-01 · A · [What is an AI agent?](../langchain/2026-08-01-what-is-an-ai-agent.txt) · LangChain
-- 2026-07-29 · A · [Deep Agents v0.7](../langchain/2026-07-29-deep-agents-v0-7.txt) · LangChain
-- 2026-07-29 · A · [How Similarweb Evaluates Agent Reports with LangSmith](../langchain/2026-07-29-how-similarweb-evaluates-agent-reports-with-langsmith.txt) · LangChain
-- 2026-07-23 · A · [How We Benchmark Deep Agents](../langchain/2026-07-23-how-we-benchmark-deep-agents.txt) · LangChain
-- 2026-07-23 · A · [AML Analysis with the Agents SDK on Amazon Bedrock](../openai-cookbook/2026-07-23-aml-analysis-with-the-agents-sdk-on-amazon-bedrock.txt) · OpenAI Cookbook
-- 2026-07-22 · A · [Eval Engineering Skill: Build Evals From Repo Context and Traces](../langchain/2026-07-22-eval-engineering-skill-build-evals-from-repo-context-and-traces.txt) · LangChain
-- 2026-07-22 · C · [Introducing Plan Mode: A New Way to Work with Manus](../manus/2026-07-22-introducing-plan-mode-a-new-way-to-work-with-manus.txt) · Manus
-- 2026-07-22 · A · [3 Years of Graph Engineering with LangGraph](../langchain/2026-07-22-3-years-of-graph-engineering-with-langgraph.txt) · LangChain
-- 2026-07-21 · A · [How Apollo Uses Deep Agents and LangSmith for GTM AI](../langchain/2026-07-21-how-apollo-uses-deep-agents-and-langsmith-for-gtm-ai.txt) · LangChain
-- 2026-07-20 · A · [IssueBench - How We Evaluate Engine](../langchain/2026-07-20-issuebench-how-we-evaluate-engine.txt) · LangChain
-- 2026-07-17 · C · [How Manus became “James,” the AI chief of staff behind Ascendea’s 90× output shift](../manus/2026-07-17-how-manus-became-james-the-ai-chief-of-staff-behind-ascendea-s-90-outp.txt) · Manus
-- 2026-07-16 · B · [Enabling Long-Term Agent Memory with Oracle AI Agent Memory](../openai-cookbook/2026-07-16-enabling-long-term-agent-memory-with-oracle-ai-agent-memory.txt) · OpenAI Cookbook
-- 2026-07-15 · C · [Agents need their own computer. Here's how to give them one safely.](../langchain/2026-07-15-agents-need-their-own-computer-here-s-how-to-give-them-one-safely.txt) · LangChain
-- 2026-07-10 · B · [OpenWiki Brains: Proactive Memory for AI Agents](../langchain/2026-07-10-openwiki-brains-proactive-memory-for-ai-agents.txt) · LangChain
-- 2026-07-08 · A · [Tuning the harness, not the model: a Nemotron 3 Ultra playbook](../langchain/2026-07-08-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook.txt) · LangChain
-- 2026-07-07 · A · [Improving Agents is a Data Mining Problem](../langchain/2026-07-07-improving-agents-is-a-data-mining-problem.txt) · LangChain
-- 2026-07-07 · C · [How Schneider Electric Built Their LLMOps Foundations With LangSmith](../langchain/2026-07-07-how-schneider-electric-built-their-llmops-foundations-with-langsmith.txt) · LangChain
-- 2026-07-04 · A · [Harness Engineering for Self-Improvement](../lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
-- 2026-07-01 · A · [Hamel’s Blog](../hamel/2026-07-01-hamel-s-blog.txt) · Hamel Husain
-- 2026-07-01 · A · [How to Use RLMs in Deep Agents](../langchain/2026-07-01-how-to-use-rlms-in-deep-agents.txt) · LangChain
-- 2026-06-30 · A · [How Deep Agents Run Untrusted Code Without a Sandbox](../langchain/2026-06-30-how-deep-agents-run-untrusted-code-without-a-sandbox.txt) · LangChain
-- 2026-06-30 · A · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
-- 2026-06-29 · A · [Introducing Dynamic Subagents in Deep Agents](../langchain/2026-06-29-introducing-dynamic-subagents-in-deep-agents.txt) · LangChain
-- 2026-06-29 · A · [“It’s Hard to Eval” Is a Product Smell](../hamel/2026-06-29-it-s-hard-to-eval-is-a-product-smell.txt) · Hamel Husain
-- 2026-06-28 · C · [Two kinds of scheduled work in Codex](../jxnl/2026-06-28-two-kinds-of-scheduled-work-in-codex.txt) · Jason Liu
-- 2026-06-25 · B · [Why the Best AI Agents Are Simple: Sierra’s Zack Reneau-Wedeen on the Max Agency Podcast](../langchain/2026-06-25-why-the-best-ai-agents-are-simple-sierra-s-zack-reneau-wedeen-on-the-m.txt) · LangChain
-- 2026-06-24 · C · [How to Build Memory into AI Agents](../langchain/2026-06-24-how-to-build-memory-into-ai-agents.txt) · LangChain
-- 2026-06-21 · A · [Patterns for Building Cybersecurity Evals](../eugeneyan/2026-06-21-patterns-for-building-cybersecurity-evals.txt) · Eugene Yan
-- 2026-06-16 · C · [Why Fleet Has General Purpose Chat and Specialized Agents](../langchain/2026-06-16-why-fleet-has-general-purpose-chat-and-specialized-agents.txt) · LangChain
-- 2026-06-12 · A · [How Box AI built enterprise content agents with Deep Agents](../langchain/2026-06-12-how-box-ai-built-enterprise-content-agents-with-deep-agents.txt) · LangChain
-- 2026-06-12 · C · [How to Choose the Right Sandbox for AI Agents](../langchain/2026-06-12-how-to-choose-the-right-sandbox-for-ai-agents.txt) · LangChain
-- 2026-06-11 · B · [How Benchling builds agents when the smartest AI isn't smart enough](../langchain/2026-06-11-how-benchling-builds-agents-when-the-smartest-ai-isn-t-smart-enough.txt) · LangChain
-- 2026-06-10 · C · [The Missing Link Between Agents and Applications](../langchain/2026-06-10-the-missing-link-between-agents-and-applications.txt) · LangChain
-- 2026-06-05 · C · [Give your agent its own computer](../langchain/2026-06-05-give-your-agent-its-own-computer.txt) · LangChain
-- 2026-06-05 · A · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook
-- 2026-06-04 · C · [Model Neutrality: Why Avoiding AI Vendor Lock-In Matters](../langchain/2026-06-04-model-neutrality-why-avoiding-ai-vendor-lock-in-matters.txt) · LangChain
-- 2026-06-04 · A · [Fault Tolerance in LangGraph: Retries, Timeouts and Error Handlers](../langchain/2026-06-04-fault-tolerance-in-langgraph-retries-timeouts-and-error-handlers.txt) · LangChain
-- 2026-06-03 · A · [How to Build a Custom Agent Harness](../langchain/2026-06-03-how-to-build-a-custom-agent-harness.txt) · LangChain
-- 2026-06-02 · A · [Introducing Rubrics: Build Agents that Evaluate and Correct Their Work](../langchain/2026-06-02-introducing-rubrics-build-agents-that-evaluate-and-correct-their-work.txt) · LangChain
-- 2026-06-01 · A · [How Rippling built production AI in 6 months with Deep Agents and LangSmith](../langchain/2026-06-01-how-rippling-built-production-ai-in-6-months-with-deep-agents-and-lang.txt) · LangChain
-- 2026-05-29 · A · [Interpreter Skills: Building Workflows for Agents](../langchain/2026-05-29-interpreter-skills-building-workflows-for-agents.txt) · LangChain
-- 2026-05-27 · A · [How Lyft Built a Self-Serve AI Agent Platform with LangGraph and LangSmith](../langchain/2026-05-27-how-lyft-built-a-self-serve-ai-agent-platform-with-langgraph-and-langs.txt) · LangChain
-- 2026-05-21 · C · [From Token Streams to Agent Streams](../langchain/2026-05-21-from-token-streams-to-agent-streams.txt) · LangChain
-- 2026-05-21 · A · [How Auth Proxy secures LangSmith agent sandboxes](../langchain/2026-05-21-how-auth-proxy-secures-langsmith-agent-sandboxes.txt) · LangChain
-- 2026-05-20 · A · [Interpreters in Deep Agents: Code Between Tool Calls and Sandboxes](../langchain/2026-05-20-interpreters-in-deep-agents-code-between-tool-calls-and-sandboxes.txt) · LangChain
-- 2026-05-19 · A · [Macro Evals for Agentic Systems](../openai-cookbook/2026-05-19-macro-evals-for-agentic-systems.txt) · OpenAI Cookbook
-- 2026-05-18 · B · [Six levels of complexity in a Codex morning brief](../jxnl/2026-05-18-six-levels-of-complexity-in-a-codex-morning-brief.txt) · Jason Liu
-- 2026-05-13 · C · [Introducing LangSmith Context Hub](../langchain/2026-05-13-introducing-langsmith-context-hub.txt) · LangChain
-- 2026-05-13 · C · [LangSmith Sandboxes are Generally Available](../langchain/2026-05-13-langsmith-sandboxes-are-generally-available.txt) · LangChain
-- 2026-05-13 · C · [Managed Deep Agents: the fastest way to ship a production deep agent](../langchain/2026-05-13-managed-deep-agents-the-fastest-way-to-ship-a-production-deep-agent.txt) · LangChain
-- 2026-05-13 · C · [New in Deep Agents v0.6](../langchain/2026-05-13-new-in-deep-agents-v0-6.txt) · LangChain
-- 2026-05-12 · A · [Delta Channels: How We’re Evolving our Runtime for Long-Running Agents](../langchain/2026-05-12-delta-channels-how-we-re-evolving-our-runtime-for-long-running-agents.txt) · LangChain
-- 2026-05-12 · A · [Build an Agent Improvement Loop with Traces, Evals, and Codex](../openai-cookbook/2026-05-12-build-an-agent-improvement-loop-with-traces-evals-and-codex.txt) · OpenAI Cookbook
-- 2026-05-11 · A · [Build iterative repair loops with Codex](../openai-cookbook/2026-05-11-build-iterative-repair-loops-with-codex.txt) · OpenAI Cookbook
-- 2026-05-11 · A · [Evaluating Grounded Spatial Reasoning with GPT-5.5](../openai-cookbook/2026-05-11-evaluating-grounded-spatial-reasoning-with-gpt-5-5.txt) · OpenAI Cookbook
-- 2026-05-10 · B · [Codex-maxxing](../jxnl/2026-05-10-codex-maxxing.txt) · Jason Liu
-- 2026-05-09 · A · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
-- 2026-05-09 · A · [Using Goals in Codex](../openai-cookbook/2026-05-09-using-goals-in-codex.txt) · OpenAI Cookbook
-- 2026-05-07 · A · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
-- 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
-- 2026-05-05 · B · [Agents SDK Deployment Manager](../openai-cookbook/2026-05-05-agents-sdk-deployment-manager.txt) · OpenAI Cookbook
-- 2026-05-03 · A · [How to Work and Compound with AI](../eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan
-- 2026-05-01 · A · [Building Reliable Agents with Memory and Compaction](../openai-cookbook/2026-05-01-building-reliable-agents-with-memory-and-compaction.txt) · OpenAI Cookbook
-- 2026-04-29 · A · [Tuning Deep Agents to Work Well with Different Models](../langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
-- 2026-04-29 · C · [How Madrigal Built a Flexible and Scalable Multi-Agent Research and Intelligence Platform for Pharma with LangChain and LangSmith](../langchain/2026-04-29-how-madrigal-built-a-flexible-and-scalable-multi-agent-research-and-in.txt) · LangChain
-- 2026-04-20 · C · [The Runtime Behind Production Deep Agents](../langchain/2026-04-20-the-runtime-behind-production-deep-agents.txt) · LangChain
-- 2026-04-19 · A · [Computer Use Agents in Daytona Sandboxes](../openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes.txt) · OpenAI Cookbook
-- 2026-04-17 · A · [Agentic Engineering: How Swarms of AI Agents Are Redefining Software Engineering](../langchain/2026-04-17-agentic-engineering-how-swarms-of-ai-agents-are-redefining-software-en.txt) · LangChain
-- 2026-04-16 · C · [Running Subagents in the Background](../langchain/2026-04-16-running-subagents-in-the-background.txt) · LangChain
-- 2026-04-11 · C · [Your harness, your memory](../langchain/2026-04-11-your-harness-your-memory.txt) · LangChain
-- 2026-04-09 · A · [Human judgment in the agent improvement loop](../langchain/2026-04-09-human-judgment-in-the-agent-improvement-loop.txt) · LangChain
-- 2026-04-08 · A · [Better Harness: A Recipe for Harness Hill-Climbing with Evals](../langchain/2026-04-08-better-harness-a-recipe-for-harness-hill-climbing-with-evals.txt) · LangChain
-- 2026-04-08 · A · [Scaling Managed Agents: Decoupling the brain from the hands](../anthropic/2026-04-08-scaling-managed-agents-decoupling-the-brain-from-the-hands.txt) · Anthropic Engineering
-- 2026-04-07 · A · [Deep Agents v0.5](../langchain/2026-04-07-deep-agents-v0-5.txt) · LangChain
-- 2026-04-07 · A · [Migrate a Legacy Codebase with Sandbox Agents](../openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents.txt) · OpenAI Cookbook
-- 2026-04-05 · A · [Continual learning for AI agents](../langchain/2026-04-05-continual-learning-for-ai-agents.txt) · LangChain
-- 2026-04-03 · A · [How My Agents Self-Heal in Production](../langchain/2026-04-03-how-my-agents-self-heal-in-production.txt) · LangChain
-- 2026-04-01 · C · [March 2026: LangChain Newsletter](../langchain/2026-04-01-march-2026-langchain-newsletter.txt) · LangChain
-- 2026-03-31 · A · [The Agent Improvement Loop Starts with a Trace](../langchain/2026-03-31-the-agent-improvement-loop-starts-with-a-trace.txt) · LangChain
-- 2026-03-27 · S · [Agent Evaluation Readiness Checklist](../langchain/2026-03-27-agent-evaluation-readiness-checklist.txt) · LangChain
-- 2026-03-26 · B · [How Kensho built a multi-agent framework with LangGraph to solve trusted financial data retrieval](../langchain/2026-03-26-how-kensho-built-a-multi-agent-framework-with-langgraph-to-solve-trust.txt) · LangChain
-- 2026-03-26 · S · [How we build evals for Deep Agents](../langchain/2026-03-26-how-we-build-evals-for-deep-agents.txt) · LangChain
-- 2026-03-26 · A · [How Middleware Lets You Customize Your Agent Harness](../langchain/2026-03-26-how-middleware-lets-you-customize-your-agent-harness.txt) · LangChain
-- 2026-03-25 · S · [How we built Claude Code auto mode: a safer way to skip permissions](../anthropic/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.txt) · Anthropic Engineering
-- 2026-03-24 · A · [How Moda Builds Production-Grade AI Design Agents with Deep Agents](../langchain/2026-03-24-how-moda-builds-production-grade-ai-design-agents-with-deep-agents.txt) · LangChain
-- 2026-03-24 · A · [Harness design for long-running application development](../anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
-- 2026-03-23 · C · [Two different types of agent authorization](../langchain/2026-03-23-two-different-types-of-agent-authorization.txt) · LangChain
-- 2026-03-11 · A · [Autonomous context compression](../langchain/2026-03-11-autonomous-context-compression.txt) · LangChain
-- 2026-03-11 · A · [The Anatomy of an Agent Harness](../langchain/2026-03-11-the-anatomy-of-an-agent-harness.txt) · LangChain
-- 2026-03-06 · A · [Eval awareness in Claude Opus 4.6’s BrowseComp performance](../anthropic/2026-03-06-eval-awareness-in-claude-opus-4-6-s-browsecomp-performance.txt) · Anthropic Engineering
-- 2026-02-26 · C · [How to Monitor AI Agents in Production](../langchain/2026-02-26-how-to-monitor-ai-agents-in-production.txt) · LangChain
-- 2026-02-25 · A · [Codex Prompting Guide](../openai-cookbook/2026-02-25-codex-prompting-guide.txt) · OpenAI Cookbook
-- 2026-02-22 · A · [How we built Agent Builder’s memory system](../langchain/2026-02-22-how-we-built-agent-builder-s-memory-system.txt) · LangChain
-- 2026-02-19 · C · [How to Use Memory in Agent Builder](../langchain/2026-02-19-how-to-use-memory-in-agent-builder.txt) · LangChain
-- 2026-02-18 · A · [monday Service + LangSmith: Building a Code-First Evaluation Strategy from Day 1](../langchain/2026-02-18-monday-service-langsmith-building-a-code-first-evaluation-strategy-fro.txt) · LangChain
-- 2026-02-13 · C · [On Agent Frameworks and Agent Observability](../langchain/2026-02-13-on-agent-frameworks-and-agent-observability.txt) · LangChain
-- 2026-02-10 · A · [The two patterns by which agents connect sandboxes](../langchain/2026-02-10-the-two-patterns-by-which-agents-connect-sandboxes.txt) · LangChain
-- 2026-02-10 · A · [Skills in OpenAI API](../openai-cookbook/2026-02-10-skills-in-openai-api.txt) · OpenAI Cookbook
-- 2026-02-05 · A · [Building a C compiler with a team of parallel Claudes](../anthropic/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.txt) · Anthropic Engineering
-- 2026-01-28 · A · [How to Debug AI Agents](../langchain/2026-01-28-how-to-debug-ai-agents.txt) · LangChain
-- 2026-01-27 · C · [Manus AI Embraces Open Standards: Integrating Agent Skills to Usher in a New Chapter for Agents](../manus/2026-01-27-manus-ai-embraces-open-standards-integrating-agent-skills-to-usher-in.txt) · Manus
-- 2026-01-25 · A · [Realtime Eval Guide](../openai-cookbook/2026-01-25-realtime-eval-guide.txt) · OpenAI Cookbook
-- 2026-01-21 · A · [Building Multi-Agent Applications with Deep Agents](../langchain/2026-01-21-building-multi-agent-applications-with-deep-agents.txt) · LangChain
-- 2026-01-19 · A · [How Remote uses LangChain and LangGraph to onboard thousands of customers with AI](../langchain/2026-01-19-how-remote-uses-langchain-and-langgraph-to-onboard-thousands-of-custom.txt) · LangChain
-- 2026-01-16 · A · [How we built Agent Builder’s memory | Building memory into your agents](../langchain/2026-01-16-how-we-built-agent-builder-s-memory-building-memory-into-your-agents.txt) · LangChain
-- 2026-01-14 · A · [Choosing the Right Multi-Agent Architecture](../langchain/2026-01-14-choosing-the-right-multi-agent-architecture.txt) · LangChain
-- 2026-01-14 · C · [Understanding Manus sandbox - your cloud computer](../manus/2026-01-14-understanding-manus-sandbox-your-cloud-computer.txt) · Manus
-- 2026-01-10 · A · [In software, the code documents the app. In AI, the traces do.](../langchain/2026-01-10-in-software-the-code-documents-the-app-in-ai-the-traces-do.txt) · LangChain
-- 2026-01-09 · S · [Demystifying evals for AI agents](../anthropic/2026-01-09-demystifying-evals-for-ai-agents.txt) · Anthropic Engineering
-- 2026-01-05 · A · [Context Engineering for Personalization - State Management with Long-Term Memory Notes](../openai-cookbook/2026-01-05-context-engineering-for-personalization-state-management-with-long-ter.txt) · OpenAI Cookbook
-- 2025-12-16 · A · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
-- 2025-12-10 · C · [Debugging Deep Agents with LangSmith](../langchain/2025-12-10-debugging-deep-agents-with-langsmith.txt) · LangChain
-- 2025-12-09 · C · [Agent Engineering: A New Discipline](../langchain/2025-12-09-agent-engineering-a-new-discipline.txt) · LangChain
-- 2025-12-05 · A · [Evaluating Deep Agents CLI on Terminal Bench 2.0](../langchain/2025-12-05-evaluating-deep-agents-cli-on-terminal-bench-2-0.txt) · LangChain
-- 2025-12-03 · S · [Evaluating Deep Agents: Our Learnings](../langchain/2025-12-03-evaluating-deep-agents-our-learnings.txt) · LangChain
-- 2025-12-02 · C · [LangSmith Agent Builder now in Public Beta](../langchain/2025-12-02-langsmith-agent-builder-now-in-public-beta.txt) · LangChain
-- 2025-11-26 · S · [Effective harnesses for long-running agents](../anthropic/2025-11-26-effective-harnesses-for-long-running-agents.txt) · Anthropic Engineering
-- 2025-11-25 · A · [Using skills with Deep Agents](../langchain/2025-11-25-using-skills-with-deep-agents.txt) · LangChain
-- 2025-11-24 · A · [Introducing advanced tool use on the Claude Developer Platform](../anthropic/2025-11-24-introducing-advanced-tool-use-on-the-claude-developer-platform.txt) · Anthropic Engineering
-- 2025-11-21 · A · [How agents can use filesystems for context engineering](../langchain/2025-11-21-how-agents-can-use-filesystems-for-context-engineering.txt) · LangChain
-- 2025-11-20 · C · [How Jimdo empower solopreneurs with AI-powered business assistance](../langchain/2025-11-20-how-jimdo-empower-solopreneurs-with-ai-powered-business-assistance.txt) · LangChain
-- 2025-11-19 · A · [Modernizing your Codebase with Codex](../openai-cookbook/2025-11-19-modernizing-your-codebase-with-codex.txt) · OpenAI Cookbook
-- 2025-11-17 · C · [How ServiceNow uses LangSmith to get visibility into its customer success agents](../langchain/2025-11-17-how-servicenow-uses-langsmith-to-get-visibility-into-its-customer-succ.txt) · LangChain
-- 2025-11-04 · A · [Code execution with MCP: Building more efficient agents](../anthropic/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.txt) · Anthropic Engineering
-- 2025-10-29 · C · [Introducing LangSmith’s No Code Agent Builder](../langchain/2025-10-29-introducing-langsmith-s-no-code-agent-builder.txt) · LangChain
-- 2025-10-29 · C · [Wide Research: Beyond the Context Window](../manus/2025-10-29-wide-research-beyond-the-context-window.txt) · Manus
-- 2025-10-28 · C · [Doubling down on Deep Agents](../langchain/2025-10-28-doubling-down-on-deep-agents.txt) · LangChain
-- 2025-10-25 · B · [Agent Frameworks, Runtimes, and Harnesses- oh my!](../langchain/2025-10-25-agent-frameworks-runtimes-and-harnesses-oh-my.txt) · LangChain
-- 2025-10-22 · C · [LangChain and LangGraph Agent Frameworks Reach v1.0 Milestones](../langchain/2025-10-22-langchain-and-langgraph-agent-frameworks-reach-v1-0-milestones.txt) · LangChain
-- 2025-10-20 · A · [Beyond permission prompts: making Claude Code more secure and autonomous](../anthropic/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomou.txt) · Anthropic Engineering
-- 2025-10-16 · A · [Equipping agents for the real world with Agent Skills](../anthropic/2025-10-16-equipping-agents-for-the-real-world-with-agent-skills.txt) · Anthropic Engineering
-- 2025-10-13 · A · [Securing your agents with authentication and authorization](../langchain/2025-10-13-securing-your-agents-with-authentication-and-authorization.txt) · LangChain
-- 2025-10-07 · C · [Not Another Workflow Builder](../langchain/2025-10-07-not-another-workflow-builder.txt) · LangChain
-- 2025-09-29 · S · [Effective context engineering for AI agents](../anthropic/2025-09-29-effective-context-engineering-for-ai-agents.txt) · Anthropic Engineering
-- 2025-09-11 · C · [Monte Carlo: Building Data + AI Observability Agents with LangGraph and LangSmith](../langchain/2025-09-11-monte-carlo-building-data-ai-observability-agents-with-langgraph-and-l.txt) · LangChain
-- 2025-09-11 · S · [Writing effective tools for agents — with agents](../anthropic/2025-09-11-writing-effective-tools-for-agents-with-agents.txt) · Anthropic Engineering
-- 2025-09-11 · A · [Coding Agents Speaker Series: Lessons from Industry Leaders](../jxnl/2025-09-11-coding-agents-speaker-series-lessons-from-industry-leaders.txt) · Jason Liu
-- 2025-09-11 · A · [How OpenBB Ditched APIs and Put RAG in the Browser (Michael Struwig)](../jxnl/2025-09-11-how-openbb-ditched-apis-and-put-rag-in-the-browser-michael-struwig.txt) · Jason Liu
-- 2025-09-11 · A · [How Zapier 4x'd Their AI Feedback Collection (Vitor)](../jxnl/2025-09-11-how-zapier-4x-d-their-ai-feedback-collection-vitor.txt) · Jason Liu
-- 2025-09-11 · A · [Rethinking RAG Architecture for the Age of Agents](../jxnl/2025-09-11-rethinking-rag-architecture-for-the-age-of-agents.txt) · Jason Liu
-- 2025-09-11 · A · [Why Cognition does not use multi-agent systems](../jxnl/2025-09-11-why-cognition-does-not-use-multi-agent-systems.txt) · Jason Liu
-- 2025-09-11 · A · [Why Grep Beat Embeddings in Our SWE-Bench Agent (Lessons from Augment)](../jxnl/2025-09-11-why-grep-beat-embeddings-in-our-swe-bench-agent-lessons-from-augment.txt) · Jason Liu
-- 2025-09-11 · A · [Why I Stopped Using RAG for Coding Agents (And You Should Too)](../jxnl/2025-09-11-why-i-stopped-using-rag-for-coding-agents-and-you-should-too.txt) · Jason Liu
-- 2025-09-09 · A · [Context Engineering - Short-Term Memory Management with Sessions](../openai-cookbook/2025-09-09-context-engineering-short-term-memory-management-with-sessions.txt) · OpenAI Cookbook
-- 2025-09-08 · A · [Agent Middleware](../langchain/2025-09-08-agent-middleware.txt) · LangChain
-- 2025-09-04 · A · [Building LangGraph: Designing an Agent Runtime from first principles](../langchain/2025-09-04-building-langgraph-designing-an-agent-runtime-from-first-principles.txt) · LangChain
-- 2025-09-04 · A · [Context Engineering: Agent Frameworks and Form Factors](../jxnl/2025-09-04-context-engineering-agent-frameworks-and-form-factors.txt) · Jason Liu
-- 2025-09-04 · A · [Context Engineering: Rapid Agent Prototyping](../jxnl/2025-09-04-context-engineering-rapid-agent-prototyping.txt) · Jason Liu
-- 2025-09-02 · C · [LangChain & LangGraph 1.0 alpha releases](../langchain/2025-09-02-langchain-langgraph-1-0-alpha-releases.txt) · LangChain
-- 2025-08-29 · A · [Slash Commands vs Subagents: How to Keep AI Tools Focused](../jxnl/2025-08-29-slash-commands-vs-subagents-how-to-keep-ai-tools-focused.txt) · Jason Liu
-- 2025-08-29 · B · [Automating Code Quality and Security Fixes with Codex CLI on GitLab](../openai-cookbook/2025-08-29-automating-code-quality-and-security-fixes-with-codex-cli-on-gitlab.txt) · OpenAI Cookbook
-- 2025-08-28 · A · [Context Engineering Series: Building Better Agentic RAG Systems](../jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
-- 2025-08-27 · A · [Beyond Chunks: Why Context Engineering is the Future of RAG](../jxnl/2025-08-27-beyond-chunks-why-context-engineering-is-the-future-of-rag.txt) · Jason Liu
-- 2025-08-10 · A · [Frequently Asked Questions](../jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
-- 2025-08-06 · A · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain
-- 2025-07-31 · C · [Introducing Wide Research](../manus/2025-07-31-introducing-wide-research.txt) · Manus
-- 2025-07-30 · A · [Deep Agents](../langchain/2025-07-30-deep-agents.txt) · LangChain
-- 2025-07-29 · C · [How Bertelsmann Built a Multi-Agent System to Empower Creatives](../langchain/2025-07-29-how-bertelsmann-built-a-multi-agent-system-to-empower-creatives.txt) · LangChain
-- 2025-07-28 · C · [Why agent infrastructure matters](../langchain/2025-07-28-why-agent-infrastructure-matters.txt) · LangChain
-- 2025-07-27 · A · [Q: How do I evaluate complex multi-step workflows?](../hamel/2025-07-27-q-how-do-i-evaluate-complex-multi-step-workflows.txt) · Hamel Husain
-- 2025-07-22 · A · [Temporal Agents with Knowledge Graphs](../openai-cookbook/2025-07-22-temporal-agents-with-knowledge-graphs.txt) · OpenAI Cookbook
-- 2025-07-18 · S · [Context Engineering for AI Agents: Lessons from Building Manus](../manus/2025-07-18-context-engineering-for-ai-agents-lessons-from-building-manus.txt) · Manus
-- 2025-07-16 · A · [Open Deep Research](../langchain/2025-07-16-open-deep-research.txt) · LangChain
-- 2025-07-14 · A · [Observability in LLM Applications](../hamel/2025-07-14-observability-in-llm-applications.txt) · Hamel Husain
-- 2025-07-10 · C · [How to Build an Agent](../langchain/2025-07-10-how-to-build-an-agent.txt) · LangChain
-- 2025-07-02 · A · [Context Engineering](../langchain/2025-07-02-context-engineering.txt) · LangChain
-- 2025-07-01 · C · [How Exa built a Web Research Multi-Agent System with LangGraph and LangSmith](../langchain/2025-07-01-how-exa-built-a-web-research-multi-agent-system-with-langgraph-and-lan.txt) · LangChain
-- 2025-06-29 · S · [Q: How do I evaluate agentic workflows?](../hamel/2025-06-29-q-how-do-i-evaluate-agentic-workflows.txt) · Hamel Husain
-- 2025-06-23 · A · [The rise of "context engineering"](../langchain/2025-06-23-the-rise-of-context-engineering.txt) · LangChain
-- 2025-06-19 · B · [RAG for Coding Agents Lightning Series](../jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
-- 2025-06-16 · A · [How and when to build multi-agent systems](../langchain/2025-06-16-how-and-when-to-build-multi-agent-systems.txt) · LangChain
-- 2025-06-13 · S · [How we built our multi-agent research system](../anthropic/2025-06-13-how-we-built-our-multi-agent-research-system.txt) · Anthropic Engineering
-- 2025-06-12 · B · [The Hidden Metric That Determines AI Product Success](../langchain/2025-06-12-the-hidden-metric-that-determines-ai-product-success.txt) · LangChain
-- 2025-06-11 · A · [Benchmarking Multi-Agent Architectures](../langchain/2025-06-11-benchmarking-multi-agent-architectures.txt) · LangChain
-- 2025-06-09 · C · [LangGraph Release Week Recap](../langchain/2025-06-09-langgraph-release-week-recap.txt) · LangChain
-- 2025-06-09 · B · [How to invest in AI w/ MCPS and Data Analytics](../jxnl/2025-06-09-how-to-invest-in-ai-w-mcps-and-data-analytics.txt) · Jason Liu
-- 2025-05-29 · A · [Q: How do I debug multi-turn conversation traces?](../hamel/2025-05-29-q-how-do-i-debug-multi-turn-conversation-traces.txt) · Hamel Husain
-- 2025-05-22 · C · [Why do I need LangGraph Platform for agent deployment?](../langchain/2025-05-22-why-do-i-need-langgraph-platform-for-agent-deployment.txt) · LangChain
-- 2025-05-19 · C · [How Webtoon Entertainment built agentic workflows with LangGraph to scale story understanding](../langchain/2025-05-19-how-webtoon-entertainment-built-agentic-workflows-with-langgraph-to-sc.txt) · LangChain
-- 2025-05-04 · C · [How Outshift by Cisco achieved a 10x productivity boost with their Agentic AI Platform Engineer](../langchain/2025-05-04-how-outshift-by-cisco-achieved-a-10x-productivity-boost-with-their-age.txt) · LangChain
-- 2025-05-04 · C · [Building News Agents for Daily News Recaps with MCP, Q, and tmux](../eugeneyan/2025-05-04-building-news-agents-for-daily-news-recaps-with-mcp-q-and-tmux.txt) · Eugene Yan
-- 2025-04-29 · B · [How DocentPro Built a Multi-Agent Travel Companion with LangGraph](../langchain/2025-04-29-how-docentpro-built-a-multi-agent-travel-companion-with-langgraph.txt) · LangChain
-- 2025-04-22 · C · [How Trellix cut log parsing time from days to minutes with LangGraph Studio and LangSmith](../langchain/2025-04-22-how-trellix-cut-log-parsing-time-from-days-to-minutes-with-langgraph-s.txt) · LangChain
-- 2025-04-20 · A · [How to think about agent frameworks](../langchain/2025-04-20-how-to-think-about-agent-frameworks.txt) · LangChain
-- 2025-04-18 · A · [Claude Code: Best practices for agentic coding](../anthropic/2025-04-18-claude-code-best-practices-for-agentic-coding.txt) · Anthropic Engineering
-- 2025-04-15 · C · [TAMM AI Assistant: Transforming Government Services in Abu Dhabi with LangChain and LangGraph"](../langchain/2025-04-15-tamm-ai-assistant-transforming-government-services-in-abu-dhabi-with-l.txt) · LangChain
-- 2025-04-13 · C · [How Harmonic built an investment agent with LangGraph and LangSmith— so VCs can focus on founders](../langchain/2025-04-13-how-harmonic-built-an-investment-agent-with-langgraph-and-langsmith-so.txt) · LangChain
-- 2025-04-07 · C · [Why Definely chose LangGraph for building their multi-agent AI system](../langchain/2025-04-07-why-definely-chose-langgraph-for-building-their-multi-agent-ai-system.txt) · LangChain
-- 2025-03-24 · C · [Vodafone transforms data operations with AI using LangChain and LangGraph](../langchain/2025-03-24-vodafone-transforms-data-operations-with-ai-using-langchain-and-langgr.txt) · LangChain
-- 2025-03-20 · A · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
-- 2025-03-19 · C · [How Inconvo is improving customer-facing analytics with conversational AI built on LangGraph](../langchain/2025-03-19-how-inconvo-is-improving-customer-facing-analytics-with-conversational.txt) · LangChain
-- 2025-03-05 · B · [How Build.inc used LangGraph to launch a Multi-Agent Architecture for automating critical CRE workflows for Data Center Development.](../langchain/2025-03-05-how-build-inc-used-langgraph-to-launch-a-multi-agent-architecture-for.txt) · LangChain
-- 2025-02-27 · C · [LangGraph 0.3 Release: Prebuilt Agents](../langchain/2025-02-27-langgraph-0-3-release-prebuilt-agents.txt) · LangChain
-- 2025-02-26 · A · [Evaluating Large Language Models With OpenEvals](../langchain/2025-02-26-evaluating-large-language-models-with-openevals.txt) · LangChain
-- 2025-02-22 · A · [Beyond RAG: Implementing Agent Search with LangGraph for Smarter Knowledge Retrieval](../langchain/2025-02-22-beyond-rag-implementing-agent-search-with-langgraph-for-smarter-knowle.txt) · LangChain
-- 2025-02-18 · C · [LangMem SDK for agent long-term memory](../langchain/2025-02-18-langmem-sdk-for-agent-long-term-memory.txt) · LangChain
-- 2025-02-12 · C · [How Klarna's AI assistant redefined customer support at scale for 85 million active users](../langchain/2025-02-12-how-klarna-s-ai-assistant-redefined-customer-support-at-scale-for-85-m.txt) · LangChain
-- 2025-02-10 · A · [Benchmarking Single Agent Performance](../langchain/2025-02-10-benchmarking-single-agent-performance.txt) · LangChain
-- 2025-02-10 · C · [How Vizient empowers healthcare providers with reliable GenAI insights using LangGraph and LangSmith](../langchain/2025-02-10-how-vizient-empowers-healthcare-providers-with-reliable-genai-insights.txt) · LangChain
-- 2025-02-06 · C · [How Infor is Transforming Enterprise AI using LangGraph and LangSmith](../langchain/2025-02-06-how-infor-is-transforming-enterprise-ai-using-langgraph-and-langsmith.txt) · LangChain
-- 2025-02-05 · C · [Is LangGraph Used In Production?](../langchain/2025-02-05-is-langgraph-used-in-production.txt) · LangChain
-- 2025-01-29 · B · [Introducing the LangGraph Functional API](../langchain/2025-01-29-introducing-the-langgraph-functional-api.txt) · LangChain
-- 2025-01-29 · A · [Two-Stage Triage System](../jxnl/2025-01-29-two-stage-triage-system.txt) · Jason Liu
-- 2025-01-20 · C · [How Captide is redefining equity research with agentic workflows running on LangGraph Platform](../langchain/2025-01-20-how-captide-is-redefining-equity-research-with-agentic-workflows-runni.txt) · LangChain
-- 2025-01-20 · C · [How Minimal built a multi-agent customer support system with LangGraph & LangSmith](../langchain/2025-01-20-how-minimal-built-a-multi-agent-customer-support-system-with-langgraph.txt) · LangChain
-- 2025-01-14 · C · [Introducing ambient agents](../langchain/2025-01-14-introducing-ambient-agents.txt) · LangChain
-- 2025-01-06 · A · [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](../anthropic/2025-01-06-raising-the-bar-on-swe-bench-verified-with-claude-3-5-sonnet.txt) · Anthropic Engineering
-- 2024-12-31 · C · [Top 5 LangGraph Agents in Production 2024](../langchain/2024-12-31-top-5-langgraph-agents-in-production-2024.txt) · LangChain
-- 2024-12-19 · S · [Building effective agents](../anthropic/2024-12-19-building-effective-agents.txt) · Anthropic Engineering
-- 2024-12-16 · C · [How AppFolio transformed property management workflows with Realm-X, built using LangGraph and LangSmith](../langchain/2024-12-16-how-appfolio-transformed-property-management-workflows-with-realm-x-bu.txt) · LangChain
-- 2024-12-14 · B · [Making it easier to build human-in-the-loop agents with interrupt](../langchain/2024-12-14-making-it-easier-to-build-human-in-the-loop-agents-with-interrupt.txt) · LangChain
-- 2024-12-10 · C · [Command: A new tool for building multi-agent architectures in LangGraph](../langchain/2024-12-10-command-a-new-tool-for-building-multi-agent-architectures-in-langgraph.txt) · LangChain
-- 2024-12-03 · C · [How Cleric’s AI SRE leveled up with continuous learning through LangSmith](../langchain/2024-12-03-how-cleric-s-ai-sre-leveled-up-with-continuous-learning-through-langsm.txt) · LangChain
-- 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
-- 2024-11-26 · C · [How Airtop built web-automation for AI agents powered by the LangChain ecosystem](../langchain/2024-11-26-how-airtop-built-web-automation-for-ai-agents-powered-by-the-langchain.txt) · LangChain
-- 2024-11-19 · C · [Agent Protocol: Interoperability for LLM agents](../langchain/2024-11-19-agent-protocol-interoperability-for-llm-agents.txt) · LangChain
-- 2024-11-11 · C · [Composio’s SWE agent advances open-source on SweBench with a 48.6% score using LangGraph and LangSmith](../langchain/2024-11-11-composio-s-swe-agent-advances-open-source-on-swebench-with-a-48-6-scor.txt) · LangChain
-- 2024-11-07 · A · [SCIPE - Systematic Chain Improvement and Problem Evaluation](../langchain/2024-11-07-scipe-systematic-chain-improvement-and-problem-evaluation.txt) · LangChain
-- 2024-11-06 · C · [How Chaos Labs built a multi-agent system for resolution in prediction markets](../langchain/2024-11-06-how-chaos-labs-built-a-multi-agent-system-for-resolution-in-prediction.txt) · LangChain
-- 2024-10-31 · C · [LangGraph Platform in beta: New deployment options for scalable agent infrastructure](../langchain/2024-10-31-langgraph-platform-in-beta-new-deployment-options-for-scalable-agent-i.txt) · LangChain
-- 2024-10-26 · C · [Communication is all you need](../langchain/2024-10-26-communication-is-all-you-need.txt) · LangChain
-- 2024-10-19 · A · [Memory for agents](../langchain/2024-10-19-memory-for-agents.txt) · LangChain
-- 2024-10-09 · A · [How Rexera’s AI agents drive quality control with LangGraph](../langchain/2024-10-09-how-rexera-s-ai-agents-drive-quality-control-with-langgraph.txt) · LangChain
-- 2024-10-08 · A · [Unify Launches Agents for Account Qualification using LangGraph and LangSmith](../langchain/2024-10-08-unify-launches-agents-for-account-qualification-using-langgraph-and-la.txt) · LangChain
-- 2024-10-08 · B · [Launching Long-Term Memory Support in LangGraph](../langchain/2024-10-08-launching-long-term-memory-support-in-langgraph.txt) · LangChain
-- 2024-10-03 · C · [OpenRecovery: Transforming addiction recovery with LangGraph Platform](../langchain/2024-10-03-openrecovery-transforming-addiction-recovery-with-langgraph-platform.txt) · LangChain
-- 2024-09-25 · C · [How Tradestack launched their MVP in 6 weeks using LangGraph Cloud](../langchain/2024-09-25-how-tradestack-launched-their-mvp-in-6-weeks-using-langgraph-cloud.txt) · LangChain
-- 2024-09-19 · C · [Launching LangGraph Templates](../langchain/2024-09-19-launching-langgraph-templates.txt) · LangChain
-- 2024-09-16 · C · [Announcing LangChain v0.3](../langchain/2024-09-16-announcing-langchain-v0-3.txt) · LangChain
-- 2024-09-12 · B · [Building a Data Visualization Agent with LangGraph Cloud](../langchain/2024-09-12-building-a-data-visualization-agent-with-langgraph-cloud.txt) · LangChain
-- 2024-09-11 · C · [Build stateful conversational AI agents with LangGraph and assistant-ui](../langchain/2024-09-11-build-stateful-conversational-ai-agents-with-langgraph-and-assistant-u.txt) · LangChain
-- 2024-09-03 · C · [Build reliable agents in JavaScript with LangGraph.js v0.2: Now supporting Cloud and Studio](../langchain/2024-09-03-build-reliable-agents-in-javascript-with-langgraph-js-v0-2-now-support.txt) · LangChain
-- 2024-08-10 · C · [UX for Agents, Part 3: Spreadsheet, Generative, and Collaborative UI/UX](../langchain/2024-08-10-ux-for-agents-part-3-spreadsheet-generative-and-collaborative-ui-ux.txt) · LangChain
-- 2024-08-07 · C · [LangGraph v0.2: Increased customization with new checkpointer libraries](../langchain/2024-08-07-langgraph-v0-2-increased-customization-with-new-checkpointer-libraries.txt) · LangChain
-- 2024-08-03 · B · [UX for Agents, Part 2: Ambient](../langchain/2024-08-03-ux-for-agents-part-2-ambient.txt) · LangChain
-- 2024-08-01 · C · [LangGraph Studio: The first agent IDE](../langchain/2024-08-01-langgraph-studio-the-first-agent-ide.txt) · LangChain
-- 2024-07-27 · B · [UX for Agents, Part 1: Chat](../langchain/2024-07-27-ux-for-agents-part-1-chat.txt) · LangChain
-- 2024-07-24 · A · [Few-shot prompting to improve tool-calling performance](../langchain/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.txt) · LangChain
-- 2024-07-22 · C · [How Athena Intelligence optimized research reports with LangSmith, LangChain, and LangGraph](../langchain/2024-07-22-how-athena-intelligence-optimized-research-reports-with-langsmith-lang.txt) · LangChain
-- 2024-07-20 · A · [Planning for Agents](../langchain/2024-07-20-planning-for-agents.txt) · LangChain
-- 2024-07-18 · B · [Improving core tool interfaces and docs in LangChain](../langchain/2024-07-18-improving-core-tool-interfaces-and-docs-in-langchain.txt) · LangChain
-- 2024-07-15 · C · [How We Deployed our Multi-Agent Flow to LangGraph Cloud](../langchain/2024-07-15-how-we-deployed-our-multi-agent-flow-to-langgraph-cloud.txt) · LangChain
-- 2024-07-13 · C · [Why you should outsource your agentic infrastructure, but own your cognitive architecture](../langchain/2024-07-13-why-you-should-outsource-your-agentic-infrastructure-but-own-your-cogn.txt) · LangChain
-- 2024-07-06 · C · [What is a "cognitive architecture"?](../langchain/2024-07-06-what-is-a-cognitive-architecture.txt) · LangChain
-- 2024-07-03 · C · [Jockey: A Conversational Video Agent Powered by Twelve Labs APIs and LangGraph](../langchain/2024-07-03-jockey-a-conversational-video-agent-powered-by-twelve-labs-apis-and-la.txt) · LangChain
-- 2024-05-10 · C · [LangChain v0.2: A Leap Towards Stability](../langchain/2024-05-10-langchain-v0-2-a-leap-towards-stability.txt) · LangChain
-- 2024-05-09 · A · [How to Build the Ultimate AI Automation with Multi-Agent Collaboration](../langchain/2024-05-09-how-to-build-the-ultimate-ai-automation-with-multi-agent-collaboration.txt) · LangChain
-- 2024-04-11 · C · [Tool Calling with LangChain](../langchain/2024-04-11-tool-calling-with-langchain.txt) · LangChain
-- 2024-02-27 · A · [LangGraph for Code Generation](../langchain/2024-02-27-langgraph-for-code-generation.txt) · LangChain
-- 2024-02-21 · A · [Reflection Agents](../langchain/2024-02-21-reflection-agents.txt) · LangChain
-- 2024-02-20 · C · [JSON agents with Ollama & LangChain](../langchain/2024-02-20-json-agents-with-ollama-langchain.txt) · LangChain
-- 2024-02-19 · B · [Supercharging If-Statements With Prompt Classification Using Ollama and LangChain](../langchain/2024-02-19-supercharging-if-statements-with-prompt-classification-using-ollama-an.txt) · LangChain
-- 2024-02-14 · C · [How Dataherald Makes Natural Language to SQL Easy](../langchain/2024-02-14-how-dataherald-makes-natural-language-to-sql-easy.txt) · LangChain
-- 2024-02-13 · A · [Plan-and-Execute Agents](../langchain/2024-02-13-plan-and-execute-agents.txt) · LangChain
-- 2024-02-12 · C · [BCG X Releases AgentKit, a Full-Stack Starter Kit for Building Constrained Agents](../langchain/2024-02-12-bcg-x-releases-agentkit-a-full-stack-starter-kit-for-building-constrai.txt) · LangChain
-- 2024-02-08 · B · [Human-in-the-loop with OpenGPTs and LangGraph](../langchain/2024-02-08-human-in-the-loop-with-opengpts-and-langgraph.txt) · LangChain
-- 2024-02-07 · A · [Self-Reflective RAG with LangGraph](../langchain/2024-02-07-self-reflective-rag-with-langgraph.txt) · LangChain
-- 2024-02-05 · B · [Generating Usable Text with AI](../langchain/2024-02-05-generating-usable-text-with-ai.txt) · LangChain
-- 2024-01-31 · B · [OpenGPTs](../langchain/2024-01-31-opengpts.txt) · LangChain
-- 2024-01-26 · B · [Mental Health Therapy as an LLM State Machine](../langchain/2024-01-26-mental-health-therapy-as-an-llm-state-machine.txt) · LangChain
-- 2024-01-23 · B · [LangGraph: Multi-Agent Workflows](../langchain/2024-01-23-langgraph-multi-agent-workflows.txt) · LangChain
-- 2024-01-17 · A · [LangGraph](../langchain/2024-01-17-langgraph.txt) · LangChain
-- 2024-01-08 · C · [LangChain v0.1.0](../langchain/2024-01-08-langchain-v0-1-0.txt) · LangChain
-- 2023-12-20 · A · [Benchmarking Agent Tool Use](../langchain/2023-12-20-benchmarking-agent-tool-use.txt) · LangChain
-- 2023-12-12 · C · [Towards LangChain 0.1: LangChain-Core and LangChain-Community](../langchain/2023-12-12-towards-langchain-0-1-langchain-core-and-langchain-community.txt) · LangChain
-- 2023-11-29 · A · [Adding Long Term Memory to OpenGPTs](../langchain/2023-11-29-adding-long-term-memory-to-opengpts.txt) · LangChain
-- 2023-11-16 · C · ["Research Assistant": Exploring UXs Besides Chat](../langchain/2023-11-16-research-assistant-exploring-uxs-besides-chat.txt) · LangChain
-- 2023-10-04 · A · [Using a Knowledge Graph to implement a DevOps RAG application](../langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
-- 2023-10-04 · A · [Building (and Breaking) WebLangChain](../langchain/2023-10-04-building-and-breaking-weblangchain.txt) · LangChain
-- 2023-09-17 · A · [RAG is more than just embedding search](../jxnl/2023-09-17-rag-is-more-than-just-embedding-search.txt) · Jason Liu
-- 2023-08-21 · C · [LangChain 🤝 DemoGPT: New Era for Gen-AI Applications](../langchain/2023-08-21-langchain-demogpt-new-era-for-gen-ai-applications.txt) · LangChain
-- 2023-08-13 · C · [GPT Researcher x LangChain](../langchain/2023-08-13-gpt-researcher-x-langchain.txt) · LangChain
-- 2023-08-04 · C · [Yeager.ai x LangChain: Exploring GenWorlds a Framework for Coordinating AI Agents](../langchain/2023-08-04-yeager-ai-x-langchain-exploring-genworlds-a-framework-for-coordinating.txt) · LangChain
-- 2023-08-03 · B · [Conversational Retrieval Agents](../langchain/2023-08-03-conversational-retrieval-agents.txt) · LangChain
-- 2023-08-01 · C · [LangChain Expression Language](../langchain/2023-08-01-langchain-expression-language.txt) · LangChain
-- 2023-07-16 · C · [Code Interpreter API](../langchain/2023-07-16-code-interpreter-api.txt) · LangChain
-- 2023-06-23 · A · [LLM Powered Autonomous Agents](../lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
-- 2023-06-05 · C · [GPTeam: A multi-agent simulation](../langchain/2023-06-05-gpteam-a-multi-agent-simulation.txt) · LangChain
-- 2023-05-03 · B · [Structured Tools](../langchain/2023-05-03-structured-tools.txt) · LangChain
-- 2023-04-28 · C · [Unleashing the power of AI Collaboration with Parallelized LLM Agent Actor Trees](../langchain/2023-04-28-unleashing-the-power-of-ai-collaboration-with-parallelized-llm-agent-a.txt) · LangChain
-- 2023-04-23 · A · [More Design Patterns For Machine Learning Systems](../eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
-- 2023-04-09 · A · [Experimenting with LLMs to Research, Reflect, and Plan](../eugeneyan/2023-04-09-experimenting-with-llms-to-research-reflect-and-plan.txt) · Eugene Yan
-- 2023-04-03 · C · [Custom Agents](../langchain/2023-04-03-custom-agents.txt) · LangChain
-- 2023-03-15 · A · [Prompt Engineering](../lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
-- 2023-03-01 · C · [Agent Toolkits](../langchain/2023-03-01-agent-toolkits.txt) · LangChain
-- undated · C · [Assistants API Overview (Python SDK)](../openai-cookbook/undated-assistants-api-overview-python-sdk.txt) · OpenAI Cookbook
-- undated · C · [Automating Dispute Management with Agents SDK and Stripe API](../openai-cookbook/undated-automating-dispute-management-with-agents-sdk-and-stripe-api.txt) · OpenAI Cookbook
-- undated · A · [Better performance from reasoning models using the Responses API](../openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
-- undated · A · [Build a coding agent with GPT 5.1](../openai-cookbook/undated-build-a-coding-agent-with-gpt-5-1.txt) · OpenAI Cookbook
-- undated · A · [Build Code Review with the Codex SDK](../openai-cookbook/undated-build-code-review-with-the-codex-sdk.txt) · OpenAI Cookbook
-- undated · C · [Build, deploy, and optimize agentic workflows with AgentKit](../openai-cookbook/undated-build-deploy-and-optimize-agentic-workflows-with-agentkit.txt) · OpenAI Cookbook
-- undated · A · [Build Your Own Code Interpreter - Dynamic Tool Generation and Execution With o3-mini](../openai-cookbook/undated-build-your-own-code-interpreter-dynamic-tool-generation-and-execution.txt) · OpenAI Cookbook
-- undated · B · [Building a Supply-Chain Copilot with OpenAI Agent SDK and Databricks MCP Servers](../openai-cookbook/undated-building-a-supply-chain-copilot-with-openai-agent-sdk-and-databricks-m.txt) · OpenAI Cookbook
-- undated · B · [Building a Voice Assistant with the Agents SDK](../openai-cookbook/undated-building-a-voice-assistant-with-the-agents-sdk.txt) · OpenAI Cookbook
-- undated · B · [Building Consistent Workflows with Codex CLI & Agents SDK](../openai-cookbook/undated-building-consistent-workflows-with-codex-cli-agents-sdk.txt) · OpenAI Cookbook
-- undated · A · [Building Governed AI Agents - A Practical Guide to Agentic Scaffolding](../openai-cookbook/undated-building-governed-ai-agents-a-practical-guide-to-agentic-scaffolding.txt) · OpenAI Cookbook
-- undated · B · [Building with Realtime Mini](../openai-cookbook/undated-building-with-realtime-mini.txt) · OpenAI Cookbook
-- undated · B · [Deep Research API with the Agents SDK](../openai-cookbook/undated-deep-research-api-with-the-agents-sdk.txt) · OpenAI Cookbook
-- undated · S · [Eval Driven System Design - From Prototype to Production](../openai-cookbook/undated-eval-driven-system-design-from-prototype-to-production.txt) · OpenAI Cookbook
-- undated · B · [Function calling with an OpenAPI specification](../openai-cookbook/undated-function-calling-with-an-openapi-specification.txt) · OpenAI Cookbook
-- undated · A · [GPT-4.1 Prompting Guide](../openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook
-- undated · A · [GPT-5.1 Prompting Guide](../openai-cookbook/undated-gpt-5-1-prompting-guide.txt) · OpenAI Cookbook
-- undated · A · [GPT-5 prompting guide](../openai-cookbook/undated-gpt-5-prompting-guide.txt) · OpenAI Cookbook
-- undated · A · [Handling Function Calls with Reasoning Models](../openai-cookbook/undated-handling-function-calls-with-reasoning-models.txt) · OpenAI Cookbook
-- undated · C · [How to build a tool-using agent with LangChain](../openai-cookbook/undated-how-to-build-a-tool-using-agent-with-langchain.txt) · OpenAI Cookbook
-- undated · C · [How to build an agent with the OpenAI Node.js SDK](../openai-cookbook/undated-how-to-build-an-agent-with-the-openai-node-js-sdk.txt) · OpenAI Cookbook
-- undated · B · [How to call functions with chat models](../openai-cookbook/undated-how-to-call-functions-with-chat-models.txt) · OpenAI Cookbook
-- undated · C · [Introduction to deep research in the OpenAI API](../openai-cookbook/undated-introduction-to-deep-research-in-the-openai-api.txt) · OpenAI Cookbook
-- undated · B · [MCP-Powered Agentic Voice Framework](../openai-cookbook/undated-mcp-powered-agentic-voice-framework.txt) · OpenAI Cookbook
-- undated · A · [Multi-Agent Portfolio Collaboration with OpenAI Agents SDK](../openai-cookbook/undated-multi-agent-portfolio-collaboration-with-openai-agents-sdk.txt) · OpenAI Cookbook
-- undated · B · [Multi-Tool Orchestration with RAG approach using OpenAI's Responses API](../openai-cookbook/undated-multi-tool-orchestration-with-rag-approach-using-openai-s-responses-ap.txt) · OpenAI Cookbook
-- undated · A · [o3/o4-mini Function Calling Guide](../openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
-- undated · A · [Optimize Prompts](../openai-cookbook/undated-optimize-prompts.txt) · OpenAI Cookbook
-- undated · A · [Orchestrating Agents: Routines and Handoffs](../openai-cookbook/undated-orchestrating-agents-routines-and-handoffs.txt) · OpenAI Cookbook
-- undated · B · [Parallel Agents with the OpenAI Agents SDK](../openai-cookbook/undated-parallel-agents-with-the-openai-agents-sdk.txt) · OpenAI Cookbook
-- undated · A · [Practical Guide for Model Selection for Real‑World Use Cases](../openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
-- undated · B · [RAG with a Graph database](../openai-cookbook/undated-rag-with-a-graph-database.txt) · OpenAI Cookbook
-- undated · A · [Realtime Prompting Guide](../openai-cookbook/undated-realtime-prompting-guide.txt) · OpenAI Cookbook
-- undated · C · [Related resources from around the web](../openai-cookbook/undated-related-resources-from-around-the-web.txt) · OpenAI Cookbook
-- undated · A · [Self-Evolving Agents - A Cookbook for Autonomous Agent Retraining](../openai-cookbook/undated-self-evolving-agents-a-cookbook-for-autonomous-agent-retraining.txt) · OpenAI Cookbook
-- undated · B · [Structured Outputs for Multi-Agent Systems](../openai-cookbook/undated-structured-outputs-for-multi-agent-systems.txt) · OpenAI Cookbook
-- undated · A · [Techniques to improve reliability](../openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
-- undated · C · [Unit test writing using a multi-step prompt with legacy Completions](../openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt-with-legacy-completions.txt) · OpenAI Cookbook
-- undated · B · [Unit test writing using a multi-step prompt](../openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt.txt) · OpenAI Cookbook
-- undated · A · [Using PLANS.md for multi-hour problem solving](../openai-cookbook/undated-using-plans-md-for-multi-hour-problem-solving.txt) · OpenAI Cookbook
-- undated · A · [Using reasoning for routine generation](../openai-cookbook/undated-using-reasoning-for-routine-generation.txt) · OpenAI Cookbook
-- undated · A · [Using tool required for customer service](../openai-cookbook/undated-using-tool-required-for-customer-service.txt) · OpenAI Cookbook
+- 2026-12-03 · C · [Toward goal-oriented agent improvement with LangSmith Engine](../sources/langchain/2026-12-03-toward-goal-oriented-agent-improvement-with-langsmith-engine.txt) · LangChain
+- 2026-11-28 · A · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
+- 2026-11-25 · S · [The Agent Lake](../sources/langchain/2026-11-25-the-agent-lake.txt) · LangChain
+- 2026-11-25 · S · [How We Achieved ISO 42001 with LangSmith](../sources/langchain/2026-11-25-how-we-achieved-iso-42001-with-langsmith.txt) · LangChain
+- 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
+- 2026-11-21 · S · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
+- 2026-11-20 · S · [Why agent governance starts with observability](../sources/langchain/2026-11-20-why-agent-governance-starts-with-observability.txt) · LangChain
+- 2026-11-19 · A · [LangSmith Tool Gateway: Secure, governed tool use for agents](../sources/langchain/2026-11-19-langsmith-tool-gateway-secure-governed-tool-use-for-agents.txt) · LangChain
+- 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
+- 2026-11-17 · S · [What We’ve Learned Building Proactive Agents](../sources/langchain/2026-11-17-what-we-ve-learned-building-proactive-agents.txt) · LangChain
+- 2026-11-16 · S · [From tasks to goals](../sources/langchain/2026-11-16-from-tasks-to-goals.txt) · LangChain
+- 2026-11-16 · C · [Why we rebuilt LangSmith around the agent](../sources/langchain/2026-11-16-why-we-rebuilt-langsmith-around-the-agent.txt) · LangChain
+- 2026-11-14 · A · [Goal Engineering](../sources/langchain/2026-11-14-goal-engineering.txt) · LangChain
+- 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
+- 2026-11-13 · S · [Building strong safety evaluations](../sources/anthropic/2026-11-13-building-strong-safety-evaluations.txt) · Anthropic Engineering
+- 2026-11-12 · C · [How our GTM Agent builds consistent, high-quality sales artifacts](../sources/langchain/2026-11-12-how-our-gtm-agent-builds-consistent-high-quality-sales-artifacts.txt) · LangChain
+- 2026-11-09 · S · [What Is Eval-Driven Development? How to Improve AI Agents](../sources/langchain/2026-11-09-what-is-eval-driven-development-how-to-improve-ai-agents.txt) · LangChain
+- 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
+- 2026-11-05 · C · [Agents Are Going Async](../sources/langchain/2026-11-05-agents-are-going-async.txt) · LangChain
+- 2026-11-03 · A · [How We Optimized Browser Use for Deep Agents](../sources/langchain/2026-11-03-how-we-optimized-browser-use-for-deep-agents.txt) · LangChain
+- 2026-11-03 · S · [Why human insight is a strategic advantage for building better agents](../sources/langchain/2026-11-03-why-human-insight-is-a-strategic-advantage-for-building-better-agents.txt) · LangChain
+- 2026-11-02 · A · [New context engineering challenges in late 2026](../sources/langchain/2026-11-02-new-context-engineering-challenges-in-late-2026.txt) · LangChain
+- 2026-10-30 · C · [Managed Deep Agents v0.10: Browser Use and Async Subagents](../sources/langchain/2026-10-30-managed-deep-agents-v0-10-browser-use-and-async-subagents.txt) · LangChain
+- 2026-10-29 · C · [Browser Use in Managed Deep Agents](../sources/langchain/2026-10-29-browser-use-in-managed-deep-agents.txt) · LangChain
+- 2026-10-29 · A · [How We Built LangChain’s Paid Media Agent](../sources/langchain/2026-10-29-how-we-built-langchain-s-paid-media-agent.txt) · LangChain
+- 2026-10-29 · A · [How We Built Our Design Agent](../sources/langchain/2026-10-29-how-we-built-our-design-agent.txt) · LangChain
+- 2026-10-29 · C · [The Art of Loop Engineering](../sources/langchain/2026-10-29-the-art-of-loop-engineering.txt) · LangChain
+- 2026-10-28 · A · [Context Engineering with Deep Agents: How To Remember Without Keeping Everything In Context](../sources/langchain/2026-10-28-context-engineering-with-deep-agents-how-to-remember-without-keeping-e.txt) · LangChain
+- 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
+- 2026-10-28 · C · [How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Deep Agents](../sources/langchain/2026-10-28-how-to-build-proactive-always-on-agents-with-the-schedules-sdk-in-mana.txt) · LangChain
+- 2026-10-26 · A · [Context Engineering (Agent Memory) for AI Agents Starts with Retrieval](../sources/langchain/2026-10-26-context-engineering-agent-memory-for-ai-agents-starts-with-retrieval.txt) · LangChain
+- 2026-10-26 · A · [The five components of building a "company harness"](../sources/langchain/2026-10-26-the-five-components-of-building-a-company-harness.txt) · LangChain
+- 2026-10-19 · A · [How Numan Built an Eval-First AI Health Coach with LangGraph and LangSmith](../sources/langchain/2026-10-19-how-numan-built-an-eval-first-ai-health-coach-with-langgraph-and-langs.txt) · LangChain
+- 2026-10-15 · A · [The Most Common Questions About Agent Evals, Answered](../sources/langchain/2026-10-15-the-most-common-questions-about-agent-evals-answered.txt) · LangChain
+- 2026-10-13 · A · [Context Management for Deep Agents](../sources/langchain/2026-10-13-context-management-for-deep-agents.txt) · LangChain
+- 2026-10-13 · C · [Deep Agents Deploy: an open alternative to Claude Managed Agents](../sources/langchain/2026-10-13-deep-agents-deploy-an-open-alternative-to-claude-managed-agents.txt) · LangChain
+- 2026-10-13 · A · [Improving Deep Agents with harness engineering](../sources/langchain/2026-10-13-improving-deep-agents-with-harness-engineering.txt) · LangChain
+- 2026-10-13 · A · [MCP in LangChain: Stateless Protocol, Elicitation, and More!](../sources/langchain/2026-10-13-mcp-in-langchain-stateless-protocol-elicitation-and-more.txt) · LangChain
+- 2026-10-13 · B · [Open Models have crossed a threshold](../sources/langchain/2026-10-13-open-models-have-crossed-a-threshold.txt) · LangChain
+- 2026-10-13 · A · [Open SWE: An Open-Source Framework for Internal Coding Agents](../sources/langchain/2026-10-13-open-swe-an-open-source-framework-for-internal-coding-agents.txt) · LangChain
+- 2026-10-13 · C · [Building Long-Running Agents with ScaleDown and Deep Agents](../sources/langchain/2026-10-13-building-long-running-agents-with-scaledown-and-deep-agents.txt) · LangChain
+- 2026-10-13 · A · [Redesigning source control at Anthropic](../sources/anthropic/2026-10-13-redesigning-source-control-at-anthropic.txt) · Anthropic Engineering
+- 2026-10-09 · A · [How to Build a Model Router in the Harness](../sources/langchain/2026-10-09-how-to-build-a-model-router-in-the-harness.txt) · LangChain
+- 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../sources/langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
+- 2026-10-08 · A · [Agents that can pay: building Restock with Stripe's Link and Managed Deep Agents](../sources/langchain/2026-10-08-agents-that-can-pay-building-restock-with-stripe-s-link-and-managed-de.txt) · LangChain
+- 2026-10-08 · A · [Introducing LangSmith Fine-Tuning](../sources/langchain/2026-10-08-introducing-langsmith-fine-tuning.txt) · LangChain
+- 2026-10-08 · C · [Managed Deep Agents delivers a better user experience for agents in production](../sources/langchain/2026-10-08-managed-deep-agents-delivers-a-better-user-experience-for-agents-in-pr.txt) · LangChain
+- 2026-10-08 · A · [Revamping Skills in Deep Agents](../sources/langchain/2026-10-08-revamping-skills-in-deep-agents.txt) · LangChain
+- 2026-10-07 · C · [What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions](../sources/langchain/2026-10-07-what-s-new-in-managed-deep-agents-schedules-per-run-configuration-and.txt) · LangChain
+- 2026-10-01 · C · [What Is Jev? A Guide to TypeSafe AI’s System One Model](../sources/langchain/2026-10-01-what-is-jev-a-guide-to-typesafe-ai-s-system-one-model.txt) · LangChain
+- 2026-09-29 · B · [Run Agents API sandboxes on AWS Lambda MicroVMs](../sources/openai-cookbook/2026-09-29-run-agents-api-sandboxes-on-aws-lambda-microvms.txt) · OpenAI Cookbook
+- 2026-09-28 · C · [Building Production Agents with Jev and LangGraph](../sources/langchain/2026-09-28-building-production-agents-with-jev-and-langgraph.txt) · LangChain
+- 2026-09-28 · C · [New in LangSmith: Engine v2, Managed Deep Agents, Fine-Tuning, and more](../sources/langchain/2026-09-28-new-in-langsmith-engine-v2-managed-deep-agents-fine-tuning-and-more.txt) · LangChain
+- 2026-09-24 · C · [Trajectories now in LangSmith: A readable view of every agent session](../sources/langchain/2026-09-24-trajectories-now-in-langsmith-a-readable-view-of-every-agent-session.txt) · LangChain
+- 2026-09-23 · A · [Harness-aware evaluation of plugins](../sources/openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook
+- 2026-09-18 · S · [AI Evals: Everything You Need to Know](../sources/hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
+- 2026-09-17 · A · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
+- 2026-09-16 · A · [Scaling Agents in Healthcare & Life Sciences: Lessons from Madrigal Pharmaceuticals, Abridge, and Vizient](../sources/langchain/2026-09-16-scaling-agents-in-healthcare-life-sciences-lessons-from-madrigal-pharm.txt) · LangChain
+- 2026-09-15 · A · [Scaling Agents in Europe & The Middle East: Lessons from Schneider Electric, Vodafone, and monday.com](../sources/langchain/2026-09-15-scaling-agents-in-europe-the-middle-east-lessons-from-schneider-electr.txt) · LangChain
+- 2026-09-14 · A · [How we built LangChain’s GTM Agent](../sources/langchain/2026-09-14-how-we-built-langchain-s-gtm-agent.txt) · LangChain
+- 2026-09-14 · A · [Optimizing Customer Support Agents for Cost and Quality](../sources/openai-cookbook/2026-09-14-optimizing-customer-support-agents-for-cost-and-quality.txt) · OpenAI Cookbook
+- 2026-09-13 · A · [Q: How do you review a trace that is really large?](../sources/hamel/2026-09-13-q-how-do-you-review-a-trace-that-is-really-large.txt) · Hamel Husain
+- 2026-09-10 · B · [Build a data analyst with the Agents API](../sources/openai-cookbook/2026-09-10-build-a-data-analyst-with-the-agents-api.txt) · OpenAI Cookbook
+- 2026-09-10 · B · [Build a Slack bot with the Agents API](../sources/openai-cookbook/2026-09-10-build-a-slack-bot-with-the-agents-api.txt) · OpenAI Cookbook
+- 2026-09-10 · B · [Build an SRE agent for incident response](../sources/openai-cookbook/2026-09-10-build-an-sre-agent-for-incident-response.txt) · OpenAI Cookbook
+- 2026-09-10 · A · [GPT-Live evaluation guide](../sources/openai-cookbook/2026-09-10-gpt-live-evaluation-guide.txt) · OpenAI Cookbook
+- 2026-09-08 · A · [Organizing Context in a Multi-Agent Harness](../sources/langchain/2026-09-08-organizing-context-in-a-multi-agent-harness.txt) · LangChain
+- 2026-09-03 · A · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a.txt) · OpenAI Cookbook
+- 2026-08-31 · A · [P5: RAG with Multiple Representations](../sources/hamel/2026-08-31-p5-rag-with-multiple-representations.txt) · Hamel Husain
+- 2026-08-31 · A · [P6: Context Rot](../sources/hamel/2026-08-31-p6-context-rot.txt) · Hamel Husain
+- 2026-08-31 · A · [Inspect AI, An OSS Python Library For LLM Evals](../sources/hamel/2026-08-31-inspect-ai-an-oss-python-library-for-llm-evals.txt) · Hamel Husain
+- 2026-08-31 · A · [How to Process Documents at Scale with LLMs](../sources/hamel/2026-08-31-how-to-process-documents-at-scale-with-llms.txt) · Hamel Husain
+- 2026-08-26 · C · [Announcing LangGraph v0.1 & LangGraph Cloud: Running agents at scale, reliably](../sources/langchain/2026-08-26-announcing-langgraph-v0-1-langgraph-cloud-running-agents-at-scale-reli.txt) · LangChain
+- 2026-08-26 · C · [LangChain's Second Birthday](../sources/langchain/2026-08-26-langchain-s-second-birthday.txt) · LangChain
+- 2026-08-26 · C · [LangChain State of AI 2024 Report](../sources/langchain/2026-08-26-langchain-state-of-ai-2024-report.txt) · LangChain
+- 2026-08-26 · C · [Reflections on Three Years of Building LangChain](../sources/langchain/2026-08-26-reflections-on-three-years-of-building-langchain.txt) · LangChain
+- 2026-08-26 · A · [Why We Rebuilt LangChain’s Chatbot and What We Learned](../sources/langchain/2026-08-26-why-we-rebuilt-langchain-s-chatbot-and-what-we-learned.txt) · LangChain
+- 2026-08-26 · C · [AI Agent Latency 101: How do I speed up my AI agent?](../sources/langchain/2026-08-26-ai-agent-latency-101-how-do-i-speed-up-my-ai-agent.txt) · LangChain
+- 2026-08-26 · C · [LangGraph Platform is now Generally Available: Deploy & manage long-running, stateful Agents](../sources/langchain/2026-08-26-langgraph-platform-is-now-generally-available-deploy-manage-long-runni.txt) · LangChain
+- 2026-08-26 · A · [Agent observability needs feedback to power learning](../sources/langchain/2026-08-26-agent-observability-needs-feedback-to-power-learning.txt) · LangChain
+- 2026-08-26 · A · [Build an Auditable VC Research Agent with Perplexity](../sources/langchain/2026-08-26-build-an-auditable-vc-research-agent-with-perplexity.txt) · LangChain
+- 2026-08-26 · C · [Building a company due diligence Agent with Deep Agents](../sources/langchain/2026-08-26-building-a-company-due-diligence-agent-with-deep-agents.txt) · LangChain
+- 2026-08-26 · C · [EU Macroeconomic Analysis with Deep Agents and You.com](../sources/langchain/2026-08-26-eu-macroeconomic-analysis-with-deep-agents-and-you-com.txt) · LangChain
+- 2026-08-26 · A · [How Candidly Built State-Aware Agent Harnesses in LangSmith](../sources/langchain/2026-08-26-how-candidly-built-state-aware-agent-harnesses-in-langsmith.txt) · LangChain
+- 2026-08-26 · C · [How Harmonic Rebuilt Scout on Deep Agents and 4x'd Retention](../sources/langchain/2026-08-26-how-harmonic-rebuilt-scout-on-deep-agents-and-4x-d-retention.txt) · LangChain
+- 2026-08-26 · C · [How to design an Agent for Production](../sources/langchain/2026-08-26-how-to-design-an-agent-for-production.txt) · LangChain
+- 2026-08-26 · A · [LangSmith Engine: How We Built an Agent for Improving Agents](../sources/langchain/2026-08-26-langsmith-engine-how-we-built-an-agent-for-improving-agents.txt) · LangChain
+- 2026-08-26 · A · [OpenAI's Bet on a Cognitive Architecture](../sources/langchain/2026-08-26-openai-s-bet-on-a-cognitive-architecture.txt) · LangChain
+- 2026-08-26 · C · [Autonomous Agents & Agent Simulations](../sources/langchain/2026-08-26-autonomous-agents-agent-simulations.txt) · LangChain
+- 2026-08-26 · C · [Automating Web Research](../sources/langchain/2026-08-26-automating-web-research.txt) · LangChain
+- 2026-08-26 · B · [Plan-and-Execute Agents](../sources/langchain/2026-08-26-plan-and-execute-agents.txt) · LangChain
+- 2026-08-25 · A · [How We Build Agent Environments & Tasks](../sources/langchain/2026-08-25-how-we-build-agent-environments-tasks.txt) · LangChain
+- 2026-08-25 · A · [Building Self-Correcting Memory in OpenWiki](../sources/langchain/2026-08-25-building-self-correcting-memory-in-openwiki.txt) · LangChain
+- 2026-08-24 · C · [Toyota Scales Enterprise AI with Deep Agents and LangSmith](../sources/langchain/2026-08-24-toyota-scales-enterprise-ai-with-deep-agents-and-langsmith.txt) · LangChain
+- 2026-08-17 · A · [Build a per-run spending controller with the Responses API](../sources/openai-cookbook/2026-08-17-build-a-per-run-spending-controller-with-the-responses-api.txt) · OpenAI Cookbook
+- 2026-08-14 · A · [Turn Eval Results Into a Better Model](../sources/hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain
+- 2026-08-14 · A · [The Case for Agent Sandboxes](../sources/hamel/2026-08-14-the-case-for-agent-sandboxes.txt) · Hamel Husain
+- 2026-08-14 · B · [Evals for Data Agents](../sources/hamel/2026-08-14-evals-for-data-agents.txt) · Hamel Husain
+- 2026-08-14 · A · [How to Improve Search Agents](../sources/hamel/2026-08-14-how-to-improve-search-agents.txt) · Hamel Husain
+- 2026-08-13 · A · [Controlled Agentic Commerce with AgentCore Payments](../sources/openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments.txt) · OpenAI Cookbook
+- 2026-08-12 · C · [Why managed agents are the next big thing in agent building](../sources/langchain/2026-08-12-why-managed-agents-are-the-next-big-thing-in-agent-building.txt) · LangChain
+- 2026-08-11 · A · [How many of your agent's calls actually need a frontier model?](../sources/langchain/2026-08-11-how-many-of-your-agent-s-calls-actually-need-a-frontier-model.txt) · LangChain
+- 2026-08-11 · A · [Building monday.com Sidekick: why capable agents need more than just tools](../sources/langchain/2026-08-11-building-monday-com-sidekick-why-capable-agents-need-more-than-just-to.txt) · LangChain
+- 2026-08-10 · A · [Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-08-10-build-a-prior-authorization-review-assistant-with-the-openai-agents-sd.txt) · OpenAI Cookbook
+- 2026-08-07 · C · [Managed Deep Agents is now in public beta](../sources/langchain/2026-08-07-managed-deep-agents-is-now-in-public-beta.txt) · LangChain
+- 2026-08-06 · C · [Deep Agents vs LangChain vs LangGraph](../sources/langchain/2026-08-06-deep-agents-vs-langchain-vs-langgraph.txt) · LangChain
+- 2026-08-05 · A · [How we built an autonomous SRE agent for Kubernetes](../sources/langchain/2026-08-05-how-we-built-an-autonomous-sre-agent-for-kubernetes.txt) · LangChain
+- 2026-08-05 · A · [Combining security scanners with the Agents SDK](../sources/openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook
+- 2026-08-04 · A · [How to Evaluate Voice Agents with LangSmith](../sources/langchain/2026-08-04-how-to-evaluate-voice-agents-with-langsmith.txt) · LangChain
+- 2026-08-04 · A · [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](../sources/langchain/2026-08-04-customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone.txt) · LangChain
+- 2026-08-03 · A · [How Stripe Built Kai on Deep Agents in 1 Week](../sources/langchain/2026-08-03-how-stripe-built-kai-on-deep-agents-in-1-week.txt) · LangChain
+- 2026-08-03 · A · [Iterating Development Workflows with Codex](../sources/openai-cookbook/2026-08-03-iterating-development-workflows-with-codex.txt) · OpenAI Cookbook
+- 2026-08-01 · A · [What is an AI agent?](../sources/langchain/2026-08-01-what-is-an-ai-agent.txt) · LangChain
+- 2026-07-29 · A · [Deep Agents v0.7](../sources/langchain/2026-07-29-deep-agents-v0-7.txt) · LangChain
+- 2026-07-29 · A · [How Similarweb Evaluates Agent Reports with LangSmith](../sources/langchain/2026-07-29-how-similarweb-evaluates-agent-reports-with-langsmith.txt) · LangChain
+- 2026-07-23 · A · [How We Benchmark Deep Agents](../sources/langchain/2026-07-23-how-we-benchmark-deep-agents.txt) · LangChain
+- 2026-07-23 · A · [AML Analysis with the Agents SDK on Amazon Bedrock](../sources/openai-cookbook/2026-07-23-aml-analysis-with-the-agents-sdk-on-amazon-bedrock.txt) · OpenAI Cookbook
+- 2026-07-22 · A · [Eval Engineering Skill: Build Evals From Repo Context and Traces](../sources/langchain/2026-07-22-eval-engineering-skill-build-evals-from-repo-context-and-traces.txt) · LangChain
+- 2026-07-22 · C · [Introducing Plan Mode: A New Way to Work with Manus](../sources/manus/2026-07-22-introducing-plan-mode-a-new-way-to-work-with-manus.txt) · Manus
+- 2026-07-22 · A · [3 Years of Graph Engineering with LangGraph](../sources/langchain/2026-07-22-3-years-of-graph-engineering-with-langgraph.txt) · LangChain
+- 2026-07-21 · A · [How Apollo Uses Deep Agents and LangSmith for GTM AI](../sources/langchain/2026-07-21-how-apollo-uses-deep-agents-and-langsmith-for-gtm-ai.txt) · LangChain
+- 2026-07-20 · A · [IssueBench - How We Evaluate Engine](../sources/langchain/2026-07-20-issuebench-how-we-evaluate-engine.txt) · LangChain
+- 2026-07-17 · C · [How Manus became “James,” the AI chief of staff behind Ascendea’s 90× output shift](../sources/manus/2026-07-17-how-manus-became-james-the-ai-chief-of-staff-behind-ascendea-s-90-outp.txt) · Manus
+- 2026-07-16 · B · [Enabling Long-Term Agent Memory with Oracle AI Agent Memory](../sources/openai-cookbook/2026-07-16-enabling-long-term-agent-memory-with-oracle-ai-agent-memory.txt) · OpenAI Cookbook
+- 2026-07-15 · C · [Agents need their own computer. Here's how to give them one safely.](../sources/langchain/2026-07-15-agents-need-their-own-computer-here-s-how-to-give-them-one-safely.txt) · LangChain
+- 2026-07-10 · B · [OpenWiki Brains: Proactive Memory for AI Agents](../sources/langchain/2026-07-10-openwiki-brains-proactive-memory-for-ai-agents.txt) · LangChain
+- 2026-07-08 · A · [Tuning the harness, not the model: a Nemotron 3 Ultra playbook](../sources/langchain/2026-07-08-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook.txt) · LangChain
+- 2026-07-07 · A · [Improving Agents is a Data Mining Problem](../sources/langchain/2026-07-07-improving-agents-is-a-data-mining-problem.txt) · LangChain
+- 2026-07-07 · C · [How Schneider Electric Built Their LLMOps Foundations With LangSmith](../sources/langchain/2026-07-07-how-schneider-electric-built-their-llmops-foundations-with-langsmith.txt) · LangChain
+- 2026-07-04 · A · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
+- 2026-07-01 · A · [Hamel’s Blog](../sources/hamel/2026-07-01-hamel-s-blog.txt) · Hamel Husain
+- 2026-07-01 · A · [How to Use RLMs in Deep Agents](../sources/langchain/2026-07-01-how-to-use-rlms-in-deep-agents.txt) · LangChain
+- 2026-06-30 · A · [How Deep Agents Run Untrusted Code Without a Sandbox](../sources/langchain/2026-06-30-how-deep-agents-run-untrusted-code-without-a-sandbox.txt) · LangChain
+- 2026-06-30 · A · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../sources/langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
+- 2026-06-29 · A · [Introducing Dynamic Subagents in Deep Agents](../sources/langchain/2026-06-29-introducing-dynamic-subagents-in-deep-agents.txt) · LangChain
+- 2026-06-29 · A · [“It’s Hard to Eval” Is a Product Smell](../sources/hamel/2026-06-29-it-s-hard-to-eval-is-a-product-smell.txt) · Hamel Husain
+- 2026-06-28 · C · [Two kinds of scheduled work in Codex](../sources/jxnl/2026-06-28-two-kinds-of-scheduled-work-in-codex.txt) · Jason Liu
+- 2026-06-25 · B · [Why the Best AI Agents Are Simple: Sierra’s Zack Reneau-Wedeen on the Max Agency Podcast](../sources/langchain/2026-06-25-why-the-best-ai-agents-are-simple-sierra-s-zack-reneau-wedeen-on-the-m.txt) · LangChain
+- 2026-06-24 · C · [How to Build Memory into AI Agents](../sources/langchain/2026-06-24-how-to-build-memory-into-ai-agents.txt) · LangChain
+- 2026-06-21 · A · [Patterns for Building Cybersecurity Evals](../sources/eugeneyan/2026-06-21-patterns-for-building-cybersecurity-evals.txt) · Eugene Yan
+- 2026-06-16 · C · [Why Fleet Has General Purpose Chat and Specialized Agents](../sources/langchain/2026-06-16-why-fleet-has-general-purpose-chat-and-specialized-agents.txt) · LangChain
+- 2026-06-12 · A · [How Box AI built enterprise content agents with Deep Agents](../sources/langchain/2026-06-12-how-box-ai-built-enterprise-content-agents-with-deep-agents.txt) · LangChain
+- 2026-06-12 · C · [How to Choose the Right Sandbox for AI Agents](../sources/langchain/2026-06-12-how-to-choose-the-right-sandbox-for-ai-agents.txt) · LangChain
+- 2026-06-11 · B · [How Benchling builds agents when the smartest AI isn't smart enough](../sources/langchain/2026-06-11-how-benchling-builds-agents-when-the-smartest-ai-isn-t-smart-enough.txt) · LangChain
+- 2026-06-10 · C · [The Missing Link Between Agents and Applications](../sources/langchain/2026-06-10-the-missing-link-between-agents-and-applications.txt) · LangChain
+- 2026-06-05 · C · [Give your agent its own computer](../sources/langchain/2026-06-05-give-your-agent-its-own-computer.txt) · LangChain
+- 2026-06-05 · A · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../sources/openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook
+- 2026-06-04 · C · [Model Neutrality: Why Avoiding AI Vendor Lock-In Matters](../sources/langchain/2026-06-04-model-neutrality-why-avoiding-ai-vendor-lock-in-matters.txt) · LangChain
+- 2026-06-04 · A · [Fault Tolerance in LangGraph: Retries, Timeouts and Error Handlers](../sources/langchain/2026-06-04-fault-tolerance-in-langgraph-retries-timeouts-and-error-handlers.txt) · LangChain
+- 2026-06-03 · A · [How to Build a Custom Agent Harness](../sources/langchain/2026-06-03-how-to-build-a-custom-agent-harness.txt) · LangChain
+- 2026-06-02 · A · [Introducing Rubrics: Build Agents that Evaluate and Correct Their Work](../sources/langchain/2026-06-02-introducing-rubrics-build-agents-that-evaluate-and-correct-their-work.txt) · LangChain
+- 2026-06-01 · A · [How Rippling built production AI in 6 months with Deep Agents and LangSmith](../sources/langchain/2026-06-01-how-rippling-built-production-ai-in-6-months-with-deep-agents-and-lang.txt) · LangChain
+- 2026-05-29 · A · [Interpreter Skills: Building Workflows for Agents](../sources/langchain/2026-05-29-interpreter-skills-building-workflows-for-agents.txt) · LangChain
+- 2026-05-27 · A · [How Lyft Built a Self-Serve AI Agent Platform with LangGraph and LangSmith](../sources/langchain/2026-05-27-how-lyft-built-a-self-serve-ai-agent-platform-with-langgraph-and-langs.txt) · LangChain
+- 2026-05-21 · C · [From Token Streams to Agent Streams](../sources/langchain/2026-05-21-from-token-streams-to-agent-streams.txt) · LangChain
+- 2026-05-21 · A · [How Auth Proxy secures LangSmith agent sandboxes](../sources/langchain/2026-05-21-how-auth-proxy-secures-langsmith-agent-sandboxes.txt) · LangChain
+- 2026-05-20 · A · [Interpreters in Deep Agents: Code Between Tool Calls and Sandboxes](../sources/langchain/2026-05-20-interpreters-in-deep-agents-code-between-tool-calls-and-sandboxes.txt) · LangChain
+- 2026-05-19 · A · [Macro Evals for Agentic Systems](../sources/openai-cookbook/2026-05-19-macro-evals-for-agentic-systems.txt) · OpenAI Cookbook
+- 2026-05-18 · B · [Six levels of complexity in a Codex morning brief](../sources/jxnl/2026-05-18-six-levels-of-complexity-in-a-codex-morning-brief.txt) · Jason Liu
+- 2026-05-13 · C · [Introducing LangSmith Context Hub](../sources/langchain/2026-05-13-introducing-langsmith-context-hub.txt) · LangChain
+- 2026-05-13 · C · [LangSmith Sandboxes are Generally Available](../sources/langchain/2026-05-13-langsmith-sandboxes-are-generally-available.txt) · LangChain
+- 2026-05-13 · C · [Managed Deep Agents: the fastest way to ship a production deep agent](../sources/langchain/2026-05-13-managed-deep-agents-the-fastest-way-to-ship-a-production-deep-agent.txt) · LangChain
+- 2026-05-13 · C · [New in Deep Agents v0.6](../sources/langchain/2026-05-13-new-in-deep-agents-v0-6.txt) · LangChain
+- 2026-05-12 · A · [Delta Channels: How We’re Evolving our Runtime for Long-Running Agents](../sources/langchain/2026-05-12-delta-channels-how-we-re-evolving-our-runtime-for-long-running-agents.txt) · LangChain
+- 2026-05-12 · A · [Build an Agent Improvement Loop with Traces, Evals, and Codex](../sources/openai-cookbook/2026-05-12-build-an-agent-improvement-loop-with-traces-evals-and-codex.txt) · OpenAI Cookbook
+- 2026-05-11 · A · [Build iterative repair loops with Codex](../sources/openai-cookbook/2026-05-11-build-iterative-repair-loops-with-codex.txt) · OpenAI Cookbook
+- 2026-05-11 · A · [Evaluating Grounded Spatial Reasoning with GPT-5.5](../sources/openai-cookbook/2026-05-11-evaluating-grounded-spatial-reasoning-with-gpt-5-5.txt) · OpenAI Cookbook
+- 2026-05-10 · B · [Codex-maxxing](../sources/jxnl/2026-05-10-codex-maxxing.txt) · Jason Liu
+- 2026-05-09 · A · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../sources/langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
+- 2026-05-09 · A · [Using Goals in Codex](../sources/openai-cookbook/2026-05-09-using-goals-in-codex.txt) · OpenAI Cookbook
+- 2026-05-07 · A · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
+- 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
+- 2026-05-05 · B · [Agents SDK Deployment Manager](../sources/openai-cookbook/2026-05-05-agents-sdk-deployment-manager.txt) · OpenAI Cookbook
+- 2026-05-03 · A · [How to Work and Compound with AI](../sources/eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan
+- 2026-05-01 · A · [Building Reliable Agents with Memory and Compaction](../sources/openai-cookbook/2026-05-01-building-reliable-agents-with-memory-and-compaction.txt) · OpenAI Cookbook
+- 2026-04-29 · A · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
+- 2026-04-29 · C · [How Madrigal Built a Flexible and Scalable Multi-Agent Research and Intelligence Platform for Pharma with LangChain and LangSmith](../sources/langchain/2026-04-29-how-madrigal-built-a-flexible-and-scalable-multi-agent-research-and-in.txt) · LangChain
+- 2026-04-20 · C · [The Runtime Behind Production Deep Agents](../sources/langchain/2026-04-20-the-runtime-behind-production-deep-agents.txt) · LangChain
+- 2026-04-19 · A · [Computer Use Agents in Daytona Sandboxes](../sources/openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes.txt) · OpenAI Cookbook
+- 2026-04-17 · A · [Agentic Engineering: How Swarms of AI Agents Are Redefining Software Engineering](../sources/langchain/2026-04-17-agentic-engineering-how-swarms-of-ai-agents-are-redefining-software-en.txt) · LangChain
+- 2026-04-16 · C · [Running Subagents in the Background](../sources/langchain/2026-04-16-running-subagents-in-the-background.txt) · LangChain
+- 2026-04-11 · C · [Your harness, your memory](../sources/langchain/2026-04-11-your-harness-your-memory.txt) · LangChain
+- 2026-04-09 · A · [Human judgment in the agent improvement loop](../sources/langchain/2026-04-09-human-judgment-in-the-agent-improvement-loop.txt) · LangChain
+- 2026-04-08 · A · [Better Harness: A Recipe for Harness Hill-Climbing with Evals](../sources/langchain/2026-04-08-better-harness-a-recipe-for-harness-hill-climbing-with-evals.txt) · LangChain
+- 2026-04-08 · A · [Scaling Managed Agents: Decoupling the brain from the hands](../sources/anthropic/2026-04-08-scaling-managed-agents-decoupling-the-brain-from-the-hands.txt) · Anthropic Engineering
+- 2026-04-07 · A · [Deep Agents v0.5](../sources/langchain/2026-04-07-deep-agents-v0-5.txt) · LangChain
+- 2026-04-07 · A · [Migrate a Legacy Codebase with Sandbox Agents](../sources/openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents.txt) · OpenAI Cookbook
+- 2026-04-05 · A · [Continual learning for AI agents](../sources/langchain/2026-04-05-continual-learning-for-ai-agents.txt) · LangChain
+- 2026-04-03 · A · [How My Agents Self-Heal in Production](../sources/langchain/2026-04-03-how-my-agents-self-heal-in-production.txt) · LangChain
+- 2026-04-01 · C · [March 2026: LangChain Newsletter](../sources/langchain/2026-04-01-march-2026-langchain-newsletter.txt) · LangChain
+- 2026-03-31 · A · [The Agent Improvement Loop Starts with a Trace](../sources/langchain/2026-03-31-the-agent-improvement-loop-starts-with-a-trace.txt) · LangChain
+- 2026-03-27 · S · [Agent Evaluation Readiness Checklist](../sources/langchain/2026-03-27-agent-evaluation-readiness-checklist.txt) · LangChain
+- 2026-03-26 · B · [How Kensho built a multi-agent framework with LangGraph to solve trusted financial data retrieval](../sources/langchain/2026-03-26-how-kensho-built-a-multi-agent-framework-with-langgraph-to-solve-trust.txt) · LangChain
+- 2026-03-26 · S · [How we build evals for Deep Agents](../sources/langchain/2026-03-26-how-we-build-evals-for-deep-agents.txt) · LangChain
+- 2026-03-26 · A · [How Middleware Lets You Customize Your Agent Harness](../sources/langchain/2026-03-26-how-middleware-lets-you-customize-your-agent-harness.txt) · LangChain
+- 2026-03-25 · S · [How we built Claude Code auto mode: a safer way to skip permissions](../sources/anthropic/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.txt) · Anthropic Engineering
+- 2026-03-24 · A · [How Moda Builds Production-Grade AI Design Agents with Deep Agents](../sources/langchain/2026-03-24-how-moda-builds-production-grade-ai-design-agents-with-deep-agents.txt) · LangChain
+- 2026-03-24 · A · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
+- 2026-03-23 · C · [Two different types of agent authorization](../sources/langchain/2026-03-23-two-different-types-of-agent-authorization.txt) · LangChain
+- 2026-03-11 · A · [Autonomous context compression](../sources/langchain/2026-03-11-autonomous-context-compression.txt) · LangChain
+- 2026-03-11 · A · [The Anatomy of an Agent Harness](../sources/langchain/2026-03-11-the-anatomy-of-an-agent-harness.txt) · LangChain
+- 2026-03-06 · A · [Eval awareness in Claude Opus 4.6’s BrowseComp performance](../sources/anthropic/2026-03-06-eval-awareness-in-claude-opus-4-6-s-browsecomp-performance.txt) · Anthropic Engineering
+- 2026-02-26 · C · [How to Monitor AI Agents in Production](../sources/langchain/2026-02-26-how-to-monitor-ai-agents-in-production.txt) · LangChain
+- 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide.txt) · OpenAI Cookbook
+- 2026-02-22 · A · [How we built Agent Builder’s memory system](../sources/langchain/2026-02-22-how-we-built-agent-builder-s-memory-system.txt) · LangChain
+- 2026-02-19 · C · [How to Use Memory in Agent Builder](../sources/langchain/2026-02-19-how-to-use-memory-in-agent-builder.txt) · LangChain
+- 2026-02-18 · A · [monday Service + LangSmith: Building a Code-First Evaluation Strategy from Day 1](../sources/langchain/2026-02-18-monday-service-langsmith-building-a-code-first-evaluation-strategy-fro.txt) · LangChain
+- 2026-02-13 · C · [On Agent Frameworks and Agent Observability](../sources/langchain/2026-02-13-on-agent-frameworks-and-agent-observability.txt) · LangChain
+- 2026-02-10 · A · [The two patterns by which agents connect sandboxes](../sources/langchain/2026-02-10-the-two-patterns-by-which-agents-connect-sandboxes.txt) · LangChain
+- 2026-02-10 · A · [Skills in OpenAI API](../sources/openai-cookbook/2026-02-10-skills-in-openai-api.txt) · OpenAI Cookbook
+- 2026-02-05 · A · [Building a C compiler with a team of parallel Claudes](../sources/anthropic/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.txt) · Anthropic Engineering
+- 2026-01-28 · A · [How to Debug AI Agents](../sources/langchain/2026-01-28-how-to-debug-ai-agents.txt) · LangChain
+- 2026-01-27 · C · [Manus AI Embraces Open Standards: Integrating Agent Skills to Usher in a New Chapter for Agents](../sources/manus/2026-01-27-manus-ai-embraces-open-standards-integrating-agent-skills-to-usher-in.txt) · Manus
+- 2026-01-25 · A · [Realtime Eval Guide](../sources/openai-cookbook/2026-01-25-realtime-eval-guide.txt) · OpenAI Cookbook
+- 2026-01-21 · A · [Building Multi-Agent Applications with Deep Agents](../sources/langchain/2026-01-21-building-multi-agent-applications-with-deep-agents.txt) · LangChain
+- 2026-01-19 · A · [How Remote uses LangChain and LangGraph to onboard thousands of customers with AI](../sources/langchain/2026-01-19-how-remote-uses-langchain-and-langgraph-to-onboard-thousands-of-custom.txt) · LangChain
+- 2026-01-16 · A · [How we built Agent Builder’s memory | Building memory into your agents](../sources/langchain/2026-01-16-how-we-built-agent-builder-s-memory-building-memory-into-your-agents.txt) · LangChain
+- 2026-01-14 · A · [Choosing the Right Multi-Agent Architecture](../sources/langchain/2026-01-14-choosing-the-right-multi-agent-architecture.txt) · LangChain
+- 2026-01-14 · C · [Understanding Manus sandbox - your cloud computer](../sources/manus/2026-01-14-understanding-manus-sandbox-your-cloud-computer.txt) · Manus
+- 2026-01-10 · A · [In software, the code documents the app. In AI, the traces do.](../sources/langchain/2026-01-10-in-software-the-code-documents-the-app-in-ai-the-traces-do.txt) · LangChain
+- 2026-01-09 · S · [Demystifying evals for AI agents](../sources/anthropic/2026-01-09-demystifying-evals-for-ai-agents.txt) · Anthropic Engineering
+- 2026-01-05 · A · [Context Engineering for Personalization - State Management with Long-Term Memory Notes](../sources/openai-cookbook/2026-01-05-context-engineering-for-personalization-state-management-with-long-ter.txt) · OpenAI Cookbook
+- 2025-12-16 · A · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../sources/langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
+- 2025-12-10 · C · [Debugging Deep Agents with LangSmith](../sources/langchain/2025-12-10-debugging-deep-agents-with-langsmith.txt) · LangChain
+- 2025-12-09 · C · [Agent Engineering: A New Discipline](../sources/langchain/2025-12-09-agent-engineering-a-new-discipline.txt) · LangChain
+- 2025-12-05 · A · [Evaluating Deep Agents CLI on Terminal Bench 2.0](../sources/langchain/2025-12-05-evaluating-deep-agents-cli-on-terminal-bench-2-0.txt) · LangChain
+- 2025-12-03 · S · [Evaluating Deep Agents: Our Learnings](../sources/langchain/2025-12-03-evaluating-deep-agents-our-learnings.txt) · LangChain
+- 2025-12-02 · C · [LangSmith Agent Builder now in Public Beta](../sources/langchain/2025-12-02-langsmith-agent-builder-now-in-public-beta.txt) · LangChain
+- 2025-11-26 · S · [Effective harnesses for long-running agents](../sources/anthropic/2025-11-26-effective-harnesses-for-long-running-agents.txt) · Anthropic Engineering
+- 2025-11-25 · A · [Using skills with Deep Agents](../sources/langchain/2025-11-25-using-skills-with-deep-agents.txt) · LangChain
+- 2025-11-24 · A · [Introducing advanced tool use on the Claude Developer Platform](../sources/anthropic/2025-11-24-introducing-advanced-tool-use-on-the-claude-developer-platform.txt) · Anthropic Engineering
+- 2025-11-21 · A · [How agents can use filesystems for context engineering](../sources/langchain/2025-11-21-how-agents-can-use-filesystems-for-context-engineering.txt) · LangChain
+- 2025-11-20 · C · [How Jimdo empower solopreneurs with AI-powered business assistance](../sources/langchain/2025-11-20-how-jimdo-empower-solopreneurs-with-ai-powered-business-assistance.txt) · LangChain
+- 2025-11-19 · A · [Modernizing your Codebase with Codex](../sources/openai-cookbook/2025-11-19-modernizing-your-codebase-with-codex.txt) · OpenAI Cookbook
+- 2025-11-17 · C · [How ServiceNow uses LangSmith to get visibility into its customer success agents](../sources/langchain/2025-11-17-how-servicenow-uses-langsmith-to-get-visibility-into-its-customer-succ.txt) · LangChain
+- 2025-11-04 · A · [Code execution with MCP: Building more efficient agents](../sources/anthropic/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.txt) · Anthropic Engineering
+- 2025-10-29 · C · [Introducing LangSmith’s No Code Agent Builder](../sources/langchain/2025-10-29-introducing-langsmith-s-no-code-agent-builder.txt) · LangChain
+- 2025-10-29 · C · [Wide Research: Beyond the Context Window](../sources/manus/2025-10-29-wide-research-beyond-the-context-window.txt) · Manus
+- 2025-10-28 · C · [Doubling down on Deep Agents](../sources/langchain/2025-10-28-doubling-down-on-deep-agents.txt) · LangChain
+- 2025-10-25 · B · [Agent Frameworks, Runtimes, and Harnesses- oh my!](../sources/langchain/2025-10-25-agent-frameworks-runtimes-and-harnesses-oh-my.txt) · LangChain
+- 2025-10-22 · C · [LangChain and LangGraph Agent Frameworks Reach v1.0 Milestones](../sources/langchain/2025-10-22-langchain-and-langgraph-agent-frameworks-reach-v1-0-milestones.txt) · LangChain
+- 2025-10-20 · A · [Beyond permission prompts: making Claude Code more secure and autonomous](../sources/anthropic/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomou.txt) · Anthropic Engineering
+- 2025-10-16 · A · [Equipping agents for the real world with Agent Skills](../sources/anthropic/2025-10-16-equipping-agents-for-the-real-world-with-agent-skills.txt) · Anthropic Engineering
+- 2025-10-13 · A · [Securing your agents with authentication and authorization](../sources/langchain/2025-10-13-securing-your-agents-with-authentication-and-authorization.txt) · LangChain
+- 2025-10-07 · C · [Not Another Workflow Builder](../sources/langchain/2025-10-07-not-another-workflow-builder.txt) · LangChain
+- 2025-09-29 · S · [Effective context engineering for AI agents](../sources/anthropic/2025-09-29-effective-context-engineering-for-ai-agents.txt) · Anthropic Engineering
+- 2025-09-11 · C · [Monte Carlo: Building Data + AI Observability Agents with LangGraph and LangSmith](../sources/langchain/2025-09-11-monte-carlo-building-data-ai-observability-agents-with-langgraph-and-l.txt) · LangChain
+- 2025-09-11 · S · [Writing effective tools for agents — with agents](../sources/anthropic/2025-09-11-writing-effective-tools-for-agents-with-agents.txt) · Anthropic Engineering
+- 2025-09-11 · A · [Coding Agents Speaker Series: Lessons from Industry Leaders](../sources/jxnl/2025-09-11-coding-agents-speaker-series-lessons-from-industry-leaders.txt) · Jason Liu
+- 2025-09-11 · A · [How OpenBB Ditched APIs and Put RAG in the Browser (Michael Struwig)](../sources/jxnl/2025-09-11-how-openbb-ditched-apis-and-put-rag-in-the-browser-michael-struwig.txt) · Jason Liu
+- 2025-09-11 · A · [How Zapier 4x'd Their AI Feedback Collection (Vitor)](../sources/jxnl/2025-09-11-how-zapier-4x-d-their-ai-feedback-collection-vitor.txt) · Jason Liu
+- 2025-09-11 · A · [Rethinking RAG Architecture for the Age of Agents](../sources/jxnl/2025-09-11-rethinking-rag-architecture-for-the-age-of-agents.txt) · Jason Liu
+- 2025-09-11 · A · [Why Cognition does not use multi-agent systems](../sources/jxnl/2025-09-11-why-cognition-does-not-use-multi-agent-systems.txt) · Jason Liu
+- 2025-09-11 · A · [Why Grep Beat Embeddings in Our SWE-Bench Agent (Lessons from Augment)](../sources/jxnl/2025-09-11-why-grep-beat-embeddings-in-our-swe-bench-agent-lessons-from-augment.txt) · Jason Liu
+- 2025-09-11 · A · [Why I Stopped Using RAG for Coding Agents (And You Should Too)](../sources/jxnl/2025-09-11-why-i-stopped-using-rag-for-coding-agents-and-you-should-too.txt) · Jason Liu
+- 2025-09-09 · A · [Context Engineering - Short-Term Memory Management with Sessions](../sources/openai-cookbook/2025-09-09-context-engineering-short-term-memory-management-with-sessions.txt) · OpenAI Cookbook
+- 2025-09-08 · A · [Agent Middleware](../sources/langchain/2025-09-08-agent-middleware.txt) · LangChain
+- 2025-09-04 · A · [Building LangGraph: Designing an Agent Runtime from first principles](../sources/langchain/2025-09-04-building-langgraph-designing-an-agent-runtime-from-first-principles.txt) · LangChain
+- 2025-09-04 · A · [Context Engineering: Agent Frameworks and Form Factors](../sources/jxnl/2025-09-04-context-engineering-agent-frameworks-and-form-factors.txt) · Jason Liu
+- 2025-09-04 · A · [Context Engineering: Rapid Agent Prototyping](../sources/jxnl/2025-09-04-context-engineering-rapid-agent-prototyping.txt) · Jason Liu
+- 2025-09-02 · C · [LangChain & LangGraph 1.0 alpha releases](../sources/langchain/2025-09-02-langchain-langgraph-1-0-alpha-releases.txt) · LangChain
+- 2025-08-29 · A · [Slash Commands vs Subagents: How to Keep AI Tools Focused](../sources/jxnl/2025-08-29-slash-commands-vs-subagents-how-to-keep-ai-tools-focused.txt) · Jason Liu
+- 2025-08-29 · B · [Automating Code Quality and Security Fixes with Codex CLI on GitLab](../sources/openai-cookbook/2025-08-29-automating-code-quality-and-security-fixes-with-codex-cli-on-gitlab.txt) · OpenAI Cookbook
+- 2025-08-28 · A · [Context Engineering Series: Building Better Agentic RAG Systems](../sources/jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
+- 2025-08-27 · A · [Beyond Chunks: Why Context Engineering is the Future of RAG](../sources/jxnl/2025-08-27-beyond-chunks-why-context-engineering-is-the-future-of-rag.txt) · Jason Liu
+- 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
+- 2025-08-06 · A · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../sources/langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain
+- 2025-07-31 · C · [Introducing Wide Research](../sources/manus/2025-07-31-introducing-wide-research.txt) · Manus
+- 2025-07-30 · A · [Deep Agents](../sources/langchain/2025-07-30-deep-agents.txt) · LangChain
+- 2025-07-29 · C · [How Bertelsmann Built a Multi-Agent System to Empower Creatives](../sources/langchain/2025-07-29-how-bertelsmann-built-a-multi-agent-system-to-empower-creatives.txt) · LangChain
+- 2025-07-28 · C · [Why agent infrastructure matters](../sources/langchain/2025-07-28-why-agent-infrastructure-matters.txt) · LangChain
+- 2025-07-27 · A · [Q: How do I evaluate complex multi-step workflows?](../sources/hamel/2025-07-27-q-how-do-i-evaluate-complex-multi-step-workflows.txt) · Hamel Husain
+- 2025-07-22 · A · [Temporal Agents with Knowledge Graphs](../sources/openai-cookbook/2025-07-22-temporal-agents-with-knowledge-graphs.txt) · OpenAI Cookbook
+- 2025-07-18 · S · [Context Engineering for AI Agents: Lessons from Building Manus](../sources/manus/2025-07-18-context-engineering-for-ai-agents-lessons-from-building-manus.txt) · Manus
+- 2025-07-16 · A · [Open Deep Research](../sources/langchain/2025-07-16-open-deep-research.txt) · LangChain
+- 2025-07-14 · A · [Observability in LLM Applications](../sources/hamel/2025-07-14-observability-in-llm-applications.txt) · Hamel Husain
+- 2025-07-10 · C · [How to Build an Agent](../sources/langchain/2025-07-10-how-to-build-an-agent.txt) · LangChain
+- 2025-07-02 · A · [Context Engineering](../sources/langchain/2025-07-02-context-engineering.txt) · LangChain
+- 2025-07-01 · C · [How Exa built a Web Research Multi-Agent System with LangGraph and LangSmith](../sources/langchain/2025-07-01-how-exa-built-a-web-research-multi-agent-system-with-langgraph-and-lan.txt) · LangChain
+- 2025-06-29 · S · [Q: How do I evaluate agentic workflows?](../sources/hamel/2025-06-29-q-how-do-i-evaluate-agentic-workflows.txt) · Hamel Husain
+- 2025-06-23 · A · [The rise of "context engineering"](../sources/langchain/2025-06-23-the-rise-of-context-engineering.txt) · LangChain
+- 2025-06-19 · B · [RAG for Coding Agents Lightning Series](../sources/jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
+- 2025-06-16 · A · [How and when to build multi-agent systems](../sources/langchain/2025-06-16-how-and-when-to-build-multi-agent-systems.txt) · LangChain
+- 2025-06-13 · S · [How we built our multi-agent research system](../sources/anthropic/2025-06-13-how-we-built-our-multi-agent-research-system.txt) · Anthropic Engineering
+- 2025-06-12 · B · [The Hidden Metric That Determines AI Product Success](../sources/langchain/2025-06-12-the-hidden-metric-that-determines-ai-product-success.txt) · LangChain
+- 2025-06-11 · A · [Benchmarking Multi-Agent Architectures](../sources/langchain/2025-06-11-benchmarking-multi-agent-architectures.txt) · LangChain
+- 2025-06-09 · C · [LangGraph Release Week Recap](../sources/langchain/2025-06-09-langgraph-release-week-recap.txt) · LangChain
+- 2025-06-09 · B · [How to invest in AI w/ MCPS and Data Analytics](../sources/jxnl/2025-06-09-how-to-invest-in-ai-w-mcps-and-data-analytics.txt) · Jason Liu
+- 2025-05-29 · A · [Q: How do I debug multi-turn conversation traces?](../sources/hamel/2025-05-29-q-how-do-i-debug-multi-turn-conversation-traces.txt) · Hamel Husain
+- 2025-05-22 · C · [Why do I need LangGraph Platform for agent deployment?](../sources/langchain/2025-05-22-why-do-i-need-langgraph-platform-for-agent-deployment.txt) · LangChain
+- 2025-05-19 · C · [How Webtoon Entertainment built agentic workflows with LangGraph to scale story understanding](../sources/langchain/2025-05-19-how-webtoon-entertainment-built-agentic-workflows-with-langgraph-to-sc.txt) · LangChain
+- 2025-05-04 · C · [How Outshift by Cisco achieved a 10x productivity boost with their Agentic AI Platform Engineer](../sources/langchain/2025-05-04-how-outshift-by-cisco-achieved-a-10x-productivity-boost-with-their-age.txt) · LangChain
+- 2025-05-04 · C · [Building News Agents for Daily News Recaps with MCP, Q, and tmux](../sources/eugeneyan/2025-05-04-building-news-agents-for-daily-news-recaps-with-mcp-q-and-tmux.txt) · Eugene Yan
+- 2025-04-29 · B · [How DocentPro Built a Multi-Agent Travel Companion with LangGraph](../sources/langchain/2025-04-29-how-docentpro-built-a-multi-agent-travel-companion-with-langgraph.txt) · LangChain
+- 2025-04-22 · C · [How Trellix cut log parsing time from days to minutes with LangGraph Studio and LangSmith](../sources/langchain/2025-04-22-how-trellix-cut-log-parsing-time-from-days-to-minutes-with-langgraph-s.txt) · LangChain
+- 2025-04-20 · A · [How to think about agent frameworks](../sources/langchain/2025-04-20-how-to-think-about-agent-frameworks.txt) · LangChain
+- 2025-04-18 · A · [Claude Code: Best practices for agentic coding](../sources/anthropic/2025-04-18-claude-code-best-practices-for-agentic-coding.txt) · Anthropic Engineering
+- 2025-04-15 · C · [TAMM AI Assistant: Transforming Government Services in Abu Dhabi with LangChain and LangGraph"](../sources/langchain/2025-04-15-tamm-ai-assistant-transforming-government-services-in-abu-dhabi-with-l.txt) · LangChain
+- 2025-04-13 · C · [How Harmonic built an investment agent with LangGraph and LangSmith— so VCs can focus on founders](../sources/langchain/2025-04-13-how-harmonic-built-an-investment-agent-with-langgraph-and-langsmith-so.txt) · LangChain
+- 2025-04-07 · C · [Why Definely chose LangGraph for building their multi-agent AI system](../sources/langchain/2025-04-07-why-definely-chose-langgraph-for-building-their-multi-agent-ai-system.txt) · LangChain
+- 2025-03-24 · C · [Vodafone transforms data operations with AI using LangChain and LangGraph](../sources/langchain/2025-03-24-vodafone-transforms-data-operations-with-ai-using-langchain-and-langgr.txt) · LangChain
+- 2025-03-20 · A · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../sources/anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
+- 2025-03-19 · C · [How Inconvo is improving customer-facing analytics with conversational AI built on LangGraph](../sources/langchain/2025-03-19-how-inconvo-is-improving-customer-facing-analytics-with-conversational.txt) · LangChain
+- 2025-03-05 · B · [How Build.inc used LangGraph to launch a Multi-Agent Architecture for automating critical CRE workflows for Data Center Development.](../sources/langchain/2025-03-05-how-build-inc-used-langgraph-to-launch-a-multi-agent-architecture-for.txt) · LangChain
+- 2025-02-27 · C · [LangGraph 0.3 Release: Prebuilt Agents](../sources/langchain/2025-02-27-langgraph-0-3-release-prebuilt-agents.txt) · LangChain
+- 2025-02-26 · A · [Evaluating Large Language Models With OpenEvals](../sources/langchain/2025-02-26-evaluating-large-language-models-with-openevals.txt) · LangChain
+- 2025-02-22 · A · [Beyond RAG: Implementing Agent Search with LangGraph for Smarter Knowledge Retrieval](../sources/langchain/2025-02-22-beyond-rag-implementing-agent-search-with-langgraph-for-smarter-knowle.txt) · LangChain
+- 2025-02-18 · C · [LangMem SDK for agent long-term memory](../sources/langchain/2025-02-18-langmem-sdk-for-agent-long-term-memory.txt) · LangChain
+- 2025-02-12 · C · [How Klarna's AI assistant redefined customer support at scale for 85 million active users](../sources/langchain/2025-02-12-how-klarna-s-ai-assistant-redefined-customer-support-at-scale-for-85-m.txt) · LangChain
+- 2025-02-10 · A · [Benchmarking Single Agent Performance](../sources/langchain/2025-02-10-benchmarking-single-agent-performance.txt) · LangChain
+- 2025-02-10 · C · [How Vizient empowers healthcare providers with reliable GenAI insights using LangGraph and LangSmith](../sources/langchain/2025-02-10-how-vizient-empowers-healthcare-providers-with-reliable-genai-insights.txt) · LangChain
+- 2025-02-06 · C · [How Infor is Transforming Enterprise AI using LangGraph and LangSmith](../sources/langchain/2025-02-06-how-infor-is-transforming-enterprise-ai-using-langgraph-and-langsmith.txt) · LangChain
+- 2025-02-05 · C · [Is LangGraph Used In Production?](../sources/langchain/2025-02-05-is-langgraph-used-in-production.txt) · LangChain
+- 2025-01-29 · B · [Introducing the LangGraph Functional API](../sources/langchain/2025-01-29-introducing-the-langgraph-functional-api.txt) · LangChain
+- 2025-01-29 · A · [Two-Stage Triage System](../sources/jxnl/2025-01-29-two-stage-triage-system.txt) · Jason Liu
+- 2025-01-20 · C · [How Captide is redefining equity research with agentic workflows running on LangGraph Platform](../sources/langchain/2025-01-20-how-captide-is-redefining-equity-research-with-agentic-workflows-runni.txt) · LangChain
+- 2025-01-20 · C · [How Minimal built a multi-agent customer support system with LangGraph & LangSmith](../sources/langchain/2025-01-20-how-minimal-built-a-multi-agent-customer-support-system-with-langgraph.txt) · LangChain
+- 2025-01-14 · C · [Introducing ambient agents](../sources/langchain/2025-01-14-introducing-ambient-agents.txt) · LangChain
+- 2025-01-06 · A · [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](../sources/anthropic/2025-01-06-raising-the-bar-on-swe-bench-verified-with-claude-3-5-sonnet.txt) · Anthropic Engineering
+- 2024-12-31 · C · [Top 5 LangGraph Agents in Production 2024](../sources/langchain/2024-12-31-top-5-langgraph-agents-in-production-2024.txt) · LangChain
+- 2024-12-19 · S · [Building effective agents](../sources/anthropic/2024-12-19-building-effective-agents.txt) · Anthropic Engineering
+- 2024-12-16 · C · [How AppFolio transformed property management workflows with Realm-X, built using LangGraph and LangSmith](../sources/langchain/2024-12-16-how-appfolio-transformed-property-management-workflows-with-realm-x-bu.txt) · LangChain
+- 2024-12-14 · B · [Making it easier to build human-in-the-loop agents with interrupt](../sources/langchain/2024-12-14-making-it-easier-to-build-human-in-the-loop-agents-with-interrupt.txt) · LangChain
+- 2024-12-10 · C · [Command: A new tool for building multi-agent architectures in LangGraph](../sources/langchain/2024-12-10-command-a-new-tool-for-building-multi-agent-architectures-in-langgraph.txt) · LangChain
+- 2024-12-03 · C · [How Cleric’s AI SRE leveled up with continuous learning through LangSmith](../sources/langchain/2024-12-03-how-cleric-s-ai-sre-leveled-up-with-continuous-learning-through-langsm.txt) · LangChain
+- 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
+- 2024-11-26 · C · [How Airtop built web-automation for AI agents powered by the LangChain ecosystem](../sources/langchain/2024-11-26-how-airtop-built-web-automation-for-ai-agents-powered-by-the-langchain.txt) · LangChain
+- 2024-11-19 · C · [Agent Protocol: Interoperability for LLM agents](../sources/langchain/2024-11-19-agent-protocol-interoperability-for-llm-agents.txt) · LangChain
+- 2024-11-11 · C · [Composio’s SWE agent advances open-source on SweBench with a 48.6% score using LangGraph and LangSmith](../sources/langchain/2024-11-11-composio-s-swe-agent-advances-open-source-on-swebench-with-a-48-6-scor.txt) · LangChain
+- 2024-11-07 · A · [SCIPE - Systematic Chain Improvement and Problem Evaluation](../sources/langchain/2024-11-07-scipe-systematic-chain-improvement-and-problem-evaluation.txt) · LangChain
+- 2024-11-06 · C · [How Chaos Labs built a multi-agent system for resolution in prediction markets](../sources/langchain/2024-11-06-how-chaos-labs-built-a-multi-agent-system-for-resolution-in-prediction.txt) · LangChain
+- 2024-10-31 · C · [LangGraph Platform in beta: New deployment options for scalable agent infrastructure](../sources/langchain/2024-10-31-langgraph-platform-in-beta-new-deployment-options-for-scalable-agent-i.txt) · LangChain
+- 2024-10-26 · C · [Communication is all you need](../sources/langchain/2024-10-26-communication-is-all-you-need.txt) · LangChain
+- 2024-10-19 · A · [Memory for agents](../sources/langchain/2024-10-19-memory-for-agents.txt) · LangChain
+- 2024-10-09 · A · [How Rexera’s AI agents drive quality control with LangGraph](../sources/langchain/2024-10-09-how-rexera-s-ai-agents-drive-quality-control-with-langgraph.txt) · LangChain
+- 2024-10-08 · A · [Unify Launches Agents for Account Qualification using LangGraph and LangSmith](../sources/langchain/2024-10-08-unify-launches-agents-for-account-qualification-using-langgraph-and-la.txt) · LangChain
+- 2024-10-08 · B · [Launching Long-Term Memory Support in LangGraph](../sources/langchain/2024-10-08-launching-long-term-memory-support-in-langgraph.txt) · LangChain
+- 2024-10-03 · C · [OpenRecovery: Transforming addiction recovery with LangGraph Platform](../sources/langchain/2024-10-03-openrecovery-transforming-addiction-recovery-with-langgraph-platform.txt) · LangChain
+- 2024-09-25 · C · [How Tradestack launched their MVP in 6 weeks using LangGraph Cloud](../sources/langchain/2024-09-25-how-tradestack-launched-their-mvp-in-6-weeks-using-langgraph-cloud.txt) · LangChain
+- 2024-09-19 · C · [Launching LangGraph Templates](../sources/langchain/2024-09-19-launching-langgraph-templates.txt) · LangChain
+- 2024-09-16 · C · [Announcing LangChain v0.3](../sources/langchain/2024-09-16-announcing-langchain-v0-3.txt) · LangChain
+- 2024-09-12 · B · [Building a Data Visualization Agent with LangGraph Cloud](../sources/langchain/2024-09-12-building-a-data-visualization-agent-with-langgraph-cloud.txt) · LangChain
+- 2024-09-11 · C · [Build stateful conversational AI agents with LangGraph and assistant-ui](../sources/langchain/2024-09-11-build-stateful-conversational-ai-agents-with-langgraph-and-assistant-u.txt) · LangChain
+- 2024-09-03 · C · [Build reliable agents in JavaScript with LangGraph.js v0.2: Now supporting Cloud and Studio](../sources/langchain/2024-09-03-build-reliable-agents-in-javascript-with-langgraph-js-v0-2-now-support.txt) · LangChain
+- 2024-08-10 · C · [UX for Agents, Part 3: Spreadsheet, Generative, and Collaborative UI/UX](../sources/langchain/2024-08-10-ux-for-agents-part-3-spreadsheet-generative-and-collaborative-ui-ux.txt) · LangChain
+- 2024-08-07 · C · [LangGraph v0.2: Increased customization with new checkpointer libraries](../sources/langchain/2024-08-07-langgraph-v0-2-increased-customization-with-new-checkpointer-libraries.txt) · LangChain
+- 2024-08-03 · B · [UX for Agents, Part 2: Ambient](../sources/langchain/2024-08-03-ux-for-agents-part-2-ambient.txt) · LangChain
+- 2024-08-01 · C · [LangGraph Studio: The first agent IDE](../sources/langchain/2024-08-01-langgraph-studio-the-first-agent-ide.txt) · LangChain
+- 2024-07-27 · B · [UX for Agents, Part 1: Chat](../sources/langchain/2024-07-27-ux-for-agents-part-1-chat.txt) · LangChain
+- 2024-07-24 · A · [Few-shot prompting to improve tool-calling performance](../sources/langchain/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.txt) · LangChain
+- 2024-07-22 · C · [How Athena Intelligence optimized research reports with LangSmith, LangChain, and LangGraph](../sources/langchain/2024-07-22-how-athena-intelligence-optimized-research-reports-with-langsmith-lang.txt) · LangChain
+- 2024-07-20 · A · [Planning for Agents](../sources/langchain/2024-07-20-planning-for-agents.txt) · LangChain
+- 2024-07-18 · B · [Improving core tool interfaces and docs in LangChain](../sources/langchain/2024-07-18-improving-core-tool-interfaces-and-docs-in-langchain.txt) · LangChain
+- 2024-07-15 · C · [How We Deployed our Multi-Agent Flow to LangGraph Cloud](../sources/langchain/2024-07-15-how-we-deployed-our-multi-agent-flow-to-langgraph-cloud.txt) · LangChain
+- 2024-07-13 · C · [Why you should outsource your agentic infrastructure, but own your cognitive architecture](../sources/langchain/2024-07-13-why-you-should-outsource-your-agentic-infrastructure-but-own-your-cogn.txt) · LangChain
+- 2024-07-06 · C · [What is a "cognitive architecture"?](../sources/langchain/2024-07-06-what-is-a-cognitive-architecture.txt) · LangChain
+- 2024-07-03 · C · [Jockey: A Conversational Video Agent Powered by Twelve Labs APIs and LangGraph](../sources/langchain/2024-07-03-jockey-a-conversational-video-agent-powered-by-twelve-labs-apis-and-la.txt) · LangChain
+- 2024-05-10 · C · [LangChain v0.2: A Leap Towards Stability](../sources/langchain/2024-05-10-langchain-v0-2-a-leap-towards-stability.txt) · LangChain
+- 2024-05-09 · A · [How to Build the Ultimate AI Automation with Multi-Agent Collaboration](../sources/langchain/2024-05-09-how-to-build-the-ultimate-ai-automation-with-multi-agent-collaboration.txt) · LangChain
+- 2024-04-11 · C · [Tool Calling with LangChain](../sources/langchain/2024-04-11-tool-calling-with-langchain.txt) · LangChain
+- 2024-02-27 · A · [LangGraph for Code Generation](../sources/langchain/2024-02-27-langgraph-for-code-generation.txt) · LangChain
+- 2024-02-21 · A · [Reflection Agents](../sources/langchain/2024-02-21-reflection-agents.txt) · LangChain
+- 2024-02-20 · C · [JSON agents with Ollama & LangChain](../sources/langchain/2024-02-20-json-agents-with-ollama-langchain.txt) · LangChain
+- 2024-02-19 · B · [Supercharging If-Statements With Prompt Classification Using Ollama and LangChain](../sources/langchain/2024-02-19-supercharging-if-statements-with-prompt-classification-using-ollama-an.txt) · LangChain
+- 2024-02-14 · C · [How Dataherald Makes Natural Language to SQL Easy](../sources/langchain/2024-02-14-how-dataherald-makes-natural-language-to-sql-easy.txt) · LangChain
+- 2024-02-13 · A · [Plan-and-Execute Agents](../sources/langchain/2024-02-13-plan-and-execute-agents.txt) · LangChain
+- 2024-02-12 · C · [BCG X Releases AgentKit, a Full-Stack Starter Kit for Building Constrained Agents](../sources/langchain/2024-02-12-bcg-x-releases-agentkit-a-full-stack-starter-kit-for-building-constrai.txt) · LangChain
+- 2024-02-08 · B · [Human-in-the-loop with OpenGPTs and LangGraph](../sources/langchain/2024-02-08-human-in-the-loop-with-opengpts-and-langgraph.txt) · LangChain
+- 2024-02-07 · A · [Self-Reflective RAG with LangGraph](../sources/langchain/2024-02-07-self-reflective-rag-with-langgraph.txt) · LangChain
+- 2024-02-05 · B · [Generating Usable Text with AI](../sources/langchain/2024-02-05-generating-usable-text-with-ai.txt) · LangChain
+- 2024-01-31 · B · [OpenGPTs](../sources/langchain/2024-01-31-opengpts.txt) · LangChain
+- 2024-01-26 · B · [Mental Health Therapy as an LLM State Machine](../sources/langchain/2024-01-26-mental-health-therapy-as-an-llm-state-machine.txt) · LangChain
+- 2024-01-23 · B · [LangGraph: Multi-Agent Workflows](../sources/langchain/2024-01-23-langgraph-multi-agent-workflows.txt) · LangChain
+- 2024-01-17 · A · [LangGraph](../sources/langchain/2024-01-17-langgraph.txt) · LangChain
+- 2024-01-08 · C · [LangChain v0.1.0](../sources/langchain/2024-01-08-langchain-v0-1-0.txt) · LangChain
+- 2023-12-20 · A · [Benchmarking Agent Tool Use](../sources/langchain/2023-12-20-benchmarking-agent-tool-use.txt) · LangChain
+- 2023-12-12 · C · [Towards LangChain 0.1: LangChain-Core and LangChain-Community](../sources/langchain/2023-12-12-towards-langchain-0-1-langchain-core-and-langchain-community.txt) · LangChain
+- 2023-11-29 · A · [Adding Long Term Memory to OpenGPTs](../sources/langchain/2023-11-29-adding-long-term-memory-to-opengpts.txt) · LangChain
+- 2023-11-16 · C · ["Research Assistant": Exploring UXs Besides Chat](../sources/langchain/2023-11-16-research-assistant-exploring-uxs-besides-chat.txt) · LangChain
+- 2023-10-04 · A · [Using a Knowledge Graph to implement a DevOps RAG application](../sources/langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
+- 2023-10-04 · A · [Building (and Breaking) WebLangChain](../sources/langchain/2023-10-04-building-and-breaking-weblangchain.txt) · LangChain
+- 2023-09-17 · A · [RAG is more than just embedding search](../sources/jxnl/2023-09-17-rag-is-more-than-just-embedding-search.txt) · Jason Liu
+- 2023-08-21 · C · [LangChain 🤝 DemoGPT: New Era for Gen-AI Applications](../sources/langchain/2023-08-21-langchain-demogpt-new-era-for-gen-ai-applications.txt) · LangChain
+- 2023-08-13 · C · [GPT Researcher x LangChain](../sources/langchain/2023-08-13-gpt-researcher-x-langchain.txt) · LangChain
+- 2023-08-04 · C · [Yeager.ai x LangChain: Exploring GenWorlds a Framework for Coordinating AI Agents](../sources/langchain/2023-08-04-yeager-ai-x-langchain-exploring-genworlds-a-framework-for-coordinating.txt) · LangChain
+- 2023-08-03 · B · [Conversational Retrieval Agents](../sources/langchain/2023-08-03-conversational-retrieval-agents.txt) · LangChain
+- 2023-08-01 · C · [LangChain Expression Language](../sources/langchain/2023-08-01-langchain-expression-language.txt) · LangChain
+- 2023-07-16 · C · [Code Interpreter API](../sources/langchain/2023-07-16-code-interpreter-api.txt) · LangChain
+- 2023-06-23 · A · [LLM Powered Autonomous Agents](../sources/lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
+- 2023-06-05 · C · [GPTeam: A multi-agent simulation](../sources/langchain/2023-06-05-gpteam-a-multi-agent-simulation.txt) · LangChain
+- 2023-05-03 · B · [Structured Tools](../sources/langchain/2023-05-03-structured-tools.txt) · LangChain
+- 2023-04-28 · C · [Unleashing the power of AI Collaboration with Parallelized LLM Agent Actor Trees](../sources/langchain/2023-04-28-unleashing-the-power-of-ai-collaboration-with-parallelized-llm-agent-a.txt) · LangChain
+- 2023-04-23 · A · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
+- 2023-04-09 · A · [Experimenting with LLMs to Research, Reflect, and Plan](../sources/eugeneyan/2023-04-09-experimenting-with-llms-to-research-reflect-and-plan.txt) · Eugene Yan
+- 2023-04-03 · C · [Custom Agents](../sources/langchain/2023-04-03-custom-agents.txt) · LangChain
+- 2023-03-15 · A · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
+- 2023-03-01 · C · [Agent Toolkits](../sources/langchain/2023-03-01-agent-toolkits.txt) · LangChain
+- undated · C · [Assistants API Overview (Python SDK)](../sources/openai-cookbook/undated-assistants-api-overview-python-sdk.txt) · OpenAI Cookbook
+- undated · C · [Automating Dispute Management with Agents SDK and Stripe API](../sources/openai-cookbook/undated-automating-dispute-management-with-agents-sdk-and-stripe-api.txt) · OpenAI Cookbook
+- undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
+- undated · A · [Build a coding agent with GPT 5.1](../sources/openai-cookbook/undated-build-a-coding-agent-with-gpt-5-1.txt) · OpenAI Cookbook
+- undated · A · [Build Code Review with the Codex SDK](../sources/openai-cookbook/undated-build-code-review-with-the-codex-sdk.txt) · OpenAI Cookbook
+- undated · C · [Build, deploy, and optimize agentic workflows with AgentKit](../sources/openai-cookbook/undated-build-deploy-and-optimize-agentic-workflows-with-agentkit.txt) · OpenAI Cookbook
+- undated · A · [Build Your Own Code Interpreter - Dynamic Tool Generation and Execution With o3-mini](../sources/openai-cookbook/undated-build-your-own-code-interpreter-dynamic-tool-generation-and-execution.txt) · OpenAI Cookbook
+- undated · B · [Building a Supply-Chain Copilot with OpenAI Agent SDK and Databricks MCP Servers](../sources/openai-cookbook/undated-building-a-supply-chain-copilot-with-openai-agent-sdk-and-databricks-m.txt) · OpenAI Cookbook
+- undated · B · [Building a Voice Assistant with the Agents SDK](../sources/openai-cookbook/undated-building-a-voice-assistant-with-the-agents-sdk.txt) · OpenAI Cookbook
+- undated · B · [Building Consistent Workflows with Codex CLI & Agents SDK](../sources/openai-cookbook/undated-building-consistent-workflows-with-codex-cli-agents-sdk.txt) · OpenAI Cookbook
+- undated · A · [Building Governed AI Agents - A Practical Guide to Agentic Scaffolding](../sources/openai-cookbook/undated-building-governed-ai-agents-a-practical-guide-to-agentic-scaffolding.txt) · OpenAI Cookbook
+- undated · B · [Building with Realtime Mini](../sources/openai-cookbook/undated-building-with-realtime-mini.txt) · OpenAI Cookbook
+- undated · B · [Deep Research API with the Agents SDK](../sources/openai-cookbook/undated-deep-research-api-with-the-agents-sdk.txt) · OpenAI Cookbook
+- undated · S · [Eval Driven System Design - From Prototype to Production](../sources/openai-cookbook/undated-eval-driven-system-design-from-prototype-to-production.txt) · OpenAI Cookbook
+- undated · B · [Function calling with an OpenAPI specification](../sources/openai-cookbook/undated-function-calling-with-an-openapi-specification.txt) · OpenAI Cookbook
+- undated · A · [GPT-4.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook
+- undated · A · [GPT-5.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-5-1-prompting-guide.txt) · OpenAI Cookbook
+- undated · A · [GPT-5 prompting guide](../sources/openai-cookbook/undated-gpt-5-prompting-guide.txt) · OpenAI Cookbook
+- undated · A · [Handling Function Calls with Reasoning Models](../sources/openai-cookbook/undated-handling-function-calls-with-reasoning-models.txt) · OpenAI Cookbook
+- undated · C · [How to build a tool-using agent with LangChain](../sources/openai-cookbook/undated-how-to-build-a-tool-using-agent-with-langchain.txt) · OpenAI Cookbook
+- undated · C · [How to build an agent with the OpenAI Node.js SDK](../sources/openai-cookbook/undated-how-to-build-an-agent-with-the-openai-node-js-sdk.txt) · OpenAI Cookbook
+- undated · B · [How to call functions with chat models](../sources/openai-cookbook/undated-how-to-call-functions-with-chat-models.txt) · OpenAI Cookbook
+- undated · C · [Introduction to deep research in the OpenAI API](../sources/openai-cookbook/undated-introduction-to-deep-research-in-the-openai-api.txt) · OpenAI Cookbook
+- undated · B · [MCP-Powered Agentic Voice Framework](../sources/openai-cookbook/undated-mcp-powered-agentic-voice-framework.txt) · OpenAI Cookbook
+- undated · A · [Multi-Agent Portfolio Collaboration with OpenAI Agents SDK](../sources/openai-cookbook/undated-multi-agent-portfolio-collaboration-with-openai-agents-sdk.txt) · OpenAI Cookbook
+- undated · B · [Multi-Tool Orchestration with RAG approach using OpenAI's Responses API](../sources/openai-cookbook/undated-multi-tool-orchestration-with-rag-approach-using-openai-s-responses-ap.txt) · OpenAI Cookbook
+- undated · A · [o3/o4-mini Function Calling Guide](../sources/openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
+- undated · A · [Optimize Prompts](../sources/openai-cookbook/undated-optimize-prompts.txt) · OpenAI Cookbook
+- undated · A · [Orchestrating Agents: Routines and Handoffs](../sources/openai-cookbook/undated-orchestrating-agents-routines-and-handoffs.txt) · OpenAI Cookbook
+- undated · B · [Parallel Agents with the OpenAI Agents SDK](../sources/openai-cookbook/undated-parallel-agents-with-the-openai-agents-sdk.txt) · OpenAI Cookbook
+- undated · A · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
+- undated · B · [RAG with a Graph database](../sources/openai-cookbook/undated-rag-with-a-graph-database.txt) · OpenAI Cookbook
+- undated · A · [Realtime Prompting Guide](../sources/openai-cookbook/undated-realtime-prompting-guide.txt) · OpenAI Cookbook
+- undated · C · [Related resources from around the web](../sources/openai-cookbook/undated-related-resources-from-around-the-web.txt) · OpenAI Cookbook
+- undated · A · [Self-Evolving Agents - A Cookbook for Autonomous Agent Retraining](../sources/openai-cookbook/undated-self-evolving-agents-a-cookbook-for-autonomous-agent-retraining.txt) · OpenAI Cookbook
+- undated · B · [Structured Outputs for Multi-Agent Systems](../sources/openai-cookbook/undated-structured-outputs-for-multi-agent-systems.txt) · OpenAI Cookbook
+- undated · A · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
+- undated · C · [Unit test writing using a multi-step prompt with legacy Completions](../sources/openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt-with-legacy-completions.txt) · OpenAI Cookbook
+- undated · B · [Unit test writing using a multi-step prompt](../sources/openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt.txt) · OpenAI Cookbook
+- undated · A · [Using PLANS.md for multi-hour problem solving](../sources/openai-cookbook/undated-using-plans-md-for-multi-hour-problem-solving.txt) · OpenAI Cookbook
+- undated · A · [Using reasoning for routine generation](../sources/openai-cookbook/undated-using-reasoning-for-routine-generation.txt) · OpenAI Cookbook
+- undated · A · [Using tool required for customer service](../sources/openai-cookbook/undated-using-tool-required-for-customer-service.txt) · OpenAI Cookbook
