@@ -1,7 +1,8 @@
 # Context Engineering（上下文工程）
 
-275 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+276 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-06 · S · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
 - 2026-11-16 · S · [From tasks to goals](../sources/langchain/2026-11-16-from-tasks-to-goals.txt) · LangChain
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-11-05 · C · [Agents Are Going Async](../sources/langchain/2026-11-05-agents-are-going-async.txt) · LangChain
