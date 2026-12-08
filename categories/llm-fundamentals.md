@@ -1,9 +1,10 @@
 # LLM Fundamentals（LLM 基础）
 
-268 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+269 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
+- 2026-11-18 · A · [Catch product and campaign mistakes with the Decisions API](../sources/openai-cookbook/2026-11-18-catch-product-and-campaign-mistakes-with-the-decisions-api.txt) · OpenAI Cookbook
 - 2026-11-17 · S · [What We’ve Learned Building Proactive Agents](../sources/langchain/2026-11-17-what-we-ve-learned-building-proactive-agents.txt) · LangChain
 - 2026-11-16 · S · [From tasks to goals](../sources/langchain/2026-11-16-from-tasks-to-goals.txt) · LangChain
 - 2026-11-14 · A · [Goal Engineering](../sources/langchain/2026-11-14-goal-engineering.txt) · LangChain

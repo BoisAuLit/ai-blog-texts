@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-440 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+441 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-06 · S · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
 - 2026-12-03 · C · [Toward goal-oriented agent improvement with LangSmith Engine](../sources/langchain/2026-12-03-toward-goal-oriented-agent-improvement-with-langsmith-engine.txt) · LangChain
@@ -12,6 +12,7 @@
 - 2026-11-20 · S · [Why agent governance starts with observability](../sources/langchain/2026-11-20-why-agent-governance-starts-with-observability.txt) · LangChain
 - 2026-11-19 · A · [LangSmith Tool Gateway: Secure, governed tool use for agents](../sources/langchain/2026-11-19-langsmith-tool-gateway-secure-governed-tool-use-for-agents.txt) · LangChain
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
+- 2026-11-18 · A · [Catch product and campaign mistakes with the Decisions API](../sources/openai-cookbook/2026-11-18-catch-product-and-campaign-mistakes-with-the-decisions-api.txt) · OpenAI Cookbook
 - 2026-11-17 · S · [What We’ve Learned Building Proactive Agents](../sources/langchain/2026-11-17-what-we-ve-learned-building-proactive-agents.txt) · LangChain
 - 2026-11-16 · S · [From tasks to goals](../sources/langchain/2026-11-16-from-tasks-to-goals.txt) · LangChain
 - 2026-11-16 · C · [Why we rebuilt LangSmith around the agent](../sources/langchain/2026-11-16-why-we-rebuilt-langsmith-around-the-agent.txt) · LangChain
