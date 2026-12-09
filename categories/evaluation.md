@@ -1,7 +1,9 @@
 # Evaluation（评估）
 
-480 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+482 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-08 · S · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
+- 2026-12-08 · S · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-12-06 · S · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
 - 2026-12-03 · C · [Toward goal-oriented agent improvement with LangSmith Engine](../sources/langchain/2026-12-03-toward-goal-oriented-agent-improvement-with-langsmith-engine.txt) · LangChain
 - 2026-11-28 · A · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
