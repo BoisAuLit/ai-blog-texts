@@ -1,7 +1,8 @@
 # Observability & Production（可观测性与上线）
 
-328 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+329 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · S · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-12-08 · S · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-12-03 · C · [Toward goal-oriented agent improvement with LangSmith Engine](../sources/langchain/2026-12-03-toward-goal-oriented-agent-improvement-with-langsmith-engine.txt) · LangChain

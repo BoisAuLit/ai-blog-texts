@@ -1,0 +1,113 @@
+The Citizen Evaluator: the missing half of the Citizen Developer
+
+Source: LangChain
+URL: https://www.langchain.com/blog/citizen-evaluator-developer
+Published: 2026-12-09
+
+---
+
+With the proliferation of capable coding agents, building agents has never been easier. As a result, organizations have moved quickly to enable non-technical users, often SMEs who possess nuanced, expert knowledge, to build their own agents. The goal is to create a new class of agent-enabled users, oftentimes referred to as the Citizen Developer.
+
+But building is just the first step toward reliable production agents (and it’s where too many orgs over-index). To get agents into production successfully, SMEs also need to evaluate and improve agent behavior over time. Evaluation refers to defining what “desirable” and “undesirable” agent behavior is, and then observing how an agent conforms to these definitions in testing or production.
+
+We call this role the Citizen Evaluator, and we contend that it's the missing half of the Citizen Developer. This blog walks through the ideal workflow for non-technical and technical collaboration, and how how you can enable SMEs to be Citizen Evaluators and, ultimately, Citizen Developers.
+
+Why you need to build continuously improving agents
+
+LangChain supports thousands of companies on their agent building journey. Working with teams at all phases of AI application and agent development, we’ve seen that building is one part of a broader loop we call the Agent Development Lifecycle (ALDC).
+
+This lifecycle turns experimentation into a repeatable system for improving an agent over time. After an agent is deployed, teams monitor and continuously evaluate how an agent performs in production, since real usage will reveal edge cases and new domains of undesirable behavior. They address these issues by rebuilding or tuning the agent, and the cycle then begins again.
+
+Completing this loop typically differentiates valuable agents from those that get scrapped. But in a push to get more agents into production, many organizations hand non-technical teams no-code builders without a way to test or monitor what they build. This creates a Citizen Builder, not a Citizen Developer, since development assumes systematic improvement.
+
+Where domain experts fit into an agent organization
+
+To understand the different layers of agent developer personas, we refer to the Agentic Operating Model. This framework separates an organization into three distinct persona rings, based on their proximity to agent development.
+
+- Rings 1 and 2 are technical or engineers: Data Scientists, AI Engineers, ML Engineers, and the Platform or Infrastructure team.
+
+- Ring 3 is the non-technical builders who use and consume agents. Those who ideally become Citizen Developers.
+
+When organizations push building capabilities to Ring 3 users, it’s often done with good intentions and some of the right assumptions: they are the end user, have domain expertise, and can accurately say whether the agent is good or not.
+
+Unfortunately, in practice this breaks down: the tools and processes for building agents are generally separate than those for evaluating them. When it comes to improving agents, non-technical builders may be limited to simple prompt or skill changes when a fix requires more complex engineering. On the other side, agent and platform engineers are tasked with developing domain-specific evals for subjects that they are not experts in.
+
+Without quality evals, we lack critical insight into where an agent deviates from “good” behavior, which means no error analysis and risk assessment. This is one of the core challenges our customers oftentimes look to LangSmith to solve, since our platform enables SMEs to annotate agent runs and engineers to use those annotations for evaluation datasets and test changes.
+
+Effective agent evals also require observability. Without visibility into what an agent (and user!) are doing, we omit an important signal that can help with both manual and agent-assisted evaluations.
+
+Enabling the Citizen Evaluator
+
+An SME can provide documentation and boundary definitions that show what good and bad look like for an agent task. But, as we’ve observed when speaking with our customers, turning those insights into actual evaluators (whether code, LLM-as-a-judge or a classification model), is often out of reach for a non-technical SME.
+
+To accelerate agent development, we need to focus on fixing the gaps in tooling. When these gaps are filled, the Citizen Evaluator can translate what they know into feedback on the agent's behavior. In practice, that might look like:
+
+- An agent that interviews them to break "good" and "bad" into specific criteria
+
+- A custom UI for annotating agent runs (as with custom views in LangSmith annotation queues)
+
+- A voice note reviewing a trace, converted into evaluator scores
+
+- A trace presented so a non-engineer can actually follow it, as Trajectories does
+
+These workflows depend on two requirements.
+
+Requirement 1: delineation of duties between engineers and SMEs
+
+The first requirement is a clear delineation of duties, where SMEs define what good looks like and engineers turn those definitions into evaluators and datasets. When each side stays within its own expertise, teams move through the Agent Development Lifecycle much faster. One of such examples is Jade, a Financial Assistant Agent built by Chime.
+
+How Chime’s legal team worked on evals for a financial co-pilot
+
+Chime, a U.S. consumer fintech company with 9.5 million members, built Jade, the always-on
+
+financial co-pilot, on Deep Agents.
+
+Chime knew that the right people to understand whether Jade was compliant were not the engineers who created it. So Chime’s engineers partnered with the company's compliance and legal SMEs, who built ontologies, taxonomies, and gathered resources that turned their expertise into abstractions natural to them.
+
+Armed with the definition of good, Chime’s engineers generated examples and datasets for SMEs to react to. Populating an Annotation Queue in LangSmith, the SMEs could directly tag examples with feedback, scores, and free-form comments, furthering the granularity and specificity of that definition of “good.”
+
+From there, they could create abstractions for development and evaluation: skills, prompts, evaluators, and regression datasets. Programmatically running these experiments with the LangSmith SDK, they could easily identify which agent configurations were most aligned with their SMEs’ guidance.
+
+Requirement 2: thoughtful UX design
+
+The second factor is thoughtful UX design. How people interact with an agent helps determine how much useful feedback they provide. For instance, anyone who has deployed an agent knows that a thumbs up/thumbs down button at the end of a run isn't a reliable source of feedback, since it's neither specific nor high-volume.
+
+Good UX captures two types of feedback: explicit (users directly share what is good/bad in an agent run), and implicit (indirect signals about the quality of the agent run).
+
+Explicit feedback
+
+Explicit feedback comes directly from users reviewing an agent’s work. At LangChain, our internal GTM Agent supports our sales team, and we’ve designed the experience to make giving feedback a natural part of using it. These design decisions include:
+
+- GTM Agent lives where people work: in Slack! This decision was critical for driving early adoption; by defrictioning the process of engaging with the agent, we increased the opportunity to gather feedback and improve the system.
+
+- Feedback is gathered at natural Human-in-the-Loop (HITL) interrupts. Higher risk activities, like sending agent-generated responses to actual prospects, are gated by human review. Adjustments and edits made to the draft are captured and used as feedback, without introducing additional latency or steps for the rep.
+
+However, there will always be agent use cases or workflows lack a natural pause. In these circumstances, SMEs (who are oftentimes the end-users) often get stuck conducting hand-annotation, which can be an inefficient process. In these cases, it’s paramount we also consider how UX can play a positive role in increasing the amount and fidelity of feedback your agent receives. In some circumstances, users may need mocked platform interfaces or perhaps are working on multimodal use-cases: there is a very long tail of considerations that make an annotation experience optimal for an annotator. This is one of the reasons why we built Custom Apps: with a customizable annotation UI, Custom Apps accelerates the feedback generation process, while also improving the specificity and usefulness of SME feedback. In some cases, the Citizen Evaluator can react and provide feedback organically within platform, but in the cases where they can’t, they should not be hampered by rigid annotation interfaces.
+
+Requirement 3: implicit feedback through tracing and telemetry
+
+Implicit feedback, an underused source of signal for agents, relies on interaction metadata generated from using the agent. There is no better way to empower the Citizen Evaluator than to make evaluating the agent as simple as using it. For our GTM Agent, we’ve used these implicit signals to identify traces to explore and ways to further improve behavior:
+
+- Are users not sending the messages that GTM agent drafts?
+
+- When a user queries the agent, are there multiple follow-up messages asking for additional detail, requesting rewrites or restructuring?
+
+Here are some metrics you can use as a starting point for gathering and applying implicit feedback to agents:
+
+- Retention: how often is a user returning to ask your agent to execute the same kind of task?
+
+- Drop-off: are users abandoning multi-step tasks halfway through?
+
+- Intervention rate: are users cancelling generations mid-run?
+
+Because these signals are captured in your traces, they sit alongside everything else your evaluators and engineers work with, making it easier to spot trends and give more specific feedback on individual runs. In LangSmith, every kind of feedback attaches to the same trace; user’s correction in Slack, metadata, an LLM judge score, etc all live together, and you can add metadata or tags to group and filter them.
+
+These traces are all stored in SmithDB, a database built for analyzing large volumes of deeply nested traces with varied structure, and is specifically designed for rapid analytical work over the massive bodies of telemetry data that agents produce.
+
+With this abundance of information on the trace (and the right database to analyze them), there is a substantial increase in the fidelity and usefulness of the findings from agents like Insights and Engine. With this broader context, seemingly disjoint factors can now be connected and surfaced in a way that accelerates your Agent Development.
+
+How to get started
+
+As agents become more capable and long-running while simultaneously, it’s critical that we also grow our ability to evaluate them at scale. However, increasing the technical sophistication of agent evaluation is not only done through better LLM judges or better agents; it is also the way we empower the humans using these systems to tell us what good looks like. So, before you ask your non-technical users to step up into the role of a Citizen Developer, think instead how you may first empower them to be a Citizen Evaluator.
+
+If you’d like to further deepen your understanding of how to set up your Agentic AI initiatives for success, check out the Agentic Operating Model!

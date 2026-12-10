@@ -1,7 +1,9 @@
 # Agent Architecture（Agent 架构）
 
-443 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+445 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
+- 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · S · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-12-08 · S · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-12-06 · S · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
