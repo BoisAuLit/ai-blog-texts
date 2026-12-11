@@ -1,33 +1,25 @@
 # Agent Architecture（Agent 架构）
 
-445 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+437 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
-- 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · S · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-12-08 · S · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-12-06 · S · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
 - 2026-12-03 · C · [Toward goal-oriented agent improvement with LangSmith Engine](../sources/langchain/2026-12-03-toward-goal-oriented-agent-improvement-with-langsmith-engine.txt) · LangChain
-- 2026-11-28 · A · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
 - 2026-11-25 · S · [The Agent Lake](../sources/langchain/2026-11-25-the-agent-lake.txt) · LangChain
 - 2026-11-25 · S · [How We Achieved ISO 42001 with LangSmith](../sources/langchain/2026-11-25-how-we-achieved-iso-42001-with-langsmith.txt) · LangChain
-- 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
 - 2026-11-21 · S · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
-- 2026-11-20 · S · [Why agent governance starts with observability](../sources/langchain/2026-11-20-why-agent-governance-starts-with-observability.txt) · LangChain
 - 2026-11-19 · A · [LangSmith Tool Gateway: Secure, governed tool use for agents](../sources/langchain/2026-11-19-langsmith-tool-gateway-secure-governed-tool-use-for-agents.txt) · LangChain
-- 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
-- 2026-11-18 · A · [Catch product and campaign mistakes with the Decisions API](../sources/openai-cookbook/2026-11-18-catch-product-and-campaign-mistakes-with-the-decisions-api.txt) · OpenAI Cookbook
 - 2026-11-17 · S · [What We’ve Learned Building Proactive Agents](../sources/langchain/2026-11-17-what-we-ve-learned-building-proactive-agents.txt) · LangChain
 - 2026-11-16 · S · [From tasks to goals](../sources/langchain/2026-11-16-from-tasks-to-goals.txt) · LangChain
 - 2026-11-16 · C · [Why we rebuilt LangSmith around the agent](../sources/langchain/2026-11-16-why-we-rebuilt-langsmith-around-the-agent.txt) · LangChain
 - 2026-11-14 · A · [Goal Engineering](../sources/langchain/2026-11-14-goal-engineering.txt) · LangChain
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
-- 2026-11-13 · S · [Building strong safety evaluations](../sources/anthropic/2026-11-13-building-strong-safety-evaluations.txt) · Anthropic Engineering
 - 2026-11-12 · C · [How our GTM Agent builds consistent, high-quality sales artifacts](../sources/langchain/2026-11-12-how-our-gtm-agent-builds-consistent-high-quality-sales-artifacts.txt) · LangChain
 - 2026-11-09 · S · [What Is Eval-Driven Development? How to Improve AI Agents](../sources/langchain/2026-11-09-what-is-eval-driven-development-how-to-improve-ai-agents.txt) · LangChain
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-11-05 · C · [Agents Are Going Async](../sources/langchain/2026-11-05-agents-are-going-async.txt) · LangChain
-- 2026-11-03 · A · [How We Optimized Browser Use for Deep Agents](../sources/langchain/2026-11-03-how-we-optimized-browser-use-for-deep-agents.txt) · LangChain
 - 2026-11-03 · S · [Why human insight is a strategic advantage for building better agents](../sources/langchain/2026-11-03-why-human-insight-is-a-strategic-advantage-for-building-better-agents.txt) · LangChain
 - 2026-11-02 · A · [New context engineering challenges in late 2026](../sources/langchain/2026-11-02-new-context-engineering-challenges-in-late-2026.txt) · LangChain
 - 2026-10-30 · C · [Managed Deep Agents v0.10: Browser Use and Async Subagents](../sources/langchain/2026-10-30-managed-deep-agents-v0-10-browser-use-and-async-subagents.txt) · LangChain

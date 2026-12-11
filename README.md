@@ -18,16 +18,16 @@ An article can be in several categories. Articles still waiting for analysis are
 
 ## Categories
 
-- [Evaluation（评估）](categories/evaluation.md) · 483 articles
-- [Agent Architecture（Agent 架构）](categories/agent-architecture.md) · 445 articles
-- [Context Engineering（上下文工程）](categories/context-engineering.md) · 276 articles
-- [RAG & Retrieval（检索增强）](categories/rag-retrieval.md) · 305 articles
-- [Tools & MCP（工具与 MCP）](categories/tools-mcp.md) · 264 articles
-- [Coding Agents（编码 Agent）](categories/coding-agents.md) · 119 articles
-- [Browser Agents & Testing（浏览器 Agent）](categories/browser-agents-testing.md) · 12 articles
-- [Guardrails & Security（安全）](categories/guardrails-security.md) · 174 articles
-- [Observability & Production（可观测性与上线）](categories/observability-production.md) · 329 articles
-- [Cost & Latency（成本与延迟）](categories/cost-latency.md) · 197 articles
-- [LLM Fundamentals（LLM 基础）](categories/llm-fundamentals.md) · 271 articles
-- [Customer Delivery / FDE（客户交付）](categories/customer-delivery-fde.md) · 69 articles
+- [Evaluation（评估）](categories/evaluation.md) · 477 articles
+- [Agent Architecture（Agent 架构）](categories/agent-architecture.md) · 437 articles
+- [Context Engineering（上下文工程）](categories/context-engineering.md) · 278 articles
+- [RAG & Retrieval（检索增强）](categories/rag-retrieval.md) · 303 articles
+- [Tools & MCP（工具与 MCP）](categories/tools-mcp.md) · 265 articles
+- [Coding Agents（编码 Agent）](categories/coding-agents.md) · 121 articles
+- [Browser Agents & Testing（浏览器 Agent）](categories/browser-agents-testing.md) · 13 articles
+- [Guardrails & Security（安全）](categories/guardrails-security.md) · 178 articles
+- [Observability & Production（可观测性与上线）](categories/observability-production.md) · 330 articles
+- [Cost & Latency（成本与延迟）](categories/cost-latency.md) · 196 articles
+- [LLM Fundamentals（LLM 基础）](categories/llm-fundamentals.md) · 256 articles
+- [Customer Delivery / FDE（客户交付）](categories/customer-delivery-fde.md) · 79 articles
 - [Other（其他）](categories/other.md) · 339 articles

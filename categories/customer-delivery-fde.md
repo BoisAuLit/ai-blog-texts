@@ -1,7 +1,17 @@
 # Customer Delivery / FDE（客户交付）
 
-69 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+79 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
+- 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
+- 2026-12-08 · S · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
+- 2026-12-06 · S · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
+- 2026-11-21 · S · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
+- 2026-11-18 · A · [Catch product and campaign mistakes with the Decisions API](../sources/openai-cookbook/2026-11-18-catch-product-and-campaign-mistakes-with-the-decisions-api.txt) · OpenAI Cookbook
+- 2026-11-17 · S · [What We’ve Learned Building Proactive Agents](../sources/langchain/2026-11-17-what-we-ve-learned-building-proactive-agents.txt) · LangChain
+- 2026-11-14 · A · [Goal Engineering](../sources/langchain/2026-11-14-goal-engineering.txt) · LangChain
+- 2026-11-12 · C · [How our GTM Agent builds consistent, high-quality sales artifacts](../sources/langchain/2026-11-12-how-our-gtm-agent-builds-consistent-high-quality-sales-artifacts.txt) · LangChain
+- 2026-11-04 · C · [LangSmith BYOC is now available on AWS, Azure, and Google Cloud](../sources/langchain/2026-11-04-langsmith-byoc-is-now-available-on-aws-azure-and-google-cloud.txt) · LangChain
 - 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../sources/langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
 - 2026-09-22 · A · [The Reliability Layer for Healthcare AI: Common LangSmith Use Cases](../sources/langchain/2026-09-22-the-reliability-layer-for-healthcare-ai-common-langsmith-use-cases.txt) · LangChain
 - 2026-09-17 · A · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
