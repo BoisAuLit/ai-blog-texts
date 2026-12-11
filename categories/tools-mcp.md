@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-241 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+240 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -55,12 +55,11 @@
 - 2026-05-07 · A · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - 2026-05-05 · A · [LLMs on the command line](../sources/applied-llms/2026-05-05-llms-on-the-command-line.txt) · Applied LLMs
 - 2026-04-22 · C · [Building workspace agents in ChatGPT to complete repeatable, end-to-end work](../sources/openai-cookbook/2026-04-22-building-workspace-agents-in-chatgpt-to-complete-repeatable-end-to-end.txt) · OpenAI Cookbook
-- 2026-04-20 · C · [The Runtime Behind Production Deep Agents](../sources/langchain/2026-04-20-the-runtime-behind-production-deep-agents.txt) · LangChain
 - 2026-04-19 · A · [Computer Use Agents in Daytona Sandboxes](../sources/openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes.txt) · OpenAI Cookbook
-- 2026-04-17 · A · [Agentic Engineering: How Swarms of AI Agents Are Redefining Software Engineering](../sources/langchain/2026-04-17-agentic-engineering-how-swarms-of-ai-agents-are-redefining-software-en.txt) · LangChain
+- 2026-04-17 · B · [Agentic Engineering: How Swarms of AI Agents Are Redefining Software Engineering](../sources/langchain/2026-04-17-agentic-engineering-how-swarms-of-ai-agents-are-redefining-software-en.txt) · LangChain
+- 2026-04-16 · B · [Running Subagents in the Background](../sources/langchain/2026-04-16-running-subagents-in-the-background.txt) · LangChain
 - 2026-04-16 · C · [A Developer’s First 10 Minutes: Secure LangChain Agents with Cisco AI Defense](../sources/langchain/2026-04-16-a-developer-s-first-10-minutes-secure-langchain-agents-with-cisco-ai-d.txt) · LangChain
-- 2026-04-08 · A · [Better Harness: A Recipe for Harness Hill-Climbing with Evals](../sources/langchain/2026-04-08-better-harness-a-recipe-for-harness-hill-climbing-with-evals.txt) · LangChain
-- 2026-04-07 · C · [Arcade.dev tools now in LangSmith Fleet](../sources/langchain/2026-04-07-arcade-dev-tools-now-in-langsmith-fleet.txt) · LangChain
+- 2026-04-07 · B · [Arcade.dev tools now in LangSmith Fleet](../sources/langchain/2026-04-07-arcade-dev-tools-now-in-langsmith-fleet.txt) · LangChain
 - 2026-04-07 · A · [Deep Agents v0.5](../sources/langchain/2026-04-07-deep-agents-v0-5.txt) · LangChain
 - 2026-04-07 · A · [Migrate a Legacy Codebase with Sandbox Agents](../sources/openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents.txt) · OpenAI Cookbook
 - 2026-03-31 · C · [Announcing the LangChain + MongoDB Partnership: The AI Agent Stack That Runs On The Database You Already Trust](../sources/langchain/2026-03-31-announcing-the-langchain-mongodb-partnership-the-ai-agent-stack-that-r.txt) · LangChain

@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-173 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+174 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -77,10 +77,11 @@
 - 2026-05-07 · A · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-04-22 · C · [Building workspace agents in ChatGPT to complete repeatable, end-to-end work](../sources/openai-cookbook/2026-04-22-building-workspace-agents-in-chatgpt-to-complete-repeatable-end-to-end.txt) · OpenAI Cookbook
-- 2026-04-20 · C · [The Runtime Behind Production Deep Agents](../sources/langchain/2026-04-20-the-runtime-behind-production-deep-agents.txt) · LangChain
+- 2026-04-20 · A · [The Runtime Behind Production Deep Agents](../sources/langchain/2026-04-20-the-runtime-behind-production-deep-agents.txt) · LangChain
+- 2026-04-16 · B · [Reusable Evaluators and Evaluator Templates in LangSmith](../sources/langchain/2026-04-16-reusable-evaluators-and-evaluator-templates-in-langsmith.txt) · LangChain
 - 2026-04-16 · C · [A Developer’s First 10 Minutes: Secure LangChain Agents with Cisco AI Defense](../sources/langchain/2026-04-16-a-developer-s-first-10-minutes-secure-langchain-agents-with-cisco-ai-d.txt) · LangChain
 - 2026-04-08 · A · [Scaling Managed Agents: Decoupling the brain from the hands](../sources/anthropic/2026-04-08-scaling-managed-agents-decoupling-the-brain-from-the-hands.txt) · Anthropic Engineering
-- 2026-04-07 · C · [Arcade.dev tools now in LangSmith Fleet](../sources/langchain/2026-04-07-arcade-dev-tools-now-in-langsmith-fleet.txt) · LangChain
+- 2026-04-07 · B · [Arcade.dev tools now in LangSmith Fleet](../sources/langchain/2026-04-07-arcade-dev-tools-now-in-langsmith-fleet.txt) · LangChain
 - 2026-04-07 · A · [Migrate a Legacy Codebase with Sandbox Agents](../sources/openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents.txt) · OpenAI Cookbook
 - 2026-04-03 · A · [How My Agents Self-Heal in Production](../sources/langchain/2026-04-03-how-my-agents-self-heal-in-production.txt) · LangChain
 - 2026-03-26 · A · [How Middleware Lets You Customize Your Agent Harness](../sources/langchain/2026-03-26-how-middleware-lets-you-customize-your-agent-harness.txt) · LangChain

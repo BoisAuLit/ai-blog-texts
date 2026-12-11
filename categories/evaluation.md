@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-474 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+473 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -168,11 +168,10 @@
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-05-03 · A · [How to Work and Compound with AI](../sources/eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan
 - 2026-04-29 · B · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
-- 2026-04-29 · C · [How Madrigal Built a Flexible and Scalable Multi-Agent Research and Intelligence Platform for Pharma with LangChain and LangSmith](../sources/langchain/2026-04-29-how-madrigal-built-a-flexible-and-scalable-multi-agent-research-and-in.txt) · LangChain
+- 2026-04-29 · B · [How Madrigal Built a Flexible and Scalable Multi-Agent Research and Intelligence Platform for Pharma with LangChain and LangSmith](../sources/langchain/2026-04-29-how-madrigal-built-a-flexible-and-scalable-multi-agent-research-and-in.txt) · LangChain
 - 2026-04-27 · A · [Stop Saying RAG Is Dead](../sources/hamel/2026-04-27-stop-saying-rag-is-dead.txt) · Hamel Husain
-- 2026-04-27 · C · [April 2026: LangChain Newsletter](../sources/langchain/2026-04-27-april-2026-langchain-newsletter.txt) · LangChain
 - 2026-04-23 · A · [An update on recent Claude Code quality reports](../sources/anthropic/2026-04-23-an-update-on-recent-claude-code-quality-reports.txt) · Anthropic Engineering
-- 2026-04-16 · C · [Reusable Evaluators and Evaluator Templates in LangSmith](../sources/langchain/2026-04-16-reusable-evaluators-and-evaluator-templates-in-langsmith.txt) · LangChain
+- 2026-04-16 · B · [Reusable Evaluators and Evaluator Templates in LangSmith](../sources/langchain/2026-04-16-reusable-evaluators-and-evaluator-templates-in-langsmith.txt) · LangChain
 - 2026-04-09 · A · [Human judgment in the agent improvement loop](../sources/langchain/2026-04-09-human-judgment-in-the-agent-improvement-loop.txt) · LangChain
 - 2026-04-08 · A · [Better Harness: A Recipe for Harness Hill-Climbing with Evals](../sources/langchain/2026-04-08-better-harness-a-recipe-for-harness-hill-climbing-with-evals.txt) · LangChain
 - 2026-03-31 · A · [The Agent Improvement Loop Starts with a Trace](../sources/langchain/2026-03-31-the-agent-improvement-loop-starts-with-a-trace.txt) · LangChain

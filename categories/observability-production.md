@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-318 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+317 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -137,13 +137,12 @@
 - 2026-05-09 · B · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../sources/langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-05-05 · B · [Agents SDK Deployment Manager](../sources/openai-cookbook/2026-05-05-agents-sdk-deployment-manager.txt) · OpenAI Cookbook
-- 2026-04-29 · C · [How Madrigal Built a Flexible and Scalable Multi-Agent Research and Intelligence Platform for Pharma with LangChain and LangSmith](../sources/langchain/2026-04-29-how-madrigal-built-a-flexible-and-scalable-multi-agent-research-and-in.txt) · LangChain
-- 2026-04-27 · C · [April 2026: LangChain Newsletter](../sources/langchain/2026-04-27-april-2026-langchain-newsletter.txt) · LangChain
+- 2026-04-29 · B · [How Madrigal Built a Flexible and Scalable Multi-Agent Research and Intelligence Platform for Pharma with LangChain and LangSmith](../sources/langchain/2026-04-29-how-madrigal-built-a-flexible-and-scalable-multi-agent-research-and-in.txt) · LangChain
 - 2026-04-23 · A · [An update on recent Claude Code quality reports](../sources/anthropic/2026-04-23-an-update-on-recent-claude-code-quality-reports.txt) · Anthropic Engineering
-- 2026-04-20 · C · [How Credit Genie used Insights Agent to improve their AI financial assistant](../sources/langchain/2026-04-20-how-credit-genie-used-insights-agent-to-improve-their-ai-financial-ass.txt) · LangChain
-- 2026-04-20 · C · [The Runtime Behind Production Deep Agents](../sources/langchain/2026-04-20-the-runtime-behind-production-deep-agents.txt) · LangChain
-- 2026-04-17 · A · [Agentic Engineering: How Swarms of AI Agents Are Redefining Software Engineering](../sources/langchain/2026-04-17-agentic-engineering-how-swarms-of-ai-agents-are-redefining-software-en.txt) · LangChain
-- 2026-04-16 · C · [Reusable Evaluators and Evaluator Templates in LangSmith](../sources/langchain/2026-04-16-reusable-evaluators-and-evaluator-templates-in-langsmith.txt) · LangChain
+- 2026-04-20 · B · [How Credit Genie used Insights Agent to improve their AI financial assistant](../sources/langchain/2026-04-20-how-credit-genie-used-insights-agent-to-improve-their-ai-financial-ass.txt) · LangChain
+- 2026-04-20 · A · [The Runtime Behind Production Deep Agents](../sources/langchain/2026-04-20-the-runtime-behind-production-deep-agents.txt) · LangChain
+- 2026-04-17 · B · [Agentic Engineering: How Swarms of AI Agents Are Redefining Software Engineering](../sources/langchain/2026-04-17-agentic-engineering-how-swarms-of-ai-agents-are-redefining-software-en.txt) · LangChain
+- 2026-04-16 · B · [Reusable Evaluators and Evaluator Templates in LangSmith](../sources/langchain/2026-04-16-reusable-evaluators-and-evaluator-templates-in-langsmith.txt) · LangChain
 - 2026-04-09 · A · [Human judgment in the agent improvement loop](../sources/langchain/2026-04-09-human-judgment-in-the-agent-improvement-loop.txt) · LangChain
 - 2026-04-08 · A · [Better Harness: A Recipe for Harness Hill-Climbing with Evals](../sources/langchain/2026-04-08-better-harness-a-recipe-for-harness-hill-climbing-with-evals.txt) · LangChain
 - 2026-04-05 · A · [Continual learning for AI agents](../sources/langchain/2026-04-05-continual-learning-for-ai-agents.txt) · LangChain

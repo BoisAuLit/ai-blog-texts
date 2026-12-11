@@ -1,6 +1,6 @@
 # Other（其他）
 
-352 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+353 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -70,6 +70,7 @@
 - 2026-04-30 · C · [5 Best Replit Alternatives in 2026: My Honest Experience Testing AI App Builders](../sources/manus/2026-04-30-5-best-replit-alternatives-in-2026-my-honest-experience-testing-ai-app.txt) · Manus
 - 2026-04-29 · C · [Introducing GPT Image 2 on Manus Slides](../sources/manus/2026-04-29-introducing-gpt-image-2-on-manus-slides.txt) · Manus
 - 2026-04-28 · C · [Interrupt Preview: Meet the MC](../sources/langchain/2026-04-28-interrupt-preview-meet-the-mc.txt) · LangChain
+- 2026-04-27 · C · [April 2026: LangChain Newsletter](../sources/langchain/2026-04-27-april-2026-langchain-newsletter.txt) · LangChain
 - 2026-04-24 · C · [I Tested 5 AI Agents for Small Businesses (Here is What Actually Works)](../sources/manus/2026-04-24-i-tested-5-ai-agents-for-small-businesses-here-is-what-actually-works.txt) · Manus
 - 2026-04-09 · C · [Previewing Interrupt 2026: Agents at Enterprise Scale](../sources/langchain/2026-04-09-previewing-interrupt-2026-agents-at-enterprise-scale.txt) · LangChain
 - 2026-04-09 · C · [How to Write AI Image Prompts for Your Brand Photoshoot](../sources/manus/2026-04-09-how-to-write-ai-image-prompts-for-your-brand-photoshoot.txt) · Manus
