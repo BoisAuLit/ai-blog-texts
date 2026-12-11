@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-268 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+267 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -156,7 +156,6 @@
 - 2025-08-29 · A · [Slash Commands vs Subagents: How to Keep AI Tools Focused](../sources/jxnl/2025-08-29-slash-commands-vs-subagents-how-to-keep-ai-tools-focused.txt) · Jason Liu
 - 2025-08-28 · A · [Context Engineering Series: Building Better Agentic RAG Systems](../sources/jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
 - 2025-08-27 · A · [Beyond Chunks: Why Context Engineering is the Future of RAG](../sources/jxnl/2025-08-27-beyond-chunks-why-context-engineering-is-the-future-of-rag.txt) · Jason Liu
-- 2025-08-16 · A · [Q: How should I version and manage prompts?](../sources/hamel/2025-08-16-q-how-should-i-version-and-manage-prompts.txt) · Hamel Husain
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-08-07 · B · [GPT-5 Prompt Migration and Improvement Using the New Optimizer](../sources/openai-cookbook/2025-08-07-gpt-5-prompt-migration-and-improvement-using-the-new-optimizer.txt) · OpenAI Cookbook
 - 2025-08-05 · B · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook

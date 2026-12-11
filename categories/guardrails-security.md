@@ -108,7 +108,7 @@
 - 2025-08-06 · B · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../sources/langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain
 - 2025-08-05 · B · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
 - 2025-08-05 · B · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
-- 2025-07-16 · A · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
+- 2025-07-16 · B · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
 - 2025-06-29 · A · [Q: What’s the difference between guardrails & evaluators?](../sources/hamel/2025-06-29-q-what-s-the-difference-between-guardrails-evaluators.txt) · Hamel Husain
 - 2025-06-18 · B · [Confidential Inference via Trusted Virtual Machines](../sources/anthropic/2025-06-18-confidential-inference-via-trusted-virtual-machines.txt) · Anthropic Engineering
 - 2025-06-12 · A · [The Hidden Metric That Determines AI Product Success](../sources/langchain/2025-06-12-the-hidden-metric-that-determines-ai-product-success.txt) · LangChain

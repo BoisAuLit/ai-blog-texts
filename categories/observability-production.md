@@ -187,14 +187,14 @@
 - 2025-09-03 · B · [Standard message content](../sources/langchain/2025-09-03-standard-message-content.txt) · LangChain
 - 2025-08-30 · B · [Two Experiments We Need to Run on AI Agent Compaction](../sources/jxnl/2025-08-30-two-experiments-we-need-to-run-on-ai-agent-compaction.txt) · Jason Liu
 - 2025-08-29 · B · [Automating Code Quality and Security Fixes with Codex CLI on GitLab](../sources/openai-cookbook/2025-08-29-automating-code-quality-and-security-fixes-with-codex-cli-on-gitlab.txt) · OpenAI Cookbook
-- 2025-08-16 · A · [Q: How should I version and manage prompts?](../sources/hamel/2025-08-16-q-how-should-i-version-and-manage-prompts.txt) · Hamel Husain
+- 2025-08-16 · B · [Q: How should I version and manage prompts?](../sources/hamel/2025-08-16-q-how-should-i-version-and-manage-prompts.txt) · Hamel Husain
 - 2025-07-28 · C · [Why agent infrastructure matters](../sources/langchain/2025-07-28-why-agent-infrastructure-matters.txt) · LangChain
 - 2025-07-27 · A · [Q: How do I evaluate complex multi-step workflows?](../sources/hamel/2025-07-27-q-how-do-i-evaluate-complex-multi-step-workflows.txt) · Hamel Husain
-- 2025-07-27 · A · [Q: How do I evaluate sessions with human handoffs?](../sources/hamel/2025-07-27-q-how-do-i-evaluate-sessions-with-human-handoffs.txt) · Hamel Husain
-- 2025-07-27 · A · [Q: How do I surface problematic traces for review beyond user feedback?](../sources/hamel/2025-07-27-q-how-do-i-surface-problematic-traces-for-review-beyond-user-feedback.txt) · Hamel Husain
-- 2025-07-27 · A · [Q: How often should I re-run error analysis on my production system?](../sources/hamel/2025-07-27-q-how-often-should-i-re-run-error-analysis-on-my-production-system.txt) · Hamel Husain
-- 2025-07-27 · C · [Q: What is a trace?](../sources/hamel/2025-07-27-q-what-is-a-trace.txt) · Hamel Husain
-- 2025-07-24 · A · [Q: What parts of evals can be automated with LLMs?](../sources/hamel/2025-07-24-q-what-parts-of-evals-can-be-automated-with-llms.txt) · Hamel Husain
+- 2025-07-27 · B · [Q: How do I evaluate sessions with human handoffs?](../sources/hamel/2025-07-27-q-how-do-i-evaluate-sessions-with-human-handoffs.txt) · Hamel Husain
+- 2025-07-27 · B · [Q: How do I surface problematic traces for review beyond user feedback?](../sources/hamel/2025-07-27-q-how-do-i-surface-problematic-traces-for-review-beyond-user-feedback.txt) · Hamel Husain
+- 2025-07-27 · B · [Q: How often should I re-run error analysis on my production system?](../sources/hamel/2025-07-27-q-how-often-should-i-re-run-error-analysis-on-my-production-system.txt) · Hamel Husain
+- 2025-07-27 · B · [Q: What is a trace?](../sources/hamel/2025-07-27-q-what-is-a-trace.txt) · Hamel Husain
+- 2025-07-16 · B · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
 - 2025-07-14 · A · [Evals: Doing Error Analysis Before Writing Tests](../sources/hamel/2025-07-14-evals-doing-error-analysis-before-writing-tests.txt) · Hamel Husain
 - 2025-07-14 · A · [Multi-Turn Chat Evals](../sources/hamel/2025-07-14-multi-turn-chat-evals.txt) · Hamel Husain
 - 2025-07-14 · A · [Observability in LLM Applications](../sources/hamel/2025-07-14-observability-in-llm-applications.txt) · Hamel Husain

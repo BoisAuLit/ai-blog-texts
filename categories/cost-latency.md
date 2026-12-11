@@ -89,7 +89,7 @@
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-07-18 · S · [Context Engineering for AI Agents: Lessons from Building Manus](../sources/manus/2025-07-18-context-engineering-for-ai-agents-lessons-from-building-manus.txt) · Manus
 - 2025-07-16 · A · [Open Deep Research](../sources/langchain/2025-07-16-open-deep-research.txt) · LangChain
-- 2025-07-16 · A · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
+- 2025-07-16 · B · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
 - 2025-07-02 · A · [Context Engineering](../sources/langchain/2025-07-02-context-engineering.txt) · LangChain
 - 2025-07-01 · B · [How Exa built a Web Research Multi-Agent System with LangGraph and LangSmith](../sources/langchain/2025-07-01-how-exa-built-a-web-research-multi-agent-system-with-langgraph-and-lan.txt) · LangChain
 - 2025-06-11 · A · [Benchmarking Multi-Agent Architectures](../sources/langchain/2025-06-11-benchmarking-multi-agent-architectures.txt) · LangChain

@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-114 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+115 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -54,6 +54,7 @@
 - 2025-09-11 · A · [Why Your AI Is Failing in Production (Ben & Sidhant)](../sources/jxnl/2025-09-11-why-your-ai-is-failing-in-production-ben-sidhant.txt) · Jason Liu
 - 2025-08-16 · A · [Q: How do I make the case for investing in evaluations to my team?](../sources/hamel/2025-08-16-q-how-do-i-make-the-case-for-investing-in-evaluations-to-my-team.txt) · Hamel Husain
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
+- 2025-07-27 · B · [Q: How do I evaluate sessions with human handoffs?](../sources/hamel/2025-07-27-q-how-do-i-evaluate-sessions-with-human-handoffs.txt) · Hamel Husain
 - 2025-07-27 · A · [Q: Should product managers and engineers collaborate on error analysis? How?](../sources/hamel/2025-07-27-q-should-product-managers-and-engineers-collaborate-on-error-analysis.txt) · Hamel Husain
 - 2025-07-24 · A · [Q: Should I outsource annotation & labeling to a third party?](../sources/hamel/2025-07-24-q-should-i-outsource-annotation-labeling-to-a-third-party.txt) · Hamel Husain
 - 2025-07-10 · B · [How to Build an Agent](../sources/langchain/2025-07-10-how-to-build-an-agent.txt) · LangChain

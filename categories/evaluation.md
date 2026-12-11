@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-476 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+477 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -235,23 +235,24 @@
 - 2025-08-30 · B · [Two Experiments We Need to Run on AI Agent Compaction](../sources/jxnl/2025-08-30-two-experiments-we-need-to-run-on-ai-agent-compaction.txt) · Jason Liu
 - 2025-08-17 · A · [Q: How do we evaluate a model’s ability to express uncertainty or “know what it doesn’t know”?](../sources/hamel/2025-08-17-q-how-do-we-evaluate-a-model-s-ability-to-express-uncertainty-or-know.txt) · Hamel Husain
 - 2025-08-16 · A · [Q: How do I make the case for investing in evaluations to my team?](../sources/hamel/2025-08-16-q-how-do-i-make-the-case-for-investing-in-evaluations-to-my-team.txt) · Hamel Husain
+- 2025-08-16 · B · [Q: How should I version and manage prompts?](../sources/hamel/2025-08-16-q-how-should-i-version-and-manage-prompts.txt) · Hamel Husain
 - 2025-08-11 · B · [Verifying gpt-oss implementations](../sources/openai-cookbook/2025-08-11-verifying-gpt-oss-implementations.txt) · OpenAI Cookbook
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-08-07 · B · [GPT-5 Prompt Migration and Improvement Using the New Optimizer](../sources/openai-cookbook/2025-08-07-gpt-5-prompt-migration-and-improvement-using-the-new-optimizer.txt) · OpenAI Cookbook
 - 2025-07-29 · B · [Introducing Align Evals: Streamlining LLM Application Evaluation](../sources/langchain/2025-07-29-introducing-align-evals-streamlining-llm-application-evaluation.txt) · LangChain
-- 2025-07-27 · A · [Q: Are there scenarios where synthetic data may not be reliable?](../sources/hamel/2025-07-27-q-are-there-scenarios-where-synthetic-data-may-not-be-reliable.txt) · Hamel Husain
+- 2025-07-27 · B · [Q: Are there scenarios where synthetic data may not be reliable?](../sources/hamel/2025-07-27-q-are-there-scenarios-where-synthetic-data-may-not-be-reliable.txt) · Hamel Husain
 - 2025-07-27 · A · [Q: How do I evaluate complex multi-step workflows?](../sources/hamel/2025-07-27-q-how-do-i-evaluate-complex-multi-step-workflows.txt) · Hamel Husain
-- 2025-07-27 · A · [Q: How do I evaluate sessions with human handoffs?](../sources/hamel/2025-07-27-q-how-do-i-evaluate-sessions-with-human-handoffs.txt) · Hamel Husain
-- 2025-07-27 · A · [Q: How do I surface problematic traces for review beyond user feedback?](../sources/hamel/2025-07-27-q-how-do-i-surface-problematic-traces-for-review-beyond-user-feedback.txt) · Hamel Husain
-- 2025-07-27 · A · [Q: How often should I re-run error analysis on my production system?](../sources/hamel/2025-07-27-q-how-often-should-i-re-run-error-analysis-on-my-production-system.txt) · Hamel Husain
+- 2025-07-27 · B · [Q: How do I evaluate sessions with human handoffs?](../sources/hamel/2025-07-27-q-how-do-i-evaluate-sessions-with-human-handoffs.txt) · Hamel Husain
+- 2025-07-27 · B · [Q: How do I surface problematic traces for review beyond user feedback?](../sources/hamel/2025-07-27-q-how-do-i-surface-problematic-traces-for-review-beyond-user-feedback.txt) · Hamel Husain
+- 2025-07-27 · B · [Q: How often should I re-run error analysis on my production system?](../sources/hamel/2025-07-27-q-how-often-should-i-re-run-error-analysis-on-my-production-system.txt) · Hamel Husain
 - 2025-07-27 · A · [Q: Should I practice eval-driven development?](../sources/hamel/2025-07-27-q-should-i-practice-eval-driven-development.txt) · Hamel Husain
 - 2025-07-27 · A · [Q: Should product managers and engineers collaborate on error analysis? How?](../sources/hamel/2025-07-27-q-should-product-managers-and-engineers-collaborate-on-error-analysis.txt) · Hamel Husain
-- 2025-07-27 · C · [Q: What is a trace?](../sources/hamel/2025-07-27-q-what-is-a-trace.txt) · Hamel Husain
+- 2025-07-27 · B · [Q: What is a trace?](../sources/hamel/2025-07-27-q-what-is-a-trace.txt) · Hamel Husain
 - 2025-07-27 · B · [Q: What should go in the system prompt vs. the user prompt?](../sources/hamel/2025-07-27-q-what-should-go-in-the-system-prompt-vs-the-user-prompt.txt) · Hamel Husain
-- 2025-07-27 · C · [Q: Will today’s evaluation methods still be relevant in 5-10 years given how fast AI is changing?](../sources/hamel/2025-07-27-q-will-today-s-evaluation-methods-still-be-relevant-in-5-10-years-give.txt) · Hamel Husain
+- 2025-07-27 · B · [Q: Will today’s evaluation methods still be relevant in 5-10 years given how fast AI is changing?](../sources/hamel/2025-07-27-q-will-today-s-evaluation-methods-still-be-relevant-in-5-10-years-give.txt) · Hamel Husain
 - 2025-07-24 · A · [Q: Should I outsource annotation & labeling to a third party?](../sources/hamel/2025-07-24-q-should-i-outsource-annotation-labeling-to-a-third-party.txt) · Hamel Husain
 - 2025-07-24 · A · [Q: What parts of evals can be automated with LLMs?](../sources/hamel/2025-07-24-q-what-parts-of-evals-can-be-automated-with-llms.txt) · Hamel Husain
-- 2025-07-16 · A · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
+- 2025-07-16 · B · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
 - 2025-07-14 · A · [RAG](../sources/hamel/2025-07-14-rag.txt) · Hamel Husain
 - 2025-07-14 · A · [Evals: Doing Error Analysis Before Writing Tests](../sources/hamel/2025-07-14-evals-doing-error-analysis-before-writing-tests.txt) · Hamel Husain
 - 2025-07-14 · A · [Multi-Turn Chat Evals](../sources/hamel/2025-07-14-multi-turn-chat-evals.txt) · Hamel Husain

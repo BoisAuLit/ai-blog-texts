@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-115 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+114 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
 - 2026-08-14 · B · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
@@ -11,7 +11,6 @@
 - 2025-09-11 · A · [Encoder Stacking and Multi-Modal Retrieval (Daniel, Superlinked)](../sources/jxnl/2025-09-11-encoder-stacking-and-multi-modal-retrieval-daniel-superlinked.txt) · Jason Liu
 - 2025-09-03 · B · [Standard message content](../sources/langchain/2025-09-03-standard-message-content.txt) · LangChain
 - 2025-08-05 · B · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
-- 2025-07-27 · B · [Q: What should go in the system prompt vs. the user prompt?](../sources/hamel/2025-07-27-q-what-should-go-in-the-system-prompt-vs-the-user-prompt.txt) · Hamel Husain
 - 2025-07-14 · C · [Expanding](../sources/hamel/2025-07-14-expanding.txt) · Hamel Husain
 - 2025-07-14 · C · [Inferring](../sources/hamel/2025-07-14-inferring.txt) · Hamel Husain
 - 2025-07-14 · B · [The Chat Format](../sources/hamel/2025-07-14-the-chat-format.txt) · Hamel Husain
