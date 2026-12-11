@@ -4,12 +4,11 @@
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
-- 2026-12-08 · S · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
-- 2026-12-08 · S · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
-- 2026-12-03 · C · [Toward goal-oriented agent improvement with LangSmith Engine](../sources/langchain/2026-12-03-toward-goal-oriented-agent-improvement-with-langsmith-engine.txt) · LangChain
+- 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
+- 2026-12-03 · A · [Toward goal-oriented agent improvement with LangSmith Engine](../sources/langchain/2026-12-03-toward-goal-oriented-agent-improvement-with-langsmith-engine.txt) · LangChain
 - 2026-11-28 · A · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
-- 2026-11-25 · S · [The Agent Lake](../sources/langchain/2026-11-25-the-agent-lake.txt) · LangChain
-- 2026-11-25 · S · [How We Achieved ISO 42001 with LangSmith](../sources/langchain/2026-11-25-how-we-achieved-iso-42001-with-langsmith.txt) · LangChain
+- 2026-11-25 · C · [The Agent Lake](../sources/langchain/2026-11-25-the-agent-lake.txt) · LangChain
+- 2026-11-25 · B · [How We Achieved ISO 42001 with LangSmith](../sources/langchain/2026-11-25-how-we-achieved-iso-42001-with-langsmith.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
 - 2026-11-20 · S · [Why agent governance starts with observability](../sources/langchain/2026-11-20-why-agent-governance-starts-with-observability.txt) · LangChain
 - 2026-11-19 · A · [LangSmith Tool Gateway: Secure, governed tool use for agents](../sources/langchain/2026-11-19-langsmith-tool-gateway-secure-governed-tool-use-for-agents.txt) · LangChain
@@ -17,6 +16,7 @@
 - 2026-11-17 · C · [Protect sensitive data in your traces: new controls in LangSmith](../sources/langchain/2026-11-17-protect-sensitive-data-in-your-traces-new-controls-in-langsmith.txt) · LangChain
 - 2026-11-16 · C · [Why we rebuilt LangSmith around the agent](../sources/langchain/2026-11-16-why-we-rebuilt-langsmith-around-the-agent.txt) · LangChain
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
+- 2026-11-13 · S · [Building strong safety evaluations](../sources/anthropic/2026-11-13-building-strong-safety-evaluations.txt) · Anthropic Engineering
 - 2026-11-04 · C · [LangSmith BYOC is now available on AWS, Azure, and Google Cloud](../sources/langchain/2026-11-04-langsmith-byoc-is-now-available-on-aws-azure-and-google-cloud.txt) · LangChain
 - 2026-11-03 · S · [Why human insight is a strategic advantage for building better agents](../sources/langchain/2026-11-03-why-human-insight-is-a-strategic-advantage-for-building-better-agents.txt) · LangChain
 - 2026-10-29 · C · [The Art of Loop Engineering](../sources/langchain/2026-10-29-the-art-of-loop-engineering.txt) · LangChain
