@@ -96,7 +96,7 @@
 - 2025-09-04 · A · [Context Engineering: Rapid Agent Prototyping](../sources/jxnl/2025-09-04-context-engineering-rapid-agent-prototyping.txt) · Jason Liu
 - 2025-08-29 · A · [Slash Commands vs Subagents: How to Keep AI Tools Focused](../sources/jxnl/2025-08-29-slash-commands-vs-subagents-how-to-keep-ai-tools-focused.txt) · Jason Liu
 - 2025-08-29 · B · [Automating Code Quality and Security Fixes with Codex CLI on GitLab](../sources/openai-cookbook/2025-08-29-automating-code-quality-and-security-fixes-with-codex-cli-on-gitlab.txt) · OpenAI Cookbook
-- 2025-08-06 · A · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../sources/langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain
+- 2025-08-06 · B · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../sources/langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain
 - 2025-07-30 · A · [Deep Agents](../sources/langchain/2025-07-30-deep-agents.txt) · LangChain
 - 2025-06-19 · B · [RAG for Coding Agents Lightning Series](../sources/jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
 - 2025-05-28 · A · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain

@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-173 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+175 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -99,17 +99,19 @@
 - 2025-11-13 · B · [Execute Code with Sandboxes for Deep Agents](../sources/langchain/2025-11-13-execute-code-with-sandboxes-for-deep-agents.txt) · LangChain
 - 2025-11-04 · A · [Code execution with MCP: Building more efficient agents](../sources/anthropic/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.txt) · Anthropic Engineering
 - 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook
+- 2025-10-28 · B · [Doubling down on Deep Agents](../sources/langchain/2025-10-28-doubling-down-on-deep-agents.txt) · LangChain
+- 2025-10-22 · B · [LangChain and LangGraph Agent Frameworks Reach v1.0 Milestones](../sources/langchain/2025-10-22-langchain-and-langgraph-agent-frameworks-reach-v1-0-milestones.txt) · LangChain
 - 2025-10-20 · A · [Beyond permission prompts: making Claude Code more secure and autonomous](../sources/anthropic/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomou.txt) · Anthropic Engineering
 - 2025-10-16 · A · [Equipping agents for the real world with Agent Skills](../sources/anthropic/2025-10-16-equipping-agents-for-the-real-world-with-agent-skills.txt) · Anthropic Engineering
-- 2025-10-13 · A · [Securing your agents with authentication and authorization](../sources/langchain/2025-10-13-securing-your-agents-with-authentication-and-authorization.txt) · LangChain
+- 2025-10-13 · B · [Securing your agents with authentication and authorization](../sources/langchain/2025-10-13-securing-your-agents-with-authentication-and-authorization.txt) · LangChain
 - 2025-09-11 · A · [Domain Experts: The Lever for Vertical AI](../sources/jxnl/2025-09-11-domain-experts-the-lever-for-vertical-ai.txt) · Jason Liu
 - 2025-09-11 · A · [How Extend Achieves 95%+ Document Automation (Lessons from Eli Badgio)](../sources/jxnl/2025-09-11-how-extend-achieves-95-document-automation-lessons-from-eli-badgio.txt) · Jason Liu
 - 2025-09-11 · A · [The RAG Mistakes That Are Killing Your AI (Skylar Payne)](../sources/jxnl/2025-09-11-the-rag-mistakes-that-are-killing-your-ai-skylar-payne.txt) · Jason Liu
-- 2025-09-08 · A · [Agent Middleware](../sources/langchain/2025-09-08-agent-middleware.txt) · LangChain
+- 2025-09-08 · B · [Agent Middleware](../sources/langchain/2025-09-08-agent-middleware.txt) · LangChain
 - 2025-08-29 · B · [Automating Code Quality and Security Fixes with Codex CLI on GitLab](../sources/openai-cookbook/2025-08-29-automating-code-quality-and-security-fixes-with-codex-cli-on-gitlab.txt) · OpenAI Cookbook
 - 2025-08-17 · A · [Q: How do we evaluate a model’s ability to express uncertainty or “know what it doesn’t know”?](../sources/hamel/2025-08-17-q-how-do-we-evaluate-a-model-s-ability-to-express-uncertainty-or-know.txt) · Hamel Husain
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
-- 2025-08-06 · A · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../sources/langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain
+- 2025-08-06 · B · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../sources/langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain
 - 2025-08-05 · C · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
 - 2025-07-16 · A · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
 - 2025-06-29 · A · [Q: What’s the difference between guardrails & evaluators?](../sources/hamel/2025-06-29-q-what-s-the-difference-between-guardrails-evaluators.txt) · Hamel Husain

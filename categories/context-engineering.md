@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-275 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+274 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -135,8 +135,8 @@
 - 2025-10-30 · B · [Introducing Deep Agents CLI](../sources/langchain/2025-10-30-introducing-deep-agents-cli.txt) · LangChain
 - 2025-10-29 · C · [Wide Research: Beyond the Context Window](../sources/manus/2025-10-29-wide-research-beyond-the-context-window.txt) · Manus
 - 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook
-- 2025-10-28 · C · [Doubling down on Deep Agents](../sources/langchain/2025-10-28-doubling-down-on-deep-agents.txt) · LangChain
-- 2025-10-22 · C · [LangChain and LangGraph Agent Frameworks Reach v1.0 Milestones](../sources/langchain/2025-10-22-langchain-and-langgraph-agent-frameworks-reach-v1-0-milestones.txt) · LangChain
+- 2025-10-28 · B · [Doubling down on Deep Agents](../sources/langchain/2025-10-28-doubling-down-on-deep-agents.txt) · LangChain
+- 2025-10-22 · B · [LangChain and LangGraph Agent Frameworks Reach v1.0 Milestones](../sources/langchain/2025-10-22-langchain-and-langgraph-agent-frameworks-reach-v1-0-milestones.txt) · LangChain
 - 2025-10-16 · A · [Equipping agents for the real world with Agent Skills](../sources/anthropic/2025-10-16-equipping-agents-for-the-real-world-with-agent-skills.txt) · Anthropic Engineering
 - 2025-09-29 · S · [Effective context engineering for AI agents](../sources/anthropic/2025-09-29-effective-context-engineering-for-ai-agents.txt) · Anthropic Engineering
 - 2025-09-11 · A · [How to turn Claude Code into a domain specific coding agent](../sources/langchain/2025-09-11-how-to-turn-claude-code-into-a-domain-specific-coding-agent.txt) · LangChain
@@ -152,7 +152,7 @@
 - 2025-09-11 · A · [Why I Stopped Using RAG for Coding Agents (And You Should Too)](../sources/jxnl/2025-09-11-why-i-stopped-using-rag-for-coding-agents-and-you-should-too.txt) · Jason Liu
 - 2025-09-11 · A · [Why Most Document Parsing Sucks (Adit, Reducto)](../sources/jxnl/2025-09-11-why-most-document-parsing-sucks-adit-reducto.txt) · Jason Liu
 - 2025-09-09 · A · [Context Engineering - Short-Term Memory Management with Sessions](../sources/openai-cookbook/2025-09-09-context-engineering-short-term-memory-management-with-sessions.txt) · OpenAI Cookbook
-- 2025-09-08 · A · [Agent Middleware](../sources/langchain/2025-09-08-agent-middleware.txt) · LangChain
+- 2025-09-08 · B · [Agent Middleware](../sources/langchain/2025-09-08-agent-middleware.txt) · LangChain
 - 2025-09-04 · A · [Context Engineering: Rapid Agent Prototyping](../sources/jxnl/2025-09-04-context-engineering-rapid-agent-prototyping.txt) · Jason Liu
 - 2025-08-30 · B · [Two Experiments We Need to Run on AI Agent Compaction](../sources/jxnl/2025-08-30-two-experiments-we-need-to-run-on-ai-agent-compaction.txt) · Jason Liu
 - 2025-08-29 · A · [Slash Commands vs Subagents: How to Keep AI Tools Focused](../sources/jxnl/2025-08-29-slash-commands-vs-subagents-how-to-keep-ai-tools-focused.txt) · Jason Liu
@@ -161,7 +161,6 @@
 - 2025-08-16 · A · [Q: How should I version and manage prompts?](../sources/hamel/2025-08-16-q-how-should-i-version-and-manage-prompts.txt) · Hamel Husain
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-08-07 · A · [GPT-5 Prompt Migration and Improvement Using the New Optimizer](../sources/openai-cookbook/2025-08-07-gpt-5-prompt-migration-and-improvement-using-the-new-optimizer.txt) · OpenAI Cookbook
-- 2025-08-06 · A · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../sources/langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain
 - 2025-08-05 · C · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
 - 2025-07-30 · A · [Deep Agents](../sources/langchain/2025-07-30-deep-agents.txt) · LangChain
 - 2025-07-27 · B · [Q: What should go in the system prompt vs. the user prompt?](../sources/hamel/2025-07-27-q-what-should-go-in-the-system-prompt-vs-the-user-prompt.txt) · Hamel Husain

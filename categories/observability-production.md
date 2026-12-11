@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-312 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+313 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -175,16 +175,17 @@
 - 2025-12-09 · B · [Agent Engineering: A New Discipline](../sources/langchain/2025-12-09-agent-engineering-a-new-discipline.txt) · LangChain
 - 2025-11-23 · S · [Product Evals in Three Simple Steps](../sources/eugeneyan/2025-11-23-product-evals-in-three-simple-steps.txt) · Eugene Yan
 - 2025-11-17 · C · [How ServiceNow uses LangSmith to get visibility into its customer success agents](../sources/langchain/2025-11-17-how-servicenow-uses-langsmith-to-get-visibility-into-its-customer-succ.txt) · LangChain
-- 2025-10-23 · C · [Improve agent quality with Insights Agent and Multi-turn Evals, now in LangSmith](../sources/langchain/2025-10-23-improve-agent-quality-with-insights-agent-and-multi-turn-evals-now-in.txt) · LangChain
+- 2025-10-25 · B · [Agent Frameworks, Runtimes, and Harnesses- oh my!](../sources/langchain/2025-10-25-agent-frameworks-runtimes-and-harnesses-oh-my.txt) · LangChain
+- 2025-10-23 · B · [Improve agent quality with Insights Agent and Multi-turn Evals, now in LangSmith](../sources/langchain/2025-10-23-improve-agent-quality-with-insights-agent-and-multi-turn-evals-now-in.txt) · LangChain
 - 2025-10-01 · A · [Selecting The Right AI Evals Tool](../sources/hamel/2025-10-01-selecting-the-right-ai-evals-tool.txt) · Hamel Husain
 - 2025-09-17 · A · [A postmortem of three recent issues](../sources/anthropic/2025-09-17-a-postmortem-of-three-recent-issues.txt) · Anthropic Engineering
-- 2025-09-11 · C · [Monte Carlo: Building Data + AI Observability Agents with LangGraph and LangSmith](../sources/langchain/2025-09-11-monte-carlo-building-data-ai-observability-agents-with-langgraph-and-l.txt) · LangChain
 - 2025-09-11 · A · [Domain Experts: The Lever for Vertical AI](../sources/jxnl/2025-09-11-domain-experts-the-lever-for-vertical-ai.txt) · Jason Liu
 - 2025-09-11 · A · [How OpenBB Ditched APIs and Put RAG in the Browser (Michael Struwig)](../sources/jxnl/2025-09-11-how-openbb-ditched-apis-and-put-rag-in-the-browser-michael-struwig.txt) · Jason Liu
 - 2025-09-11 · A · [How Zapier 4x'd Their AI Feedback Collection (Vitor)](../sources/jxnl/2025-09-11-how-zapier-4x-d-their-ai-feedback-collection-vitor.txt) · Jason Liu
 - 2025-09-11 · A · [RAG Master Series: Complete Guide to Retrieval-Augmented Generation](../sources/jxnl/2025-09-11-rag-master-series-complete-guide-to-retrieval-augmented-generation.txt) · Jason Liu
 - 2025-09-11 · A · [Why Your AI Is Failing in Production (Ben & Sidhant)](../sources/jxnl/2025-09-11-why-your-ai-is-failing-in-production-ben-sidhant.txt) · Jason Liu
 - 2025-09-04 · A · [Building LangGraph: Designing an Agent Runtime from first principles](../sources/langchain/2025-09-04-building-langgraph-designing-an-agent-runtime-from-first-principles.txt) · LangChain
+- 2025-09-03 · B · [Standard message content](../sources/langchain/2025-09-03-standard-message-content.txt) · LangChain
 - 2025-08-30 · B · [Two Experiments We Need to Run on AI Agent Compaction](../sources/jxnl/2025-08-30-two-experiments-we-need-to-run-on-ai-agent-compaction.txt) · Jason Liu
 - 2025-08-16 · A · [Q: How should I version and manage prompts?](../sources/hamel/2025-08-16-q-how-should-i-version-and-manage-prompts.txt) · Hamel Husain
 - 2025-07-28 · C · [Why agent infrastructure matters](../sources/langchain/2025-07-28-why-agent-infrastructure-matters.txt) · LangChain

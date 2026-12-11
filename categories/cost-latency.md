@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-183 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+180 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -82,15 +82,12 @@
 - 2025-11-24 · A · [Introducing advanced tool use on the Claude Developer Platform](../sources/anthropic/2025-11-24-introducing-advanced-tool-use-on-the-claude-developer-platform.txt) · Anthropic Engineering
 - 2025-11-04 · A · [Code execution with MCP: Building more efficient agents](../sources/anthropic/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.txt) · Anthropic Engineering
 - 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook
-- 2025-10-22 · C · [LangChain and LangGraph Agent Frameworks Reach v1.0 Milestones](../sources/langchain/2025-10-22-langchain-and-langgraph-agent-frameworks-reach-v1-0-milestones.txt) · LangChain
-- 2025-09-11 · A · [How to turn Claude Code into a domain specific coding agent](../sources/langchain/2025-09-11-how-to-turn-claude-code-into-a-domain-specific-coding-agent.txt) · LangChain
 - 2025-09-11 · A · [How Extend Achieves 95%+ Document Automation (Lessons from Eli Badgio)](../sources/jxnl/2025-09-11-how-extend-achieves-95-document-automation-lessons-from-eli-badgio.txt) · Jason Liu
 - 2025-09-11 · A · [How OpenBB Ditched APIs and Put RAG in the Browser (Michael Struwig)](../sources/jxnl/2025-09-11-how-openbb-ditched-apis-and-put-rag-in-the-browser-michael-struwig.txt) · Jason Liu
 - 2025-09-11 · A · [Stop Trusting MTEB Rankings (Kelly Hong, Chroma)](../sources/jxnl/2025-09-11-stop-trusting-mteb-rankings-kelly-hong-chroma.txt) · Jason Liu
 - 2025-09-11 · A · [The 12% RAG Performance Boost You're Missing (Ayush, LanceDB)](../sources/jxnl/2025-09-11-the-12-rag-performance-boost-you-re-missing-ayush-lancedb.txt) · Jason Liu
 - 2025-09-11 · A · [TurboPuffer: Object Storage-First Vector Database Architecture](../sources/jxnl/2025-09-11-turbopuffer-object-storage-first-vector-database-architecture.txt) · Jason Liu
 - 2025-09-11 · A · [Why Cognition does not use multi-agent systems](../sources/jxnl/2025-09-11-why-cognition-does-not-use-multi-agent-systems.txt) · Jason Liu
-- 2025-09-08 · A · [Agent Middleware](../sources/langchain/2025-09-08-agent-middleware.txt) · LangChain
 - 2025-09-04 · A · [Building LangGraph: Designing an Agent Runtime from first principles](../sources/langchain/2025-09-04-building-langgraph-designing-an-agent-runtime-from-first-principles.txt) · LangChain
 - 2025-09-04 · A · [Context Engineering: Agent Frameworks and Form Factors](../sources/jxnl/2025-09-04-context-engineering-agent-frameworks-and-form-factors.txt) · Jason Liu
 - 2025-08-29 · A · [Slash Commands vs Subagents: How to Keep AI Tools Focused](../sources/jxnl/2025-08-29-slash-commands-vs-subagents-how-to-keep-ai-tools-focused.txt) · Jason Liu
