@@ -228,7 +228,7 @@
 - 2023-04-30 · B · [Interacting with LLMs with Minimal Chat](../sources/eugeneyan/2023-04-30-interacting-with-llms-with-minimal-chat.txt) · Eugene Yan
 - 2023-04-21 · B · [Improving Document Retrieval with Contextual Compression](../sources/langchain/2023-04-21-improving-document-retrieval-with-contextual-compression.txt) · LangChain
 - 2023-04-09 · B · [Experimenting with LLMs to Research, Reflect, and Plan](../sources/eugeneyan/2023-04-09-experimenting-with-llms-to-research-reflect-and-plan.txt) · Eugene Yan
-- 2023-03-15 · A · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
+- 2023-03-15 · B · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
 - 2023-03-13 · B · [LLMs and SQL](../sources/langchain/2023-03-13-llms-and-sql.txt) · LangChain
 - 2023-01-16 · B · [LangChain Chat](../sources/langchain/2023-01-16-langchain-chat.txt) · LangChain
 - undated · B · [Addressing transcription misspellings: prompt vs post-processing](../sources/openai-cookbook/undated-addressing-transcription-misspellings-prompt-vs-post-processing.txt) · OpenAI Cookbook

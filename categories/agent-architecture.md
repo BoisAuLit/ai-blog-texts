@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-356 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+355 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -320,7 +320,6 @@
 - 2023-04-28 · C · [Unleashing the power of AI Collaboration with Parallelized LLM Agent Actor Trees](../sources/langchain/2023-04-28-unleashing-the-power-of-ai-collaboration-with-parallelized-llm-agent-a.txt) · LangChain
 - 2023-04-23 · B · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
 - 2023-04-03 · C · [Custom Agents](../sources/langchain/2023-04-03-custom-agents.txt) · LangChain
-- 2023-03-15 · A · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
 - 2023-02-26 · A · [Content Moderation & Fraud Detection - Patterns in Industry](../sources/eugeneyan/2023-02-26-content-moderation-fraud-detection-patterns-in-industry.txt) · Eugene Yan
 - 2022-08-14 · B · [Simplicity is An Advantage but Sadly Complexity Sells Better](../sources/eugeneyan/2022-08-14-simplicity-is-an-advantage-but-sadly-complexity-sells-better.txt) · Eugene Yan
 - 2022-08-01 · B · [Recommendations with Flight at Stitch Fix](../sources/jxnl/2022-08-01-recommendations-with-flight-at-stitch-fix.txt) · Jason Liu

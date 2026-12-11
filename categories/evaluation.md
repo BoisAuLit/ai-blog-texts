@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-476 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+477 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -333,7 +333,7 @@
 - 2024-07-12 · C · [\[Week of 7/8\] LangChain Release Notes](../sources/langchain/2024-07-12-week-of-7-8-langchain-release-notes.txt) · LangChain
 - 2024-07-09 · B · [LangSmith for the full product lifecycle: How Wordsmith quickly builds, debugs, and evaluates LLM performance in production](../sources/langchain/2024-07-09-langsmith-for-the-full-product-lifecycle-how-wordsmith-quickly-builds.txt) · LangChain
 - 2024-07-07 · A · [How to Interview and Hire ML/AI Engineers](../sources/eugeneyan/2024-07-07-how-to-interview-and-hire-ml-ai-engineers.txt) · Eugene Yan
-- 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
+- 2024-07-07 · A · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
 - 2024-07-02 · B · [Improving Memory Retrieval: How New Computer achieved 50% higher recall with LangSmith](../sources/langchain/2024-07-02-improving-memory-retrieval-how-new-computer-achieved-50-higher-recall.txt) · LangChain
 - 2024-06-29 · B · [Art of Looking at RAG Data](../sources/jxnl/2024-06-29-art-of-looking-at-rag-data.txt) · Jason Liu
 - 2024-06-02 · B · [10 Ways to Be Data Illiterate (and How to Avoid Them)](../sources/jxnl/2024-06-02-10-ways-to-be-data-illiterate-and-how-to-avoid-them.txt) · Jason Liu
@@ -406,6 +406,7 @@
 - 2022-04-15 · B · [Learning with not Enough Data Part 3: Data Generation](../sources/lilianweng/2022-04-15-learning-with-not-enough-data-part-3-data-generation.txt) · Lilian Weng
 - 2022-04-10 · B · [Counterfactual Evaluation for Recommendation Systems](../sources/eugeneyan/2022-04-10-counterfactual-evaluation-for-recommendation-systems.txt) · Eugene Yan
 - 2022-03-06 · B · [Data Science Project Quick-Start](../sources/eugeneyan/2022-03-06-data-science-project-quick-start.txt) · Eugene Yan
+- 2022-02-20 · B · [Learning with not Enough Data Part 2: Active Learning](../sources/lilianweng/2022-02-20-learning-with-not-enough-data-part-2-active-learning.txt) · Lilian Weng
 - 2021-09-19 · B · [The First Rule of Machine Learning: Start without Machine Learning](../sources/eugeneyan/2021-09-19-the-first-rule-of-machine-learning-start-without-machine-learning.txt) · Eugene Yan
 - 2021-08-01 · B · [Bootstrapping Labels via ___ Supervision & Human-In-The-Loop](../sources/eugeneyan/2021-08-01-bootstrapping-labels-via-supervision-human-in-the-loop.txt) · Eugene Yan
 - 2021-07-20 · B · [Mailbag: How to Bootstrap Labels for Relevant Docs in Search](../sources/eugeneyan/2021-07-20-mailbag-how-to-bootstrap-labels-for-relevant-docs-in-search.txt) · Eugene Yan

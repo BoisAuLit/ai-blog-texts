@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-90 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+83 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
 - 2026-08-14 · B · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
@@ -18,30 +18,23 @@
 - 2025-07-14 · C · [Tokenization Gotchas](../sources/hamel/2025-07-14-tokenization-gotchas.txt) · Hamel Husain
 - 2025-05-01 · A · [Why We Think](../sources/lilianweng/2025-05-01-why-we-think.txt) · Lilian Weng
 - 2024-11-13 · B · [Promptim: an experimental library for prompt optimization](../sources/langchain/2024-11-13-promptim-an-experimental-library-for-prompt-optimization.txt) · LangChain
-- 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
+- 2024-07-07 · A · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
 - 2024-05-26 · B · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
-- 2024-04-12 · C · [Diffusion Models for Video Generation](../sources/lilianweng/2024-04-12-diffusion-models-for-video-generation.txt) · Lilian Weng
 - 2024-03-27 · B · [Is Fine-Tuning Still Valuable?](../sources/hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
 - 2024-03-06 · B · [Use Case Accelerant: Extraction Service](../sources/langchain/2024-03-06-use-case-accelerant-extraction-service.txt) · LangChain
 - 2024-02-11 · B · [How to Generate and Use Synthetic Data for Finetuning](../sources/eugeneyan/2024-02-11-how-to-generate-and-use-synthetic-data-for-finetuning.txt) · Eugene Yan
-- 2024-02-05 · A · [Thinking about High-Quality Human Data](../sources/lilianweng/2024-02-05-thinking-about-high-quality-human-data.txt) · Lilian Weng
 - 2024-01-07 · C · [Language Modeling Reading List (to Start Your Paper Club)](../sources/eugeneyan/2024-01-07-language-modeling-reading-list-to-start-your-paper-club.txt) · Eugene Yan
 - 2023-12-05 · B · [Extraction Benchmarking](../sources/langchain/2023-12-05-extraction-benchmarking.txt) · LangChain
 - 2023-11-05 · B · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../sources/eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan
-- 2023-10-25 · A · [Adversarial Attacks on LLMs](../sources/lilianweng/2023-10-25-adversarial-attacks-on-llms.txt) · Lilian Weng
 - 2023-10-19 · B · [Constructing knowledge graphs from text using OpenAI functions: Leveraging knowledge graphs to power LangChain Applications](../sources/langchain/2023-10-19-constructing-knowledge-graphs-from-text-using-openai-functions-leverag.txt) · LangChain
-- 2023-06-23 · A · [LLM Powered Autonomous Agents](../sources/lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
 - 2023-05-22 · B · [Going Beyond Chatbots: How to Make GPT-4 Output Structured Data Using LangChain](../sources/langchain/2023-05-22-going-beyond-chatbots-how-to-make-gpt-4-output-structured-data-using-l.txt) · LangChain
 - 2023-05-21 · C · [Some Intuition on Attention and the Transformer](../sources/eugeneyan/2023-05-21-some-intuition-on-attention-and-the-transformer.txt) · Eugene Yan
-- 2023-03-15 · A · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
-- 2023-01-27 · A · [The Transformer Family Version 2.0](../sources/lilianweng/2023-01-27-the-transformer-family-version-2-0.txt) · Lilian Weng
-- 2023-01-10 · A · [Large Transformer Model Inference Optimization](../sources/lilianweng/2023-01-10-large-transformer-model-inference-optimization.txt) · Lilian Weng
-- 2022-09-08 · C · [Some Math behind Neural Tangent Kernel](../sources/lilianweng/2022-09-08-some-math-behind-neural-tangent-kernel.txt) · Lilian Weng
+- 2023-03-15 · B · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
+- 2023-01-27 · C · [The Transformer Family Version 2.0](../sources/lilianweng/2023-01-27-the-transformer-family-version-2-0.txt) · Lilian Weng
+- 2023-01-10 · C · [Large Transformer Model Inference Optimization](../sources/lilianweng/2023-01-10-large-transformer-model-inference-optimization.txt) · Lilian Weng
 - 2022-06-09 · C · [Generalized Visual Language Models](../sources/lilianweng/2022-06-09-generalized-visual-language-models.txt) · Lilian Weng
 - 2022-04-15 · B · [Learning with not Enough Data Part 3: Data Generation](../sources/lilianweng/2022-04-15-learning-with-not-enough-data-part-3-data-generation.txt) · Lilian Weng
-- 2022-02-20 · B · [Learning with not Enough Data Part 2: Active Learning](../sources/lilianweng/2022-02-20-learning-with-not-enough-data-part-2-active-learning.txt) · Lilian Weng
-- 2021-12-05 · B · [Learning with not Enough Data Part 1: Semi-Supervised Learning](../sources/lilianweng/2021-12-05-learning-with-not-enough-data-part-1-semi-supervised-learning.txt) · Lilian Weng
-- 2021-09-24 · C · [How to Train Really Large Models on Many GPUs?](../sources/lilianweng/2021-09-24-how-to-train-really-large-models-on-many-gpus.txt) · Lilian Weng
+- 2021-12-05 · C · [Learning with not Enough Data Part 1: Semi-Supervised Learning](../sources/lilianweng/2021-12-05-learning-with-not-enough-data-part-1-semi-supervised-learning.txt) · Lilian Weng
 - 2021-07-11 · C · [What are Diffusion Models?](../sources/lilianweng/2021-07-11-what-are-diffusion-models.txt) · Lilian Weng
 - 2021-05-31 · A · [Contrastive Representation Learning](../sources/lilianweng/2021-05-31-contrastive-representation-learning.txt) · Lilian Weng
 - 2021-03-21 · B · [Reducing Toxicity in Language Models](../sources/lilianweng/2021-03-21-reducing-toxicity-in-language-models.txt) · Lilian Weng

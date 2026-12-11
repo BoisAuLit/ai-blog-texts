@@ -1,6 +1,6 @@
 # Other（其他）
 
-448 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+451 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -242,6 +242,7 @@
 - 2024-04-29 · C · [Losing My Hands](../sources/jxnl/2024-04-29-losing-my-hands.txt) · Jason Liu
 - 2024-04-24 · C · [Announcing LangSmith is now a transactable offering in the Azure Marketplace](../sources/langchain/2024-04-24-announcing-langsmith-is-now-a-transactable-offering-in-the-azure-marke.txt) · LangChain
 - 2024-04-20 · C · [Picking Metrics and Setting Goals](../sources/jxnl/2024-04-20-picking-metrics-and-setting-goals.txt) · Jason Liu
+- 2024-04-12 · C · [Diffusion Models for Video Generation](../sources/lilianweng/2024-04-12-diffusion-models-for-video-generation.txt) · Lilian Weng
 - 2024-04-08 · C · [Hiring MLEs at early stage companies](../sources/jxnl/2024-04-08-hiring-mles-at-early-stage-companies.txt) · Jason Liu
 - 2024-04-07 · C · [Building an AI Coach to Help Tame My Monkey Mind](../sources/eugeneyan/2024-04-07-building-an-ai-coach-to-help-tame-my-monkey-mind.txt) · Eugene Yan
 - 2024-04-05 · C · [Rethinking Our Documentation](../sources/langchain/2024-04-05-rethinking-our-documentation.txt) · LangChain
@@ -319,6 +320,7 @@
 - 2022-12-11 · C · [Autoencoders and Diffusers: A Brief Comparison](../sources/eugeneyan/2022-12-11-autoencoders-and-diffusers-a-brief-comparison.txt) · Eugene Yan
 - 2022-11-27 · C · [Text-to-Image: Diffusion, Text Conditioning, Guidance, Latent Space](../sources/eugeneyan/2022-11-27-text-to-image-diffusion-text-conditioning-guidance-latent-space.txt) · Eugene Yan
 - 2022-10-02 · C · [RecSys 2022: Recap, Favorite Papers, and Lessons](../sources/eugeneyan/2022-10-02-recsys-2022-recap-favorite-papers-and-lessons.txt) · Eugene Yan
+- 2022-09-08 · C · [Some Math behind Neural Tangent Kernel](../sources/lilianweng/2022-09-08-some-math-behind-neural-tangent-kernel.txt) · Lilian Weng
 - 2022-07-31 · C · [Uncommon Uses of Python in Commonly Used Libraries](../sources/eugeneyan/2022-07-31-uncommon-uses-of-python-in-commonly-used-libraries.txt) · Eugene Yan
 - 2022-06-26 · C · [Why You Should Write Weekly 15-5s](../sources/eugeneyan/2022-06-26-why-you-should-write-weekly-15-5s.txt) · Eugene Yan
 - 2022-02-13 · B · [Red Flags to Look Out for When Joining a Data Team](../sources/eugeneyan/2022-02-13-red-flags-to-look-out-for-when-joining-a-data-team.txt) · Eugene Yan
@@ -328,6 +330,7 @@
 - 2021-11-07 · C · [5 Lessons I Learned from Writing Online (Guest post by Susan Shu)](../sources/eugeneyan/2021-11-07-5-lessons-i-learned-from-writing-online-guest-post-by-susan-shu.txt) · Eugene Yan
 - 2021-10-17 · C · [What I Learned from Writing Online - For Fellow Non-Writers](../sources/eugeneyan/2021-10-17-what-i-learned-from-writing-online-for-fellow-non-writers.txt) · Eugene Yan
 - 2021-10-03 · C · [RecSys 2021 - Papers and Talks to Chew on](../sources/eugeneyan/2021-10-03-recsys-2021-papers-and-talks-to-chew-on.txt) · Eugene Yan
+- 2021-09-24 · C · [How to Train Really Large Models on Many GPUs?](../sources/lilianweng/2021-09-24-how-to-train-really-large-models-on-many-gpus.txt) · Lilian Weng
 - 2021-09-05 · C · [Reinforcement Learning for Recommendations and Search](../sources/eugeneyan/2021-09-05-reinforcement-learning-for-recommendations-and-search.txt) · Eugene Yan
 - 2021-06-13 · C · [Patterns for Personalization in Recommendations and Search](../sources/eugeneyan/2021-06-13-patterns-for-personalization-in-recommendations-and-search.txt) · Eugene Yan
 - 2021-04-18 · C · [My Impostor Syndrome Stories (Guest Post by Susan Shu)](../sources/eugeneyan/2021-04-18-my-impostor-syndrome-stories-guest-post-by-susan-shu.txt) · Eugene Yan
