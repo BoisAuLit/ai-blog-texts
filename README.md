@@ -27,7 +27,7 @@ An article can be in several categories. Articles still waiting for analysis are
 - [Browser Agents & Testing（浏览器 Agent）](categories/browser-agents-testing.md) · 16 articles
 - [Guardrails & Security（安全）](categories/guardrails-security.md) · 171 articles
 - [Observability & Production（可观测性与上线）](categories/observability-production.md) · 292 articles
-- [Cost & Latency（成本与延迟）](categories/cost-latency.md) · 155 articles
-- [LLM Fundamentals（LLM 基础）](categories/llm-fundamentals.md) · 109 articles
+- [Cost & Latency（成本与延迟）](categories/cost-latency.md) · 157 articles
+- [LLM Fundamentals（LLM 基础）](categories/llm-fundamentals.md) · 108 articles
 - [Customer Delivery / FDE（客户交付）](categories/customer-delivery-fde.md) · 115 articles
-- [Other（其他）](categories/other.md) · 445 articles
+- [Other（其他）](categories/other.md) · 446 articles

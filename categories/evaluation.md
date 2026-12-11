@@ -263,7 +263,7 @@
 - 2025-07-06 · A · [Q: How can I efficiently sample production traces for review?](../sources/hamel/2025-07-06-q-how-can-i-efficiently-sample-production-traces-for-review.txt) · Hamel Husain
 - 2025-07-06 · A · [Q: Should I use “ready-to-use” evaluation metrics?](../sources/hamel/2025-07-06-q-should-i-use-ready-to-use-evaluation-metrics.txt) · Hamel Husain
 - 2025-07-04 · A · [Q: Are similarity metrics (BERTScore, ROUGE, etc.) useful for evaluating LLM outputs?](../sources/hamel/2025-07-04-q-are-similarity-metrics-bertscore-rouge-etc-useful-for-evaluating-llm.txt) · Hamel Husain
-- 2025-07-03 · A · [Q: What are AI Evals?](../sources/hamel/2025-07-03-q-what-are-ai-evals.txt) · Hamel Husain
+- 2025-07-03 · B · [Q: What are AI Evals?](../sources/hamel/2025-07-03-q-what-are-ai-evals.txt) · Hamel Husain
 - 2025-06-29 · A · [Q: How are evaluations used differently in CI/CD vs. monitoring production?](../sources/hamel/2025-06-29-q-how-are-evaluations-used-differently-in-ci-cd-vs-monitoring-producti.txt) · Hamel Husain
 - 2025-06-29 · S · [Q: How do I evaluate agentic workflows?](../sources/hamel/2025-06-29-q-how-do-i-evaluate-agentic-workflows.txt) · Hamel Husain
 - 2025-06-29 · A · [Q: What’s a minimum viable evaluation setup?](../sources/hamel/2025-06-29-q-what-s-a-minimum-viable-evaluation-setup.txt) · Hamel Husain

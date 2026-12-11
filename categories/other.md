@@ -1,6 +1,6 @@
 # Other（其他）
 
-445 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+446 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -175,6 +175,7 @@
 - 2025-07-14 · – · [LLMs](../sources/hamel/2025-07-14-llms.txt) · Hamel Husain
 - 2025-07-14 · C · [Max Inference Engine](../sources/hamel/2025-07-14-max-inference-engine.txt) · Hamel Husain
 - 2025-07-14 · C · [Template-free axolotl](../sources/hamel/2025-07-14-template-free-axolotl.txt) · Hamel Husain
+- 2025-07-14 · C · [Dataset Basics](../sources/hamel/2025-07-14-dataset-basics.txt) · Hamel Husain
 - 2025-06-26 · C · [What we saw in the past three months. And what we see in the future.](../sources/manus/2025-06-26-what-we-saw-in-the-past-three-months-and-what-we-see-in-the-future.txt) · Manus
 - 2025-06-24 · C · [How Captide agents running on LangGraph Platform compress investment research from days to seconds](../sources/langchain/2025-06-24-how-captide-agents-running-on-langgraph-platform-compress-investment-r.txt) · LangChain
 - 2025-06-09 · C · [LangGraph Release Week Recap](../sources/langchain/2025-06-09-langgraph-release-week-recap.txt) · LangChain
