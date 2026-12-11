@@ -24,6 +24,7 @@
 - 2026-10-27 · B · [Route customer-support messages with the Decisions API](../sources/openai-cookbook/2026-10-27-route-customer-support-messages-with-the-decisions-api.txt) · OpenAI Cookbook
 - 2026-10-26 · A · [Context Engineering (Agent Memory) for AI Agents Starts with Retrieval](../sources/langchain/2026-10-26-context-engineering-agent-memory-for-ai-agents-starts-with-retrieval.txt) · LangChain
 - 2026-10-26 · B · [The five components of building a "company harness"](../sources/langchain/2026-10-26-the-five-components-of-building-a-company-harness.txt) · LangChain
+- 2026-10-23 · B · [Run OpenAI agents on a Databricks Sandbox](../sources/openai-cookbook/2026-10-23-run-openai-agents-on-a-databricks-sandbox.txt) · OpenAI Cookbook
 - 2026-10-19 · A · [How Numan Built an Eval-First AI Health Coach with LangGraph and LangSmith](../sources/langchain/2026-10-19-how-numan-built-an-eval-first-ai-health-coach-with-langgraph-and-langs.txt) · LangChain
 - 2026-10-13 · A · [Context Management for Deep Agents](../sources/langchain/2026-10-13-context-management-for-deep-agents.txt) · LangChain
 - 2026-10-13 · B · [Deep Agents Deploy: an open alternative to Claude Managed Agents](../sources/langchain/2026-10-13-deep-agents-deploy-an-open-alternative-to-claude-managed-agents.txt) · LangChain
@@ -42,7 +43,7 @@
 - 2026-10-01 · B · [What Is Jev? A Guide to TypeSafe AI’s System One Model](../sources/langchain/2026-10-01-what-is-jev-a-guide-to-typesafe-ai-s-system-one-model.txt) · LangChain
 - 2026-09-29 · B · [Run Agents API sandboxes on AWS Lambda MicroVMs](../sources/openai-cookbook/2026-09-29-run-agents-api-sandboxes-on-aws-lambda-microvms.txt) · OpenAI Cookbook
 - 2026-09-28 · C · [Building Production Agents with Jev and LangGraph](../sources/langchain/2026-09-28-building-production-agents-with-jev-and-langgraph.txt) · LangChain
-- 2026-09-23 · A · [Harness-aware evaluation of plugins](../sources/openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook
+- 2026-09-23 · S · [Harness-aware evaluation of plugins](../sources/openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook
 - 2026-09-18 · S · [AI Evals: Everything You Need to Know](../sources/hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
 - 2026-09-17 · C · [Building an Agent Harness for Life Sciences: Introducing Deep Life Sci](../sources/langchain/2026-09-17-building-an-agent-harness-for-life-sciences-introducing-deep-life-sci.txt) · LangChain
 - 2026-09-17 · B · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
@@ -56,7 +57,6 @@
 - 2026-09-10 · B · [Build an SRE agent for incident response](../sources/openai-cookbook/2026-09-10-build-an-sre-agent-for-incident-response.txt) · OpenAI Cookbook
 - 2026-09-10 · A · [GPT-Live evaluation guide](../sources/openai-cookbook/2026-09-10-gpt-live-evaluation-guide.txt) · OpenAI Cookbook
 - 2026-09-08 · A · [Organizing Context in a Multi-Agent Harness](../sources/langchain/2026-09-08-organizing-context-in-a-multi-agent-harness.txt) · LangChain
-- 2026-09-03 · A · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a.txt) · OpenAI Cookbook
 - 2026-08-31 · A · [P5: RAG with Multiple Representations](../sources/hamel/2026-08-31-p5-rag-with-multiple-representations.txt) · Hamel Husain
 - 2026-08-31 · A · [P6: Context Rot](../sources/hamel/2026-08-31-p6-context-rot.txt) · Hamel Husain
 - 2026-08-31 · A · [Inspect AI, An OSS Python Library For LLM Evals](../sources/hamel/2026-08-31-inspect-ai-an-oss-python-library-for-llm-evals.txt) · Hamel Husain

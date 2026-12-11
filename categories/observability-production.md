@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-296 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+297 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -36,12 +36,13 @@
 - 2026-10-08 · B · [Introducing LangSmith Fine-Tuning](../sources/langchain/2026-10-08-introducing-langsmith-fine-tuning.txt) · LangChain
 - 2026-09-30 · A · [Claude’s new auto eval tool](../sources/hamel/2026-09-30-claude-s-new-auto-eval-tool.txt) · Hamel Husain
 - 2026-09-29 · B · [Jev is now available in LangSmith Evals](../sources/langchain/2026-09-29-jev-is-now-available-in-langsmith-evals.txt) · LangChain
+- 2026-09-29 · B · [Run Agents API sandboxes on AWS Lambda MicroVMs](../sources/openai-cookbook/2026-09-29-run-agents-api-sandboxes-on-aws-lambda-microvms.txt) · OpenAI Cookbook
 - 2026-09-28 · C · [LangSmith Custom Apps: Build custom interfaces around your agent data](../sources/langchain/2026-09-28-langsmith-custom-apps-build-custom-interfaces-around-your-agent-data.txt) · LangChain
 - 2026-09-28 · B · [New in LangSmith: Engine v2, Managed Deep Agents, Fine-Tuning, and more](../sources/langchain/2026-09-28-new-in-langsmith-engine-v2-managed-deep-agents-fine-tuning-and-more.txt) · LangChain
 - 2026-09-27 · A · [Q: How often should I run my evals?](../sources/hamel/2026-09-27-q-how-often-should-i-run-my-evals.txt) · Hamel Husain
 - 2026-09-24 · B · [New in LangSmith Engine: red teaming and automated testing](../sources/langchain/2026-09-24-new-in-langsmith-engine-red-teaming-and-automated-testing.txt) · LangChain
 - 2026-09-24 · B · [Trajectories now in LangSmith: A readable view of every agent session](../sources/langchain/2026-09-24-trajectories-now-in-langsmith-a-readable-view-of-every-agent-session.txt) · LangChain
-- 2026-09-23 · A · [Harness-aware evaluation of plugins](../sources/openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook
+- 2026-09-23 · S · [Harness-aware evaluation of plugins](../sources/openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook
 - 2026-09-22 · A · [The Reliability Layer for Healthcare AI: Common LangSmith Use Cases](../sources/langchain/2026-09-22-the-reliability-layer-for-healthcare-ai-common-langsmith-use-cases.txt) · LangChain
 - 2026-09-21 · B · [Can Jev Be a Better Agent Evaluator?](../sources/langchain/2026-09-21-can-jev-be-a-better-agent-evaluator.txt) · LangChain
 - 2026-09-19 · A · [Q: How do I combine my evals into a single metric?](../sources/hamel/2026-09-19-q-how-do-i-combine-my-evals-into-a-single-metric.txt) · Hamel Husain
@@ -57,7 +58,7 @@
 - 2026-09-10 · B · [Build an SRE agent for incident response](../sources/openai-cookbook/2026-09-10-build-an-sre-agent-for-incident-response.txt) · OpenAI Cookbook
 - 2026-09-10 · A · [GPT-Live evaluation guide](../sources/openai-cookbook/2026-09-10-gpt-live-evaluation-guide.txt) · OpenAI Cookbook
 - 2026-09-03 · C · [Agents That Pay | How Nevermined Empowers LangChain Agents to Buy and Sell Services](../sources/langchain/2026-09-03-agents-that-pay-how-nevermined-empowers-langchain-agents-to-buy-and-se.txt) · LangChain
-- 2026-09-03 · A · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a.txt) · OpenAI Cookbook
+- 2026-09-03 · B · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a.txt) · OpenAI Cookbook
 - 2026-09-01 · S · [Q: How many examples do I need for an eval?](../sources/hamel/2026-09-01-q-how-many-examples-do-i-need-for-an-eval.txt) · Hamel Husain
 - 2026-08-31 · A · [Inspect AI, An OSS Python Library For LLM Evals](../sources/hamel/2026-08-31-inspect-ai-an-oss-python-library-for-llm-evals.txt) · Hamel Husain
 - 2026-08-26 · B · [Announcing LangGraph v0.1 & LangGraph Cloud: Running agents at scale, reliably](../sources/langchain/2026-08-26-announcing-langgraph-v0-1-langgraph-cloud-running-agents-at-scale-reli.txt) · LangChain

@@ -1,6 +1,6 @@
 # Other（其他）
 
-409 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+410 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -10,6 +10,7 @@
 - 2026-10-01 · C · [Introducing Game Dev: Enabling Everyone to Make the Games They Want to Play](../sources/manus/2026-10-01-introducing-game-dev-enabling-everyone-to-make-the-games-they-want-to.txt) · Manus
 - 2026-09-29 · C · [Introducing Manus Flex: Use your own API key in the Manus workspace](../sources/manus/2026-09-29-introducing-manus-flex-use-your-own-api-key-in-the-manus-workspace.txt) · Manus
 - 2026-09-28 · C · [Introducing Manus 2.0](../sources/manus/2026-09-28-introducing-manus-2-0.txt) · Manus
+- 2026-09-28 · C · [Integrating Sign in with ChatGPT in your Opensource App](../sources/openai-cookbook/2026-09-28-integrating-sign-in-with-chatgpt-in-your-opensource-app.txt) · OpenAI Cookbook
 - 2026-09-19 · C · [Release ChatGPT usage budgets hourly, daily, or weekly](../sources/openai-cookbook/2026-09-19-release-chatgpt-usage-budgets-hourly-daily-or-weekly.txt) · OpenAI Cookbook
 - 2026-09-16 · C · [Expanding Access to Practical AI Learning](../sources/manus/2026-09-16-expanding-access-to-practical-ai-learning.txt) · Manus
 - 2026-09-09 · C · [She Built Her Brother a Voice After Cancer Took His Vocal Cords](../sources/manus/2026-09-09-she-built-her-brother-a-voice-after-cancer-took-his-vocal-cords.txt) · Manus
