@@ -329,7 +329,7 @@
 - 2024-08-19 · A · [The RAG Playbook](../sources/jxnl/2024-08-19-the-rag-playbook.txt) · Jason Liu
 - 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../sources/eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan
 - 2024-07-31 · B · [Dataset schemas for fast and iterative data curation in LangSmith](../sources/langchain/2024-07-31-dataset-schemas-for-fast-and-iterative-data-curation-in-langsmith.txt) · LangChain
-- 2024-07-29 · A · [An Open Course on LLMs, Led by Practitioners](../sources/hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
+- 2024-07-29 · B · [An Open Course on LLMs, Led by Practitioners](../sources/hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
 - 2024-07-24 · A · [Few-shot prompting to improve tool-calling performance](../sources/langchain/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.txt) · LangChain
 - 2024-07-12 · C · [\[Week of 7/8\] LangChain Release Notes](../sources/langchain/2024-07-12-week-of-7-8-langchain-release-notes.txt) · LangChain
 - 2024-07-09 · B · [LangSmith for the full product lifecycle: How Wordsmith quickly builds, debugs, and evaluates LLM performance in production](../sources/langchain/2024-07-09-langsmith-for-the-full-product-lifecycle-how-wordsmith-quickly-builds.txt) · LangChain
@@ -349,7 +349,7 @@
 - 2024-03-31 · A · [Task-Specific LLM Evals that Do & Don't Work](../sources/eugeneyan/2024-03-31-task-specific-llm-evals-that-do-don-t-work.txt) · Eugene Yan
 - 2024-03-29 · S · [Your AI Product Needs Evals](../sources/hamel/2024-03-29-your-ai-product-needs-evals.txt) · Hamel Husain
 - 2024-03-28 · B · [Data Flywheel Go Brrr: Using Your Users to Build Better Products](../sources/jxnl/2024-03-28-data-flywheel-go-brrr-using-your-users-to-build-better-products.txt) · Jason Liu
-- 2024-03-27 · A · [Is Fine-Tuning Still Valuable?](../sources/hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
+- 2024-03-27 · B · [Is Fine-Tuning Still Valuable?](../sources/hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
 - 2024-03-20 · B · [Using Feedback to Improve Your Application: Self Learning GPTs](../sources/langchain/2024-03-20-using-feedback-to-improve-your-application-self-learning-gpts.txt) · LangChain
 - 2024-03-15 · B · [Benchmarking Query Analysis in High Cardinality Situations](../sources/langchain/2024-03-15-benchmarking-query-analysis-in-high-cardinality-situations.txt) · LangChain
 - 2024-03-13 · B · [Multi Needle in a Haystack](../sources/langchain/2024-03-13-multi-needle-in-a-haystack.txt) · LangChain

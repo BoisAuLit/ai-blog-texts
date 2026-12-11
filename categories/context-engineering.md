@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-267 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+266 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -178,7 +178,7 @@
 - 2025-06-11 · A · [Benchmarking Multi-Agent Architectures](../sources/langchain/2025-06-11-benchmarking-multi-agent-architectures.txt) · LangChain
 - 2025-06-11 · A · [RAG Anti-Patterns with Skylar Payne](../sources/jxnl/2025-06-11-rag-anti-patterns-with-skylar-payne.txt) · Jason Liu
 - 2025-06-06 · B · [Q: How do I choose the right chunk size for my document processing tasks?](../sources/hamel/2025-06-06-q-how-do-i-choose-the-right-chunk-size-for-my-document-processing-task.txt) · Hamel Husain
-- 2025-05-28 · A · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
+- 2025-05-28 · B · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
 - 2025-04-20 · A · [How to think about agent frameworks](../sources/langchain/2025-04-20-how-to-think-about-agent-frameworks.txt) · LangChain
 - 2025-04-18 · A · [Claude Code: Best practices for agentic coding](../sources/anthropic/2025-04-18-claude-code-best-practices-for-agentic-coding.txt) · Anthropic Engineering
 - 2025-03-20 · B · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../sources/anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
@@ -205,7 +205,6 @@
 - 2024-07-18 · B · [Improving core tool interfaces and docs in LangChain](../sources/langchain/2024-07-18-improving-core-tool-interfaces-and-docs-in-langchain.txt) · LangChain
 - 2024-05-26 · B · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
 - 2024-05-02 · A · [How Dosu Used LangSmith to Achieve a 30% Accuracy Improvement with No Prompt Engineering](../sources/langchain/2024-05-02-how-dosu-used-langsmith-to-achieve-a-30-accuracy-improvement-with-no-p.txt) · LangChain
-- 2024-03-29 · S · [Your AI Product Needs Evals](../sources/hamel/2024-03-29-your-ai-product-needs-evals.txt) · Hamel Husain
 - 2024-03-28 · C · [LangFriend: a Journal with Long-Term Memory](../sources/langchain/2024-03-28-langfriend-a-journal-with-long-term-memory.txt) · LangChain
 - 2024-03-26 · B · [Open Source Extraction Service](../sources/langchain/2024-03-26-open-source-extraction-service.txt) · LangChain
 - 2024-03-20 · B · [Using Feedback to Improve Your Application: Self Learning GPTs](../sources/langchain/2024-03-20-using-feedback-to-improve-your-application-self-learning-gpts.txt) · LangChain

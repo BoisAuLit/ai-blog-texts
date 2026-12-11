@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-282 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+281 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -85,7 +85,7 @@
 - 2025-06-10 · A · [Q: How should I approach evaluating my RAG system?](../sources/hamel/2025-06-10-q-how-should-i-approach-evaluating-my-rag-system.txt) · Hamel Husain
 - 2025-06-06 · B · [Q: How do I choose the right chunk size for my document processing tasks?](../sources/hamel/2025-06-06-q-how-do-i-choose-the-right-chunk-size-for-my-document-processing-task.txt) · Hamel Husain
 - 2025-05-29 · A · [Systematically Improving RAG with Raindrop and Oleve](../sources/jxnl/2025-05-29-systematically-improving-rag-with-raindrop-and-oleve.txt) · Jason Liu
-- 2025-05-28 · A · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
+- 2025-05-28 · B · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
 - 2025-05-19 · A · [There Are Only 6 RAG Evals](../sources/jxnl/2025-05-19-there-are-only-6-rag-evals.txt) · Jason Liu
 - 2025-03-16 · B · [Improving Recommendation Systems & Search in the Age of LLMs](../sources/eugeneyan/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.txt) · Eugene Yan
 - 2025-03-06 · A · [Authority in RAG Systems: The Missing Piece in Your Retrieval Strategy](../sources/jxnl/2025-03-06-authority-in-rag-systems-the-missing-piece-in-your-retrieval-strategy.txt) · Jason Liu
@@ -108,7 +108,7 @@
 - 2024-09-19 · A · [Introducing Contextual Retrieval](../sources/anthropic/2024-09-19-introducing-contextual-retrieval.txt) · Anthropic Engineering
 - 2024-08-21 · A · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu
 - 2024-08-19 · A · [The RAG Playbook](../sources/jxnl/2024-08-19-the-rag-playbook.txt) · Jason Liu
-- 2024-07-29 · A · [An Open Course on LLMs, Led by Practitioners](../sources/hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
+- 2024-07-29 · B · [An Open Course on LLMs, Led by Practitioners](../sources/hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
 - 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
 - 2024-07-02 · B · [Improving Memory Retrieval: How New Computer achieved 50% higher recall with LangSmith](../sources/langchain/2024-07-02-improving-memory-retrieval-how-new-computer-achieved-50-higher-recall.txt) · LangChain
 - 2024-06-29 · A · [Art of Looking at RAG Data](../sources/jxnl/2024-06-29-art-of-looking-at-rag-data.txt) · Jason Liu
@@ -118,7 +118,6 @@
 - 2024-05-02 · A · [How Dosu Used LangSmith to Achieve a 30% Accuracy Improvement with No Prompt Engineering](../sources/langchain/2024-05-02-how-dosu-used-langsmith-to-achieve-a-30-accuracy-improvement-with-no-p.txt) · LangChain
 - 2024-04-25 · B · [Graph-based metadata filtering for improving vector search in RAG applications](../sources/langchain/2024-04-25-graph-based-metadata-filtering-for-improving-vector-search-in-rag-appl.txt) · LangChain
 - 2024-04-22 · C · [Empowering Development with FlowTestAI: Bridging APIs and LLMs for Enhanced Testing and Privacy](../sources/langchain/2024-04-22-empowering-development-with-flowtestai-bridging-apis-and-llms-for-enha.txt) · LangChain
-- 2024-03-27 · A · [Is Fine-Tuning Still Valuable?](../sources/hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
 - 2024-03-18 · C · [LangChain Integrates NVIDIA NIM for GPU-optimized LLM Inference in RAG](../sources/langchain/2024-03-18-langchain-integrates-nvidia-nim-for-gpu-optimized-llm-inference-in-rag.txt) · LangChain
 - 2024-03-15 · B · [Enhancing RAG-based application accuracy by constructing and leveraging knowledge graphs](../sources/langchain/2024-03-15-enhancing-rag-based-application-accuracy-by-constructing-and-leveragin.txt) · LangChain
 - 2024-03-15 · B · [Benchmarking Query Analysis in High Cardinality Situations](../sources/langchain/2024-03-15-benchmarking-query-analysis-in-high-cardinality-situations.txt) · LangChain

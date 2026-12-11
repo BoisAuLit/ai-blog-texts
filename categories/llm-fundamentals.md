@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-106 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+99 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
 - 2026-08-14 · B · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
@@ -18,29 +18,22 @@
 - 2025-07-14 · C · [Iterative Prompt Development](../sources/hamel/2025-07-14-iterative-prompt-development.txt) · Hamel Husain
 - 2025-07-14 · C · [Summarizing](../sources/hamel/2025-07-14-summarizing.txt) · Hamel Husain
 - 2025-07-14 · C · [Tokenization Gotchas](../sources/hamel/2025-07-14-tokenization-gotchas.txt) · Hamel Husain
-- 2025-05-28 · A · [Q: Can I use the same model for both the main task and evaluation?](../sources/hamel/2025-05-28-q-can-i-use-the-same-model-for-both-the-main-task-and-evaluation.txt) · Hamel Husain
 - 2025-05-01 · A · [Why We Think](../sources/lilianweng/2025-05-01-why-we-think.txt) · Lilian Weng
-- 2025-03-24 · S · [A Field Guide to Rapidly Improving AI Products](../sources/hamel/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.txt) · Hamel Husain
 - 2025-03-06 · A · [Fine-Tuning Embedding Models for Enterprise RAG: Lessons from Glean](../sources/jxnl/2025-03-06-fine-tuning-embedding-models-for-enterprise-rag-lessons-from-glean.txt) · Jason Liu
 - 2025-01-22 · A · [10 Foot Guns in Fine-Tuning and Few-Shots](../sources/jxnl/2025-01-22-10-foot-guns-in-fine-tuning-and-few-shots.txt) · Jason Liu
 - 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
 - 2024-11-13 · B · [Promptim: an experimental library for prompt optimization](../sources/langchain/2024-11-13-promptim-an-experimental-library-for-prompt-optimization.txt) · LangChain
-- 2024-10-29 · S · [Using LLM-as-a-Judge For Evaluation: A Complete Guide](../sources/hamel/2024-10-29-using-llm-as-a-judge-for-evaluation-a-complete-guide.txt) · Hamel Husain
-- 2024-07-29 · A · [An Open Course on LLMs, Led by Practitioners](../sources/hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
 - 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
 - 2024-06-02 · B · [10 Ways to Be Data Illiterate (and How to Avoid Them)](../sources/jxnl/2024-06-02-10-ways-to-be-data-illiterate-and-how-to-avoid-them.txt) · Jason Liu
 - 2024-05-26 · B · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
 - 2024-05-22 · B · [What is prompt optimization?](../sources/jxnl/2024-05-22-what-is-prompt-optimization.txt) · Jason Liu
 - 2024-04-12 · C · [Diffusion Models for Video Generation](../sources/lilianweng/2024-04-12-diffusion-models-for-video-generation.txt) · Lilian Weng
-- 2024-03-29 · S · [Your AI Product Needs Evals](../sources/hamel/2024-03-29-your-ai-product-needs-evals.txt) · Hamel Husain
-- 2024-03-27 · A · [Is Fine-Tuning Still Valuable?](../sources/hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
+- 2024-03-27 · B · [Is Fine-Tuning Still Valuable?](../sources/hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
 - 2024-03-06 · B · [Use Case Accelerant: Extraction Service](../sources/langchain/2024-03-06-use-case-accelerant-extraction-service.txt) · LangChain
 - 2024-02-20 · C · [Format your own prompts](../sources/jxnl/2024-02-20-format-your-own-prompts.txt) · Jason Liu
-- 2024-02-14 · A · [Fuck You, Show Me The Prompt.](../sources/hamel/2024-02-14-fuck-you-show-me-the-prompt.txt) · Hamel Husain
 - 2024-02-11 · B · [How to Generate and Use Synthetic Data for Finetuning](../sources/eugeneyan/2024-02-11-how-to-generate-and-use-synthetic-data-for-finetuning.txt) · Eugene Yan
 - 2024-02-05 · A · [Thinking about High-Quality Human Data](../sources/lilianweng/2024-02-05-thinking-about-high-quality-human-data.txt) · Lilian Weng
 - 2024-01-19 · A · [Tips for probabilistic software](../sources/jxnl/2024-01-19-tips-for-probabilistic-software.txt) · Jason Liu
-- 2024-01-11 · C · [How To Debug Axolotl](../sources/hamel/2024-01-11-how-to-debug-axolotl.txt) · Hamel Husain
 - 2024-01-07 · C · [Language Modeling Reading List (to Start Your Paper Club)](../sources/eugeneyan/2024-01-07-language-modeling-reading-list-to-start-your-paper-club.txt) · Eugene Yan
 - 2023-12-05 · B · [Extraction Benchmarking](../sources/langchain/2023-12-05-extraction-benchmarking.txt) · LangChain
 - 2023-11-05 · B · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../sources/eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan

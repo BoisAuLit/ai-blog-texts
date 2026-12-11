@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-115 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+117 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -78,12 +78,14 @@
 - 2024-07-07 · A · [How to Interview and Hire ML/AI Engineers](../sources/eugeneyan/2024-07-07-how-to-interview-and-hire-ml-ai-engineers.txt) · Eugene Yan
 - 2024-06-05 · B · [Predictions for the Future of RAG](../sources/jxnl/2024-06-05-predictions-for-the-future-of-rag.txt) · Jason Liu
 - 2024-05-29 · C · [Thoughts on Marketing, Positioning, and Scaling my Consulting](../sources/jxnl/2024-05-29-thoughts-on-marketing-positioning-and-scaling-my-consulting.txt) · Jason Liu
+- 2024-03-29 · S · [Your AI Product Needs Evals](../sources/hamel/2024-03-29-your-ai-product-needs-evals.txt) · Hamel Husain
 - 2024-02-18 · A · [A feat of strength MVP for AI Apps](../sources/jxnl/2024-02-18-a-feat-of-strength-mvp-for-ai-apps.txt) · Jason Liu
 - 2024-02-12 · B · [BCG X Releases AgentKit, a Full-Stack Starter Kit for Building Constrained Agents](../sources/langchain/2024-02-12-bcg-x-releases-agentkit-a-full-stack-starter-kit-for-building-constrai.txt) · LangChain
 - 2024-01-22 · C · [Indie Consulting](../sources/jxnl/2024-01-22-indie-consulting.txt) · Jason Liu
 - 2023-10-23 · B · [Beyond Text: Making GenAI Applications Accessible to All](../sources/langchain/2023-10-23-beyond-text-making-genai-applications-accessible-to-all.txt) · LangChain
 - 2023-08-13 · B · [How to Match LLM Patterns to Problems](../sources/eugeneyan/2023-08-13-how-to-match-llm-patterns-to-problems.txt) · Eugene Yan
 - 2023-01-22 · B · [Mechanisms for Effective Machine Learning Projects](../sources/eugeneyan/2023-01-22-mechanisms-for-effective-machine-learning-projects.txt) · Eugene Yan
+- 2023-01-16 · C · [Why Should ML Engineers Learn Kubernetes?](../sources/hamel/2023-01-16-why-should-ml-engineers-learn-kubernetes.txt) · Hamel Husain
 - 2022-05-22 · B · [What I Wish I Knew About Onboarding Effectively](../sources/eugeneyan/2022-05-22-what-i-wish-i-knew-about-onboarding-effectively.txt) · Eugene Yan
 - 2022-03-20 · B · [Traversing High-Level Intent and Low-Level Requirements](../sources/eugeneyan/2022-03-20-traversing-high-level-intent-and-low-level-requirements.txt) · Eugene Yan
 - 2022-03-06 · B · [Data Science Project Quick-Start](../sources/eugeneyan/2022-03-06-data-science-project-quick-start.txt) · Eugene Yan

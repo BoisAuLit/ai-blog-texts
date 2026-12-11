@@ -204,7 +204,7 @@
 - 2024-12-19 · C · [Legal Office Hours for AI Consultants](../sources/jxnl/2024-12-19-legal-office-hours-for-ai-consultants.txt) · Jason Liu
 - 2024-12-08 · C · [A Spark of the Anti-AI Backlash (on Bluesky)](../sources/eugeneyan/2024-12-08-a-spark-of-the-anti-ai-backlash-on-bluesky.txt) · Eugene Yan
 - 2024-12-01 · C · [Seemingly Paradoxical Rules of Writing](../sources/eugeneyan/2024-12-01-seemingly-paradoxical-rules-of-writing.txt) · Eugene Yan
-- 2024-11-30 · C · [Building an Audience Through Technical Writing: Strategies and Mistakes](../sources/hamel/2024-11-30-building-an-audience-through-technical-writing-strategies-and-mistakes.txt) · Hamel Husain
+- 2024-11-30 · B · [Building an Audience Through Technical Writing: Strategies and Mistakes](../sources/hamel/2024-11-30-building-an-audience-through-technical-writing-strategies-and-mistakes.txt) · Hamel Husain
 - 2024-11-24 · C · [How to Run a Weekly Paper Club (and Build a Learning Community)](../sources/eugeneyan/2024-11-24-how-to-run-a-weekly-paper-club-and-build-a-learning-community.txt) · Eugene Yan
 - 2024-11-18 · C · [How Dun & Bradstreet’s ChatD&B™ uses LangChain and LangSmith to deliver trusted, data-driven AI insights](../sources/langchain/2024-11-18-how-dun-bradstreet-s-chatd-btm-uses-langchain-and-langsmith-to-deliver.txt) · LangChain
 - 2024-11-17 · C · [My Minimal MacBook Pro Setup Guide](../sources/eugeneyan/2024-11-17-my-minimal-macbook-pro-setup-guide.txt) · Eugene Yan
@@ -252,6 +252,7 @@
 - 2024-01-30 · C · [LangChain partners with Elastic to launch the Elastic AI Assistant](../sources/langchain/2024-01-30-langchain-partners-with-elastic-to-launch-the-elastic-ai-assistant.txt) · LangChain
 - 2024-01-20 · C · [A Critique on Couches](../sources/jxnl/2024-01-20-a-critique-on-couches.txt) · Jason Liu
 - 2024-01-18 · C · [Public Baths](../sources/jxnl/2024-01-18-public-baths.txt) · Jason Liu
+- 2024-01-11 · C · [How To Debug Axolotl](../sources/hamel/2024-01-11-how-to-debug-axolotl.txt) · Hamel Husain
 - 2024-01-11 · C · [Anatomy of a Tweet](../sources/jxnl/2024-01-11-anatomy-of-a-tweet.txt) · Jason Liu
 - 2024-01-09 · C · [Dokku: my favorite personal serverless platform](../sources/hamel/2024-01-09-dokku-my-favorite-personal-serverless-platform.txt) · Hamel Husain
 - 2024-01-09 · C · [I used to hate rich people.](../sources/jxnl/2024-01-09-i-used-to-hate-rich-people.txt) · Jason Liu
@@ -310,7 +311,6 @@
 - 2023-02-05 · C · [Freediving under ice](../sources/jxnl/2023-02-05-freediving-under-ice.txt) · Jason Liu
 - 2023-02-01 · C · [GPTwitter](../sources/langchain/2023-02-01-gptwitter.txt) · LangChain
 - 2023-01-24 · C · [LangChainHub](../sources/langchain/2023-01-24-langchainhub.txt) · LangChain
-- 2023-01-16 · C · [Why Should ML Engineers Learn Kubernetes?](../sources/hamel/2023-01-16-why-should-ml-engineers-learn-kubernetes.txt) · Hamel Husain
 - 2023-01-15 · C · [Goodbye Roam Research, Hello Obsidian](../sources/eugeneyan/2023-01-15-goodbye-roam-research-hello-obsidian.txt) · Eugene Yan
 - 2023-01-08 · C · [What To Do If Dependency Teams Can’t Help](../sources/eugeneyan/2023-01-08-what-to-do-if-dependency-teams-can-t-help.txt) · Eugene Yan
 - 2022-12-24 · C · [2022 in Review & 2023 Goals](../sources/eugeneyan/2022-12-24-2022-in-review-2023-goals.txt) · Eugene Yan
