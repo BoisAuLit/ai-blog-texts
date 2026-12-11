@@ -51,6 +51,7 @@
 - 2026-05-13 · B · [New in Deep Agents v0.6](../sources/langchain/2026-05-13-new-in-deep-agents-v0-6.txt) · LangChain
 - 2026-05-07 · A · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - 2026-05-05 · A · [LLMs on the command line](../sources/applied-llms/2026-05-05-llms-on-the-command-line.txt) · Applied LLMs
+- 2026-05-05 · C · [New: Manus Now Recommends Connectors For You](../sources/manus/2026-05-05-new-manus-now-recommends-connectors-for-you.txt) · Manus
 - 2026-04-22 · C · [Building workspace agents in ChatGPT to complete repeatable, end-to-end work](../sources/openai-cookbook/2026-04-22-building-workspace-agents-in-chatgpt-to-complete-repeatable-end-to-end.txt) · OpenAI Cookbook
 - 2026-04-19 · A · [Computer Use Agents in Daytona Sandboxes](../sources/openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes.txt) · OpenAI Cookbook
 - 2026-04-17 · B · [Agentic Engineering: How Swarms of AI Agents Are Redefining Software Engineering](../sources/langchain/2026-04-17-agentic-engineering-how-swarms-of-ai-agents-are-redefining-software-en.txt) · LangChain
@@ -63,7 +64,6 @@
 - 2026-03-26 · A · [How we build evals for Deep Agents](../sources/langchain/2026-03-26-how-we-build-evals-for-deep-agents.txt) · LangChain
 - 2026-03-24 · B · [How Moda Builds Production-Grade AI Design Agents with Deep Agents](../sources/langchain/2026-03-24-how-moda-builds-production-grade-ai-design-agents-with-deep-agents.txt) · LangChain
 - 2026-03-23 · B · [Two different types of agent authorization](../sources/langchain/2026-03-23-two-different-types-of-agent-authorization.txt) · LangChain
-- 2026-03-17 · C · [Manus Now Unlocks Precise Actions Across Google Workspace](../sources/manus/2026-03-17-manus-now-unlocks-precise-actions-across-google-workspace.txt) · Manus
 - 2026-03-11 · A · [The Anatomy of an Agent Harness](../sources/langchain/2026-03-11-the-anatomy-of-an-agent-harness.txt) · LangChain
 - 2026-03-06 · B · [Getting the Most out of GPT-5.4 for Vision and Document Understanding](../sources/openai-cookbook/2026-03-06-getting-the-most-out-of-gpt-5-4-for-vision-and-document-understanding.txt) · OpenAI Cookbook
 - 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide.txt) · OpenAI Cookbook

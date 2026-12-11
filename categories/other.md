@@ -1,6 +1,6 @@
 # Other（其他）
 
-405 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+406 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -68,7 +68,6 @@
 - 2026-05-11 · C · [Running a BBQ Smokehouse Out of His Home with AI](../sources/manus/2026-05-11-running-a-bbq-smokehouse-out-of-his-home-with-ai.txt) · Manus
 - 2026-05-11 · C · [Make A Copy of your Manus Built Websites](../sources/manus/2026-05-11-make-a-copy-of-your-manus-built-websites.txt) · Manus
 - 2026-05-05 · C · [Building Applications](../sources/applied-llms/2026-05-05-building-applications.txt) · Applied LLMs
-- 2026-05-05 · C · [New: Manus Now Recommends Connectors For You](../sources/manus/2026-05-05-new-manus-now-recommends-connectors-for-you.txt) · Manus
 - 2026-04-30 · C · [Introducing Cloud Computer: Lowering the Barrier to Building](../sources/manus/2026-04-30-introducing-cloud-computer-lowering-the-barrier-to-building.txt) · Manus
 - 2026-04-30 · C · [I Turned My Inbox Into Pitch Decks and Visual Dashboards Using Manus. Here’s How.](../sources/manus/2026-04-30-i-turned-my-inbox-into-pitch-decks-and-visual-dashboards-using-manus-h.txt) · Manus
 - 2026-04-30 · C · [5 Best Replit Alternatives in 2026: My Honest Experience Testing AI App Builders](../sources/manus/2026-04-30-5-best-replit-alternatives-in-2026-my-honest-experience-testing-ai-app.txt) · Manus
@@ -88,6 +87,8 @@
 - 2026-03-18 · C · [Connect with Meta Ads Manager Using Manus Connectors](../sources/manus/2026-03-18-connect-with-meta-ads-manager-using-manus-connectors.txt) · Manus
 - 2026-03-18 · C · [Connect with Instagram Using Manus Connectors](../sources/manus/2026-03-18-connect-with-instagram-using-manus-connectors.txt) · Manus
 - 2026-03-18 · C · [Connect with Instagram Creator Marketplace Using Manus Connectors](../sources/manus/2026-03-18-connect-with-instagram-creator-marketplace-using-manus-connectors.txt) · Manus
+- 2026-03-17 · C · [Manus Now Unlocks Precise Actions Across Google Workspace](../sources/manus/2026-03-17-manus-now-unlocks-precise-actions-across-google-workspace.txt) · Manus
+- 2026-03-16 · C · [Introducing My Computer: When Manus Meets Your Desktop](../sources/manus/2026-03-16-introducing-my-computer-when-manus-meets-your-desktop.txt) · Manus
 - 2026-03-12 · C · [The First Annual Letter - Mens et Manus. Ep. 1](../sources/manus/2026-03-12-the-first-annual-letter-mens-et-manus-ep-1.txt) · Manus
 - 2026-03-10 · C · [The 9 Best AI Ecommerce Website Builders](../sources/manus/2026-03-10-the-9-best-ai-ecommerce-website-builders.txt) · Manus
 - 2026-03-06 · C · [The Best AI App Builders in 2026– We Tested 7 Platforms With the Same Prompt](../sources/manus/2026-03-06-the-best-ai-app-builders-in-2026-we-tested-7-platforms-with-the-same-p.txt) · Manus

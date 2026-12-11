@@ -1,6 +1,6 @@
 # Coding Agents（编码 Agent）
 
-125 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+124 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
@@ -61,7 +61,6 @@
 - 2026-03-25 · B · [Skills in LangSmith Fleet](../sources/langchain/2026-03-25-skills-in-langsmith-fleet.txt) · LangChain
 - 2026-03-24 · S · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
 - 2026-03-17 · B · [Introducing LangSmith Sandboxes: Secure Code Execution for Agents](../sources/langchain/2026-03-17-introducing-langsmith-sandboxes-secure-code-execution-for-agents.txt) · LangChain
-- 2026-03-16 · C · [Introducing My Computer: When Manus Meets Your Desktop](../sources/manus/2026-03-16-introducing-my-computer-when-manus-meets-your-desktop.txt) · Manus
 - 2026-03-11 · B · [Autonomous context compression](../sources/langchain/2026-03-11-autonomous-context-compression.txt) · LangChain
 - 2026-03-11 · A · [The Anatomy of an Agent Harness](../sources/langchain/2026-03-11-the-anatomy-of-an-agent-harness.txt) · LangChain
 - 2026-03-10 · B · [How Coding Agents Are Reshaping Engineering, Product and Design](../sources/langchain/2026-03-10-how-coding-agents-are-reshaping-engineering-product-and-design.txt) · LangChain
