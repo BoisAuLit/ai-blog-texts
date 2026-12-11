@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-196 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+193 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -84,7 +84,6 @@
 - 2026-03-24 · A · [How Moda Builds Production-Grade AI Design Agents with Deep Agents](../sources/langchain/2026-03-24-how-moda-builds-production-grade-ai-design-agents-with-deep-agents.txt) · LangChain
 - 2026-02-26 · C · [How to Monitor AI Agents in Production](../sources/langchain/2026-02-26-how-to-monitor-ai-agents-in-production.txt) · LangChain
 - 2026-02-18 · A · [monday Service + LangSmith: Building a Code-First Evaluation Strategy from Day 1](../sources/langchain/2026-02-18-monday-service-langsmith-building-a-code-first-evaluation-strategy-fro.txt) · LangChain
-- 2026-02-05 · A · [Building a C compiler with a team of parallel Claudes](../sources/anthropic/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.txt) · Anthropic Engineering
 - 2026-01-14 · A · [Choosing the Right Multi-Agent Architecture](../sources/langchain/2026-01-14-choosing-the-right-multi-agent-architecture.txt) · LangChain
 - 2026-01-13 · B · [Build your own content fact checker with gpt-oss-120B, Cerebras, and Parallel](../sources/openai-cookbook/2026-01-13-build-your-own-content-fact-checker-with-gpt-oss-120b-cerebras-and-par.txt) · OpenAI Cookbook
 - 2025-11-24 · A · [Introducing advanced tool use on the Claude Developer Platform](../sources/anthropic/2025-11-24-introducing-advanced-tool-use-on-the-claude-developer-platform.txt) · Anthropic Engineering
@@ -92,9 +91,7 @@
 - 2025-11-04 · A · [Code execution with MCP: Building more efficient agents](../sources/anthropic/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.txt) · Anthropic Engineering
 - 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook
 - 2025-10-22 · C · [LangChain and LangGraph Agent Frameworks Reach v1.0 Milestones](../sources/langchain/2025-10-22-langchain-and-langgraph-agent-frameworks-reach-v1-0-milestones.txt) · LangChain
-- 2025-09-29 · S · [Effective context engineering for AI agents](../sources/anthropic/2025-09-29-effective-context-engineering-for-ai-agents.txt) · Anthropic Engineering
 - 2025-09-11 · A · [How to turn Claude Code into a domain specific coding agent](../sources/langchain/2025-09-11-how-to-turn-claude-code-into-a-domain-specific-coding-agent.txt) · LangChain
-- 2025-09-11 · S · [Writing effective tools for agents — with agents](../sources/anthropic/2025-09-11-writing-effective-tools-for-agents-with-agents.txt) · Anthropic Engineering
 - 2025-09-11 · A · [How Extend Achieves 95%+ Document Automation (Lessons from Eli Badgio)](../sources/jxnl/2025-09-11-how-extend-achieves-95-document-automation-lessons-from-eli-badgio.txt) · Jason Liu
 - 2025-09-11 · A · [How OpenBB Ditched APIs and Put RAG in the Browser (Michael Struwig)](../sources/jxnl/2025-09-11-how-openbb-ditched-apis-and-put-rag-in-the-browser-michael-struwig.txt) · Jason Liu
 - 2025-09-11 · A · [Stop Trusting MTEB Rankings (Kelly Hong, Chroma)](../sources/jxnl/2025-09-11-stop-trusting-mteb-rankings-kelly-hong-chroma.txt) · Jason Liu

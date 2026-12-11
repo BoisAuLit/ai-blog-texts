@@ -181,7 +181,7 @@
 - 2026-02-26 · C · [How to Monitor AI Agents in Production](../sources/langchain/2026-02-26-how-to-monitor-ai-agents-in-production.txt) · LangChain
 - 2026-02-18 · A · [monday Service + LangSmith: Building a Code-First Evaluation Strategy from Day 1](../sources/langchain/2026-02-18-monday-service-langsmith-building-a-code-first-evaluation-strategy-fro.txt) · LangChain
 - 2026-02-13 · C · [On Agent Frameworks and Agent Observability](../sources/langchain/2026-02-13-on-agent-frameworks-and-agent-observability.txt) · LangChain
-- 2026-02-05 · S · [Quantifying infrastructure noise in agentic coding evals](../sources/anthropic/2026-02-05-quantifying-infrastructure-noise-in-agentic-coding-evals.txt) · Anthropic Engineering
+- 2026-02-05 · A · [Quantifying infrastructure noise in agentic coding evals](../sources/anthropic/2026-02-05-quantifying-infrastructure-noise-in-agentic-coding-evals.txt) · Anthropic Engineering
 - 2026-01-28 · A · [How to Debug AI Agents](../sources/langchain/2026-01-28-how-to-debug-ai-agents.txt) · LangChain
 - 2026-01-25 · A · [Realtime Eval Guide](../sources/openai-cookbook/2026-01-25-realtime-eval-guide.txt) · OpenAI Cookbook
 - 2026-01-20 · C · [From Traces to Insights: Understanding Agent Behavior at Scale](../sources/langchain/2026-01-20-from-traces-to-insights-understanding-agent-behavior-at-scale.txt) · LangChain
