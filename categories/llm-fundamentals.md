@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-132 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+131 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -88,7 +88,6 @@
 - 2020-10-29 · A · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
 - 2020-08-16 · C · [NLP for Supervised Learning - A Brief Survey](../sources/eugeneyan/2020-08-16-nlp-for-supervised-learning-a-brief-survey.txt) · Eugene Yan
 - 2020-08-06 · C · [Neural Architecture Search](../sources/lilianweng/2020-08-06-neural-architecture-search.txt) · Lilian Weng
-- 2020-06-28 · C · [My Notes From Spark+AI Summit 2020 (Application-Agnostic Talks)](../sources/eugeneyan/2020-06-28-my-notes-from-spark-ai-summit-2020-application-agnostic-talks.txt) · Eugene Yan
 - 2020-04-07 · C · [The Transformer Family](../sources/lilianweng/2020-04-07-the-transformer-family.txt) · Lilian Weng
 - 2020-01-29 · C · [Curriculum for Reinforcement Learning](../sources/lilianweng/2020-01-29-curriculum-for-reinforcement-learning.txt) · Lilian Weng
 - 2020-01-13 · C · [Beating the Baseline Recommender with Graph & NLP in Pytorch](../sources/eugeneyan/2020-01-13-beating-the-baseline-recommender-with-graph-nlp-in-pytorch.txt) · Eugene Yan

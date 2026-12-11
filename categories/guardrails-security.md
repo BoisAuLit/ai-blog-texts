@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-172 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+171 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -148,7 +148,6 @@
 - 2023-04-23 · B · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
 - 2021-03-21 · B · [Reducing Toxicity in Language Models](../sources/lilianweng/2021-03-21-reducing-toxicity-in-language-models.txt) · Lilian Weng
 - 2021-03-07 · A · [How to Write Design Docs for Machine Learning Systems](../sources/eugeneyan/2021-03-07-how-to-write-design-docs-for-machine-learning-systems.txt) · Eugene Yan
-- 2020-05-25 · A · [A Practical Guide to Maintaining Machine Learning in Production](../sources/eugeneyan/2020-05-25-a-practical-guide-to-maintaining-machine-learning-in-production.txt) · Eugene Yan
 - undated · B · [Automate Jira ↔ GitHub with Codex](../sources/openai-cookbook/undated-automate-jira-github-with-codex.txt) · OpenAI Cookbook
 - undated · B · [Build a coding agent with GPT 5.1](../sources/openai-cookbook/undated-build-a-coding-agent-with-gpt-5-1.txt) · OpenAI Cookbook
 - undated · B · [Build Code Review with the Codex SDK](../sources/openai-cookbook/undated-build-code-review-with-the-codex-sdk.txt) · OpenAI Cookbook

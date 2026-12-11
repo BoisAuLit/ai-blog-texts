@@ -1,6 +1,6 @@
 # Other（其他）
 
-440 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+441 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -356,10 +356,11 @@
 - 2020-08-02 · C · [What I Did Not Learn About Writing In School](../sources/eugeneyan/2020-08-02-what-i-did-not-learn-about-writing-in-school.txt) · Eugene Yan
 - 2020-07-26 · C · [Georgia Tech's OMSCS FAQ (based on my experience)](../sources/eugeneyan/2020-07-26-georgia-tech-s-omscs-faq-based-on-my-experience.txt) · Eugene Yan
 - 2020-07-23 · C · [How to Set Up a HTML App with FastAPI, Jinja, Forms & Templates](../sources/eugeneyan/2020-07-23-how-to-set-up-a-html-app-with-fastapi-jinja-forms-templates.txt) · Eugene Yan
-- 2020-07-19 · C · [Why You Need to Follow Up After Your Data Science Project](../sources/eugeneyan/2020-07-19-why-you-need-to-follow-up-after-your-data-science-project.txt) · Eugene Yan
 - 2020-07-11 · C · [How to Update a GitHub Profile README Automatically](../sources/eugeneyan/2020-07-11-how-to-update-a-github-profile-readme-automatically.txt) · Eugene Yan
 - 2020-07-09 · C · [The 85% Rule: When Giving It Your 100% Gets You Less than 85%](../sources/eugeneyan/2020-07-09-the-85-rule-when-giving-it-your-100-gets-you-less-than-85.txt) · Eugene Yan
-- 2020-06-21 · B · [How to Set Up a Python Project For Automation and Collaboration](../sources/eugeneyan/2020-06-21-how-to-set-up-a-python-project-for-automation-and-collaboration.txt) · Eugene Yan
+- 2020-07-05 · C · [My Notes From Spark+AI Summit 2020 (Application-Specific Talks)](../sources/eugeneyan/2020-07-05-my-notes-from-spark-ai-summit-2020-application-specific-talks.txt) · Eugene Yan
+- 2020-06-28 · C · [My Notes From Spark+AI Summit 2020 (Application-Agnostic Talks)](../sources/eugeneyan/2020-06-28-my-notes-from-spark-ai-summit-2020-application-agnostic-talks.txt) · Eugene Yan
+- 2020-06-21 · C · [How to Set Up a Python Project For Automation and Collaboration](../sources/eugeneyan/2020-06-21-how-to-set-up-a-python-project-for-automation-and-collaboration.txt) · Eugene Yan
 - 2020-06-17 · C · [Why Are My Airflow Jobs Running “One Day Late”?](../sources/eugeneyan/2020-06-17-why-are-my-airflow-jobs-running-one-day-late.txt) · Eugene Yan
 - 2020-06-07 · B · [Exploration Strategies in Deep Reinforcement Learning](../sources/lilianweng/2020-06-07-exploration-strategies-in-deep-reinforcement-learning.txt) · Lilian Weng
 - 2020-05-31 · C · [How to Apply Crocker's Law for Feedback and Growth](../sources/eugeneyan/2020-05-31-how-to-apply-crocker-s-law-for-feedback-and-growth.txt) · Eugene Yan

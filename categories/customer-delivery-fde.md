@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-103 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+104 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -89,10 +89,11 @@
 - 2020-10-11 · B · [How Prototyping Can Help You to Get Buy-In](../sources/eugeneyan/2020-10-11-how-prototyping-can-help-you-to-get-buy-in.txt) · Eugene Yan
 - 2020-10-04 · B · [Is Writing as Important as Coding?](../sources/eugeneyan/2020-10-04-is-writing-as-important-as-coding.txt) · Eugene Yan
 - 2020-08-09 · B · [Unpopular Opinion: Data Scientists Should be More End-to-End](../sources/eugeneyan/2020-08-09-unpopular-opinion-data-scientists-should-be-more-end-to-end.txt) · Eugene Yan
-- 2020-07-12 · C · [What I Do During A Data Science Project To Deliver Success](../sources/eugeneyan/2020-07-12-what-i-do-during-a-data-science-project-to-deliver-success.txt) · Eugene Yan
+- 2020-07-19 · B · [Why You Need to Follow Up After Your Data Science Project](../sources/eugeneyan/2020-07-19-why-you-need-to-follow-up-after-your-data-science-project.txt) · Eugene Yan
+- 2020-07-12 · B · [What I Do During A Data Science Project To Deliver Success](../sources/eugeneyan/2020-07-12-what-i-do-during-a-data-science-project-to-deliver-success.txt) · Eugene Yan
 - 2020-06-21 · C · [Mailbag: Qns on the Intersection of Data Science and Business](../sources/eugeneyan/2020-06-21-mailbag-qns-on-the-intersection-of-data-science-and-business.txt) · Eugene Yan
 - 2020-06-15 · A · [What I Do Before a Data Science Project to Ensure Success](../sources/eugeneyan/2020-06-15-what-i-do-before-a-data-science-project-to-ensure-success.txt) · Eugene Yan
-- 2020-06-07 · C · [What I Love about Scrum for Data Science](../sources/eugeneyan/2020-06-07-what-i-love-about-scrum-for-data-science.txt) · Eugene Yan
+- 2020-06-07 · B · [What I Love about Scrum for Data Science](../sources/eugeneyan/2020-06-07-what-i-love-about-scrum-for-data-science.txt) · Eugene Yan
 - 2020-05-03 · C · [A Hackathon Where the Dinkiest Idea Won. Why?](../sources/eugeneyan/2020-05-03-a-hackathon-where-the-dinkiest-idea-won-why.txt) · Eugene Yan
 - 2020-02-27 · C · [My Journey from Psych Grad to Leading Data Science at Lazada](../sources/eugeneyan/2020-02-27-my-journey-from-psych-grad-to-leading-data-science-at-lazada.txt) · Eugene Yan
 - 2019-02-02 · C · [Data Science and Agile (Frameworks for Effectiveness)](../sources/eugeneyan/2019-02-02-data-science-and-agile-frameworks-for-effectiveness.txt) · Eugene Yan
