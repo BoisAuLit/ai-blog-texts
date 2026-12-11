@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-314 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+312 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -169,13 +169,11 @@
 - 2026-01-20 · C · [From Traces to Insights: Understanding Agent Behavior at Scale](../sources/langchain/2026-01-20-from-traces-to-insights-understanding-agent-behavior-at-scale.txt) · LangChain
 - 2026-01-10 · B · [In software, the code documents the app. In AI, the traces do.](../sources/langchain/2026-01-10-in-software-the-code-documents-the-app-in-ai-the-traces-do.txt) · LangChain
 - 2026-01-09 · S · [Demystifying evals for AI agents](../sources/anthropic/2026-01-09-demystifying-evals-for-ai-agents.txt) · Anthropic Engineering
-- 2025-12-10 · C · [Debugging Deep Agents with LangSmith](../sources/langchain/2025-12-10-debugging-deep-agents-with-langsmith.txt) · LangChain
+- 2025-12-10 · B · [Debugging Deep Agents with LangSmith](../sources/langchain/2025-12-10-debugging-deep-agents-with-langsmith.txt) · LangChain
 - 2025-12-10 · C · [Introducing LangSmith Fetch: Debug agents from your terminal](../sources/langchain/2025-12-10-introducing-langsmith-fetch-debug-agents-from-your-terminal.txt) · LangChain
 - 2025-12-10 · C · [Introducing Polly: Your AI Agent Engineer](../sources/langchain/2025-12-10-introducing-polly-your-ai-agent-engineer.txt) · LangChain
-- 2025-12-09 · C · [Agent Engineering: A New Discipline](../sources/langchain/2025-12-09-agent-engineering-a-new-discipline.txt) · LangChain
-- 2025-12-03 · S · [Evaluating Deep Agents: Our Learnings](../sources/langchain/2025-12-03-evaluating-deep-agents-our-learnings.txt) · LangChain
+- 2025-12-09 · B · [Agent Engineering: A New Discipline](../sources/langchain/2025-12-09-agent-engineering-a-new-discipline.txt) · LangChain
 - 2025-11-23 · S · [Product Evals in Three Simple Steps](../sources/eugeneyan/2025-11-23-product-evals-in-three-simple-steps.txt) · Eugene Yan
-- 2025-11-20 · C · [How Jimdo empower solopreneurs with AI-powered business assistance](../sources/langchain/2025-11-20-how-jimdo-empower-solopreneurs-with-ai-powered-business-assistance.txt) · LangChain
 - 2025-11-17 · C · [How ServiceNow uses LangSmith to get visibility into its customer success agents](../sources/langchain/2025-11-17-how-servicenow-uses-langsmith-to-get-visibility-into-its-customer-succ.txt) · LangChain
 - 2025-10-23 · C · [Improve agent quality with Insights Agent and Multi-turn Evals, now in LangSmith](../sources/langchain/2025-10-23-improve-agent-quality-with-insights-agent-and-multi-turn-evals-now-in.txt) · LangChain
 - 2025-10-01 · A · [Selecting The Right AI Evals Tool](../sources/hamel/2025-10-01-selecting-the-right-ai-evals-tool.txt) · Hamel Husain

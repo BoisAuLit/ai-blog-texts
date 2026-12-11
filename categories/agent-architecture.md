@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-406 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+403 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -193,18 +193,15 @@
 - 2026-01-14 · C · [Understanding Manus sandbox - your cloud computer](../sources/manus/2026-01-14-understanding-manus-sandbox-your-cloud-computer.txt) · Manus
 - 2026-01-05 · A · [Context Engineering for Personalization - State Management with Long-Term Memory Notes](../sources/openai-cookbook/2026-01-05-context-engineering-for-personalization-state-management-with-long-ter.txt) · OpenAI Cookbook
 - 2025-12-16 · B · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../sources/langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
-- 2025-12-10 · C · [Debugging Deep Agents with LangSmith](../sources/langchain/2025-12-10-debugging-deep-agents-with-langsmith.txt) · LangChain
-- 2025-12-09 · C · [Agent Engineering: A New Discipline](../sources/langchain/2025-12-09-agent-engineering-a-new-discipline.txt) · LangChain
-- 2025-12-05 · A · [Evaluating Deep Agents CLI on Terminal Bench 2.0](../sources/langchain/2025-12-05-evaluating-deep-agents-cli-on-terminal-bench-2-0.txt) · LangChain
-- 2025-12-03 · S · [Evaluating Deep Agents: Our Learnings](../sources/langchain/2025-12-03-evaluating-deep-agents-our-learnings.txt) · LangChain
-- 2025-12-02 · C · [LangSmith Agent Builder now in Public Beta](../sources/langchain/2025-12-02-langsmith-agent-builder-now-in-public-beta.txt) · LangChain
+- 2025-12-09 · B · [Agent Engineering: A New Discipline](../sources/langchain/2025-12-09-agent-engineering-a-new-discipline.txt) · LangChain
+- 2025-12-03 · A · [Evaluating Deep Agents: Our Learnings](../sources/langchain/2025-12-03-evaluating-deep-agents-our-learnings.txt) · LangChain
 - 2025-11-26 · S · [Effective harnesses for long-running agents](../sources/anthropic/2025-11-26-effective-harnesses-for-long-running-agents.txt) · Anthropic Engineering
-- 2025-11-25 · A · [Using skills with Deep Agents](../sources/langchain/2025-11-25-using-skills-with-deep-agents.txt) · LangChain
+- 2025-11-25 · B · [Using skills with Deep Agents](../sources/langchain/2025-11-25-using-skills-with-deep-agents.txt) · LangChain
 - 2025-11-24 · A · [Introducing advanced tool use on the Claude Developer Platform](../sources/anthropic/2025-11-24-introducing-advanced-tool-use-on-the-claude-developer-platform.txt) · Anthropic Engineering
 - 2025-11-21 · A · [How agents can use filesystems for context engineering](../sources/langchain/2025-11-21-how-agents-can-use-filesystems-for-context-engineering.txt) · LangChain
-- 2025-11-20 · C · [How Jimdo empower solopreneurs with AI-powered business assistance](../sources/langchain/2025-11-20-how-jimdo-empower-solopreneurs-with-ai-powered-business-assistance.txt) · LangChain
 - 2025-11-19 · A · [Modernizing your Codebase with Codex](../sources/openai-cookbook/2025-11-19-modernizing-your-codebase-with-codex.txt) · OpenAI Cookbook
 - 2025-11-17 · C · [How ServiceNow uses LangSmith to get visibility into its customer success agents](../sources/langchain/2025-11-17-how-servicenow-uses-langsmith-to-get-visibility-into-its-customer-succ.txt) · LangChain
+- 2025-10-30 · B · [Introducing Deep Agents CLI](../sources/langchain/2025-10-30-introducing-deep-agents-cli.txt) · LangChain
 - 2025-10-29 · C · [Introducing LangSmith’s No Code Agent Builder](../sources/langchain/2025-10-29-introducing-langsmith-s-no-code-agent-builder.txt) · LangChain
 - 2025-10-29 · C · [Wide Research: Beyond the Context Window](../sources/manus/2025-10-29-wide-research-beyond-the-context-window.txt) · Manus
 - 2025-10-28 · C · [Doubling down on Deep Agents](../sources/langchain/2025-10-28-doubling-down-on-deep-agents.txt) · LangChain

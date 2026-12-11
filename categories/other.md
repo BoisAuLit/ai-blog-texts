@@ -1,6 +1,6 @@
 # Other（其他）
 
-357 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+359 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -134,8 +134,10 @@
 - 2025-12-08 · C · [Google Drive Connector on Manus](../sources/manus/2025-12-08-google-drive-connector-on-manus.txt) · Manus
 - 2025-12-08 · C · [Introducing Custom Domains: Your App, Your Address](../sources/manus/2025-12-08-introducing-custom-domains-your-app-your-address.txt) · Manus
 - 2025-12-05 · C · [Manus Slides Just Got More Powerful: Studio-Quality Presentations with Nano Banana Pro](../sources/manus/2025-12-05-manus-slides-just-got-more-powerful-studio-quality-presentations-with.txt) · Manus
+- 2025-12-02 · C · [LangSmith Agent Builder now in Public Beta](../sources/langchain/2025-12-02-langsmith-agent-builder-now-in-public-beta.txt) · LangChain
 - 2025-12-01 · C · [Introducing Manus Projects](../sources/manus/2025-12-01-introducing-manus-projects.txt) · Manus
 - 2025-11-24 · C · [How Florist Noelle Fleur Built an AI Bouquet Visualizer with No-Code](../sources/manus/2025-11-24-how-florist-noelle-fleur-built-an-ai-bouquet-visualizer-with-no-code.txt) · Manus
+- 2025-11-20 · C · [How Jimdo empower solopreneurs with AI-powered business assistance](../sources/langchain/2025-11-20-how-jimdo-empower-solopreneurs-with-ai-powered-business-assistance.txt) · LangChain
 - 2025-11-19 · C · [Manus Announces Collaboration with Microsoft to Unlock Broader Applications for its Personal AI](../sources/manus/2025-11-19-manus-announces-collaboration-with-microsoft-to-unlock-broader-applica.txt) · Manus
 - 2025-11-14 · C · [Can AI Make PowerPoint Slides? How Manus Builds Presentations With Context](../sources/manus/2025-11-14-can-ai-make-powerpoint-slides-how-manus-builds-presentations-with-cont.txt) · Manus
 - 2025-11-14 · C · [AI Presentation Tools for Education: Top 5 Tools Every Teacher Should Try](../sources/manus/2025-11-14-ai-presentation-tools-for-education-top-5-tools-every-teacher-should-t.txt) · Manus
