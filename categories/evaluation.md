@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-465 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+464 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -187,7 +187,6 @@
 - 2026-03-02 · A · [Evals Skills for Coding Agents](../sources/hamel/2026-03-02-evals-skills-for-coding-agents.txt) · Hamel Husain
 - 2026-02-26 · A · [How to Monitor AI Agents in Production](../sources/langchain/2026-02-26-how-to-monitor-ai-agents-in-production.txt) · LangChain
 - 2026-02-18 · A · [monday Service + LangSmith: Building a Code-First Evaluation Strategy from Day 1](../sources/langchain/2026-02-18-monday-service-langsmith-building-a-code-first-evaluation-strategy-fro.txt) · LangChain
-- 2026-02-13 · C · [Best AI Code Review Tools in 2026](../sources/manus/2026-02-13-best-ai-code-review-tools-in-2026.txt) · Manus
 - 2026-02-05 · S · [Building a C compiler with a team of parallel Claudes](../sources/anthropic/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.txt) · Anthropic Engineering
 - 2026-02-05 · A · [Quantifying infrastructure noise in agentic coding evals](../sources/anthropic/2026-02-05-quantifying-infrastructure-noise-in-agentic-coding-evals.txt) · Anthropic Engineering
 - 2026-02-02 · B · [Sunsetting 567 Labs and Open Sourcing the Course Content](../sources/jxnl/2026-02-02-sunsetting-567-labs-and-open-sourcing-the-course-content.txt) · Jason Liu

@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-265 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+264 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -117,10 +117,9 @@
 - 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide.txt) · OpenAI Cookbook
 - 2026-02-22 · A · [How we built Agent Builder’s memory system](../sources/langchain/2026-02-22-how-we-built-agent-builder-s-memory-system.txt) · LangChain
 - 2026-02-19 · B · [How to Use Memory in Agent Builder](../sources/langchain/2026-02-19-how-to-use-memory-in-agent-builder.txt) · LangChain
-- 2026-02-12 · C · [Introducing Project Skills: Turn Your Team’s Expertise into a Reusable Asset](../sources/manus/2026-02-12-introducing-project-skills-turn-your-team-s-expertise-into-a-reusable.txt) · Manus
 - 2026-02-10 · A · [Skills in OpenAI API](../sources/openai-cookbook/2026-02-10-skills-in-openai-api.txt) · OpenAI Cookbook
 - 2026-02-05 · S · [Building a C compiler with a team of parallel Claudes](../sources/anthropic/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.txt) · Anthropic Engineering
-- 2026-01-27 · C · [Manus AI Embraces Open Standards: Integrating Agent Skills to Usher in a New Chapter for Agents](../sources/manus/2026-01-27-manus-ai-embraces-open-standards-integrating-agent-skills-to-usher-in.txt) · Manus
+- 2026-01-27 · B · [Manus AI Embraces Open Standards: Integrating Agent Skills to Usher in a New Chapter for Agents](../sources/manus/2026-01-27-manus-ai-embraces-open-standards-integrating-agent-skills-to-usher-in.txt) · Manus
 - 2026-01-21 · B · [Building Multi-Agent Applications with Deep Agents](../sources/langchain/2026-01-21-building-multi-agent-applications-with-deep-agents.txt) · LangChain
 - 2026-01-19 · B · [How Remote uses LangChain and LangGraph to onboard thousands of customers with AI](../sources/langchain/2026-01-19-how-remote-uses-langchain-and-langgraph-to-onboard-thousands-of-custom.txt) · LangChain
 - 2026-01-16 · A · [How we built Agent Builder’s memory | Building memory into your agents](../sources/langchain/2026-01-16-how-we-built-agent-builder-s-memory-building-memory-into-your-agents.txt) · LangChain

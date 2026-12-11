@@ -184,7 +184,7 @@
 - 2026-02-10 · A · [Skills in OpenAI API](../sources/openai-cookbook/2026-02-10-skills-in-openai-api.txt) · OpenAI Cookbook
 - 2026-02-05 · S · [Building a C compiler with a team of parallel Claudes](../sources/anthropic/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.txt) · Anthropic Engineering
 - 2026-01-28 · S · [How to Debug AI Agents](../sources/langchain/2026-01-28-how-to-debug-ai-agents.txt) · LangChain
-- 2026-01-27 · C · [Manus AI Embraces Open Standards: Integrating Agent Skills to Usher in a New Chapter for Agents](../sources/manus/2026-01-27-manus-ai-embraces-open-standards-integrating-agent-skills-to-usher-in.txt) · Manus
+- 2026-01-27 · B · [Manus AI Embraces Open Standards: Integrating Agent Skills to Usher in a New Chapter for Agents](../sources/manus/2026-01-27-manus-ai-embraces-open-standards-integrating-agent-skills-to-usher-in.txt) · Manus
 - 2026-01-25 · A · [Realtime Eval Guide](../sources/openai-cookbook/2026-01-25-realtime-eval-guide.txt) · OpenAI Cookbook
 - 2026-01-21 · B · [Building Multi-Agent Applications with Deep Agents](../sources/langchain/2026-01-21-building-multi-agent-applications-with-deep-agents.txt) · LangChain
 - 2026-01-19 · B · [How Remote uses LangChain and LangGraph to onboard thousands of customers with AI](../sources/langchain/2026-01-19-how-remote-uses-langchain-and-langgraph-to-onboard-thousands-of-custom.txt) · LangChain

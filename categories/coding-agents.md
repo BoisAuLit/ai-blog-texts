@@ -1,6 +1,6 @@
 # Coding Agents（编码 Agent）
 
-124 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+123 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
@@ -69,7 +69,6 @@
 - 2026-03-04 · B · [LangChain Skills](../sources/langchain/2026-03-04-langchain-skills.txt) · LangChain
 - 2026-03-02 · A · [Evals Skills for Coding Agents](../sources/hamel/2026-03-02-evals-skills-for-coding-agents.txt) · Hamel Husain
 - 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide.txt) · OpenAI Cookbook
-- 2026-02-13 · C · [Best AI Code Review Tools in 2026](../sources/manus/2026-02-13-best-ai-code-review-tools-in-2026.txt) · Manus
 - 2026-02-10 · A · [The two patterns by which agents connect sandboxes](../sources/langchain/2026-02-10-the-two-patterns-by-which-agents-connect-sandboxes.txt) · LangChain
 - 2026-02-05 · S · [Building a C compiler with a team of parallel Claudes](../sources/anthropic/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.txt) · Anthropic Engineering
 - 2026-02-05 · A · [Quantifying infrastructure noise in agentic coding evals](../sources/anthropic/2026-02-05-quantifying-infrastructure-noise-in-agentic-coding-evals.txt) · Anthropic Engineering

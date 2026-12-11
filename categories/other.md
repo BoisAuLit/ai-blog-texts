@@ -1,6 +1,6 @@
 # Other（其他）
 
-406 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+408 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -101,9 +101,11 @@
 - 2026-02-18 · C · [New in Agent Builder: all new agent chat, file uploads + tool registry](../sources/langchain/2026-02-18-new-in-agent-builder-all-new-agent-chat-file-uploads-tool-registry.txt) · LangChain
 - 2026-02-16 · C · [Introducing Manus in Your Chat : Your Personal Agent, Everywhere You Are](../sources/manus/2026-02-16-introducing-manus-in-your-chat-your-personal-agent-everywhere-you-are.txt) · Manus
 - 2026-02-13 · C · [Top 8 Free PDF to PPT Converters 2026 (Tested & Compared)](../sources/manus/2026-02-13-top-8-free-pdf-to-ppt-converters-2026-tested-compared.txt) · Manus
+- 2026-02-13 · C · [Best AI Code Review Tools in 2026](../sources/manus/2026-02-13-best-ai-code-review-tools-in-2026.txt) · Manus
 - 2026-02-13 · C · [Manus vs Synthesia: Which Video Generator Is Right For You?](../sources/manus/2026-02-13-manus-vs-synthesia-which-video-generator-is-right-for-you.txt) · Manus
 - 2026-02-13 · C · [12 Best AI Productivity Tools You Can't Miss in 2026](../sources/manus/2026-02-13-12-best-ai-productivity-tools-you-can-t-miss-in-2026.txt) · Manus
 - 2026-02-12 · C · [Join us for Interrupt: The Agent Conference](../sources/langchain/2026-02-12-join-us-for-interrupt-the-agent-conference.txt) · LangChain
+- 2026-02-12 · C · [Introducing Project Skills: Turn Your Team’s Expertise into a Reusable Asset](../sources/manus/2026-02-12-introducing-project-skills-turn-your-team-s-expertise-into-a-reusable.txt) · Manus
 - 2026-02-11 · C · [Beginner Prompts to Get Started with Manus](../sources/manus/2026-02-11-beginner-prompts-to-get-started-with-manus.txt) · Manus
 - 2026-02-10 · C · [LangSmith is Now Available in Google Cloud Marketplace](../sources/langchain/2026-02-10-langsmith-is-now-available-in-google-cloud-marketplace.txt) · LangChain
 - 2026-02-06 · C · [7 Best AI Landing Page Generators in 2026 (Tested & Compared)](../sources/manus/2026-02-06-7-best-ai-landing-page-generators-in-2026-tested-compared.txt) · Manus
