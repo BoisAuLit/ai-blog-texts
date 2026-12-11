@@ -220,7 +220,7 @@
 - 2025-09-11 · A · [How OpenBB Ditched APIs and Put RAG in the Browser (Michael Struwig)](../sources/jxnl/2025-09-11-how-openbb-ditched-apis-and-put-rag-in-the-browser-michael-struwig.txt) · Jason Liu
 - 2025-09-11 · A · [How Zapier 4x'd Their AI Feedback Collection (Vitor)](../sources/jxnl/2025-09-11-how-zapier-4x-d-their-ai-feedback-collection-vitor.txt) · Jason Liu
 - 2025-09-11 · A · [Lexical Search in RAG Applications](../sources/jxnl/2025-09-11-lexical-search-in-rag-applications.txt) · Jason Liu
-- 2025-09-11 · A · [RAG Master Series: Complete Guide to Retrieval-Augmented Generation](../sources/jxnl/2025-09-11-rag-master-series-complete-guide-to-retrieval-augmented-generation.txt) · Jason Liu
+- 2025-09-11 · B · [RAG Master Series: Complete Guide to Retrieval-Augmented Generation](../sources/jxnl/2025-09-11-rag-master-series-complete-guide-to-retrieval-augmented-generation.txt) · Jason Liu
 - 2025-09-11 · A · [Rethinking RAG Architecture for the Age of Agents](../sources/jxnl/2025-09-11-rethinking-rag-architecture-for-the-age-of-agents.txt) · Jason Liu
 - 2025-09-11 · A · [Stop Trusting MTEB Rankings (Kelly Hong, Chroma)](../sources/jxnl/2025-09-11-stop-trusting-mteb-rankings-kelly-hong-chroma.txt) · Jason Liu
 - 2025-09-11 · A · [Text Chunking Strategies for RAG Applications](../sources/jxnl/2025-09-11-text-chunking-strategies-for-rag-applications.txt) · Jason Liu

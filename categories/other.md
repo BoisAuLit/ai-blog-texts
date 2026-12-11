@@ -1,6 +1,6 @@
 # Other（其他）
 
-446 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+445 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -158,7 +158,6 @@
 - 2025-10-31 · C · [Manus for Slack : Collaborate smarter](../sources/manus/2025-10-31-manus-for-slack-collaborate-smarter.txt) · Manus
 - 2025-10-19 · C · [Advice for New Principal Tech ICs (i.e., Notes to Myself)](../sources/eugeneyan/2025-10-19-advice-for-new-principal-tech-ics-i-e-notes-to-myself.txt) · Eugene Yan
 - 2025-10-16 · C · [Introducing Manus 1.5](../sources/manus/2025-10-16-introducing-manus-1-5.txt) · Manus
-- 2025-09-11 · C · [Do Your Engineers Know How to Leverage AI?](../sources/jxnl/2025-09-11-do-your-engineers-know-how-to-leverage-ai.txt) · Jason Liu
 - 2025-08-10 · C · [RAG Office Hours — Preview and Next Cohort](../sources/jxnl/2025-08-10-rag-office-hours-preview-and-next-cohort.txt) · Jason Liu
 - 2025-08-05 · C · [Fine-tuning with gpt-oss and Hugging Face Transformers](../sources/openai-cookbook/2025-08-05-fine-tuning-with-gpt-oss-and-hugging-face-transformers.txt) · OpenAI Cookbook
 - 2025-08-05 · C · [How to run gpt-oss locally with Ollama](../sources/openai-cookbook/2025-08-05-how-to-run-gpt-oss-locally-with-ollama.txt) · OpenAI Cookbook

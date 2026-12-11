@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-281 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+280 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -52,12 +52,11 @@
 - 2025-12-16 · B · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../sources/langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
 - 2025-11-21 · A · [How agents can use filesystems for context engineering](../sources/langchain/2025-11-21-how-agents-can-use-filesystems-for-context-engineering.txt) · LangChain
 - 2025-09-29 · S · [Effective context engineering for AI agents](../sources/anthropic/2025-09-29-effective-context-engineering-for-ai-agents.txt) · Anthropic Engineering
-- 2025-09-11 · A · [Coding Agents Speaker Series: Lessons from Industry Leaders](../sources/jxnl/2025-09-11-coding-agents-speaker-series-lessons-from-industry-leaders.txt) · Jason Liu
+- 2025-09-11 · B · [Coding Agents Speaker Series: Lessons from Industry Leaders](../sources/jxnl/2025-09-11-coding-agents-speaker-series-lessons-from-industry-leaders.txt) · Jason Liu
 - 2025-09-11 · A · [Data Organization and Query Routing for RAG Systems](../sources/jxnl/2025-09-11-data-organization-and-query-routing-for-rag-systems.txt) · Jason Liu
-- 2025-09-11 · A · [Domain Experts: The Lever for Vertical AI](../sources/jxnl/2025-09-11-domain-experts-the-lever-for-vertical-ai.txt) · Jason Liu
 - 2025-09-11 · A · [Encoder Stacking and Multi-Modal Retrieval (Daniel, Superlinked)](../sources/jxnl/2025-09-11-encoder-stacking-and-multi-modal-retrieval-daniel-superlinked.txt) · Jason Liu
 - 2025-09-11 · A · [Lexical Search in RAG Applications](../sources/jxnl/2025-09-11-lexical-search-in-rag-applications.txt) · Jason Liu
-- 2025-09-11 · A · [RAG Master Series: Complete Guide to Retrieval-Augmented Generation](../sources/jxnl/2025-09-11-rag-master-series-complete-guide-to-retrieval-augmented-generation.txt) · Jason Liu
+- 2025-09-11 · B · [RAG Master Series: Complete Guide to Retrieval-Augmented Generation](../sources/jxnl/2025-09-11-rag-master-series-complete-guide-to-retrieval-augmented-generation.txt) · Jason Liu
 - 2025-09-11 · A · [Rethinking RAG Architecture for the Age of Agents](../sources/jxnl/2025-09-11-rethinking-rag-architecture-for-the-age-of-agents.txt) · Jason Liu
 - 2025-09-11 · A · [Stop Trusting MTEB Rankings (Kelly Hong, Chroma)](../sources/jxnl/2025-09-11-stop-trusting-mteb-rankings-kelly-hong-chroma.txt) · Jason Liu
 - 2025-09-11 · A · [Text Chunking Strategies for RAG Applications](../sources/jxnl/2025-09-11-text-chunking-strategies-for-rag-applications.txt) · Jason Liu

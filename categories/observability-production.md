@@ -181,7 +181,7 @@
 - 2025-09-11 · A · [Domain Experts: The Lever for Vertical AI](../sources/jxnl/2025-09-11-domain-experts-the-lever-for-vertical-ai.txt) · Jason Liu
 - 2025-09-11 · A · [How OpenBB Ditched APIs and Put RAG in the Browser (Michael Struwig)](../sources/jxnl/2025-09-11-how-openbb-ditched-apis-and-put-rag-in-the-browser-michael-struwig.txt) · Jason Liu
 - 2025-09-11 · A · [How Zapier 4x'd Their AI Feedback Collection (Vitor)](../sources/jxnl/2025-09-11-how-zapier-4x-d-their-ai-feedback-collection-vitor.txt) · Jason Liu
-- 2025-09-11 · A · [RAG Master Series: Complete Guide to Retrieval-Augmented Generation](../sources/jxnl/2025-09-11-rag-master-series-complete-guide-to-retrieval-augmented-generation.txt) · Jason Liu
+- 2025-09-11 · B · [RAG Master Series: Complete Guide to Retrieval-Augmented Generation](../sources/jxnl/2025-09-11-rag-master-series-complete-guide-to-retrieval-augmented-generation.txt) · Jason Liu
 - 2025-09-11 · A · [Why Your AI Is Failing in Production (Ben & Sidhant)](../sources/jxnl/2025-09-11-why-your-ai-is-failing-in-production-ben-sidhant.txt) · Jason Liu
 - 2025-09-04 · A · [Building LangGraph: Designing an Agent Runtime from first principles](../sources/langchain/2025-09-04-building-langgraph-designing-an-agent-runtime-from-first-principles.txt) · LangChain
 - 2025-09-03 · B · [Standard message content](../sources/langchain/2025-09-03-standard-message-content.txt) · LangChain
