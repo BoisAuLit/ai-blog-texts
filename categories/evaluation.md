@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-473 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+474 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -461,7 +461,8 @@
 - undated · B · [Multiclass Classification for Transactions](../sources/openai-cookbook/undated-multiclass-classification-for-transactions.txt) · OpenAI Cookbook
 - undated · A · [Optimize Prompts](../sources/openai-cookbook/undated-optimize-prompts.txt) · OpenAI Cookbook
 - undated · B · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
-- undated · A · [Prompt Migration Guide](../sources/openai-cookbook/undated-prompt-migration-guide.txt) · OpenAI Cookbook
+- undated · B · [Prompt Migration Guide](../sources/openai-cookbook/undated-prompt-migration-guide.txt) · OpenAI Cookbook
+- undated · B · [Question answering using embeddings-based search](../sources/openai-cookbook/undated-question-answering-using-embeddings-based-search.txt) · OpenAI Cookbook
 - undated · B · [Reinforcement Fine-Tuning for Conversational Reasoning with the OpenAI API](../sources/openai-cookbook/undated-reinforcement-fine-tuning-for-conversational-reasoning-with-the-openai.txt) · OpenAI Cookbook
 - undated · A · [Robust question answering with Chroma and OpenAI](../sources/openai-cookbook/undated-robust-question-answering-with-chroma-and-openai.txt) · OpenAI Cookbook
 - undated · A · [Selecting a Model Based on Stripe Conversion – A Practical Eval for Startups](../sources/openai-cookbook/undated-selecting-a-model-based-on-stripe-conversion-a-practical-eval-for-star.txt) · OpenAI Cookbook

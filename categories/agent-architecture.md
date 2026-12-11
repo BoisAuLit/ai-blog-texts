@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-361 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+360 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -340,7 +340,7 @@
 - undated · B · [GPT-4.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook
 - undated · B · [GPT-5.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-5-1-prompting-guide.txt) · OpenAI Cookbook
 - undated · A · [GPT-5 prompting guide](../sources/openai-cookbook/undated-gpt-5-prompting-guide.txt) · OpenAI Cookbook
-- undated · A · [Handling Function Calls with Reasoning Models](../sources/openai-cookbook/undated-handling-function-calls-with-reasoning-models.txt) · OpenAI Cookbook
+- undated · B · [Handling Function Calls with Reasoning Models](../sources/openai-cookbook/undated-handling-function-calls-with-reasoning-models.txt) · OpenAI Cookbook
 - undated · C · [How to build a tool-using agent with LangChain](../sources/openai-cookbook/undated-how-to-build-a-tool-using-agent-with-langchain.txt) · OpenAI Cookbook
 - undated · C · [How to build an agent with the OpenAI Node.js SDK](../sources/openai-cookbook/undated-how-to-build-an-agent-with-the-openai-node-js-sdk.txt) · OpenAI Cookbook
 - undated · B · [How to call functions with chat models](../sources/openai-cookbook/undated-how-to-call-functions-with-chat-models.txt) · OpenAI Cookbook
@@ -354,8 +354,7 @@
 - undated · B · [Parallel Agents with the OpenAI Agents SDK](../sources/openai-cookbook/undated-parallel-agents-with-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - undated · B · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
 - undated · B · [RAG with a Graph database](../sources/openai-cookbook/undated-rag-with-a-graph-database.txt) · OpenAI Cookbook
-- undated · A · [Realtime Prompting Guide](../sources/openai-cookbook/undated-realtime-prompting-guide.txt) · OpenAI Cookbook
-- undated · A · [Self-Evolving Agents - A Cookbook for Autonomous Agent Retraining](../sources/openai-cookbook/undated-self-evolving-agents-a-cookbook-for-autonomous-agent-retraining.txt) · OpenAI Cookbook
+- undated · B · [Realtime Prompting Guide](../sources/openai-cookbook/undated-realtime-prompting-guide.txt) · OpenAI Cookbook
 - undated · B · [Structured Outputs for Multi-Agent Systems](../sources/openai-cookbook/undated-structured-outputs-for-multi-agent-systems.txt) · OpenAI Cookbook
 - undated · B · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
 - undated · C · [Unit test writing using a multi-step prompt with legacy Completions](../sources/openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt-with-legacy-completions.txt) · OpenAI Cookbook

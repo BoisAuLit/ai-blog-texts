@@ -238,14 +238,14 @@
 - undated · C · [Pinecone Vector Database and Retool Workflow with GPT Actions](../sources/openai-cookbook/undated-pinecone-vector-database-and-retool-workflow-with-gpt-actions.txt) · OpenAI Cookbook
 - undated · B · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
 - undated · C · [Question Answering in Weaviate with OpenAI Q&A module](../sources/openai-cookbook/undated-question-answering-in-weaviate-with-openai-q-a-module.txt) · OpenAI Cookbook
-- undated · A · [Question answering using a search API and re-ranking](../sources/openai-cookbook/undated-question-answering-using-a-search-api-and-re-ranking.txt) · OpenAI Cookbook
-- undated · A · [Question answering using embeddings-based search](../sources/openai-cookbook/undated-question-answering-using-embeddings-based-search.txt) · OpenAI Cookbook
+- undated · B · [Question answering using a search API and re-ranking](../sources/openai-cookbook/undated-question-answering-using-a-search-api-and-re-ranking.txt) · OpenAI Cookbook
+- undated · B · [Question answering using embeddings-based search](../sources/openai-cookbook/undated-question-answering-using-embeddings-based-search.txt) · OpenAI Cookbook
 - undated · B · [Question answering with Langchain, AnalyticDB and OpenAI](../sources/openai-cookbook/undated-question-answering-with-langchain-analyticdb-and-openai.txt) · OpenAI Cookbook
 - undated · C · [Question answering with LangChain, Deep Lake, & OpenAI](../sources/openai-cookbook/undated-question-answering-with-langchain-deep-lake-openai.txt) · OpenAI Cookbook
 - undated · B · [Question answering with Langchain, Qdrant and OpenAI](../sources/openai-cookbook/undated-question-answering-with-langchain-qdrant-and-openai.txt) · OpenAI Cookbook
 - undated · C · [Question answering with Langchain, Tair and OpenAI](../sources/openai-cookbook/undated-question-answering-with-langchain-tair-and-openai.txt) · OpenAI Cookbook
 - undated · B · [RAG with a Graph database](../sources/openai-cookbook/undated-rag-with-a-graph-database.txt) · OpenAI Cookbook
-- undated · B · [Recommendation using embeddings and nearest neighbor search](../sources/openai-cookbook/undated-recommendation-using-embeddings-and-nearest-neighbor-search.txt) · OpenAI Cookbook
+- undated · C · [Recommendation using embeddings and nearest neighbor search](../sources/openai-cookbook/undated-recommendation-using-embeddings-and-nearest-neighbor-search.txt) · OpenAI Cookbook
 - undated · B · [Redis as a context store with Chat Completions](../sources/openai-cookbook/undated-redis-as-a-context-store-with-chat-completions.txt) · OpenAI Cookbook
 - undated · C · [Redis vectors as JSON with OpenAI](../sources/openai-cookbook/undated-redis-vectors-as-json-with-openai.txt) · OpenAI Cookbook
 - undated · B · [Redis](../sources/openai-cookbook/undated-redis.txt) · OpenAI Cookbook

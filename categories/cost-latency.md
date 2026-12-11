@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-163 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+161 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -142,11 +142,9 @@
 - undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
 - undated · B · [Context Summarization with Realtime API](../sources/openai-cookbook/undated-context-summarization-with-realtime-api.txt) · OpenAI Cookbook
 - undated · S · [Eval Driven System Design - From Prototype to Production](../sources/openai-cookbook/undated-eval-driven-system-design-from-prototype-to-production.txt) · OpenAI Cookbook
-- undated · A · [Exploring Model Graders for Reinforcement Fine-Tuning](../sources/openai-cookbook/undated-exploring-model-graders-for-reinforcement-fine-tuning.txt) · OpenAI Cookbook
 - undated · B · [GPT-5 New Params and Tools](../sources/openai-cookbook/undated-gpt-5-new-params-and-tools.txt) · OpenAI Cookbook
 - undated · B · [GPT-5 Troubleshooting Guide](../sources/openai-cookbook/undated-gpt-5-troubleshooting-guide.txt) · OpenAI Cookbook
 - undated · B · [Guide to Using the Responses API's MCP Tool](../sources/openai-cookbook/undated-guide-to-using-the-responses-api-s-mcp-tool.txt) · OpenAI Cookbook
-- undated · A · [Handling Function Calls with Reasoning Models](../sources/openai-cookbook/undated-handling-function-calls-with-reasoning-models.txt) · OpenAI Cookbook
 - undated · B · [How to count tokens with Tiktoken](../sources/openai-cookbook/undated-how-to-count-tokens-with-tiktoken.txt) · OpenAI Cookbook
 - undated · B · [How to handle rate limits](../sources/openai-cookbook/undated-how-to-handle-rate-limits.txt) · OpenAI Cookbook
 - undated · A · [How to implement LLM guardrails](../sources/openai-cookbook/undated-how-to-implement-llm-guardrails.txt) · OpenAI Cookbook
@@ -159,9 +157,9 @@
 - undated · B · [Parallel Agents with the OpenAI Agents SDK](../sources/openai-cookbook/undated-parallel-agents-with-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - undated · B · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
 - undated · B · [Practical guide to data-intensive apps with the Realtime API](../sources/openai-cookbook/undated-practical-guide-to-data-intensive-apps-with-the-realtime-api.txt) · OpenAI Cookbook
-- undated · A · [Prompt Caching 101](../sources/openai-cookbook/undated-prompt-caching-101.txt) · OpenAI Cookbook
-- undated · A · [Prompt Caching 201](../sources/openai-cookbook/undated-prompt-caching-201.txt) · OpenAI Cookbook
+- undated · B · [Prompt Caching 101](../sources/openai-cookbook/undated-prompt-caching-101.txt) · OpenAI Cookbook
+- undated · B · [Prompt Caching 201](../sources/openai-cookbook/undated-prompt-caching-201.txt) · OpenAI Cookbook
 - undated · A · [Selecting a Model Based on Stripe Conversion – A Practical Eval for Startups](../sources/openai-cookbook/undated-selecting-a-model-based-on-stripe-conversion-a-practical-eval-for-star.txt) · OpenAI Cookbook
 - undated · B · [Summarizing Long Documents](../sources/openai-cookbook/undated-summarizing-long-documents.txt) · OpenAI Cookbook
 - undated · B · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
-- undated · C · [Transcribing User Audio with a Separate Realtime Request](../sources/openai-cookbook/undated-transcribing-user-audio-with-a-separate-realtime-request.txt) · OpenAI Cookbook
+- undated · B · [Transcribing User Audio with a Separate Realtime Request](../sources/openai-cookbook/undated-transcribing-user-audio-with-a-separate-realtime-request.txt) · OpenAI Cookbook

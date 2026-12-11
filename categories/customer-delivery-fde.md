@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-99 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+100 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -98,6 +98,7 @@
 - undated · B · [GCP BigQuery Vector Search with GCP Functions and GPT Actions in ChatGPT](../sources/openai-cookbook/undated-gcp-bigquery-vector-search-with-gcp-functions-and-gpt-actions-in-chatg.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Snowflake Middleware](../sources/openai-cookbook/undated-gpt-actions-library-snowflake-middleware.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Workday](../sources/openai-cookbook/undated-gpt-actions-library-workday.txt) · OpenAI Cookbook
+- undated · B · [Question answering using a search API and re-ranking](../sources/openai-cookbook/undated-question-answering-using-a-search-api-and-re-ranking.txt) · OpenAI Cookbook
 - undated · A · [Selecting a Model Based on Stripe Conversion – A Practical Eval for Startups](../sources/openai-cookbook/undated-selecting-a-model-based-on-stripe-conversion-a-practical-eval-for-star.txt) · OpenAI Cookbook
 - undated · B · [Using reasoning for routine generation](../sources/openai-cookbook/undated-using-reasoning-for-routine-generation.txt) · OpenAI Cookbook
 - undated · B · [What makes documentation good](../sources/openai-cookbook/undated-what-makes-documentation-good.txt) · OpenAI Cookbook

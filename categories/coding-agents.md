@@ -1,6 +1,6 @@
 # Coding Agents（编码 Agent）
 
-118 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+119 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
@@ -116,6 +116,7 @@
 - undated · B · [GPT-4.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook
 - undated · A · [GPT-5 prompting guide](../sources/openai-cookbook/undated-gpt-5-prompting-guide.txt) · OpenAI Cookbook
 - undated · B · [How to evaluate LLMs for SQL generation](../sources/openai-cookbook/undated-how-to-evaluate-llms-for-sql-generation.txt) · OpenAI Cookbook
+- undated · B · [Prompt Caching 201](../sources/openai-cookbook/undated-prompt-caching-201.txt) · OpenAI Cookbook
 - undated · B · [Reasoning over Code Quality and Security in GitHub Pull Requests](../sources/openai-cookbook/undated-reasoning-over-code-quality-and-security-in-github-pull-requests.txt) · OpenAI Cookbook
 - undated · B · [Unit test writing using a multi-step prompt](../sources/openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt.txt) · OpenAI Cookbook
 - undated · B · [Use Codex CLI to automatically fix CI failures](../sources/openai-cookbook/undated-use-codex-cli-to-automatically-fix-ci-failures.txt) · OpenAI Cookbook
