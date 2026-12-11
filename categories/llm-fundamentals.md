@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-156 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+154 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -148,9 +148,7 @@
 - undated · C · [Multi-Language One-Way Translation with the Realtime API](../sources/openai-cookbook/undated-multi-language-one-way-translation-with-the-realtime-api.txt) · OpenAI Cookbook
 - undated · B · [Multiclass Classification for Transactions](../sources/openai-cookbook/undated-multiclass-classification-for-transactions.txt) · OpenAI Cookbook
 - undated · B · [Prompt Migration Guide](../sources/openai-cookbook/undated-prompt-migration-guide.txt) · OpenAI Cookbook
-- undated · B · [Redis as a context store with Chat Completions](../sources/openai-cookbook/undated-redis-as-a-context-store-with-chat-completions.txt) · OpenAI Cookbook
 - undated · C · [Regression using the embeddings](../sources/openai-cookbook/undated-regression-using-the-embeddings.txt) · OpenAI Cookbook
-- undated · B · [Semantic search with Pinecone and OpenAI](../sources/openai-cookbook/undated-semantic-search-with-pinecone-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Synthetic data generation (Part 1)](../sources/openai-cookbook/undated-synthetic-data-generation-part-1.txt) · OpenAI Cookbook
 - undated · B · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
 - undated · C · [Translate a book writen in LaTeX from Slovenian into English](../sources/openai-cookbook/undated-translate-a-book-writen-in-latex-from-slovenian-into-english.txt) · OpenAI Cookbook

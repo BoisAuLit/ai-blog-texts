@@ -1,6 +1,6 @@
 # Other（其他）
 
-435 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+434 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -432,7 +432,6 @@
 - undated · C · [User and product embeddings](../sources/openai-cookbook/undated-user-and-product-embeddings.txt) · OpenAI Cookbook
 - undated · C · [Using embeddings](../sources/openai-cookbook/undated-using-embeddings.txt) · OpenAI Cookbook
 - undated · C · [Using NVIDIA TensorRT-LLM to run gpt-oss-20b](../sources/openai-cookbook/undated-using-nvidia-tensorrt-llm-to-run-gpt-oss-20b.txt) · OpenAI Cookbook
-- undated · C · [Vector databases](../sources/openai-cookbook/undated-vector-databases.txt) · OpenAI Cookbook
 - undated · C · [Visualizing embeddings in Atlas](../sources/openai-cookbook/undated-visualizing-embeddings-in-atlas.txt) · OpenAI Cookbook
 - undated · C · [Visualizing embeddings in Weights and Biases](../sources/openai-cookbook/undated-visualizing-embeddings-in-weights-and-biases.txt) · OpenAI Cookbook
 - undated · C · [Visualizing the embeddings in Kangas](../sources/openai-cookbook/undated-visualizing-the-embeddings-in-kangas.txt) · OpenAI Cookbook
