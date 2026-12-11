@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-285 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+283 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -181,12 +181,10 @@
 - 2023-02-06 · C · [LangChain <> Unstructured](../sources/langchain/2023-02-06-langchain-unstructured.txt) · LangChain
 - 2023-01-16 · B · [LangChain Chat](../sources/langchain/2023-01-16-langchain-chat.txt) · LangChain
 - 2022-04-17 · B · [How to Measure and Mitigate Position Bias](../sources/eugeneyan/2022-04-17-how-to-measure-and-mitigate-position-bias.txt) · Eugene Yan
-- 2021-09-05 · C · [Reinforcement Learning for Recommendations and Search](../sources/eugeneyan/2021-09-05-reinforcement-learning-for-recommendations-and-search.txt) · Eugene Yan
 - 2021-07-20 · B · [Mailbag: How to Bootstrap Labels for Relevant Docs in Search](../sources/eugeneyan/2021-07-20-mailbag-how-to-bootstrap-labels-for-relevant-docs-in-search.txt) · Eugene Yan
-- 2021-06-27 · A · [System Design for Recommendations and Search](../sources/eugeneyan/2021-06-27-system-design-for-recommendations-and-search.txt) · Eugene Yan
-- 2021-06-13 · C · [Patterns for Personalization in Recommendations and Search](../sources/eugeneyan/2021-06-13-patterns-for-personalization-in-recommendations-and-search.txt) · Eugene Yan
+- 2021-06-27 · B · [System Design for Recommendations and Search](../sources/eugeneyan/2021-06-27-system-design-for-recommendations-and-search.txt) · Eugene Yan
 - 2021-05-31 · A · [Contrastive Representation Learning](../sources/lilianweng/2021-05-31-contrastive-representation-learning.txt) · Lilian Weng
-- 2021-04-25 · A · [Search: Query Matching via Lexical, Graph, and Embedding Methods](../sources/eugeneyan/2021-04-25-search-query-matching-via-lexical-graph-and-embedding-methods.txt) · Eugene Yan
+- 2021-04-25 · B · [Search: Query Matching via Lexical, Graph, and Embedding Methods](../sources/eugeneyan/2021-04-25-search-query-matching-via-lexical-graph-and-embedding-methods.txt) · Eugene Yan
 - 2021-01-10 · C · [Real-time Machine Learning For Recommendations](../sources/eugeneyan/2021-01-10-real-time-machine-learning-for-recommendations.txt) · Eugene Yan
 - 2020-10-29 · A · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
 - 2020-01-13 · C · [Beating the Baseline Recommender with Graph & NLP in Pytorch](../sources/eugeneyan/2020-01-13-beating-the-baseline-recommender-with-graph-nlp-in-pytorch.txt) · Eugene Yan

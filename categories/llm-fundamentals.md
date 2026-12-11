@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-136 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+134 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -81,9 +81,7 @@
 - 2022-02-20 · B · [Learning with not Enough Data Part 2: Active Learning](../sources/lilianweng/2022-02-20-learning-with-not-enough-data-part-2-active-learning.txt) · Lilian Weng
 - 2021-12-05 · B · [Learning with not Enough Data Part 1: Semi-Supervised Learning](../sources/lilianweng/2021-12-05-learning-with-not-enough-data-part-1-semi-supervised-learning.txt) · Lilian Weng
 - 2021-09-24 · C · [How to Train Really Large Models on Many GPUs?](../sources/lilianweng/2021-09-24-how-to-train-really-large-models-on-many-gpus.txt) · Lilian Weng
-- 2021-08-01 · A · [Bootstrapping Labels via ___ Supervision & Human-In-The-Loop](../sources/eugeneyan/2021-08-01-bootstrapping-labels-via-supervision-human-in-the-loop.txt) · Eugene Yan
 - 2021-07-11 · C · [What are Diffusion Models?](../sources/lilianweng/2021-07-11-what-are-diffusion-models.txt) · Lilian Weng
-- 2021-06-27 · A · [System Design for Recommendations and Search](../sources/eugeneyan/2021-06-27-system-design-for-recommendations-and-search.txt) · Eugene Yan
 - 2021-05-31 · A · [Contrastive Representation Learning](../sources/lilianweng/2021-05-31-contrastive-representation-learning.txt) · Lilian Weng
 - 2021-03-21 · B · [Reducing Toxicity in Language Models](../sources/lilianweng/2021-03-21-reducing-toxicity-in-language-models.txt) · Lilian Weng
 - 2021-01-02 · C · [Controllable Neural Text Generation](../sources/lilianweng/2021-01-02-controllable-neural-text-generation.txt) · Lilian Weng

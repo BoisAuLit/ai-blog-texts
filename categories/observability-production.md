@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-300 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+301 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -285,6 +285,7 @@
 - 2023-04-04 · B · [Good LLM Observability is just plain observability](../sources/jxnl/2023-04-04-good-llm-observability-is-just-plain-observability.txt) · Jason Liu
 - 2023-01-30 · C · [Tracing](../sources/langchain/2023-01-30-tracing.txt) · LangChain
 - 2022-08-01 · C · [Recommendations with Flight at Stitch Fix](../sources/jxnl/2022-08-01-recommendations-with-flight-at-stitch-fix.txt) · Jason Liu
+- 2021-06-27 · B · [System Design for Recommendations and Search](../sources/eugeneyan/2021-06-27-system-design-for-recommendations-and-search.txt) · Eugene Yan
 - 2021-03-07 · A · [How to Write Design Docs for Machine Learning Systems](../sources/eugeneyan/2021-03-07-how-to-write-design-docs-for-machine-learning-systems.txt) · Eugene Yan
 - 2021-02-21 · B · [Feature Stores: A Hierarchy of Needs](../sources/eugeneyan/2021-02-21-feature-stores-a-hierarchy-of-needs.txt) · Eugene Yan
 - 2020-07-05 · B · [My Notes From Spark+AI Summit 2020 (Application-Specific Talks)](../sources/eugeneyan/2020-07-05-my-notes-from-spark-ai-summit-2020-application-specific-talks.txt) · Eugene Yan

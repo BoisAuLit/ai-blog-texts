@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-475 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+473 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -407,11 +407,9 @@
 - 2022-04-10 · B · [Counterfactual Evaluation for Recommendation Systems](../sources/eugeneyan/2022-04-10-counterfactual-evaluation-for-recommendation-systems.txt) · Eugene Yan
 - 2022-03-06 · B · [Data Science Project Quick-Start](../sources/eugeneyan/2022-03-06-data-science-project-quick-start.txt) · Eugene Yan
 - 2021-09-19 · B · [The First Rule of Machine Learning: Start without Machine Learning](../sources/eugeneyan/2021-09-19-the-first-rule-of-machine-learning-start-without-machine-learning.txt) · Eugene Yan
-- 2021-09-05 · C · [Reinforcement Learning for Recommendations and Search](../sources/eugeneyan/2021-09-05-reinforcement-learning-for-recommendations-and-search.txt) · Eugene Yan
-- 2021-08-01 · A · [Bootstrapping Labels via ___ Supervision & Human-In-The-Loop](../sources/eugeneyan/2021-08-01-bootstrapping-labels-via-supervision-human-in-the-loop.txt) · Eugene Yan
+- 2021-08-01 · B · [Bootstrapping Labels via ___ Supervision & Human-In-The-Loop](../sources/eugeneyan/2021-08-01-bootstrapping-labels-via-supervision-human-in-the-loop.txt) · Eugene Yan
 - 2021-07-20 · B · [Mailbag: How to Bootstrap Labels for Relevant Docs in Search](../sources/eugeneyan/2021-07-20-mailbag-how-to-bootstrap-labels-for-relevant-docs-in-search.txt) · Eugene Yan
-- 2021-06-13 · C · [Patterns for Personalization in Recommendations and Search](../sources/eugeneyan/2021-06-13-patterns-for-personalization-in-recommendations-and-search.txt) · Eugene Yan
-- 2021-05-02 · A · [The Metagame of Applying Machine Learning](../sources/eugeneyan/2021-05-02-the-metagame-of-applying-machine-learning.txt) · Eugene Yan
+- 2021-05-02 · B · [The Metagame of Applying Machine Learning](../sources/eugeneyan/2021-05-02-the-metagame-of-applying-machine-learning.txt) · Eugene Yan
 - 2021-03-21 · B · [Reducing Toxicity in Language Models](../sources/lilianweng/2021-03-21-reducing-toxicity-in-language-models.txt) · Lilian Weng
 - 2021-03-07 · A · [How to Write Design Docs for Machine Learning Systems](../sources/eugeneyan/2021-03-07-how-to-write-design-docs-for-machine-learning-systems.txt) · Eugene Yan
 - 2020-10-29 · A · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng

@@ -1,6 +1,6 @@
 # Other（其他）
 
-436 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+438 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -320,6 +320,8 @@
 - 2021-11-07 · C · [5 Lessons I Learned from Writing Online (Guest post by Susan Shu)](../sources/eugeneyan/2021-11-07-5-lessons-i-learned-from-writing-online-guest-post-by-susan-shu.txt) · Eugene Yan
 - 2021-10-17 · C · [What I Learned from Writing Online - For Fellow Non-Writers](../sources/eugeneyan/2021-10-17-what-i-learned-from-writing-online-for-fellow-non-writers.txt) · Eugene Yan
 - 2021-10-03 · C · [RecSys 2021 - Papers and Talks to Chew on](../sources/eugeneyan/2021-10-03-recsys-2021-papers-and-talks-to-chew-on.txt) · Eugene Yan
+- 2021-09-05 · C · [Reinforcement Learning for Recommendations and Search](../sources/eugeneyan/2021-09-05-reinforcement-learning-for-recommendations-and-search.txt) · Eugene Yan
+- 2021-06-13 · C · [Patterns for Personalization in Recommendations and Search](../sources/eugeneyan/2021-06-13-patterns-for-personalization-in-recommendations-and-search.txt) · Eugene Yan
 - 2021-04-18 · C · [My Impostor Syndrome Stories (Guest Post by Susan Shu)](../sources/eugeneyan/2021-04-18-my-impostor-syndrome-stories-guest-post-by-susan-shu.txt) · Eugene Yan
 - 2021-04-11 · C · [How to Live with Chronic Imposter Syndrome](../sources/eugeneyan/2021-04-11-how-to-live-with-chronic-imposter-syndrome.txt) · Eugene Yan
 - 2021-04-04 · C · [Planning Your Career: Values and Superpowers](../sources/eugeneyan/2021-04-04-planning-your-career-values-and-superpowers.txt) · Eugene Yan

@@ -80,11 +80,11 @@
 - 2022-03-06 · B · [Data Science Project Quick-Start](../sources/eugeneyan/2022-03-06-data-science-project-quick-start.txt) · Eugene Yan
 - 2022-02-18 · C · [Mailbag: How to Define a Data Team's Vision and Roadmap](../sources/eugeneyan/2022-02-18-mailbag-how-to-define-a-data-team-s-vision-and-roadmap.txt) · Eugene Yan
 - 2021-09-19 · B · [The First Rule of Machine Learning: Start without Machine Learning](../sources/eugeneyan/2021-09-19-the-first-rule-of-machine-learning-start-without-machine-learning.txt) · Eugene Yan
-- 2021-07-04 · A · [Influencing without Authority for Data Scientists](../sources/eugeneyan/2021-07-04-influencing-without-authority-for-data-scientists.txt) · Eugene Yan
-- 2021-05-02 · A · [The Metagame of Applying Machine Learning](../sources/eugeneyan/2021-05-02-the-metagame-of-applying-machine-learning.txt) · Eugene Yan
-- 2021-03-21 · A · [Choosing Problems in Data Science and Machine Learning](../sources/eugeneyan/2021-03-21-choosing-problems-in-data-science-and-machine-learning.txt) · Eugene Yan
+- 2021-07-04 · B · [Influencing without Authority for Data Scientists](../sources/eugeneyan/2021-07-04-influencing-without-authority-for-data-scientists.txt) · Eugene Yan
+- 2021-05-02 · B · [The Metagame of Applying Machine Learning](../sources/eugeneyan/2021-05-02-the-metagame-of-applying-machine-learning.txt) · Eugene Yan
+- 2021-03-21 · B · [Choosing Problems in Data Science and Machine Learning](../sources/eugeneyan/2021-03-21-choosing-problems-in-data-science-and-machine-learning.txt) · Eugene Yan
 - 2021-03-07 · A · [How to Write Design Docs for Machine Learning Systems](../sources/eugeneyan/2021-03-07-how-to-write-design-docs-for-machine-learning-systems.txt) · Eugene Yan
-- 2021-02-28 · C · [How to Write Better with The Why, What, How Framework](../sources/eugeneyan/2021-02-28-how-to-write-better-with-the-why-what-how-framework.txt) · Eugene Yan
+- 2021-02-28 · B · [How to Write Better with The Why, What, How Framework](../sources/eugeneyan/2021-02-28-how-to-write-better-with-the-why-what-how-framework.txt) · Eugene Yan
 - 2020-11-29 · C · [Alexey Grigorev on His Career, Data Science, and Writing](../sources/eugeneyan/2020-11-29-alexey-grigorev-on-his-career-data-science-and-writing.txt) · Eugene Yan
 - 2020-10-11 · A · [How Prototyping Can Help You to Get Buy-In](../sources/eugeneyan/2020-10-11-how-prototyping-can-help-you-to-get-buy-in.txt) · Eugene Yan
 - 2020-10-04 · A · [Is Writing as Important as Coding?](../sources/eugeneyan/2020-10-04-is-writing-as-important-as-coding.txt) · Eugene Yan
