@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-96 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+95 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -68,8 +68,7 @@
 - 2024-06-05 · B · [Predictions for the Future of RAG](../sources/jxnl/2024-06-05-predictions-for-the-future-of-rag.txt) · Jason Liu
 - 2024-05-29 · C · [Thoughts on Marketing, Positioning, and Scaling my Consulting](../sources/jxnl/2024-05-29-thoughts-on-marketing-positioning-and-scaling-my-consulting.txt) · Jason Liu
 - 2024-02-18 · A · [A feat of strength MVP for AI Apps](../sources/jxnl/2024-02-18-a-feat-of-strength-mvp-for-ai-apps.txt) · Jason Liu
-- 2024-02-14 · C · [Rakuten Group builds with LangChain and LangSmith to deliver premium products for its business clients and employees](../sources/langchain/2024-02-14-rakuten-group-builds-with-langchain-and-langsmith-to-deliver-premium-p.txt) · LangChain
-- 2024-01-30 · C · [LangChain partners with Elastic to launch the Elastic AI Assistant](../sources/langchain/2024-01-30-langchain-partners-with-elastic-to-launch-the-elastic-ai-assistant.txt) · LangChain
+- 2024-02-12 · B · [BCG X Releases AgentKit, a Full-Stack Starter Kit for Building Constrained Agents](../sources/langchain/2024-02-12-bcg-x-releases-agentkit-a-full-stack-starter-kit-for-building-constrai.txt) · LangChain
 - 2024-01-22 · C · [Indie Consulting](../sources/jxnl/2024-01-22-indie-consulting.txt) · Jason Liu
 - 2023-10-23 · B · [Beyond Text: Making GenAI Applications Accessible to All](../sources/langchain/2023-10-23-beyond-text-making-genai-applications-accessible-to-all.txt) · LangChain
 - 2023-01-22 · A · [Mechanisms for Effective Machine Learning Projects](../sources/eugeneyan/2023-01-22-mechanisms-for-effective-machine-learning-projects.txt) · Eugene Yan

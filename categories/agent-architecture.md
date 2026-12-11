@@ -302,10 +302,10 @@
 - 2024-02-21 · B · [Reflection Agents](../sources/langchain/2024-02-21-reflection-agents.txt) · LangChain
 - 2024-02-19 · B · [Supercharging If-Statements With Prompt Classification Using Ollama and LangChain](../sources/langchain/2024-02-19-supercharging-if-statements-with-prompt-classification-using-ollama-an.txt) · LangChain
 - 2024-02-14 · C · [How Dataherald Makes Natural Language to SQL Easy](../sources/langchain/2024-02-14-how-dataherald-makes-natural-language-to-sql-easy.txt) · LangChain
-- 2024-02-13 · A · [Plan-and-Execute Agents](../sources/langchain/2024-02-13-plan-and-execute-agents.txt) · LangChain
-- 2024-02-12 · C · [BCG X Releases AgentKit, a Full-Stack Starter Kit for Building Constrained Agents](../sources/langchain/2024-02-12-bcg-x-releases-agentkit-a-full-stack-starter-kit-for-building-constrai.txt) · LangChain
+- 2024-02-13 · B · [Plan-and-Execute Agents](../sources/langchain/2024-02-13-plan-and-execute-agents.txt) · LangChain
+- 2024-02-12 · B · [BCG X Releases AgentKit, a Full-Stack Starter Kit for Building Constrained Agents](../sources/langchain/2024-02-12-bcg-x-releases-agentkit-a-full-stack-starter-kit-for-building-constrai.txt) · LangChain
 - 2024-02-08 · B · [Human-in-the-loop with OpenGPTs and LangGraph](../sources/langchain/2024-02-08-human-in-the-loop-with-opengpts-and-langgraph.txt) · LangChain
-- 2024-02-07 · A · [Self-Reflective RAG with LangGraph](../sources/langchain/2024-02-07-self-reflective-rag-with-langgraph.txt) · LangChain
+- 2024-02-07 · B · [Self-Reflective RAG with LangGraph](../sources/langchain/2024-02-07-self-reflective-rag-with-langgraph.txt) · LangChain
 - 2024-02-05 · B · [Generating Usable Text with AI](../sources/langchain/2024-02-05-generating-usable-text-with-ai.txt) · LangChain
 - 2024-01-31 · B · [OpenGPTs](../sources/langchain/2024-01-31-opengpts.txt) · LangChain
 - 2024-01-26 · B · [Mental Health Therapy as an LLM State Machine](../sources/langchain/2024-01-26-mental-health-therapy-as-an-llm-state-machine.txt) · LangChain

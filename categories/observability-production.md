@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-301 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+300 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -255,11 +255,10 @@
 - 2024-03-11 · B · [Iterating Towards LLM Reliability with Evaluation Driven Development](../sources/langchain/2024-03-11-iterating-towards-llm-reliability-with-evaluation-driven-development.txt) · LangChain
 - 2024-02-28 · A · [Levels of Complexity: RAG Applications](../sources/jxnl/2024-02-28-levels-of-complexity-rag-applications.txt) · Jason Liu
 - 2024-02-18 · A · [A feat of strength MVP for AI Apps](../sources/jxnl/2024-02-18-a-feat-of-strength-mvp-for-ai-apps.txt) · Jason Liu
-- 2024-02-15 · C · [Announcing the General Availability of LangSmith and Our Series A Led By Sequoia Capital](../sources/langchain/2024-02-15-announcing-the-general-availability-of-langsmith-and-our-series-a-led.txt) · LangChain
+- 2024-02-15 · B · [Announcing the General Availability of LangSmith and Our Series A Led By Sequoia Capital](../sources/langchain/2024-02-15-announcing-the-general-availability-of-langsmith-and-our-series-a-led.txt) · LangChain
 - 2024-02-14 · A · [Fuck You, Show Me The Prompt.](../sources/hamel/2024-02-14-fuck-you-show-me-the-prompt.txt) · Hamel Husain
 - 2024-02-08 · C · [LangChain Partners with CommandBar on their Copilot User Assistant](../sources/langchain/2024-02-08-langchain-partners-with-commandbar-on-their-copilot-user-assistant.txt) · LangChain
-- 2024-01-30 · C · [LangSmith's Latest Feature: Grouped Monitoring Charts](../sources/langchain/2024-01-30-langsmith-s-latest-feature-grouped-monitoring-charts.txt) · LangChain
-- 2024-01-30 · C · [LangChain partners with Elastic to launch the Elastic AI Assistant](../sources/langchain/2024-01-30-langchain-partners-with-elastic-to-launch-the-elastic-ai-assistant.txt) · LangChain
+- 2024-01-30 · B · [LangSmith's Latest Feature: Grouped Monitoring Charts](../sources/langchain/2024-01-30-langsmith-s-latest-feature-grouped-monitoring-charts.txt) · LangChain
 - 2024-01-25 · C · [How Mendable leverages LangSmith to debug Tools & Actions](../sources/langchain/2024-01-25-how-mendable-leverages-langsmith-to-debug-tools-actions.txt) · LangChain
 - 2023-12-12 · C · [Towards LangChain 0.1: LangChain-Core and LangChain-Community](../sources/langchain/2023-12-12-towards-langchain-0-1-langchain-core-and-langchain-community.txt) · LangChain
 - 2023-11-22 · A · [Sharing LangSmith Benchmarks](../sources/langchain/2023-11-22-sharing-langsmith-benchmarks.txt) · LangChain

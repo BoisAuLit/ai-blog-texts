@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-298 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+297 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -126,8 +126,7 @@
 - 2024-02-28 · A · [Levels of Complexity: RAG Applications](../sources/jxnl/2024-02-28-levels-of-complexity-rag-applications.txt) · Jason Liu
 - 2024-02-18 · A · [A feat of strength MVP for AI Apps](../sources/jxnl/2024-02-18-a-feat-of-strength-mvp-for-ai-apps.txt) · Jason Liu
 - 2024-02-14 · C · [How Dataherald Makes Natural Language to SQL Easy](../sources/langchain/2024-02-14-how-dataherald-makes-natural-language-to-sql-easy.txt) · LangChain
-- 2024-02-08 · C · [LangChain Partners with CommandBar on their Copilot User Assistant](../sources/langchain/2024-02-08-langchain-partners-with-commandbar-on-their-copilot-user-assistant.txt) · LangChain
-- 2024-02-07 · A · [Self-Reflective RAG with LangGraph](../sources/langchain/2024-02-07-self-reflective-rag-with-langgraph.txt) · LangChain
+- 2024-02-07 · B · [Self-Reflective RAG with LangGraph](../sources/langchain/2024-02-07-self-reflective-rag-with-langgraph.txt) · LangChain
 - 2024-02-05 · A · [Stop using LGTM@Few as a metric (Better RAG)](../sources/jxnl/2024-02-05-stop-using-lgtm-few-as-a-metric-better-rag.txt) · Jason Liu
 - 2024-01-31 · B · [OpenGPTs](../sources/langchain/2024-01-31-opengpts.txt) · LangChain
 - 2024-01-19 · A · [Tips for probabilistic software](../sources/jxnl/2024-01-19-tips-for-probabilistic-software.txt) · Jason Liu

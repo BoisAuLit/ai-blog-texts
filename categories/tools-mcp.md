@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-226 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+225 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -126,7 +126,6 @@
 - 2024-04-11 · C · [Tool Calling with LangChain](../sources/langchain/2024-04-11-tool-calling-with-langchain.txt) · LangChain
 - 2024-02-20 · C · [JSON agents with Ollama & LangChain](../sources/langchain/2024-02-20-json-agents-with-ollama-langchain.txt) · LangChain
 - 2024-02-19 · B · [Supercharging If-Statements With Prompt Classification Using Ollama and LangChain](../sources/langchain/2024-02-19-supercharging-if-statements-with-prompt-classification-using-ollama-an.txt) · LangChain
-- 2024-02-13 · A · [Plan-and-Execute Agents](../sources/langchain/2024-02-13-plan-and-execute-agents.txt) · LangChain
 - 2024-01-25 · C · [How Mendable leverages LangSmith to debug Tools & Actions](../sources/langchain/2024-01-25-how-mendable-leverages-langsmith-to-debug-tools-actions.txt) · LangChain
 - 2024-01-17 · A · [LangGraph](../sources/langchain/2024-01-17-langgraph.txt) · LangChain
 - 2023-12-20 · A · [Benchmarking Agent Tool Use](../sources/langchain/2023-12-20-benchmarking-agent-tool-use.txt) · LangChain

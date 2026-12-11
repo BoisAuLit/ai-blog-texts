@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-175 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+174 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -132,11 +132,10 @@
 - 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
 - 2024-03-31 · S · [Task-Specific LLM Evals that Do & Don't Work](../sources/eugeneyan/2024-03-31-task-specific-llm-evals-that-do-don-t-work.txt) · Eugene Yan
 - 2024-03-26 · B · [Open Source Extraction Service](../sources/langchain/2024-03-26-open-source-extraction-service.txt) · LangChain
-- 2024-02-12 · C · [BCG X Releases AgentKit, a Full-Stack Starter Kit for Building Constrained Agents](../sources/langchain/2024-02-12-bcg-x-releases-agentkit-a-full-stack-starter-kit-for-building-constrai.txt) · LangChain
+- 2024-02-19 · B · [Supercharging If-Statements With Prompt Classification Using Ollama and LangChain](../sources/langchain/2024-02-19-supercharging-if-statements-with-prompt-classification-using-ollama-an.txt) · LangChain
+- 2024-02-12 · B · [BCG X Releases AgentKit, a Full-Stack Starter Kit for Building Constrained Agents](../sources/langchain/2024-02-12-bcg-x-releases-agentkit-a-full-stack-starter-kit-for-building-constrai.txt) · LangChain
 - 2024-02-08 · B · [Human-in-the-loop with OpenGPTs and LangGraph](../sources/langchain/2024-02-08-human-in-the-loop-with-opengpts-and-langgraph.txt) · LangChain
-- 2024-02-07 · A · [Self-Reflective RAG with LangGraph](../sources/langchain/2024-02-07-self-reflective-rag-with-langgraph.txt) · LangChain
 - 2024-02-05 · B · [Generating Usable Text with AI](../sources/langchain/2024-02-05-generating-usable-text-with-ai.txt) · LangChain
-- 2024-01-30 · C · [LangChain partners with Elastic to launch the Elastic AI Assistant](../sources/langchain/2024-01-30-langchain-partners-with-elastic-to-launch-the-elastic-ai-assistant.txt) · LangChain
 - 2024-01-26 · B · [Mental Health Therapy as an LLM State Machine](../sources/langchain/2024-01-26-mental-health-therapy-as-an-llm-state-machine.txt) · LangChain
 - 2024-01-11 · C · [Ally Financial Collaborates with LangChain to Deliver Critical Coding Module to Mask Personal Identifying Information in a Compliant and Safe Manner](../sources/langchain/2024-01-11-ally-financial-collaborates-with-langchain-to-deliver-critical-coding.txt) · LangChain
 - 2023-11-08 · A · [♠️ SPADE: Automatically Digging up Evals based on Prompt Refinements](../sources/langchain/2023-11-08-spade-automatically-digging-up-evals-based-on-prompt-refinements.txt) · LangChain

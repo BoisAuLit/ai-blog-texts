@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-272 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+273 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -216,6 +216,7 @@
 - 2024-03-13 · B · [Multi Needle in a Haystack](../sources/langchain/2024-03-13-multi-needle-in-a-haystack.txt) · LangChain
 - 2024-03-06 · B · [Use Case Accelerant: Extraction Service](../sources/langchain/2024-03-06-use-case-accelerant-extraction-service.txt) · LangChain
 - 2024-02-20 · C · [Format your own prompts](../sources/jxnl/2024-02-20-format-your-own-prompts.txt) · Jason Liu
+- 2024-02-14 · C · [How Dataherald Makes Natural Language to SQL Easy](../sources/langchain/2024-02-14-how-dataherald-makes-natural-language-to-sql-easy.txt) · LangChain
 - 2024-02-14 · A · [Fuck You, Show Me The Prompt.](../sources/hamel/2024-02-14-fuck-you-show-me-the-prompt.txt) · Hamel Husain
 - 2024-01-26 · B · [Mental Health Therapy as an LLM State Machine](../sources/langchain/2024-01-26-mental-health-therapy-as-an-llm-state-machine.txt) · LangChain
 - 2024-01-23 · B · [LangGraph: Multi-Agent Workflows](../sources/langchain/2024-01-23-langgraph-multi-agent-workflows.txt) · LangChain

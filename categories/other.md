@@ -1,6 +1,6 @@
 # Other（其他）
 
-380 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+382 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -228,9 +228,11 @@
 - 2024-04-05 · C · [Rethinking Our Documentation](../sources/langchain/2024-04-05-rethinking-our-documentation.txt) · LangChain
 - 2024-03-20 · C · [Unraveling the History of Technological Skepticism](../sources/jxnl/2024-03-20-unraveling-the-history-of-technological-skepticism.txt) · Jason Liu
 - 2024-02-16 · C · [Winning in AI means mastering the new stack](../sources/langchain/2024-02-16-winning-in-ai-means-mastering-the-new-stack.txt) · LangChain
+- 2024-02-14 · C · [Rakuten Group builds with LangChain and LangSmith to deliver premium products for its business clients and employees](../sources/langchain/2024-02-14-rakuten-group-builds-with-langchain-and-langsmith-to-deliver-premium-p.txt) · LangChain
 - 2024-02-14 · – · [Free course on Weights and Biases](../sources/jxnl/2024-02-14-free-course-on-weights-and-biases.txt) · Jason Liu
 - 2024-02-07 · C · [How to ask for Referrals (Among other things)](../sources/jxnl/2024-02-07-how-to-ask-for-referrals-among-other-things.txt) · Jason Liu
 - 2024-02-03 · C · [My year at 1100ng/dL](../sources/jxnl/2024-02-03-my-year-at-1100ng-dl.txt) · Jason Liu
+- 2024-01-30 · C · [LangChain partners with Elastic to launch the Elastic AI Assistant](../sources/langchain/2024-01-30-langchain-partners-with-elastic-to-launch-the-elastic-ai-assistant.txt) · LangChain
 - 2024-01-20 · C · [A Critique on Couches](../sources/jxnl/2024-01-20-a-critique-on-couches.txt) · Jason Liu
 - 2024-01-18 · C · [Public Baths](../sources/jxnl/2024-01-18-public-baths.txt) · Jason Liu
 - 2024-01-11 · C · [Anatomy of a Tweet](../sources/jxnl/2024-01-11-anatomy-of-a-tweet.txt) · Jason Liu

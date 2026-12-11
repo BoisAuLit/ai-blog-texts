@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-181 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+182 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -119,7 +119,8 @@
 - 2024-03-15 · B · [Benchmarking Query Analysis in High Cardinality Situations](../sources/langchain/2024-03-15-benchmarking-query-analysis-in-high-cardinality-situations.txt) · LangChain
 - 2024-02-21 · B · [Reflection Agents](../sources/langchain/2024-02-21-reflection-agents.txt) · LangChain
 - 2024-02-14 · A · [Fuck You, Show Me The Prompt.](../sources/hamel/2024-02-14-fuck-you-show-me-the-prompt.txt) · Hamel Husain
-- 2024-02-13 · A · [Plan-and-Execute Agents](../sources/langchain/2024-02-13-plan-and-execute-agents.txt) · LangChain
+- 2024-02-13 · B · [Plan-and-Execute Agents](../sources/langchain/2024-02-13-plan-and-execute-agents.txt) · LangChain
+- 2024-01-30 · B · [LangSmith's Latest Feature: Grouped Monitoring Charts](../sources/langchain/2024-01-30-langsmith-s-latest-feature-grouped-monitoring-charts.txt) · LangChain
 - 2024-01-25 · C · [How Mendable leverages LangSmith to debug Tools & Actions](../sources/langchain/2024-01-25-how-mendable-leverages-langsmith-to-debug-tools-actions.txt) · LangChain
 - 2023-12-19 · C · [How Rubric Labs and Graphite leveraged LLMs to create personalized videos at scale](../sources/langchain/2023-12-19-how-rubric-labs-and-graphite-leveraged-llms-to-create-personalized-vid.txt) · LangChain
 - 2023-11-22 · A · [Sharing LangSmith Benchmarks](../sources/langchain/2023-11-22-sharing-langsmith-benchmarks.txt) · LangChain
