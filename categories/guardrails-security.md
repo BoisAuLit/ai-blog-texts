@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-174 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+173 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -96,7 +96,6 @@
 - 2026-01-16 · A · [How we built Agent Builder’s memory | Building memory into your agents](../sources/langchain/2026-01-16-how-we-built-agent-builder-s-memory-building-memory-into-your-agents.txt) · LangChain
 - 2026-01-14 · C · [Understanding Manus sandbox - your cloud computer](../sources/manus/2026-01-14-understanding-manus-sandbox-your-cloud-computer.txt) · Manus
 - 2026-01-05 · A · [Context Engineering for Personalization - State Management with Long-Term Memory Notes](../sources/openai-cookbook/2026-01-05-context-engineering-for-personalization-state-management-with-long-ter.txt) · OpenAI Cookbook
-- 2025-12-16 · A · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../sources/langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
 - 2025-11-13 · B · [Execute Code with Sandboxes for Deep Agents](../sources/langchain/2025-11-13-execute-code-with-sandboxes-for-deep-agents.txt) · LangChain
 - 2025-11-04 · A · [Code execution with MCP: Building more efficient agents](../sources/anthropic/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.txt) · Anthropic Engineering
 - 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook

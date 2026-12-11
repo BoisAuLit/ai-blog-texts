@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-237 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+233 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -70,12 +70,8 @@
 - 2026-03-11 · A · [The Anatomy of an Agent Harness](../sources/langchain/2026-03-11-the-anatomy-of-an-agent-harness.txt) · LangChain
 - 2026-03-06 · B · [Getting the Most out of GPT-5.4 for Vision and Document Understanding](../sources/openai-cookbook/2026-03-06-getting-the-most-out-of-gpt-5-4-for-vision-and-document-understanding.txt) · OpenAI Cookbook
 - 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide.txt) · OpenAI Cookbook
-- 2026-02-10 · A · [The two patterns by which agents connect sandboxes](../sources/langchain/2026-02-10-the-two-patterns-by-which-agents-connect-sandboxes.txt) · LangChain
 - 2026-02-10 · A · [Skills in OpenAI API](../sources/openai-cookbook/2026-02-10-skills-in-openai-api.txt) · OpenAI Cookbook
 - 2026-01-27 · C · [Manus AI Embraces Open Standards: Integrating Agent Skills to Usher in a New Chapter for Agents](../sources/manus/2026-01-27-manus-ai-embraces-open-standards-integrating-agent-skills-to-usher-in.txt) · Manus
-- 2026-01-21 · A · [Building Multi-Agent Applications with Deep Agents](../sources/langchain/2026-01-21-building-multi-agent-applications-with-deep-agents.txt) · LangChain
-- 2026-01-19 · A · [How Remote uses LangChain and LangGraph to onboard thousands of customers with AI](../sources/langchain/2026-01-19-how-remote-uses-langchain-and-langgraph-to-onboard-thousands-of-custom.txt) · LangChain
-- 2026-01-16 · A · [How we built Agent Builder’s memory | Building memory into your agents](../sources/langchain/2026-01-16-how-we-built-agent-builder-s-memory-building-memory-into-your-agents.txt) · LangChain
 - 2026-01-05 · A · [Context Engineering for Personalization - State Management with Long-Term Memory Notes](../sources/openai-cookbook/2026-01-05-context-engineering-for-personalization-state-management-with-long-ter.txt) · OpenAI Cookbook
 - 2025-12-10 · C · [Introducing LangSmith Fetch: Debug agents from your terminal](../sources/langchain/2025-12-10-introducing-langsmith-fetch-debug-agents-from-your-terminal.txt) · LangChain
 - 2025-12-02 · C · [LangSmith Agent Builder now in Public Beta](../sources/langchain/2025-12-02-langsmith-agent-builder-now-in-public-beta.txt) · LangChain

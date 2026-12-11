@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-407 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+406 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -179,21 +179,20 @@
 - 2026-02-22 · A · [How we built Agent Builder’s memory system](../sources/langchain/2026-02-22-how-we-built-agent-builder-s-memory-system.txt) · LangChain
 - 2026-02-19 · B · [How to Use Memory in Agent Builder](../sources/langchain/2026-02-19-how-to-use-memory-in-agent-builder.txt) · LangChain
 - 2026-02-18 · A · [monday Service + LangSmith: Building a Code-First Evaluation Strategy from Day 1](../sources/langchain/2026-02-18-monday-service-langsmith-building-a-code-first-evaluation-strategy-fro.txt) · LangChain
-- 2026-02-13 · C · [On Agent Frameworks and Agent Observability](../sources/langchain/2026-02-13-on-agent-frameworks-and-agent-observability.txt) · LangChain
+- 2026-02-13 · B · [On Agent Frameworks and Agent Observability](../sources/langchain/2026-02-13-on-agent-frameworks-and-agent-observability.txt) · LangChain
 - 2026-02-10 · A · [The two patterns by which agents connect sandboxes](../sources/langchain/2026-02-10-the-two-patterns-by-which-agents-connect-sandboxes.txt) · LangChain
 - 2026-02-10 · A · [Skills in OpenAI API](../sources/openai-cookbook/2026-02-10-skills-in-openai-api.txt) · OpenAI Cookbook
 - 2026-02-05 · S · [Building a C compiler with a team of parallel Claudes](../sources/anthropic/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.txt) · Anthropic Engineering
-- 2026-01-28 · A · [How to Debug AI Agents](../sources/langchain/2026-01-28-how-to-debug-ai-agents.txt) · LangChain
+- 2026-01-28 · S · [How to Debug AI Agents](../sources/langchain/2026-01-28-how-to-debug-ai-agents.txt) · LangChain
 - 2026-01-27 · C · [Manus AI Embraces Open Standards: Integrating Agent Skills to Usher in a New Chapter for Agents](../sources/manus/2026-01-27-manus-ai-embraces-open-standards-integrating-agent-skills-to-usher-in.txt) · Manus
 - 2026-01-25 · A · [Realtime Eval Guide](../sources/openai-cookbook/2026-01-25-realtime-eval-guide.txt) · OpenAI Cookbook
-- 2026-01-21 · A · [Building Multi-Agent Applications with Deep Agents](../sources/langchain/2026-01-21-building-multi-agent-applications-with-deep-agents.txt) · LangChain
-- 2026-01-19 · A · [How Remote uses LangChain and LangGraph to onboard thousands of customers with AI](../sources/langchain/2026-01-19-how-remote-uses-langchain-and-langgraph-to-onboard-thousands-of-custom.txt) · LangChain
+- 2026-01-21 · B · [Building Multi-Agent Applications with Deep Agents](../sources/langchain/2026-01-21-building-multi-agent-applications-with-deep-agents.txt) · LangChain
+- 2026-01-19 · B · [How Remote uses LangChain and LangGraph to onboard thousands of customers with AI](../sources/langchain/2026-01-19-how-remote-uses-langchain-and-langgraph-to-onboard-thousands-of-custom.txt) · LangChain
 - 2026-01-16 · A · [How we built Agent Builder’s memory | Building memory into your agents](../sources/langchain/2026-01-16-how-we-built-agent-builder-s-memory-building-memory-into-your-agents.txt) · LangChain
 - 2026-01-14 · A · [Choosing the Right Multi-Agent Architecture](../sources/langchain/2026-01-14-choosing-the-right-multi-agent-architecture.txt) · LangChain
 - 2026-01-14 · C · [Understanding Manus sandbox - your cloud computer](../sources/manus/2026-01-14-understanding-manus-sandbox-your-cloud-computer.txt) · Manus
-- 2026-01-10 · A · [In software, the code documents the app. In AI, the traces do.](../sources/langchain/2026-01-10-in-software-the-code-documents-the-app-in-ai-the-traces-do.txt) · LangChain
 - 2026-01-05 · A · [Context Engineering for Personalization - State Management with Long-Term Memory Notes](../sources/openai-cookbook/2026-01-05-context-engineering-for-personalization-state-management-with-long-ter.txt) · OpenAI Cookbook
-- 2025-12-16 · A · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../sources/langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
+- 2025-12-16 · B · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../sources/langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
 - 2025-12-10 · C · [Debugging Deep Agents with LangSmith](../sources/langchain/2025-12-10-debugging-deep-agents-with-langsmith.txt) · LangChain
 - 2025-12-09 · C · [Agent Engineering: A New Discipline](../sources/langchain/2025-12-09-agent-engineering-a-new-discipline.txt) · LangChain
 - 2025-12-05 · A · [Evaluating Deep Agents CLI on Terminal Bench 2.0](../sources/langchain/2025-12-05-evaluating-deep-agents-cli-on-terminal-bench-2-0.txt) · LangChain
