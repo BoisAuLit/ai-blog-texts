@@ -1,6 +1,6 @@
 # Coding Agents（编码 Agent）
 
-122 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+123 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
@@ -37,9 +37,10 @@
 - 2026-07-04 · A · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
 - 2026-07-02 · C · [Your coding agent bill doubled. Here’s how to fix it.](../sources/langchain/2026-07-02-your-coding-agent-bill-doubled-here-s-how-to-fix-it.txt) · LangChain
 - 2026-07-01 · B · [OpenWiki: Open Source Repo Documentation for Coding Agents](../sources/langchain/2026-07-01-openwiki-open-source-repo-documentation-for-coding-agents.txt) · LangChain
-- 2026-06-30 · A · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../sources/langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
+- 2026-06-30 · C · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../sources/langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
 - 2026-06-29 · A · [Introducing Dynamic Subagents in Deep Agents](../sources/langchain/2026-06-29-introducing-dynamic-subagents-in-deep-agents.txt) · LangChain
-- 2026-06-12 · C · [How to Choose the Right Sandbox for AI Agents](../sources/langchain/2026-06-12-how-to-choose-the-right-sandbox-for-ai-agents.txt) · LangChain
+- 2026-06-15 · B · [How LangChain Made Coding Agent Spend Predictable](../sources/langchain/2026-06-15-how-langchain-made-coding-agent-spend-predictable.txt) · LangChain
+- 2026-06-12 · A · [How to Choose the Right Sandbox for AI Agents](../sources/langchain/2026-06-12-how-to-choose-the-right-sandbox-for-ai-agents.txt) · LangChain
 - 2026-06-05 · C · [Give your agent its own computer](../sources/langchain/2026-06-05-give-your-agent-its-own-computer.txt) · LangChain
 - 2026-06-02 · A · [Introducing Rubrics: Build Agents that Evaluate and Correct Their Work](../sources/langchain/2026-06-02-introducing-rubrics-build-agents-that-evaluate-and-correct-their-work.txt) · LangChain
 - 2026-05-21 · A · [How Auth Proxy secures LangSmith agent sandboxes](../sources/langchain/2026-05-21-how-auth-proxy-secures-langsmith-agent-sandboxes.txt) · LangChain

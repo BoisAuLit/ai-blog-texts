@@ -141,9 +141,9 @@
 - 2026-07-01 · A · [Hamel’s Blog](../sources/hamel/2026-07-01-hamel-s-blog.txt) · Hamel Husain
 - 2026-07-01 · A · [How to Use RLMs in Deep Agents](../sources/langchain/2026-07-01-how-to-use-rlms-in-deep-agents.txt) · LangChain
 - 2026-07-01 · B · [How Pendo uses LangSmith to trace Novus from user behavior to code fixes](../sources/langchain/2026-07-01-how-pendo-uses-langsmith-to-trace-novus-from-user-behavior-to-code-fix.txt) · LangChain
-- 2026-06-30 · A · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../sources/langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
+- 2026-06-30 · C · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../sources/langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
 - 2026-06-29 · A · [“It’s Hard to Eval” Is a Product Smell](../sources/hamel/2026-06-29-it-s-hard-to-eval-is-a-product-smell.txt) · Hamel Husain
-- 2026-06-25 · C · [June 2026: LangChain Newsletter — Fleet On-Call Copilot, Deep Agents Rubrics, and More](../sources/langchain/2026-06-25-june-2026-langchain-newsletter-fleet-on-call-copilot-deep-agents-rubri.txt) · LangChain
+- 2026-06-24 · B · [How to Build Memory into AI Agents](../sources/langchain/2026-06-24-how-to-build-memory-into-ai-agents.txt) · LangChain
 - 2026-06-21 · A · [Patterns for Building Cybersecurity Evals](../sources/eugeneyan/2026-06-21-patterns-for-building-cybersecurity-evals.txt) · Eugene Yan
 - 2026-06-18 · A · [Build a Speaker-Aware Meeting Intelligence Pipeline with Audio Diarization](../sources/openai-cookbook/2026-06-18-build-a-speaker-aware-meeting-intelligence-pipeline-with-audio-diariza.txt) · OpenAI Cookbook
 - 2026-06-15 · A · [Building a 100x Cheaper Trace Judge with Fireworks](../sources/langchain/2026-06-15-building-a-100x-cheaper-trace-judge-with-fireworks.txt) · LangChain

@@ -57,11 +57,11 @@
 - 2026-07-07 · B · [Improving Agents is a Data Mining Problem](../sources/langchain/2026-07-07-improving-agents-is-a-data-mining-problem.txt) · LangChain
 - 2026-07-02 · C · [Your coding agent bill doubled. Here’s how to fix it.](../sources/langchain/2026-07-02-your-coding-agent-bill-doubled-here-s-how-to-fix-it.txt) · LangChain
 - 2026-07-01 · A · [How to Use RLMs in Deep Agents](../sources/langchain/2026-07-01-how-to-use-rlms-in-deep-agents.txt) · LangChain
-- 2026-06-26 · A · [Prompt Caching with Deep Agents](../sources/langchain/2026-06-26-prompt-caching-with-deep-agents.txt) · LangChain
-- 2026-06-25 · C · [How we built SmithDB’s inverted index for full-text search](../sources/langchain/2026-06-25-how-we-built-smithdb-s-inverted-index-for-full-text-search.txt) · LangChain
+- 2026-06-29 · A · [Introducing Dynamic Subagents in Deep Agents](../sources/langchain/2026-06-29-introducing-dynamic-subagents-in-deep-agents.txt) · LangChain
+- 2026-06-26 · B · [Prompt Caching with Deep Agents](../sources/langchain/2026-06-26-prompt-caching-with-deep-agents.txt) · LangChain
 - 2026-06-15 · A · [Building a 100x Cheaper Trace Judge with Fireworks](../sources/langchain/2026-06-15-building-a-100x-cheaper-trace-judge-with-fireworks.txt) · LangChain
-- 2026-06-15 · C · [How LangChain Made Coding Agent Spend Predictable](../sources/langchain/2026-06-15-how-langchain-made-coding-agent-spend-predictable.txt) · LangChain
-- 2026-06-12 · A · [How Box AI built enterprise content agents with Deep Agents](../sources/langchain/2026-06-12-how-box-ai-built-enterprise-content-agents-with-deep-agents.txt) · LangChain
+- 2026-06-15 · B · [How LangChain Made Coding Agent Spend Predictable](../sources/langchain/2026-06-15-how-langchain-made-coding-agent-spend-predictable.txt) · LangChain
+- 2026-06-12 · B · [How Box AI built enterprise content agents with Deep Agents](../sources/langchain/2026-06-12-how-box-ai-built-enterprise-content-agents-with-deep-agents.txt) · LangChain
 - 2026-06-10 · C · [Full Text Search in SmithDB: Designing an Inverted Index for Object Storage](../sources/langchain/2026-06-10-full-text-search-in-smithdb-designing-an-inverted-index-for-object-sto.txt) · LangChain
 - 2026-06-04 · C · [Model Neutrality: Why Avoiding AI Vendor Lock-In Matters](../sources/langchain/2026-06-04-model-neutrality-why-avoiding-ai-vendor-lock-in-matters.txt) · LangChain
 - 2026-06-03 · A · [How to Build a Custom Agent Harness](../sources/langchain/2026-06-03-how-to-build-a-custom-agent-harness.txt) · LangChain

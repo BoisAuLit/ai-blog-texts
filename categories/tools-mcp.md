@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-246 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+245 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -45,7 +45,6 @@
 - 2026-06-30 · A · [How Deep Agents Run Untrusted Code Without a Sandbox](../sources/langchain/2026-06-30-how-deep-agents-run-untrusted-code-without-a-sandbox.txt) · LangChain
 - 2026-06-18 · C · [Trigger a Workspace Agent from the API](../sources/openai-cookbook/2026-06-18-trigger-a-workspace-agent-from-the-api.txt) · OpenAI Cookbook
 - 2026-06-16 · B · [Three Ways Codex Can Use a Computer](../sources/jxnl/2026-06-16-three-ways-codex-can-use-a-computer.txt) · Jason Liu
-- 2026-06-12 · A · [How Box AI built enterprise content agents with Deep Agents](../sources/langchain/2026-06-12-how-box-ai-built-enterprise-content-agents-with-deep-agents.txt) · LangChain
 - 2026-06-10 · C · [The Missing Link Between Agents and Applications](../sources/langchain/2026-06-10-the-missing-link-between-agents-and-applications.txt) · LangChain
 - 2026-06-03 · A · [How to Build a Custom Agent Harness](../sources/langchain/2026-06-03-how-to-build-a-custom-agent-harness.txt) · LangChain
 - 2026-06-01 · A · [How Rippling built production AI in 6 months with Deep Agents and LangSmith](../sources/langchain/2026-06-01-how-rippling-built-production-ai-in-6-months-with-deep-agents-and-lang.txt) · LangChain

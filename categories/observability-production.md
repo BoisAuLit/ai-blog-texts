@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-319 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+317 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -108,15 +108,13 @@
 - 2026-07-04 · A · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
 - 2026-07-02 · C · [Your coding agent bill doubled. Here’s how to fix it.](../sources/langchain/2026-07-02-your-coding-agent-bill-doubled-here-s-how-to-fix-it.txt) · LangChain
 - 2026-07-01 · B · [How Pendo uses LangSmith to trace Novus from user behavior to code fixes](../sources/langchain/2026-07-01-how-pendo-uses-langsmith-to-trace-novus-from-user-behavior-to-code-fix.txt) · LangChain
-- 2026-06-30 · A · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../sources/langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
-- 2026-06-26 · A · [Prompt Caching with Deep Agents](../sources/langchain/2026-06-26-prompt-caching-with-deep-agents.txt) · LangChain
-- 2026-06-25 · C · [June 2026: LangChain Newsletter — Fleet On-Call Copilot, Deep Agents Rubrics, and More](../sources/langchain/2026-06-25-june-2026-langchain-newsletter-fleet-on-call-copilot-deep-agents-rubri.txt) · LangChain
-- 2026-06-25 · C · [How we built SmithDB’s inverted index for full-text search](../sources/langchain/2026-06-25-how-we-built-smithdb-s-inverted-index-for-full-text-search.txt) · LangChain
-- 2026-06-24 · C · [How to Build Memory into AI Agents](../sources/langchain/2026-06-24-how-to-build-memory-into-ai-agents.txt) · LangChain
+- 2026-06-30 · C · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../sources/langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
+- 2026-06-26 · B · [Prompt Caching with Deep Agents](../sources/langchain/2026-06-26-prompt-caching-with-deep-agents.txt) · LangChain
+- 2026-06-24 · B · [How to Build Memory into AI Agents](../sources/langchain/2026-06-24-how-to-build-memory-into-ai-agents.txt) · LangChain
 - 2026-06-18 · A · [Build a Speaker-Aware Meeting Intelligence Pipeline with Audio Diarization](../sources/openai-cookbook/2026-06-18-build-a-speaker-aware-meeting-intelligence-pipeline-with-audio-diariza.txt) · OpenAI Cookbook
 - 2026-06-18 · C · [Trigger a Workspace Agent from the API](../sources/openai-cookbook/2026-06-18-trigger-a-workspace-agent-from-the-api.txt) · OpenAI Cookbook
 - 2026-06-15 · A · [Building a 100x Cheaper Trace Judge with Fireworks](../sources/langchain/2026-06-15-building-a-100x-cheaper-trace-judge-with-fireworks.txt) · LangChain
-- 2026-06-15 · C · [How LangChain Made Coding Agent Spend Predictable](../sources/langchain/2026-06-15-how-langchain-made-coding-agent-spend-predictable.txt) · LangChain
+- 2026-06-15 · B · [How LangChain Made Coding Agent Spend Predictable](../sources/langchain/2026-06-15-how-langchain-made-coding-agent-spend-predictable.txt) · LangChain
 - 2026-06-11 · B · [How Benchling builds agents when the smartest AI isn't smart enough](../sources/langchain/2026-06-11-how-benchling-builds-agents-when-the-smartest-ai-isn-t-smart-enough.txt) · LangChain
 - 2026-06-10 · C · [Full Text Search in SmithDB: Designing an Inverted Index for Object Storage](../sources/langchain/2026-06-10-full-text-search-in-smithdb-designing-an-inverted-index-for-object-sto.txt) · LangChain
 - 2026-06-05 · A · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../sources/openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook

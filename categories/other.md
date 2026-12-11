@@ -1,6 +1,6 @@
 # Other（其他）
 
-349 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+351 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -39,6 +39,8 @@
 - 2026-07-13 · C · [Introducing Auto-Publish: Build Once, Ship Continuously](../sources/manus/2026-07-13-introducing-auto-publish-build-once-ship-continuously.txt) · Manus
 - 2026-07-05 · C · [If You Want Taste, You're Gonna Have to Eat](../sources/jxnl/2026-07-05-if-you-want-taste-you-re-gonna-have-to-eat.txt) · Jason Liu
 - 2026-06-30 · C · [Mobbin connector on Manus: Turn Proven App Designs Into Finished Work](../sources/manus/2026-06-30-mobbin-connector-on-manus-turn-proven-app-designs-into-finished-work.txt) · Manus
+- 2026-06-25 · C · [June 2026: LangChain Newsletter — Fleet On-Call Copilot, Deep Agents Rubrics, and More](../sources/langchain/2026-06-25-june-2026-langchain-newsletter-fleet-on-call-copilot-deep-agents-rubri.txt) · LangChain
+- 2026-06-25 · C · [How we built SmithDB’s inverted index for full-text search](../sources/langchain/2026-06-25-how-we-built-smithdb-s-inverted-index-for-full-text-search.txt) · LangChain
 - 2026-06-24 · C · [Introducing Hosting Modes: Match Your Server to Your Project](../sources/manus/2026-06-24-introducing-hosting-modes-match-your-server-to-your-project.txt) · Manus
 - 2026-06-18 · C · [How I Turned a Course Page Into a Course Business With Website Builder](../sources/manus/2026-06-18-how-i-turned-a-course-page-into-a-course-business-with-website-builder.txt) · Manus
 - 2026-06-12 · C · [Turn Manus Into Your Design Department With the Canva Connector](../sources/manus/2026-06-12-turn-manus-into-your-design-department-with-the-canva-connector.txt) · Manus
