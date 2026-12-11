@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-278 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+277 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -183,7 +183,6 @@
 - 2021-04-25 · B · [Search: Query Matching via Lexical, Graph, and Embedding Methods](../sources/eugeneyan/2021-04-25-search-query-matching-via-lexical-graph-and-embedding-methods.txt) · Eugene Yan
 - 2021-01-10 · B · [Real-time Machine Learning For Recommendations](../sources/eugeneyan/2021-01-10-real-time-machine-learning-for-recommendations.txt) · Eugene Yan
 - 2020-10-29 · B · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
-- 2017-10-15 · C · [Learning Word Embedding](../sources/lilianweng/2017-10-15-learning-word-embedding.txt) · Lilian Weng
 - undated · B · [Azure AI Search as a vector database for OpenAI embeddings](../sources/openai-cookbook/undated-azure-ai-search-as-a-vector-database-for-openai-embeddings.txt) · OpenAI Cookbook
 - undated · B · [Azure AI Search with Azure Functions and GPT Actions in ChatGPT](../sources/openai-cookbook/undated-azure-ai-search-with-azure-functions-and-gpt-actions-in-chatgpt.txt) · OpenAI Cookbook
 - undated · C · [Azure Chat Completion models with your own data (preview)](../sources/openai-cookbook/undated-azure-chat-completion-models-with-your-own-data-preview.txt) · OpenAI Cookbook

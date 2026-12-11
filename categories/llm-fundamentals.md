@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-76 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+66 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
 - 2026-08-14 · B · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
@@ -42,20 +42,10 @@
 - 2020-04-07 · C · [The Transformer Family](../sources/lilianweng/2020-04-07-the-transformer-family.txt) · Lilian Weng
 - 2020-01-29 · C · [Curriculum for Reinforcement Learning](../sources/lilianweng/2020-01-29-curriculum-for-reinforcement-learning.txt) · Lilian Weng
 - 2019-01-31 · C · [Generalized Language Models](../sources/lilianweng/2019-01-31-generalized-language-models.txt) · Lilian Weng
-- 2018-11-30 · C · [Meta-Learning: Learning to Learn Fast](../sources/lilianweng/2018-11-30-meta-learning-learning-to-learn-fast.txt) · Lilian Weng
-- 2018-10-13 · C · [Flow-based Deep Generative Models](../sources/lilianweng/2018-10-13-flow-based-deep-generative-models.txt) · Lilian Weng
-- 2018-08-12 · C · [From Autoencoder to Beta-VAE](../sources/lilianweng/2018-08-12-from-autoencoder-to-beta-vae.txt) · Lilian Weng
-- 2018-06-24 · A · [Attention? Attention!](../sources/lilianweng/2018-06-24-attention-attention.txt) · Lilian Weng
-- 2018-05-05 · C · [Implementing Deep Reinforcement Learning Models with Tensorflow + OpenAI Gym](../sources/lilianweng/2018-05-05-implementing-deep-reinforcement-learning-models-with-tensorflow-openai.txt) · Lilian Weng
-- 2018-04-08 · C · [Policy Gradient Algorithms](../sources/lilianweng/2018-04-08-policy-gradient-algorithms.txt) · Lilian Weng
+- 2018-06-24 · B · [Attention? Attention!](../sources/lilianweng/2018-06-24-attention-attention.txt) · Lilian Weng
 - 2018-02-19 · C · [A (Long) Peek into Reinforcement Learning](../sources/lilianweng/2018-02-19-a-long-peek-into-reinforcement-learning.txt) · Lilian Weng
-- 2017-12-15 · C · [Object Detection for Dummies Part 2: CNN, DPM and Overfeat](../sources/lilianweng/2017-12-15-object-detection-for-dummies-part-2-cnn-dpm-and-overfeat.txt) · Lilian Weng
 - 2017-10-15 · C · [Learning Word Embedding](../sources/lilianweng/2017-10-15-learning-word-embedding.txt) · Lilian Weng
-- 2017-09-28 · C · [Anatomize Deep Learning with Information Theory](../sources/lilianweng/2017-09-28-anatomize-deep-learning-with-information-theory.txt) · Lilian Weng
-- 2017-08-20 · C · [From GAN to WGAN](../sources/lilianweng/2017-08-20-from-gan-to-wgan.txt) · Lilian Weng
 - 2017-08-01 · C · [How to Explain the Prediction of a Machine Learning Model?](../sources/lilianweng/2017-08-01-how-to-explain-the-prediction-of-a-machine-learning-model.txt) · Lilian Weng
-- 2017-07-08 · C · [Predict Stock Prices Using RNN: Part 1](../sources/lilianweng/2017-07-08-predict-stock-prices-using-rnn-part-1.txt) · Lilian Weng
-- 2017-06-21 · C · [An Overview of Deep Learning for Curious People](../sources/lilianweng/2017-06-21-an-overview-of-deep-learning-for-curious-people.txt) · Lilian Weng
 - undated · B · [Addressing transcription misspellings: prompt vs post-processing](../sources/openai-cookbook/undated-addressing-transcription-misspellings-prompt-vs-post-processing.txt) · OpenAI Cookbook
 - undated · C · [Classification using embeddings](../sources/openai-cookbook/undated-classification-using-embeddings.txt) · OpenAI Cookbook
 - undated · B · [Data Extraction and Transformation in ELT Workflows using GPT-4o as an OCR Alternative](../sources/openai-cookbook/undated-data-extraction-and-transformation-in-elt-workflows-using-gpt-4o-as-an.txt) · OpenAI Cookbook

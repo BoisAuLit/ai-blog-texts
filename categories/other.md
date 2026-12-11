@@ -1,6 +1,6 @@
 # Other（其他）
 
-456 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+465 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -395,16 +395,25 @@
 - 2019-01-26 · C · [Data Science and Agile (What Works, and What Doesn't)](../sources/eugeneyan/2019-01-26-data-science-and-agile-what-works-and-what-doesn-t.txt) · Eugene Yan
 - 2018-12-27 · C · [Object Detection Part 4: Fast Detection Models](../sources/lilianweng/2018-12-27-object-detection-part-4-fast-detection-models.txt) · Lilian Weng
 - 2018-12-20 · C · [OMSCS CS6601 (Artificial Intelligence) Review and Tips](../sources/eugeneyan/2018-12-20-omscs-cs6601-artificial-intelligence-review-and-tips.txt) · Eugene Yan
+- 2018-11-30 · C · [Meta-Learning: Learning to Learn Fast](../sources/lilianweng/2018-11-30-meta-learning-learning-to-learn-fast.txt) · Lilian Weng
+- 2018-10-13 · C · [Flow-based Deep Generative Models](../sources/lilianweng/2018-10-13-flow-based-deep-generative-models.txt) · Lilian Weng
 - 2018-08-25 · C · [OMSCS CS6460 (Education Technology) Review and Tips](../sources/eugeneyan/2018-08-25-omscs-cs6460-education-technology-review-and-tips.txt) · Eugene Yan
+- 2018-08-12 · C · [From Autoencoder to Beta-VAE](../sources/lilianweng/2018-08-12-from-autoencoder-to-beta-vae.txt) · Lilian Weng
 - 2018-07-30 · C · [OMSCS CS7642 (Reinforcement Learning) Review and Tips](../sources/eugeneyan/2018-07-30-omscs-cs7642-reinforcement-learning-review-and-tips.txt) · Eugene Yan
 - 2018-05-12 · C · [Building a Strong Data Science Team Culture](../sources/eugeneyan/2018-05-12-building-a-strong-data-science-team-culture.txt) · Eugene Yan
-- 2018-01-23 · C · [The Multi-Armed Bandit Problem and Its Solutions](../sources/lilianweng/2018-01-23-the-multi-armed-bandit-problem-and-its-solutions.txt) · Lilian Weng
+- 2018-05-05 · C · [Implementing Deep Reinforcement Learning Models with Tensorflow + OpenAI Gym](../sources/lilianweng/2018-05-05-implementing-deep-reinforcement-learning-models-with-tensorflow-openai.txt) · Lilian Weng
+- 2018-04-08 · C · [Policy Gradient Algorithms](../sources/lilianweng/2018-04-08-policy-gradient-algorithms.txt) · Lilian Weng
 - 2017-12-31 · C · [Object Detection for Dummies Part 3: R-CNN Family](../sources/lilianweng/2017-12-31-object-detection-for-dummies-part-3-r-cnn-family.txt) · Lilian Weng
 - 2017-12-27 · C · [OMSCS CS7641 (Machine Learning) Review and Tips](../sources/eugeneyan/2017-12-27-omscs-cs7641-machine-learning-review-and-tips.txt) · Eugene Yan
+- 2017-12-15 · C · [Object Detection for Dummies Part 2: CNN, DPM and Overfeat](../sources/lilianweng/2017-12-15-object-detection-for-dummies-part-2-cnn-dpm-and-overfeat.txt) · Lilian Weng
 - 2017-10-29 · C · [Object Detection for Dummies Part 1: Gradient Vector, HOG, and SS](../sources/lilianweng/2017-10-29-object-detection-for-dummies-part-1-gradient-vector-hog-and-ss.txt) · Lilian Weng
+- 2017-09-28 · C · [Anatomize Deep Learning with Information Theory](../sources/lilianweng/2017-09-28-anatomize-deep-learning-with-information-theory.txt) · Lilian Weng
 - 2017-09-25 · C · [My first 100 days as Data Science Lead](../sources/eugeneyan/2017-09-25-my-first-100-days-as-data-science-lead.txt) · Eugene Yan
+- 2017-08-20 · C · [From GAN to WGAN](../sources/lilianweng/2017-08-20-from-gan-to-wgan.txt) · Lilian Weng
 - 2017-08-13 · C · [OMSCS CS6300 (Software Development Process) Review and Tips](../sources/eugeneyan/2017-08-13-omscs-cs6300-software-development-process-review-and-tips.txt) · Eugene Yan
 - 2017-07-22 · C · [Predict Stock Prices Using RNN: Part 2](../sources/lilianweng/2017-07-22-predict-stock-prices-using-rnn-part-2.txt) · Lilian Weng
+- 2017-07-08 · C · [Predict Stock Prices Using RNN: Part 1](../sources/lilianweng/2017-07-08-predict-stock-prices-using-rnn-part-1.txt) · Lilian Weng
+- 2017-06-21 · C · [An Overview of Deep Learning for Curious People](../sources/lilianweng/2017-06-21-an-overview-of-deep-learning-for-curious-people.txt) · Lilian Weng
 - 2017-05-15 · C · [OMSCS CS6476 (Computer Vision) Review and Tips](../sources/eugeneyan/2017-05-15-omscs-cs6476-computer-vision-review-and-tips.txt) · Eugene Yan
 - 2017-02-19 · C · [One way to help a data science team innovate successfully](../sources/eugeneyan/2017-02-19-one-way-to-help-a-data-science-team-innovate-successfully.txt) · Eugene Yan
 - 2017-02-13 · C · [Product Categorization API Part 3: Creating an API](../sources/eugeneyan/2017-02-13-product-categorization-api-part-3-creating-an-api.txt) · Eugene Yan
