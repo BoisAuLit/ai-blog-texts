@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-288 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+289 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -75,8 +75,9 @@
 - 2025-08-28 · A · [Context Engineering Series: Building Better Agentic RAG Systems](../sources/jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
 - 2025-08-27 · A · [Beyond Chunks: Why Context Engineering is the Future of RAG](../sources/jxnl/2025-08-27-beyond-chunks-why-context-engineering-is-the-future-of-rag.txt) · Jason Liu
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
+- 2025-08-07 · B · [GPT-5 Prompt Migration and Improvement Using the New Optimizer](../sources/openai-cookbook/2025-08-07-gpt-5-prompt-migration-and-improvement-using-the-new-optimizer.txt) · OpenAI Cookbook
 - 2025-07-29 · C · [How Bertelsmann Built a Multi-Agent System to Empower Creatives](../sources/langchain/2025-07-29-how-bertelsmann-built-a-multi-agent-system-to-empower-creatives.txt) · LangChain
-- 2025-07-22 · A · [Temporal Agents with Knowledge Graphs](../sources/openai-cookbook/2025-07-22-temporal-agents-with-knowledge-graphs.txt) · OpenAI Cookbook
+- 2025-07-22 · B · [Temporal Agents with Knowledge Graphs](../sources/openai-cookbook/2025-07-22-temporal-agents-with-knowledge-graphs.txt) · OpenAI Cookbook
 - 2025-07-14 · A · [RAG](../sources/hamel/2025-07-14-rag.txt) · Hamel Husain
 - 2025-07-04 · A · [Q: Are similarity metrics (BERTScore, ROUGE, etc.) useful for evaluating LLM outputs?](../sources/hamel/2025-07-04-q-are-similarity-metrics-bertscore-rouge-etc-useful-for-evaluating-llm.txt) · Hamel Husain
 - 2025-07-02 · A · [Context Engineering](../sources/langchain/2025-07-02-context-engineering.txt) · LangChain

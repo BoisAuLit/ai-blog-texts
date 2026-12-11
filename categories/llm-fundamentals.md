@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-225 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+216 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -27,13 +27,7 @@
 - 2025-09-11 · A · [Data Organization and Query Routing for RAG Systems](../sources/jxnl/2025-09-11-data-organization-and-query-routing-for-rag-systems.txt) · Jason Liu
 - 2025-09-11 · A · [Encoder Stacking and Multi-Modal Retrieval (Daniel, Superlinked)](../sources/jxnl/2025-09-11-encoder-stacking-and-multi-modal-retrieval-daniel-superlinked.txt) · Jason Liu
 - 2025-09-03 · B · [Standard message content](../sources/langchain/2025-09-03-standard-message-content.txt) · LangChain
-- 2025-08-11 · C · [Verifying gpt-oss implementations](../sources/openai-cookbook/2025-08-11-verifying-gpt-oss-implementations.txt) · OpenAI Cookbook
-- 2025-08-07 · A · [GPT-5 Prompt Migration and Improvement Using the New Optimizer](../sources/openai-cookbook/2025-08-07-gpt-5-prompt-migration-and-improvement-using-the-new-optimizer.txt) · OpenAI Cookbook
-- 2025-08-05 · C · [Fine-tuning with gpt-oss and Hugging Face Transformers](../sources/openai-cookbook/2025-08-05-fine-tuning-with-gpt-oss-and-hugging-face-transformers.txt) · OpenAI Cookbook
-- 2025-08-05 · C · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
-- 2025-08-05 · C · [How to run gpt-oss locally with Ollama](../sources/openai-cookbook/2025-08-05-how-to-run-gpt-oss-locally-with-ollama.txt) · OpenAI Cookbook
-- 2025-08-05 · C · [How to run gpt-oss with Transformers](../sources/openai-cookbook/2025-08-05-how-to-run-gpt-oss-with-transformers.txt) · OpenAI Cookbook
-- 2025-08-05 · C · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
+- 2025-08-05 · B · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
 - 2025-07-27 · B · [Q: What should go in the system prompt vs. the user prompt?](../sources/hamel/2025-07-27-q-what-should-go-in-the-system-prompt-vs-the-user-prompt.txt) · Hamel Husain
 - 2025-07-14 · C · [Expanding](../sources/hamel/2025-07-14-expanding.txt) · Hamel Husain
 - 2025-07-14 · C · [Inferring](../sources/hamel/2025-07-14-inferring.txt) · Hamel Husain
@@ -161,7 +155,6 @@
 - undated · A · [Evals API Use-case - Responses Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-responses-evaluation.txt) · OpenAI Cookbook
 - undated · A · [Evals API Use-case - Structured Outputs Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-structured-outputs-evaluation.txt) · OpenAI Cookbook
 - undated · A · [Exploring Model Graders for Reinforcement Fine-Tuning](../sources/openai-cookbook/undated-exploring-model-graders-for-reinforcement-fine-tuning.txt) · OpenAI Cookbook
-- undated · C · [Fine-tune gpt-oss for better Korean language performance](../sources/openai-cookbook/undated-fine-tune-gpt-oss-for-better-korean-language-performance.txt) · OpenAI Cookbook
 - undated · B · [Fine-Tuned Q&A - train](../sources/openai-cookbook/undated-fine-tuned-q-a-train.txt) · OpenAI Cookbook
 - undated · C · [Fine tuning classification example](../sources/openai-cookbook/undated-fine-tuning-classification-example.txt) · OpenAI Cookbook
 - undated · A · [Fine tuning for function calling](../sources/openai-cookbook/undated-fine-tuning-for-function-calling.txt) · OpenAI Cookbook
@@ -181,8 +174,6 @@
 - undated · C · [How to fine-tune chat models](../sources/openai-cookbook/undated-how-to-fine-tune-chat-models.txt) · OpenAI Cookbook
 - undated · C · [How to format inputs to ChatGPT models](../sources/openai-cookbook/undated-how-to-format-inputs-to-chatgpt-models.txt) · OpenAI Cookbook
 - undated · B · [How to make your completions outputs consistent with the new seed parameter](../sources/openai-cookbook/undated-how-to-make-your-completions-outputs-consistent-with-the-new-seed-para.txt) · OpenAI Cookbook
-- undated · C · [How to run gpt-oss-20b on Google Colab](../sources/openai-cookbook/undated-how-to-run-gpt-oss-20b-on-google-colab.txt) · OpenAI Cookbook
-- undated · C · [How to run gpt-oss locally with LM Studio](../sources/openai-cookbook/undated-how-to-run-gpt-oss-locally-with-lm-studio.txt) · OpenAI Cookbook
 - undated · C · [How to run gpt-oss with vLLM](../sources/openai-cookbook/undated-how-to-run-gpt-oss-with-vllm.txt) · OpenAI Cookbook
 - undated · B · [How to stream completions](../sources/openai-cookbook/undated-how-to-stream-completions.txt) · OpenAI Cookbook
 - undated · C · [How to work with large language models](../sources/openai-cookbook/undated-how-to-work-with-large-language-models.txt) · OpenAI Cookbook

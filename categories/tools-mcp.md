@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-212 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+209 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -85,11 +85,9 @@
 - 2025-09-03 · B · [Standard message content](../sources/langchain/2025-09-03-standard-message-content.txt) · LangChain
 - 2025-08-28 · A · [Context Engineering Series: Building Better Agentic RAG Systems](../sources/jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
 - 2025-08-27 · A · [Beyond Chunks: Why Context Engineering is the Future of RAG](../sources/jxnl/2025-08-27-beyond-chunks-why-context-engineering-is-the-future-of-rag.txt) · Jason Liu
-- 2025-08-11 · C · [Verifying gpt-oss implementations](../sources/openai-cookbook/2025-08-11-verifying-gpt-oss-implementations.txt) · OpenAI Cookbook
-- 2025-08-05 · C · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
-- 2025-08-05 · C · [How to run gpt-oss locally with Ollama](../sources/openai-cookbook/2025-08-05-how-to-run-gpt-oss-locally-with-ollama.txt) · OpenAI Cookbook
-- 2025-08-05 · C · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
-- 2025-07-22 · A · [Temporal Agents with Knowledge Graphs](../sources/openai-cookbook/2025-07-22-temporal-agents-with-knowledge-graphs.txt) · OpenAI Cookbook
+- 2025-08-11 · B · [Verifying gpt-oss implementations](../sources/openai-cookbook/2025-08-11-verifying-gpt-oss-implementations.txt) · OpenAI Cookbook
+- 2025-08-05 · B · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
+- 2025-08-05 · B · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
 - 2025-07-18 · S · [Context Engineering for AI Agents: Lessons from Building Manus](../sources/manus/2025-07-18-context-engineering-for-ai-agents-lessons-from-building-manus.txt) · Manus
 - 2025-07-14 · C · [Llama-3 Func Calling](../sources/hamel/2025-07-14-llama-3-func-calling.txt) · Hamel Husain
 - 2025-07-14 · A · [Function prompts](../sources/hamel/2025-07-14-function-prompts.txt) · Hamel Husain
@@ -192,7 +190,6 @@
 - undated · C · [How to build a tool-using agent with LangChain](../sources/openai-cookbook/undated-how-to-build-a-tool-using-agent-with-langchain.txt) · OpenAI Cookbook
 - undated · C · [How to build an agent with the OpenAI Node.js SDK](../sources/openai-cookbook/undated-how-to-build-an-agent-with-the-openai-node-js-sdk.txt) · OpenAI Cookbook
 - undated · B · [How to call functions with chat models](../sources/openai-cookbook/undated-how-to-call-functions-with-chat-models.txt) · OpenAI Cookbook
-- undated · C · [How to run gpt-oss locally with LM Studio](../sources/openai-cookbook/undated-how-to-run-gpt-oss-locally-with-lm-studio.txt) · OpenAI Cookbook
 - undated · C · [How to run gpt-oss with vLLM](../sources/openai-cookbook/undated-how-to-run-gpt-oss-with-vllm.txt) · OpenAI Cookbook
 - undated · B · [How to use functions with a knowledge base](../sources/openai-cookbook/undated-how-to-use-functions-with-a-knowledge-base.txt) · OpenAI Cookbook
 - undated · C · [Introduction to deep research in the OpenAI API](../sources/openai-cookbook/undated-introduction-to-deep-research-in-the-openai-api.txt) · OpenAI Cookbook

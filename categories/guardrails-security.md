@@ -109,7 +109,8 @@
 - 2025-08-17 · A · [Q: How do we evaluate a model’s ability to express uncertainty or “know what it doesn’t know”?](../sources/hamel/2025-08-17-q-how-do-we-evaluate-a-model-s-ability-to-express-uncertainty-or-know.txt) · Hamel Husain
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-08-06 · B · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../sources/langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain
-- 2025-08-05 · C · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
+- 2025-08-05 · B · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
+- 2025-08-05 · B · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
 - 2025-07-16 · A · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
 - 2025-06-29 · A · [Q: What’s the difference between guardrails & evaluators?](../sources/hamel/2025-06-29-q-what-s-the-difference-between-guardrails-evaluators.txt) · Hamel Husain
 - 2025-06-18 · B · [Confidential Inference via Trusted Virtual Machines](../sources/anthropic/2025-06-18-confidential-inference-via-trusted-virtual-machines.txt) · Anthropic Engineering
@@ -160,7 +161,6 @@
 - undated · A · [Building Governed AI Agents - A Practical Guide to Agentic Scaffolding](../sources/openai-cookbook/undated-building-governed-ai-agents-a-practical-guide-to-agentic-scaffolding.txt) · OpenAI Cookbook
 - undated · B · [Building with Realtime Mini](../sources/openai-cookbook/undated-building-with-realtime-mini.txt) · OpenAI Cookbook
 - undated · A · [Developing Hallucination Guardrails](../sources/openai-cookbook/undated-developing-hallucination-guardrails.txt) · OpenAI Cookbook
-- undated · C · [Fine-tune gpt-oss for better Korean language performance](../sources/openai-cookbook/undated-fine-tune-gpt-oss-for-better-korean-language-performance.txt) · OpenAI Cookbook
 - undated · C · [GPT Actions library - AWS Middleware](../sources/openai-cookbook/undated-gpt-actions-library-aws-middleware.txt) · OpenAI Cookbook
 - undated · C · [GPT Actions library - AWS Redshift](../sources/openai-cookbook/undated-gpt-actions-library-aws-redshift.txt) · OpenAI Cookbook
 - undated · C · [GPT Actions library - Snowflake Direct](../sources/openai-cookbook/undated-gpt-actions-library-snowflake-direct.txt) · OpenAI Cookbook

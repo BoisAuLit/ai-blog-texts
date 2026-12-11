@@ -1,6 +1,6 @@
 # Other（其他）
 
-410 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+416 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -159,6 +159,9 @@
 - 2025-10-16 · C · [Introducing Manus 1.5](../sources/manus/2025-10-16-introducing-manus-1-5.txt) · Manus
 - 2025-09-11 · C · [Do Your Engineers Know How to Leverage AI?](../sources/jxnl/2025-09-11-do-your-engineers-know-how-to-leverage-ai.txt) · Jason Liu
 - 2025-08-10 · C · [RAG Office Hours — Preview and Next Cohort](../sources/jxnl/2025-08-10-rag-office-hours-preview-and-next-cohort.txt) · Jason Liu
+- 2025-08-05 · C · [Fine-tuning with gpt-oss and Hugging Face Transformers](../sources/openai-cookbook/2025-08-05-fine-tuning-with-gpt-oss-and-hugging-face-transformers.txt) · OpenAI Cookbook
+- 2025-08-05 · C · [How to run gpt-oss locally with Ollama](../sources/openai-cookbook/2025-08-05-how-to-run-gpt-oss-locally-with-ollama.txt) · OpenAI Cookbook
+- 2025-08-05 · C · [How to run gpt-oss with Transformers](../sources/openai-cookbook/2025-08-05-how-to-run-gpt-oss-with-transformers.txt) · OpenAI Cookbook
 - 2025-07-16 · C · [LangSmith and LangGraph Platform are now available in AWS Marketplace](../sources/langchain/2025-07-16-langsmith-and-langgraph-platform-are-now-available-in-aws-marketplace.txt) · LangChain
 - 2025-07-14 · C · [Course](../sources/hamel/2025-07-14-course.txt) · Hamel Husain
 - 2025-07-14 · – · [Prompt engineering](../sources/hamel/2025-07-14-prompt-engineering.txt) · Hamel Husain
@@ -398,10 +401,13 @@
 - undated · C · [Creating slides with the Assistants API and DALL·E 3](../sources/openai-cookbook/undated-creating-slides-with-the-assistants-api-and-dall-e-3.txt) · OpenAI Cookbook
 - undated · C · [ElatoAI - Realtime Speech AI Agents for ESP32 on Arduino](../sources/openai-cookbook/undated-elatoai-realtime-speech-ai-agents-for-esp32-on-arduino.txt) · OpenAI Cookbook
 - undated · C · [Enhancing Whisper transcriptions: pre- & post-processing techniques](../sources/openai-cookbook/undated-enhancing-whisper-transcriptions-pre-post-processing-techniques.txt) · OpenAI Cookbook
+- undated · C · [Fine-tune gpt-oss for better Korean language performance](../sources/openai-cookbook/undated-fine-tune-gpt-oss-for-better-korean-language-performance.txt) · OpenAI Cookbook
 - undated · C · [Generate images with GPT Image](../sources/openai-cookbook/undated-generate-images-with-gpt-image.txt) · OpenAI Cookbook
 - undated · C · [Generate images with high input fidelity](../sources/openai-cookbook/undated-generate-images-with-high-input-fidelity.txt) · OpenAI Cookbook
 - undated · C · [GPT Actions library - Tray.ai APIM](../sources/openai-cookbook/undated-gpt-actions-library-tray-ai-apim.txt) · OpenAI Cookbook
 - undated · C · [How to create dynamic masks with DALL·E and Segment Anything](../sources/openai-cookbook/undated-how-to-create-dynamic-masks-with-dall-e-and-segment-anything.txt) · OpenAI Cookbook
+- undated · C · [How to run gpt-oss-20b on Google Colab](../sources/openai-cookbook/undated-how-to-run-gpt-oss-20b-on-google-colab.txt) · OpenAI Cookbook
+- undated · C · [How to run gpt-oss locally with LM Studio](../sources/openai-cookbook/undated-how-to-run-gpt-oss-locally-with-lm-studio.txt) · OpenAI Cookbook
 - undated · C · [How to use the DALL·E API](../sources/openai-cookbook/undated-how-to-use-the-dall-e-api.txt) · OpenAI Cookbook
 - undated · C · [MongoDB Atlas Vector Search](../sources/openai-cookbook/undated-mongodb-atlas-vector-search.txt) · OpenAI Cookbook
 - undated · C · [OpenAI Compliance Logs Platform quickstart](../sources/openai-cookbook/undated-openai-compliance-logs-platform-quickstart.txt) · OpenAI Cookbook

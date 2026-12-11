@@ -235,9 +235,9 @@
 - 2025-08-30 · B · [Two Experiments We Need to Run on AI Agent Compaction](../sources/jxnl/2025-08-30-two-experiments-we-need-to-run-on-ai-agent-compaction.txt) · Jason Liu
 - 2025-08-17 · A · [Q: How do we evaluate a model’s ability to express uncertainty or “know what it doesn’t know”?](../sources/hamel/2025-08-17-q-how-do-we-evaluate-a-model-s-ability-to-express-uncertainty-or-know.txt) · Hamel Husain
 - 2025-08-16 · A · [Q: How do I make the case for investing in evaluations to my team?](../sources/hamel/2025-08-16-q-how-do-i-make-the-case-for-investing-in-evaluations-to-my-team.txt) · Hamel Husain
-- 2025-08-11 · C · [Verifying gpt-oss implementations](../sources/openai-cookbook/2025-08-11-verifying-gpt-oss-implementations.txt) · OpenAI Cookbook
+- 2025-08-11 · B · [Verifying gpt-oss implementations](../sources/openai-cookbook/2025-08-11-verifying-gpt-oss-implementations.txt) · OpenAI Cookbook
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
-- 2025-08-07 · A · [GPT-5 Prompt Migration and Improvement Using the New Optimizer](../sources/openai-cookbook/2025-08-07-gpt-5-prompt-migration-and-improvement-using-the-new-optimizer.txt) · OpenAI Cookbook
+- 2025-08-07 · B · [GPT-5 Prompt Migration and Improvement Using the New Optimizer](../sources/openai-cookbook/2025-08-07-gpt-5-prompt-migration-and-improvement-using-the-new-optimizer.txt) · OpenAI Cookbook
 - 2025-07-29 · B · [Introducing Align Evals: Streamlining LLM Application Evaluation](../sources/langchain/2025-07-29-introducing-align-evals-streamlining-llm-application-evaluation.txt) · LangChain
 - 2025-07-27 · A · [Q: Are there scenarios where synthetic data may not be reliable?](../sources/hamel/2025-07-27-q-are-there-scenarios-where-synthetic-data-may-not-be-reliable.txt) · Hamel Husain
 - 2025-07-27 · A · [Q: How do I evaluate complex multi-step workflows?](../sources/hamel/2025-07-27-q-how-do-i-evaluate-complex-multi-step-workflows.txt) · Hamel Husain

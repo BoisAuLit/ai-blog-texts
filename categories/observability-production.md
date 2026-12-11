@@ -190,6 +190,7 @@
 - 2025-09-04 · A · [Building LangGraph: Designing an Agent Runtime from first principles](../sources/langchain/2025-09-04-building-langgraph-designing-an-agent-runtime-from-first-principles.txt) · LangChain
 - 2025-09-03 · B · [Standard message content](../sources/langchain/2025-09-03-standard-message-content.txt) · LangChain
 - 2025-08-30 · B · [Two Experiments We Need to Run on AI Agent Compaction](../sources/jxnl/2025-08-30-two-experiments-we-need-to-run-on-ai-agent-compaction.txt) · Jason Liu
+- 2025-08-29 · B · [Automating Code Quality and Security Fixes with Codex CLI on GitLab](../sources/openai-cookbook/2025-08-29-automating-code-quality-and-security-fixes-with-codex-cli-on-gitlab.txt) · OpenAI Cookbook
 - 2025-08-16 · A · [Q: How should I version and manage prompts?](../sources/hamel/2025-08-16-q-how-should-i-version-and-manage-prompts.txt) · Hamel Husain
 - 2025-07-28 · C · [Why agent infrastructure matters](../sources/langchain/2025-07-28-why-agent-infrastructure-matters.txt) · LangChain
 - 2025-07-27 · A · [Q: How do I evaluate complex multi-step workflows?](../sources/hamel/2025-07-27-q-how-do-i-evaluate-complex-multi-step-workflows.txt) · Hamel Husain
@@ -227,7 +228,6 @@
 - 2025-01-29 · B · [Introducing the LangGraph Functional API](../sources/langchain/2025-01-29-introducing-the-langgraph-functional-api.txt) · LangChain
 - 2025-01-24 · A · [Systematically Improving RAG Applications](../sources/jxnl/2025-01-24-systematically-improving-rag-applications.txt) · Jason Liu
 - 2025-01-22 · B · [Introducing Pytest and Vitest integrations for LangSmith Evaluations](../sources/langchain/2025-01-22-introducing-pytest-and-vitest-integrations-for-langsmith-evaluations.txt) · LangChain
-- 2025-01-14 · C · [How to use the Usage API and Cost API to monitor your OpenAI usage](../sources/openai-cookbook/2025-01-14-how-to-use-the-usage-api-and-cost-api-to-monitor-your-openai-usage.txt) · OpenAI Cookbook
 - 2025-01-13 · C · [Acxiom's use of LangSmith for enhanced audience segmentation](../sources/langchain/2025-01-13-acxiom-s-use-of-langsmith-for-enhanced-audience-segmentation.txt) · LangChain
 - 2024-12-19 · B · [Custom Authentication and Access Control for LangGraph Platform](../sources/langchain/2024-12-19-custom-authentication-and-access-control-for-langgraph-platform.txt) · LangChain
 - 2024-12-16 · C · [How AppFolio transformed property management workflows with Realm-X, built using LangGraph and LangSmith](../sources/langchain/2024-12-16-how-appfolio-transformed-property-management-workflows-with-realm-x-bu.txt) · LangChain

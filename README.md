@@ -19,15 +19,15 @@ An article can be in several categories. Articles still waiting for analysis are
 ## Categories
 
 - [Evaluation（评估）](categories/evaluation.md) · 469 articles
-- [Agent Architecture（Agent 架构）](categories/agent-architecture.md) · 367 articles
+- [Agent Architecture（Agent 架构）](categories/agent-architecture.md) · 366 articles
 - [Context Engineering（上下文工程）](categories/context-engineering.md) · 265 articles
-- [RAG & Retrieval（检索增强）](categories/rag-retrieval.md) · 288 articles
-- [Tools & MCP（工具与 MCP）](categories/tools-mcp.md) · 212 articles
+- [RAG & Retrieval（检索增强）](categories/rag-retrieval.md) · 289 articles
+- [Tools & MCP（工具与 MCP）](categories/tools-mcp.md) · 209 articles
 - [Coding Agents（编码 Agent）](categories/coding-agents.md) · 121 articles
 - [Browser Agents & Testing（浏览器 Agent）](categories/browser-agents-testing.md) · 16 articles
 - [Guardrails & Security（安全）](categories/guardrails-security.md) · 171 articles
 - [Observability & Production（可观测性与上线）](categories/observability-production.md) · 299 articles
-- [Cost & Latency（成本与延迟）](categories/cost-latency.md) · 175 articles
-- [LLM Fundamentals（LLM 基础）](categories/llm-fundamentals.md) · 225 articles
+- [Cost & Latency（成本与延迟）](categories/cost-latency.md) · 174 articles
+- [LLM Fundamentals（LLM 基础）](categories/llm-fundamentals.md) · 216 articles
 - [Customer Delivery / FDE（客户交付）](categories/customer-delivery-fde.md) · 95 articles
-- [Other（其他）](categories/other.md) · 410 articles
+- [Other（其他）](categories/other.md) · 416 articles
