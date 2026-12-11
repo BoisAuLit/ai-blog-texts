@@ -32,7 +32,7 @@
 - 2026-08-26 · B · [Building a company due diligence Agent with Deep Agents](../sources/langchain/2026-08-26-building-a-company-due-diligence-agent-with-deep-agents.txt) · LangChain
 - 2026-08-26 · B · [How to design an Agent for Production](../sources/langchain/2026-08-26-how-to-design-an-agent-for-production.txt) · LangChain
 - 2026-08-26 · C · [Meet Connery: An Open-Source Plugin Infrastructure for OpenGPTs and LLM apps](../sources/langchain/2026-08-26-meet-connery-an-open-source-plugin-infrastructure-for-opengpts-and-llm.txt) · LangChain
-- 2026-08-26 · A · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain
+- 2026-08-26 · B · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain
 - 2026-08-13 · A · [Controlled Agentic Commerce with AgentCore Payments](../sources/openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments.txt) · OpenAI Cookbook
 - 2026-08-11 · A · [Building monday.com Sidekick: why capable agents need more than just tools](../sources/langchain/2026-08-11-building-monday-com-sidekick-why-capable-agents-need-more-than-just-to.txt) · LangChain
 - 2026-08-05 · A · [Combining security scanners with the Agents SDK](../sources/openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook

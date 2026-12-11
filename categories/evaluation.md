@@ -97,9 +97,9 @@
 - 2026-08-26 · C · [LangChain State of AI 2023](../sources/langchain/2026-08-26-langchain-state-of-ai-2023.txt) · LangChain
 - 2026-08-26 · A · [LangSmith Engine: How We Built an Agent for Improving Agents](../sources/langchain/2026-08-26-langsmith-engine-how-we-built-an-agent-for-improving-agents.txt) · LangChain
 - 2026-08-26 · C · [Proving Agentic AI ROI in Financial Services](../sources/langchain/2026-08-26-proving-agentic-ai-roi-in-financial-services.txt) · LangChain
-- 2026-08-26 · A · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain
-- 2026-08-26 · B · [Using LangSmith to Support Fine-tuning](../sources/langchain/2026-08-26-using-langsmith-to-support-fine-tuning.txt) · LangChain
-- 2026-08-25 · C · [LangSmith Engine Improves Agent Issue Detection by 2x](../sources/langchain/2026-08-25-langsmith-engine-improves-agent-issue-detection-by-2x.txt) · LangChain
+- 2026-08-26 · B · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain
+- 2026-08-26 · C · [Using LangSmith to Support Fine-tuning](../sources/langchain/2026-08-26-using-langsmith-to-support-fine-tuning.txt) · LangChain
+- 2026-08-25 · B · [LangSmith Engine Improves Agent Issue Detection by 2x](../sources/langchain/2026-08-25-langsmith-engine-improves-agent-issue-detection-by-2x.txt) · LangChain
 - 2026-08-25 · A · [How We Build Agent Environments & Tasks](../sources/langchain/2026-08-25-how-we-build-agent-environments-tasks.txt) · LangChain
 - 2026-08-25 · A · [Building Self-Correcting Memory in OpenWiki](../sources/langchain/2026-08-25-building-self-correcting-memory-in-openwiki.txt) · LangChain
 - 2026-08-18 · C · [Introducing LangSmith Tuned Evaluators](../sources/langchain/2026-08-18-introducing-langsmith-tuned-evaluators.txt) · LangChain

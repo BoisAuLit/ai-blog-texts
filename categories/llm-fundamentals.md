@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-251 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+250 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -11,7 +11,6 @@
 - 2026-08-31 · A · [P2: Modern IR Evals For RAG](../sources/hamel/2026-08-31-p2-modern-ir-evals-for-rag.txt) · Hamel Husain
 - 2026-08-31 · A · [P3: Optimizing Retrieval with Reasoning Models](../sources/hamel/2026-08-31-p3-optimizing-retrieval-with-reasoning-models.txt) · Hamel Husain
 - 2026-08-31 · A · [P1: I don’t use RAG, I just retrieve documents](../sources/hamel/2026-08-31-p1-i-don-t-use-rag-i-just-retrieve-documents.txt) · Hamel Husain
-- 2026-08-26 · B · [Using LangSmith to Support Fine-tuning](../sources/langchain/2026-08-26-using-langsmith-to-support-fine-tuning.txt) · LangChain
 - 2026-08-14 · A · [Turn Eval Results Into a Better Model](../sources/hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain
 - 2026-08-14 · A · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
 - 2026-08-14 · C · [Open Weight Model Economics](../sources/hamel/2026-08-14-open-weight-model-economics.txt) · Hamel Husain

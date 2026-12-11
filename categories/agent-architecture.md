@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-420 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+419 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -73,10 +73,9 @@
 - 2026-08-26 · A · [LangSmith Engine: How We Built an Agent for Improving Agents](../sources/langchain/2026-08-26-langsmith-engine-how-we-built-an-agent-for-improving-agents.txt) · LangChain
 - 2026-08-26 · B · [OpenAI's Bet on a Cognitive Architecture](../sources/langchain/2026-08-26-openai-s-bet-on-a-cognitive-architecture.txt) · LangChain
 - 2026-08-26 · B · [Wiki Memory: File-Based Memory for AI Agents](../sources/langchain/2026-08-26-wiki-memory-file-based-memory-for-ai-agents.txt) · LangChain
-- 2026-08-26 · C · [Autonomous Agents & Agent Simulations](../sources/langchain/2026-08-26-autonomous-agents-agent-simulations.txt) · LangChain
-- 2026-08-26 · C · [Automating Web Research](../sources/langchain/2026-08-26-automating-web-research.txt) · LangChain
+- 2026-08-26 · B · [Autonomous Agents & Agent Simulations](../sources/langchain/2026-08-26-autonomous-agents-agent-simulations.txt) · LangChain
+- 2026-08-26 · B · [Automating Web Research](../sources/langchain/2026-08-26-automating-web-research.txt) · LangChain
 - 2026-08-26 · B · [Plan-and-Execute Agents](../sources/langchain/2026-08-26-plan-and-execute-agents.txt) · LangChain
-- 2026-08-25 · A · [How We Build Agent Environments & Tasks](../sources/langchain/2026-08-25-how-we-build-agent-environments-tasks.txt) · LangChain
 - 2026-08-25 · A · [Building Self-Correcting Memory in OpenWiki](../sources/langchain/2026-08-25-building-self-correcting-memory-in-openwiki.txt) · LangChain
 - 2026-08-24 · C · [Toyota Scales Enterprise AI with Deep Agents and LangSmith](../sources/langchain/2026-08-24-toyota-scales-enterprise-ai-with-deep-agents-and-langsmith.txt) · LangChain
 - 2026-08-17 · A · [Build a per-run spending controller with the Responses API](../sources/openai-cookbook/2026-08-17-build-a-per-run-spending-controller-with-the-responses-api.txt) · OpenAI Cookbook

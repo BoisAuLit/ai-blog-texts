@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-275 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+274 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -49,9 +49,8 @@
 - 2026-08-26 · A · [LangSmith Engine: How We Built an Agent for Improving Agents](../sources/langchain/2026-08-26-langsmith-engine-how-we-built-an-agent-for-improving-agents.txt) · LangChain
 - 2026-08-26 · B · [OpenAI's Bet on a Cognitive Architecture](../sources/langchain/2026-08-26-openai-s-bet-on-a-cognitive-architecture.txt) · LangChain
 - 2026-08-26 · B · [Wiki Memory: File-Based Memory for AI Agents](../sources/langchain/2026-08-26-wiki-memory-file-based-memory-for-ai-agents.txt) · LangChain
-- 2026-08-26 · C · [Autonomous Agents & Agent Simulations](../sources/langchain/2026-08-26-autonomous-agents-agent-simulations.txt) · LangChain
-- 2026-08-26 · A · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain
-- 2026-08-25 · A · [How We Build Agent Environments & Tasks](../sources/langchain/2026-08-25-how-we-build-agent-environments-tasks.txt) · LangChain
+- 2026-08-26 · B · [Autonomous Agents & Agent Simulations](../sources/langchain/2026-08-26-autonomous-agents-agent-simulations.txt) · LangChain
+- 2026-08-26 · B · [Plan-and-Execute Agents](../sources/langchain/2026-08-26-plan-and-execute-agents.txt) · LangChain
 - 2026-08-25 · A · [Building Self-Correcting Memory in OpenWiki](../sources/langchain/2026-08-25-building-self-correcting-memory-in-openwiki.txt) · LangChain
 - 2026-08-16 · A · [AI Product Engineering Notes](../sources/hamel/2026-08-16-ai-product-engineering-notes.txt) · Hamel Husain
 - 2026-08-14 · A · [Turn Eval Results Into a Better Model](../sources/hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain

@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-321 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+320 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -75,10 +75,9 @@
 - 2026-08-26 · B · [How Harmonic Rebuilt Scout on Deep Agents and 4x'd Retention](../sources/langchain/2026-08-26-how-harmonic-rebuilt-scout-on-deep-agents-and-4x-d-retention.txt) · LangChain
 - 2026-08-26 · A · [LangSmith Engine: How We Built an Agent for Improving Agents](../sources/langchain/2026-08-26-langsmith-engine-how-we-built-an-agent-for-improving-agents.txt) · LangChain
 - 2026-08-26 · C · [Proving Agentic AI ROI in Financial Services](../sources/langchain/2026-08-26-proving-agentic-ai-roi-in-financial-services.txt) · LangChain
-- 2026-08-26 · A · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain
-- 2026-08-26 · B · [Using LangSmith to Support Fine-tuning](../sources/langchain/2026-08-26-using-langsmith-to-support-fine-tuning.txt) · LangChain
-- 2026-08-25 · C · [LangSmith Engine Improves Agent Issue Detection by 2x](../sources/langchain/2026-08-25-langsmith-engine-improves-agent-issue-detection-by-2x.txt) · LangChain
-- 2026-08-24 · C · [Toyota Scales Enterprise AI with Deep Agents and LangSmith](../sources/langchain/2026-08-24-toyota-scales-enterprise-ai-with-deep-agents-and-langsmith.txt) · LangChain
+- 2026-08-26 · B · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain
+- 2026-08-25 · B · [LangSmith Engine Improves Agent Issue Detection by 2x](../sources/langchain/2026-08-25-langsmith-engine-improves-agent-issue-detection-by-2x.txt) · LangChain
+- 2026-08-25 · A · [How We Build Agent Environments & Tasks](../sources/langchain/2026-08-25-how-we-build-agent-environments-tasks.txt) · LangChain
 - 2026-08-20 · C · [Test Agent Changes with LangSmith Preview Builds](../sources/langchain/2026-08-20-test-agent-changes-with-langsmith-preview-builds.txt) · LangChain
 - 2026-08-18 · C · [Introducing LangSmith Tuned Evaluators](../sources/langchain/2026-08-18-introducing-langsmith-tuned-evaluators.txt) · LangChain
 - 2026-08-17 · C · [AgentCore Payments middleware for LangChain agents](../sources/langchain/2026-08-17-agentcore-payments-middleware-for-langchain-agents.txt) · LangChain

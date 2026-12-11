@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-301 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+302 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -24,10 +24,11 @@
 - 2026-08-26 · C · [Introducing Airbyte sources within LangChain](../sources/langchain/2026-08-26-introducing-airbyte-sources-within-langchain.txt) · LangChain
 - 2026-08-26 · C · [Kay x Cybersyn x LangChain: Embedding SEC Filings for RAG](../sources/langchain/2026-08-26-kay-x-cybersyn-x-langchain-embedding-sec-filings-for-rag.txt) · LangChain
 - 2026-08-26 · B · [Wiki Memory: File-Based Memory for AI Agents](../sources/langchain/2026-08-26-wiki-memory-file-based-memory-for-ai-agents.txt) · LangChain
-- 2026-08-26 · C · [Automating Web Research](../sources/langchain/2026-08-26-automating-web-research.txt) · LangChain
-- 2026-08-26 · A · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain
+- 2026-08-26 · B · [Autonomous Agents & Agent Simulations](../sources/langchain/2026-08-26-autonomous-agents-agent-simulations.txt) · LangChain
+- 2026-08-26 · B · [Automating Web Research](../sources/langchain/2026-08-26-automating-web-research.txt) · LangChain
+- 2026-08-26 · B · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain
 - 2026-08-26 · C · [Making Data Ingestion Production Ready: a LangChain-Powered Airbyte Destination](../sources/langchain/2026-08-26-making-data-ingestion-production-ready-a-langchain-powered-airbyte-des.txt) · LangChain
-- 2026-08-26 · C · [Retrieval](../sources/langchain/2026-08-26-retrieval.txt) · LangChain
+- 2026-08-26 · B · [Retrieval](../sources/langchain/2026-08-26-retrieval.txt) · LangChain
 - 2026-08-26 · C · [Timescale Vector x LangChain: Making PostgreSQL A Better Vector Database for AI Applications](../sources/langchain/2026-08-26-timescale-vector-x-langchain-making-postgresql-a-better-vector-databas.txt) · LangChain
 - 2026-08-25 · A · [Building Self-Correcting Memory in OpenWiki](../sources/langchain/2026-08-25-building-self-correcting-memory-in-openwiki.txt) · LangChain
 - 2026-08-24 · C · [Toyota Scales Enterprise AI with Deep Agents and LangSmith](../sources/langchain/2026-08-24-toyota-scales-enterprise-ai-with-deep-agents-and-langsmith.txt) · LangChain
