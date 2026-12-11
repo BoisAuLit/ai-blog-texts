@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-167 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+161 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -134,9 +134,7 @@
 - 2017-07-08 · C · [Predict Stock Prices Using RNN: Part 1](../sources/lilianweng/2017-07-08-predict-stock-prices-using-rnn-part-1.txt) · Lilian Weng
 - 2017-06-21 · C · [An Overview of Deep Learning for Curious People](../sources/lilianweng/2017-06-21-an-overview-of-deep-learning-for-curious-people.txt) · Lilian Weng
 - undated · C · [Addressing transcription misspellings: prompt vs post-processing](../sources/openai-cookbook/undated-addressing-transcription-misspellings-prompt-vs-post-processing.txt) · OpenAI Cookbook
-- undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
 - undated · C · [Classification using embeddings](../sources/openai-cookbook/undated-classification-using-embeddings.txt) · OpenAI Cookbook
-- undated · C · [Comparing Speech-to-Text Methods with the OpenAI API](../sources/openai-cookbook/undated-comparing-speech-to-text-methods-with-the-openai-api.txt) · OpenAI Cookbook
 - undated · B · [Data Extraction and Transformation in ELT Workflows using GPT-4o as an OCR Alternative](../sources/openai-cookbook/undated-data-extraction-and-transformation-in-elt-workflows-using-gpt-4o-as-an.txt) · OpenAI Cookbook
 - undated · B · [Enhance your prompts with meta prompting](../sources/openai-cookbook/undated-enhance-your-prompts-with-meta-prompting.txt) · OpenAI Cookbook
 - undated · C · [Fine-tuning OpenAI models with Weights & Biases](../sources/openai-cookbook/undated-fine-tuning-openai-models-with-weights-biases.txt) · OpenAI Cookbook
@@ -148,24 +146,20 @@
 - undated · B · [How to make your completions outputs consistent with the new seed parameter](../sources/openai-cookbook/undated-how-to-make-your-completions-outputs-consistent-with-the-new-seed-para.txt) · OpenAI Cookbook
 - undated · C · [How to work with large language models](../sources/openai-cookbook/undated-how-to-work-with-large-language-models.txt) · OpenAI Cookbook
 - undated · C · [Introduction to GPT-4o and GPT-4o mini](../sources/openai-cookbook/undated-introduction-to-gpt-4o-and-gpt-4o-mini.txt) · OpenAI Cookbook
-- undated · A · [Introduction to Structured Outputs](../sources/openai-cookbook/undated-introduction-to-structured-outputs.txt) · OpenAI Cookbook
+- undated · B · [Introduction to Structured Outputs](../sources/openai-cookbook/undated-introduction-to-structured-outputs.txt) · OpenAI Cookbook
 - undated · C · [Multi-Language One-Way Translation with the Realtime API](../sources/openai-cookbook/undated-multi-language-one-way-translation-with-the-realtime-api.txt) · OpenAI Cookbook
 - undated · B · [Multiclass Classification for Transactions](../sources/openai-cookbook/undated-multiclass-classification-for-transactions.txt) · OpenAI Cookbook
 - undated · C · [Philosophy with vector embeddings, OpenAI and Cassandra / Astra DB](../sources/openai-cookbook/undated-philosophy-with-vector-embeddings-openai-and-cassandra-astra-db.txt) · OpenAI Cookbook
 - undated · B · [Prompt Migration Guide](../sources/openai-cookbook/undated-prompt-migration-guide.txt) · OpenAI Cookbook
 - undated · B · [Redis as a context store with Chat Completions](../sources/openai-cookbook/undated-redis-as-a-context-store-with-chat-completions.txt) · OpenAI Cookbook
 - undated · C · [Regression using the embeddings](../sources/openai-cookbook/undated-regression-using-the-embeddings.txt) · OpenAI Cookbook
-- undated · B · [Search reranking with cross-encoders](../sources/openai-cookbook/undated-search-reranking-with-cross-encoders.txt) · OpenAI Cookbook
 - undated · B · [Semantic search with Pinecone and OpenAI](../sources/openai-cookbook/undated-semantic-search-with-pinecone-and-openai.txt) · OpenAI Cookbook
-- undated · B · [Semantic text search using embeddings](../sources/openai-cookbook/undated-semantic-text-search-using-embeddings.txt) · OpenAI Cookbook
 - undated · B · [Synthetic data generation (Part 1)](../sources/openai-cookbook/undated-synthetic-data-generation-part-1.txt) · OpenAI Cookbook
 - undated · B · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
 - undated · C · [Translate a book writen in LaTeX from Slovenian into English](../sources/openai-cookbook/undated-translate-a-book-writen-in-latex-from-slovenian-into-english.txt) · OpenAI Cookbook
 - undated · C · [Unit test writing using a multi-step prompt with legacy Completions](../sources/openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt-with-legacy-completions.txt) · OpenAI Cookbook
 - undated · C · [User and product embeddings](../sources/openai-cookbook/undated-user-and-product-embeddings.txt) · OpenAI Cookbook
 - undated · C · [Using chained calls for o1 structured outputs](../sources/openai-cookbook/undated-using-chained-calls-for-o1-structured-outputs.txt) · OpenAI Cookbook
-- undated · C · [Using GPT4o mini to tag and caption images](../sources/openai-cookbook/undated-using-gpt4o-mini-to-tag-and-caption-images.txt) · OpenAI Cookbook
 - undated · A · [Using logprobs](../sources/openai-cookbook/undated-using-logprobs.txt) · OpenAI Cookbook
-- undated · C · [Web Search and States with Responses API](../sources/openai-cookbook/undated-web-search-and-states-with-responses-api.txt) · OpenAI Cookbook
 - undated · C · [Whisper prompting guide](../sources/openai-cookbook/undated-whisper-prompting-guide.txt) · OpenAI Cookbook
 - undated · C · [Zero-shot classification with embeddings](../sources/openai-cookbook/undated-zero-shot-classification-with-embeddings.txt) · OpenAI Cookbook

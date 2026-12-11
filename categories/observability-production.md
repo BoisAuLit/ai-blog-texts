@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-297 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+298 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -298,4 +298,5 @@
 - undated · B · [How to run gpt-oss with vLLM](../sources/openai-cookbook/undated-how-to-run-gpt-oss-with-vllm.txt) · OpenAI Cookbook
 - undated · B · [Multi-Agent Portfolio Collaboration with OpenAI Agents SDK](../sources/openai-cookbook/undated-multi-agent-portfolio-collaboration-with-openai-agents-sdk.txt) · OpenAI Cookbook
 - undated · C · [OpenAI API Monitoring with Weights & Biases Weave](../sources/openai-cookbook/undated-openai-api-monitoring-with-weights-biases-weave.txt) · OpenAI Cookbook
+- undated · A · [Selecting a Model Based on Stripe Conversion – A Practical Eval for Startups](../sources/openai-cookbook/undated-selecting-a-model-based-on-stripe-conversion-a-practical-eval-for-star.txt) · OpenAI Cookbook
 - undated · A · [Self-Evolving Agents - A Cookbook for Autonomous Agent Retraining](../sources/openai-cookbook/undated-self-evolving-agents-a-cookbook-for-autonomous-agent-retraining.txt) · OpenAI Cookbook

@@ -230,7 +230,7 @@
 - undated · C · [Kusto as a vector database](../sources/openai-cookbook/undated-kusto-as-a-vector-database.txt) · OpenAI Cookbook
 - undated · C · [Long document content extraction](../sources/openai-cookbook/undated-long-document-content-extraction.txt) · OpenAI Cookbook
 - undated · B · [MCP-Powered Agentic Voice Framework](../sources/openai-cookbook/undated-mcp-powered-agentic-voice-framework.txt) · OpenAI Cookbook
-- undated · B · [Multi-Tool Orchestration with RAG approach using OpenAI's Responses API](../sources/openai-cookbook/undated-multi-tool-orchestration-with-rag-approach-using-openai-s-responses-ap.txt) · OpenAI Cookbook
+- undated · C · [Multi-Tool Orchestration with RAG approach using OpenAI's Responses API](../sources/openai-cookbook/undated-multi-tool-orchestration-with-rag-approach-using-openai-s-responses-ap.txt) · OpenAI Cookbook
 - undated · C · [Neon as a vector database](../sources/openai-cookbook/undated-neon-as-a-vector-database.txt) · OpenAI Cookbook
 - undated · B · [Optimizing Retrieval-Augmented Generation using GPT-4o Vision Modality](../sources/openai-cookbook/undated-optimizing-retrieval-augmented-generation-using-gpt-4o-vision-modality.txt) · OpenAI Cookbook
 - undated · B · [Philosophy with vector embeddings, OpenAI and Cassandra / Astra DB](../sources/openai-cookbook/undated-philosophy-with-vector-embeddings-openai-and-cassandra-astra-db-1468.txt) · OpenAI Cookbook
@@ -260,7 +260,7 @@
 - undated · B · [Semantic search using Supabase Vector](../sources/openai-cookbook/undated-semantic-search-using-supabase-vector.txt) · OpenAI Cookbook
 - undated · B · [Semantic search with Pinecone and OpenAI](../sources/openai-cookbook/undated-semantic-search-with-pinecone-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Semantic search with SingleStoreDB](../sources/openai-cookbook/undated-semantic-search-with-singlestoredb.txt) · OpenAI Cookbook
-- undated · B · [Semantic text search using embeddings](../sources/openai-cookbook/undated-semantic-text-search-using-embeddings.txt) · OpenAI Cookbook
+- undated · C · [Semantic text search using embeddings](../sources/openai-cookbook/undated-semantic-text-search-using-embeddings.txt) · OpenAI Cookbook
 - undated · B · [Supabase Vector Database](../sources/openai-cookbook/undated-supabase-vector-database.txt) · OpenAI Cookbook
 - undated · C · [Typesense](../sources/openai-cookbook/undated-typesense.txt) · OpenAI Cookbook
 - undated · C · [Use cases for embeddings](../sources/openai-cookbook/undated-use-cases-for-embeddings.txt) · OpenAI Cookbook

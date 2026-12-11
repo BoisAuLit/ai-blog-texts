@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-161 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+162 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -139,7 +139,7 @@
 - 2021-01-10 · C · [Real-time Machine Learning For Recommendations](../sources/eugeneyan/2021-01-10-real-time-machine-learning-for-recommendations.txt) · Eugene Yan
 - 2020-06-28 · C · [My Notes From Spark+AI Summit 2020 (Application-Agnostic Talks)](../sources/eugeneyan/2020-06-28-my-notes-from-spark-ai-summit-2020-application-agnostic-talks.txt) · Eugene Yan
 - undated · B · [Batch processing with the Batch API](../sources/openai-cookbook/undated-batch-processing-with-the-batch-api.txt) · OpenAI Cookbook
-- undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
+- undated · B · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
 - undated · B · [Context Summarization with Realtime API](../sources/openai-cookbook/undated-context-summarization-with-realtime-api.txt) · OpenAI Cookbook
 - undated · S · [Eval Driven System Design - From Prototype to Production](../sources/openai-cookbook/undated-eval-driven-system-design-from-prototype-to-production.txt) · OpenAI Cookbook
 - undated · B · [GPT-5 New Params and Tools](../sources/openai-cookbook/undated-gpt-5-new-params-and-tools.txt) · OpenAI Cookbook
@@ -159,6 +159,7 @@
 - undated · B · [Practical guide to data-intensive apps with the Realtime API](../sources/openai-cookbook/undated-practical-guide-to-data-intensive-apps-with-the-realtime-api.txt) · OpenAI Cookbook
 - undated · B · [Prompt Caching 101](../sources/openai-cookbook/undated-prompt-caching-101.txt) · OpenAI Cookbook
 - undated · B · [Prompt Caching 201](../sources/openai-cookbook/undated-prompt-caching-201.txt) · OpenAI Cookbook
+- undated · B · [Search reranking with cross-encoders](../sources/openai-cookbook/undated-search-reranking-with-cross-encoders.txt) · OpenAI Cookbook
 - undated · A · [Selecting a Model Based on Stripe Conversion – A Practical Eval for Startups](../sources/openai-cookbook/undated-selecting-a-model-based-on-stripe-conversion-a-practical-eval-for-star.txt) · OpenAI Cookbook
 - undated · B · [Summarizing Long Documents](../sources/openai-cookbook/undated-summarizing-long-documents.txt) · OpenAI Cookbook
 - undated · B · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook

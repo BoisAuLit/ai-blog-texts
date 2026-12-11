@@ -1,6 +1,6 @@
 # Other（其他）
 
-427 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+428 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -400,6 +400,7 @@
 - undated · C · [Azure Chat Completions example (preview)](../sources/openai-cookbook/undated-azure-chat-completions-example-preview.txt) · OpenAI Cookbook
 - undated · C · [Azure embeddings example](../sources/openai-cookbook/undated-azure-embeddings-example.txt) · OpenAI Cookbook
 - undated · C · [Cassandra / Astra DB](../sources/openai-cookbook/undated-cassandra-astra-db.txt) · OpenAI Cookbook
+- undated · C · [Comparing Speech-to-Text Methods with the OpenAI API](../sources/openai-cookbook/undated-comparing-speech-to-text-methods-with-the-openai-api.txt) · OpenAI Cookbook
 - undated · C · [Creating slides with the Assistants API and DALL·E 3](../sources/openai-cookbook/undated-creating-slides-with-the-assistants-api-and-dall-e-3.txt) · OpenAI Cookbook
 - undated · C · [Data preparation and analysis for chat model fine-tuning](../sources/openai-cookbook/undated-data-preparation-and-analysis-for-chat-model-fine-tuning.txt) · OpenAI Cookbook
 - undated · C · [ElatoAI - Realtime Speech AI Agents for ESP32 on Arduino](../sources/openai-cookbook/undated-elatoai-realtime-speech-ai-agents-for-esp32-on-arduino.txt) · OpenAI Cookbook

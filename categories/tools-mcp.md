@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-200 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+201 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -133,7 +133,7 @@
 - undated · B · [Automating Dispute Management with Agents SDK and Stripe API](../sources/openai-cookbook/undated-automating-dispute-management-with-agents-sdk-and-stripe-api.txt) · OpenAI Cookbook
 - undated · B · [Azure AI Search with Azure Functions and GPT Actions in ChatGPT](../sources/openai-cookbook/undated-azure-ai-search-with-azure-functions-and-gpt-actions-in-chatgpt.txt) · OpenAI Cookbook
 - undated · C · [Azure functions example](../sources/openai-cookbook/undated-azure-functions-example.txt) · OpenAI Cookbook
-- undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
+- undated · B · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
 - undated · B · [Build a coding agent with GPT 5.1](../sources/openai-cookbook/undated-build-a-coding-agent-with-gpt-5-1.txt) · OpenAI Cookbook
 - undated · B · [Build Code Review with the Codex SDK](../sources/openai-cookbook/undated-build-code-review-with-the-codex-sdk.txt) · OpenAI Cookbook
 - undated · B · [Build Your Own Code Interpreter - Dynamic Tool Generation and Execution With o3-mini](../sources/openai-cookbook/undated-build-your-own-code-interpreter-dynamic-tool-generation-and-execution.txt) · OpenAI Cookbook
@@ -146,6 +146,7 @@
 - undated · B · [Deep Research API with the Agents SDK](../sources/openai-cookbook/undated-deep-research-api-with-the-agents-sdk.txt) · OpenAI Cookbook
 - undated · B · [Evals API Use-case - MCP Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-mcp-evaluation.txt) · OpenAI Cookbook
 - undated · B · [Evals API Use-case - Tools Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-tools-evaluation.txt) · OpenAI Cookbook
+- undated · B · [Financial document analysis with LlamaIndex](../sources/openai-cookbook/undated-financial-document-analysis-with-llamaindex.txt) · OpenAI Cookbook
 - undated · B · [Fine tuning for function calling](../sources/openai-cookbook/undated-fine-tuning-for-function-calling.txt) · OpenAI Cookbook
 - undated · C · [Function calling for nearby places: Leveraging the Google Places API and customer profiles](../sources/openai-cookbook/undated-function-calling-for-nearby-places-leveraging-the-google-places-api-an.txt) · OpenAI Cookbook
 - undated · B · [Function calling with an OpenAPI specification](../sources/openai-cookbook/undated-function-calling-with-an-openapi-specification.txt) · OpenAI Cookbook
@@ -187,10 +188,10 @@
 - undated · B · [How to run gpt-oss with vLLM](../sources/openai-cookbook/undated-how-to-run-gpt-oss-with-vllm.txt) · OpenAI Cookbook
 - undated · B · [How to use functions with a knowledge base](../sources/openai-cookbook/undated-how-to-use-functions-with-a-knowledge-base.txt) · OpenAI Cookbook
 - undated · B · [Introduction to deep research in the OpenAI API](../sources/openai-cookbook/undated-introduction-to-deep-research-in-the-openai-api.txt) · OpenAI Cookbook
-- undated · A · [Introduction to Structured Outputs](../sources/openai-cookbook/undated-introduction-to-structured-outputs.txt) · OpenAI Cookbook
+- undated · B · [Introduction to Structured Outputs](../sources/openai-cookbook/undated-introduction-to-structured-outputs.txt) · OpenAI Cookbook
 - undated · B · [MCP-Powered Agentic Voice Framework](../sources/openai-cookbook/undated-mcp-powered-agentic-voice-framework.txt) · OpenAI Cookbook
 - undated · B · [Multi-Agent Portfolio Collaboration with OpenAI Agents SDK](../sources/openai-cookbook/undated-multi-agent-portfolio-collaboration-with-openai-agents-sdk.txt) · OpenAI Cookbook
-- undated · B · [Multi-Tool Orchestration with RAG approach using OpenAI's Responses API](../sources/openai-cookbook/undated-multi-tool-orchestration-with-rag-approach-using-openai-s-responses-ap.txt) · OpenAI Cookbook
+- undated · C · [Multi-Tool Orchestration with RAG approach using OpenAI's Responses API](../sources/openai-cookbook/undated-multi-tool-orchestration-with-rag-approach-using-openai-s-responses-ap.txt) · OpenAI Cookbook
 - undated · C · [Named Entity Recognition to Enrich Text](../sources/openai-cookbook/undated-named-entity-recognition-to-enrich-text.txt) · OpenAI Cookbook
 - undated · B · [o3/o4-mini Function Calling Guide](../sources/openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
 - undated · A · [Orchestrating Agents: Routines and Handoffs](../sources/openai-cookbook/undated-orchestrating-agents-routines-and-handoffs.txt) · OpenAI Cookbook
@@ -201,4 +202,4 @@
 - undated · B · [Using GPT4 Vision with Function Calling](../sources/openai-cookbook/undated-using-gpt4-vision-with-function-calling.txt) · OpenAI Cookbook
 - undated · B · [Using reasoning for routine generation](../sources/openai-cookbook/undated-using-reasoning-for-routine-generation.txt) · OpenAI Cookbook
 - undated · A · [Using tool required for customer service](../sources/openai-cookbook/undated-using-tool-required-for-customer-service.txt) · OpenAI Cookbook
-- undated · C · [Web Search and States with Responses API](../sources/openai-cookbook/undated-web-search-and-states-with-responses-api.txt) · OpenAI Cookbook
+- undated · B · [Web Search and States with Responses API](../sources/openai-cookbook/undated-web-search-and-states-with-responses-api.txt) · OpenAI Cookbook
