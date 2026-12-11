@@ -84,17 +84,17 @@
 - 2026-08-14 · B · [Evals for Data Agents](../sources/hamel/2026-08-14-evals-for-data-agents.txt) · Hamel Husain
 - 2026-08-14 · A · [How to Improve Search Agents](../sources/hamel/2026-08-14-how-to-improve-search-agents.txt) · Hamel Husain
 - 2026-08-13 · A · [Controlled Agentic Commerce with AgentCore Payments](../sources/openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments.txt) · OpenAI Cookbook
-- 2026-08-12 · C · [Why managed agents are the next big thing in agent building](../sources/langchain/2026-08-12-why-managed-agents-are-the-next-big-thing-in-agent-building.txt) · LangChain
+- 2026-08-12 · B · [Why managed agents are the next big thing in agent building](../sources/langchain/2026-08-12-why-managed-agents-are-the-next-big-thing-in-agent-building.txt) · LangChain
 - 2026-08-11 · A · [How many of your agent's calls actually need a frontier model?](../sources/langchain/2026-08-11-how-many-of-your-agent-s-calls-actually-need-a-frontier-model.txt) · LangChain
 - 2026-08-11 · A · [Building monday.com Sidekick: why capable agents need more than just tools](../sources/langchain/2026-08-11-building-monday-com-sidekick-why-capable-agents-need-more-than-just-to.txt) · LangChain
 - 2026-08-10 · A · [Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-08-10-build-a-prior-authorization-review-assistant-with-the-openai-agents-sd.txt) · OpenAI Cookbook
-- 2026-08-07 · C · [Managed Deep Agents is now in public beta](../sources/langchain/2026-08-07-managed-deep-agents-is-now-in-public-beta.txt) · LangChain
+- 2026-08-07 · B · [Managed Deep Agents is now in public beta](../sources/langchain/2026-08-07-managed-deep-agents-is-now-in-public-beta.txt) · LangChain
 - 2026-08-06 · C · [Deep Agents vs LangChain vs LangGraph](../sources/langchain/2026-08-06-deep-agents-vs-langchain-vs-langgraph.txt) · LangChain
 - 2026-08-05 · A · [How we built an autonomous SRE agent for Kubernetes](../sources/langchain/2026-08-05-how-we-built-an-autonomous-sre-agent-for-kubernetes.txt) · LangChain
 - 2026-08-05 · A · [Combining security scanners with the Agents SDK](../sources/openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook
 - 2026-08-04 · A · [How to Evaluate Voice Agents with LangSmith](../sources/langchain/2026-08-04-how-to-evaluate-voice-agents-with-langsmith.txt) · LangChain
 - 2026-08-04 · A · [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](../sources/langchain/2026-08-04-customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone.txt) · LangChain
-- 2026-08-03 · A · [How Stripe Built Kai on Deep Agents in 1 Week](../sources/langchain/2026-08-03-how-stripe-built-kai-on-deep-agents-in-1-week.txt) · LangChain
+- 2026-08-03 · B · [How Stripe Built Kai on Deep Agents in 1 Week](../sources/langchain/2026-08-03-how-stripe-built-kai-on-deep-agents-in-1-week.txt) · LangChain
 - 2026-08-03 · A · [Iterating Development Workflows with Codex](../sources/openai-cookbook/2026-08-03-iterating-development-workflows-with-codex.txt) · OpenAI Cookbook
 - 2026-08-01 · A · [What is an AI agent?](../sources/langchain/2026-08-01-what-is-an-ai-agent.txt) · LangChain
 - 2026-07-29 · A · [Deep Agents v0.7](../sources/langchain/2026-07-29-deep-agents-v0-7.txt) · LangChain

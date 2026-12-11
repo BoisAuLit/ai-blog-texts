@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-302 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+301 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -38,7 +38,6 @@
 - 2026-08-14 · A · [How to Choose an OCR Model](../sources/hamel/2026-08-14-how-to-choose-an-ocr-model.txt) · Hamel Husain
 - 2026-08-14 · A · [How to Optimize Retrieval Embeddings](../sources/hamel/2026-08-14-how-to-optimize-retrieval-embeddings.txt) · Hamel Husain
 - 2026-08-10 · A · [Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-08-10-build-a-prior-authorization-review-assistant-with-the-openai-agents-sd.txt) · OpenAI Cookbook
-- 2026-08-04 · A · [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](../sources/langchain/2026-08-04-customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone.txt) · LangChain
 - 2026-07-28 · A · [How LangChain Built an Agent-First Data Stack](../sources/langchain/2026-07-28-how-langchain-built-an-agent-first-data-stack.txt) · LangChain
 - 2026-07-20 · B · [LangChain DocumentLoaders](../sources/hamel/2026-07-20-langchain-documentloaders.txt) · Hamel Husain
 - 2026-07-16 · B · [OpenWiki 0.2 brings OKF to codebase documentation](../sources/langchain/2026-07-16-openwiki-0-2-brings-okf-to-codebase-documentation.txt) · LangChain

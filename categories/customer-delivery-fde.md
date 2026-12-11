@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-83 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+84 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -21,6 +21,7 @@
 - 2026-08-26 · B · [How Podium optimized agent behavior and reduced engineering intervention by 90% with LangSmith](../sources/langchain/2026-08-26-how-podium-optimized-agent-behavior-and-reduced-engineering-interventi.txt) · LangChain
 - 2026-08-26 · B · [Building a company due diligence Agent with Deep Agents](../sources/langchain/2026-08-26-building-a-company-due-diligence-agent-with-deep-agents.txt) · LangChain
 - 2026-08-26 · C · [Proving Agentic AI ROI in Financial Services](../sources/langchain/2026-08-26-proving-agentic-ai-roi-in-financial-services.txt) · LangChain
+- 2026-08-12 · C · [LangSmith BYOC on AWS is generally available](../sources/langchain/2026-08-12-langsmith-byoc-on-aws-is-generally-available.txt) · LangChain
 - 2026-08-04 · A · [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](../sources/langchain/2026-08-04-customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone.txt) · LangChain
 - 2026-07-28 · A · [How LangChain Built an Agent-First Data Stack](../sources/langchain/2026-07-28-how-langchain-built-an-agent-first-data-stack.txt) · LangChain
 - 2026-07-22 · C · [7 Best AI Agents for Customer Service in 2026: Reviewed and Compared](../sources/manus/2026-07-22-7-best-ai-agents-for-customer-service-in-2026-reviewed-and-compared.txt) · Manus

@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-274 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+275 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -56,9 +56,10 @@
 - 2026-08-14 · A · [Turn Eval Results Into a Better Model](../sources/hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain
 - 2026-08-14 · C · [Steer AI Writing With Footnotes for Agents](../sources/hamel/2026-08-14-steer-ai-writing-with-footnotes-for-agents.txt) · Hamel Husain
 - 2026-08-14 · A · [How to Choose an OCR Model](../sources/hamel/2026-08-14-how-to-choose-an-ocr-model.txt) · Hamel Husain
+- 2026-08-12 · B · [Why managed agents are the next big thing in agent building](../sources/langchain/2026-08-12-why-managed-agents-are-the-next-big-thing-in-agent-building.txt) · LangChain
 - 2026-08-11 · A · [Building monday.com Sidekick: why capable agents need more than just tools](../sources/langchain/2026-08-11-building-monday-com-sidekick-why-capable-agents-need-more-than-just-to.txt) · LangChain
 - 2026-08-06 · C · [Deep Agents vs LangChain vs LangGraph](../sources/langchain/2026-08-06-deep-agents-vs-langchain-vs-langgraph.txt) · LangChain
-- 2026-08-03 · A · [How Stripe Built Kai on Deep Agents in 1 Week](../sources/langchain/2026-08-03-how-stripe-built-kai-on-deep-agents-in-1-week.txt) · LangChain
+- 2026-08-03 · B · [How Stripe Built Kai on Deep Agents in 1 Week](../sources/langchain/2026-08-03-how-stripe-built-kai-on-deep-agents-in-1-week.txt) · LangChain
 - 2026-08-03 · A · [Iterating Development Workflows with Codex](../sources/openai-cookbook/2026-08-03-iterating-development-workflows-with-codex.txt) · OpenAI Cookbook
 - 2026-07-31 · A · [Evaluating code review agents with ReviewBench](../sources/langchain/2026-07-31-evaluating-code-review-agents-with-reviewbench.txt) · LangChain
 - 2026-07-29 · A · [Deep Agents v0.7](../sources/langchain/2026-07-29-deep-agents-v0-7.txt) · LangChain

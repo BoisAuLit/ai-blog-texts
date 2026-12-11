@@ -102,8 +102,8 @@
 - 2026-08-25 · B · [LangSmith Engine Improves Agent Issue Detection by 2x](../sources/langchain/2026-08-25-langsmith-engine-improves-agent-issue-detection-by-2x.txt) · LangChain
 - 2026-08-25 · A · [How We Build Agent Environments & Tasks](../sources/langchain/2026-08-25-how-we-build-agent-environments-tasks.txt) · LangChain
 - 2026-08-25 · A · [Building Self-Correcting Memory in OpenWiki](../sources/langchain/2026-08-25-building-self-correcting-memory-in-openwiki.txt) · LangChain
-- 2026-08-18 · C · [Introducing LangSmith Tuned Evaluators](../sources/langchain/2026-08-18-introducing-langsmith-tuned-evaluators.txt) · LangChain
-- 2026-08-17 · C · [AgentCore Payments middleware for LangChain agents](../sources/langchain/2026-08-17-agentcore-payments-middleware-for-langchain-agents.txt) · LangChain
+- 2026-08-18 · B · [Introducing LangSmith Tuned Evaluators](../sources/langchain/2026-08-18-introducing-langsmith-tuned-evaluators.txt) · LangChain
+- 2026-08-17 · B · [AgentCore Payments middleware for LangChain agents](../sources/langchain/2026-08-17-agentcore-payments-middleware-for-langchain-agents.txt) · LangChain
 - 2026-08-16 · A · [AI Product Engineering Notes](../sources/hamel/2026-08-16-ai-product-engineering-notes.txt) · Hamel Husain
 - 2026-08-16 · A · [Automating Error Analysis](../sources/hamel/2026-08-16-automating-error-analysis.txt) · Hamel Husain
 - 2026-08-14 · A · [Turn Eval Results Into a Better Model](../sources/hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain
@@ -115,7 +115,7 @@
 - 2026-08-12 · A · [Case Study: Putting Evals Into Production](../sources/hamel/2026-08-12-case-study-putting-evals-into-production.txt) · Hamel Husain
 - 2026-08-11 · A · [How many of your agent's calls actually need a frontier model?](../sources/langchain/2026-08-11-how-many-of-your-agent-s-calls-actually-need-a-frontier-model.txt) · LangChain
 - 2026-08-10 · A · [Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-08-10-build-a-prior-authorization-review-assistant-with-the-openai-agents-sd.txt) · OpenAI Cookbook
-- 2026-08-07 · C · [Managed Deep Agents is now in public beta](../sources/langchain/2026-08-07-managed-deep-agents-is-now-in-public-beta.txt) · LangChain
+- 2026-08-07 · B · [Managed Deep Agents is now in public beta](../sources/langchain/2026-08-07-managed-deep-agents-is-now-in-public-beta.txt) · LangChain
 - 2026-08-05 · A · [How we built an autonomous SRE agent for Kubernetes](../sources/langchain/2026-08-05-how-we-built-an-autonomous-sre-agent-for-kubernetes.txt) · LangChain
 - 2026-08-05 · A · [Combining security scanners with the Agents SDK](../sources/openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook
 - 2026-08-04 · A · [How to Evaluate Voice Agents with LangSmith](../sources/langchain/2026-08-04-how-to-evaluate-voice-agents-with-langsmith.txt) · LangChain
