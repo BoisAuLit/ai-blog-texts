@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-477 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+478 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -413,7 +413,8 @@
 - 2021-05-02 · B · [The Metagame of Applying Machine Learning](../sources/eugeneyan/2021-05-02-the-metagame-of-applying-machine-learning.txt) · Eugene Yan
 - 2021-03-21 · B · [Reducing Toxicity in Language Models](../sources/lilianweng/2021-03-21-reducing-toxicity-in-language-models.txt) · Lilian Weng
 - 2021-03-07 · A · [How to Write Design Docs for Machine Learning Systems](../sources/eugeneyan/2021-03-07-how-to-write-design-docs-for-machine-learning-systems.txt) · Eugene Yan
-- 2020-10-29 · A · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
+- 2021-01-02 · B · [Controllable Neural Text Generation](../sources/lilianweng/2021-01-02-controllable-neural-text-generation.txt) · Lilian Weng
+- 2020-10-29 · B · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
 - 2020-09-27 · B · [RecSys 2020: Takeaways and Notable Papers](../sources/eugeneyan/2020-09-27-recsys-2020-takeaways-and-notable-papers.txt) · Eugene Yan
 - 2020-09-06 · B · [How to Test Machine Learning Code and Systems](../sources/eugeneyan/2020-09-06-how-to-test-machine-learning-code-and-systems.txt) · Eugene Yan
 - 2020-07-19 · B · [Why You Need to Follow Up After Your Data Science Project](../sources/eugeneyan/2020-07-19-why-you-need-to-follow-up-after-your-data-science-project.txt) · Eugene Yan

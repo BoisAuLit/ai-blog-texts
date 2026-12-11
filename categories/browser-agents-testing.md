@@ -1,6 +1,6 @@
 # Browser Agents & Testing（浏览器 Agent）
 
-16 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+17 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-03 · A · [How We Optimized Browser Use for Deep Agents](../sources/langchain/2026-11-03-how-we-optimized-browser-use-for-deep-agents.txt) · LangChain
@@ -18,3 +18,4 @@
 - 2025-11-26 · S · [Effective harnesses for long-running agents](../sources/anthropic/2025-11-26-effective-harnesses-for-long-running-agents.txt) · Anthropic Engineering
 - 2025-11-18 · C · [Introducing Manus Browser Operator](../sources/manus/2025-11-18-introducing-manus-browser-operator.txt) · Manus
 - 2024-11-26 · C · [How Airtop built web-automation for AI agents powered by the LangChain ecosystem](../sources/langchain/2024-11-26-how-airtop-built-web-automation-for-ai-agents-powered-by-the-langchain.txt) · LangChain
+- 2020-06-07 · B · [Exploration Strategies in Deep Reinforcement Learning](../sources/lilianweng/2020-06-07-exploration-strategies-in-deep-reinforcement-learning.txt) · Lilian Weng

@@ -179,10 +179,10 @@
 - 2022-04-17 · B · [How to Measure and Mitigate Position Bias](../sources/eugeneyan/2022-04-17-how-to-measure-and-mitigate-position-bias.txt) · Eugene Yan
 - 2021-07-20 · B · [Mailbag: How to Bootstrap Labels for Relevant Docs in Search](../sources/eugeneyan/2021-07-20-mailbag-how-to-bootstrap-labels-for-relevant-docs-in-search.txt) · Eugene Yan
 - 2021-06-27 · B · [System Design for Recommendations and Search](../sources/eugeneyan/2021-06-27-system-design-for-recommendations-and-search.txt) · Eugene Yan
-- 2021-05-31 · A · [Contrastive Representation Learning](../sources/lilianweng/2021-05-31-contrastive-representation-learning.txt) · Lilian Weng
+- 2021-05-31 · B · [Contrastive Representation Learning](../sources/lilianweng/2021-05-31-contrastive-representation-learning.txt) · Lilian Weng
 - 2021-04-25 · B · [Search: Query Matching via Lexical, Graph, and Embedding Methods](../sources/eugeneyan/2021-04-25-search-query-matching-via-lexical-graph-and-embedding-methods.txt) · Eugene Yan
 - 2021-01-10 · B · [Real-time Machine Learning For Recommendations](../sources/eugeneyan/2021-01-10-real-time-machine-learning-for-recommendations.txt) · Eugene Yan
-- 2020-10-29 · A · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
+- 2020-10-29 · B · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
 - 2017-10-15 · C · [Learning Word Embedding](../sources/lilianweng/2017-10-15-learning-word-embedding.txt) · Lilian Weng
 - undated · B · [Azure AI Search as a vector database for OpenAI embeddings](../sources/openai-cookbook/undated-azure-ai-search-as-a-vector-database-for-openai-embeddings.txt) · OpenAI Cookbook
 - undated · B · [Azure AI Search with Azure Functions and GPT Actions in ChatGPT](../sources/openai-cookbook/undated-azure-ai-search-with-azure-functions-and-gpt-actions-in-chatgpt.txt) · OpenAI Cookbook

@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-83 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+76 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
 - 2026-08-14 · B · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
@@ -35,19 +35,12 @@
 - 2022-06-09 · C · [Generalized Visual Language Models](../sources/lilianweng/2022-06-09-generalized-visual-language-models.txt) · Lilian Weng
 - 2022-04-15 · B · [Learning with not Enough Data Part 3: Data Generation](../sources/lilianweng/2022-04-15-learning-with-not-enough-data-part-3-data-generation.txt) · Lilian Weng
 - 2021-12-05 · C · [Learning with not Enough Data Part 1: Semi-Supervised Learning](../sources/lilianweng/2021-12-05-learning-with-not-enough-data-part-1-semi-supervised-learning.txt) · Lilian Weng
-- 2021-07-11 · C · [What are Diffusion Models?](../sources/lilianweng/2021-07-11-what-are-diffusion-models.txt) · Lilian Weng
-- 2021-05-31 · A · [Contrastive Representation Learning](../sources/lilianweng/2021-05-31-contrastive-representation-learning.txt) · Lilian Weng
-- 2021-03-21 · B · [Reducing Toxicity in Language Models](../sources/lilianweng/2021-03-21-reducing-toxicity-in-language-models.txt) · Lilian Weng
-- 2021-01-02 · C · [Controllable Neural Text Generation](../sources/lilianweng/2021-01-02-controllable-neural-text-generation.txt) · Lilian Weng
-- 2020-10-29 · A · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
+- 2021-05-31 · B · [Contrastive Representation Learning](../sources/lilianweng/2021-05-31-contrastive-representation-learning.txt) · Lilian Weng
+- 2021-01-02 · B · [Controllable Neural Text Generation](../sources/lilianweng/2021-01-02-controllable-neural-text-generation.txt) · Lilian Weng
+- 2020-10-29 · B · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
 - 2020-08-16 · C · [NLP for Supervised Learning - A Brief Survey](../sources/eugeneyan/2020-08-16-nlp-for-supervised-learning-a-brief-survey.txt) · Eugene Yan
-- 2020-08-06 · C · [Neural Architecture Search](../sources/lilianweng/2020-08-06-neural-architecture-search.txt) · Lilian Weng
 - 2020-04-07 · C · [The Transformer Family](../sources/lilianweng/2020-04-07-the-transformer-family.txt) · Lilian Weng
 - 2020-01-29 · C · [Curriculum for Reinforcement Learning](../sources/lilianweng/2020-01-29-curriculum-for-reinforcement-learning.txt) · Lilian Weng
-- 2019-11-10 · C · [Self-Supervised Representation Learning](../sources/lilianweng/2019-11-10-self-supervised-representation-learning.txt) · Lilian Weng
-- 2019-09-05 · C · [Evolution Strategies](../sources/lilianweng/2019-09-05-evolution-strategies.txt) · Lilian Weng
-- 2019-06-23 · C · [Meta Reinforcement Learning](../sources/lilianweng/2019-06-23-meta-reinforcement-learning.txt) · Lilian Weng
-- 2019-03-14 · C · [Are Deep Neural Networks Dramatically Overfitted?](../sources/lilianweng/2019-03-14-are-deep-neural-networks-dramatically-overfitted.txt) · Lilian Weng
 - 2019-01-31 · C · [Generalized Language Models](../sources/lilianweng/2019-01-31-generalized-language-models.txt) · Lilian Weng
 - 2018-11-30 · C · [Meta-Learning: Learning to Learn Fast](../sources/lilianweng/2018-11-30-meta-learning-learning-to-learn-fast.txt) · Lilian Weng
 - 2018-10-13 · C · [Flow-based Deep Generative Models](../sources/lilianweng/2018-10-13-flow-based-deep-generative-models.txt) · Lilian Weng

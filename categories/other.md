@@ -1,6 +1,6 @@
 # Other（其他）
 
-451 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+456 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -332,6 +332,7 @@
 - 2021-10-03 · C · [RecSys 2021 - Papers and Talks to Chew on](../sources/eugeneyan/2021-10-03-recsys-2021-papers-and-talks-to-chew-on.txt) · Eugene Yan
 - 2021-09-24 · C · [How to Train Really Large Models on Many GPUs?](../sources/lilianweng/2021-09-24-how-to-train-really-large-models-on-many-gpus.txt) · Lilian Weng
 - 2021-09-05 · C · [Reinforcement Learning for Recommendations and Search](../sources/eugeneyan/2021-09-05-reinforcement-learning-for-recommendations-and-search.txt) · Eugene Yan
+- 2021-07-11 · C · [What are Diffusion Models?](../sources/lilianweng/2021-07-11-what-are-diffusion-models.txt) · Lilian Weng
 - 2021-06-13 · C · [Patterns for Personalization in Recommendations and Search](../sources/eugeneyan/2021-06-13-patterns-for-personalization-in-recommendations-and-search.txt) · Eugene Yan
 - 2021-04-18 · C · [My Impostor Syndrome Stories (Guest Post by Susan Shu)](../sources/eugeneyan/2021-04-18-my-impostor-syndrome-stories-guest-post-by-susan-shu.txt) · Eugene Yan
 - 2021-04-11 · C · [How to Live with Chronic Imposter Syndrome](../sources/eugeneyan/2021-04-11-how-to-live-with-chronic-imposter-syndrome.txt) · Eugene Yan
@@ -363,6 +364,7 @@
 - 2020-08-30 · B · [How Reading Papers Helps You Be a More Effective Data Scientist](../sources/eugeneyan/2020-08-30-how-reading-papers-helps-you-be-a-more-effective-data-scientist.txt) · Eugene Yan
 - 2020-08-27 · C · [Mailbag: I'm Now a Senior DS—How should I Approach this?](../sources/eugeneyan/2020-08-27-mailbag-i-m-now-a-senior-ds-how-should-i-approach-this.txt) · Eugene Yan
 - 2020-08-23 · C · [Embrace Beginner's Mind; Avoid The Wrong Way To Be An Expert](../sources/eugeneyan/2020-08-23-embrace-beginner-s-mind-avoid-the-wrong-way-to-be-an-expert.txt) · Eugene Yan
+- 2020-08-06 · C · [Neural Architecture Search](../sources/lilianweng/2020-08-06-neural-architecture-search.txt) · Lilian Weng
 - 2020-08-05 · C · [Adding a Checkbox & Download Button to a FastAPI-HTML app](../sources/eugeneyan/2020-08-05-adding-a-checkbox-download-button-to-a-fastapi-html-app.txt) · Eugene Yan
 - 2020-08-02 · C · [What I Did Not Learn About Writing In School](../sources/eugeneyan/2020-08-02-what-i-did-not-learn-about-writing-in-school.txt) · Eugene Yan
 - 2020-07-26 · C · [Georgia Tech's OMSCS FAQ (based on my experience)](../sources/eugeneyan/2020-07-26-georgia-tech-s-omscs-faq-based-on-my-experience.txt) · Eugene Yan
@@ -373,7 +375,6 @@
 - 2020-06-28 · C · [My Notes From Spark+AI Summit 2020 (Application-Agnostic Talks)](../sources/eugeneyan/2020-06-28-my-notes-from-spark-ai-summit-2020-application-agnostic-talks.txt) · Eugene Yan
 - 2020-06-21 · C · [How to Set Up a Python Project For Automation and Collaboration](../sources/eugeneyan/2020-06-21-how-to-set-up-a-python-project-for-automation-and-collaboration.txt) · Eugene Yan
 - 2020-06-17 · C · [Why Are My Airflow Jobs Running “One Day Late”?](../sources/eugeneyan/2020-06-17-why-are-my-airflow-jobs-running-one-day-late.txt) · Eugene Yan
-- 2020-06-07 · B · [Exploration Strategies in Deep Reinforcement Learning](../sources/lilianweng/2020-06-07-exploration-strategies-in-deep-reinforcement-learning.txt) · Lilian Weng
 - 2020-05-31 · C · [How to Apply Crocker's Law for Feedback and Growth](../sources/eugeneyan/2020-05-31-how-to-apply-crocker-s-law-for-feedback-and-growth.txt) · Eugene Yan
 - 2020-05-09 · C · [How to Write: Advice from David Perell and Sahil Lavingia](../sources/eugeneyan/2020-05-09-how-to-write-advice-from-david-perell-and-sahil-lavingia.txt) · Eugene Yan
 - 2020-04-18 · C · [How to Give a Kick-Ass Data Science Talk](../sources/eugeneyan/2020-04-18-how-to-give-a-kick-ass-data-science-talk.txt) · Eugene Yan
@@ -382,11 +383,15 @@
 - 2020-03-28 · C · [Writing is Learning: How I Learned an Easier Way to Write](../sources/eugeneyan/2020-03-28-writing-is-learning-how-i-learned-an-easier-way-to-write.txt) · Eugene Yan
 - 2020-01-13 · C · [Beating the Baseline Recommender with Graph & NLP in Pytorch](../sources/eugeneyan/2020-01-13-beating-the-baseline-recommender-with-graph-nlp-in-pytorch.txt) · Eugene Yan
 - 2019-12-15 · C · [OMSCS CS6200 (Introduction to OS) Review and Tips](../sources/eugeneyan/2019-12-15-omscs-cs6200-introduction-to-os-review-and-tips.txt) · Eugene Yan
+- 2019-11-10 · C · [Self-Supervised Representation Learning](../sources/lilianweng/2019-11-10-self-supervised-representation-learning.txt) · Lilian Weng
+- 2019-09-05 · C · [Evolution Strategies](../sources/lilianweng/2019-09-05-evolution-strategies.txt) · Lilian Weng
 - 2019-09-03 · C · [OMSCS CS6750 (Human Computer Interaction) Review and Tips](../sources/eugeneyan/2019-09-03-omscs-cs6750-human-computer-interaction-review-and-tips.txt) · Eugene Yan
 - 2019-08-25 · C · [Goodbye Wordpress, Hello Jekyll!](../sources/eugeneyan/2019-08-25-goodbye-wordpress-hello-jekyll.txt) · Eugene Yan
 - 2019-08-04 · C · [OMSCS CS6440 (Intro to Health Informatics) Review and Tips](../sources/eugeneyan/2019-08-04-omscs-cs6440-intro-to-health-informatics-review-and-tips.txt) · Eugene Yan
+- 2019-06-23 · C · [Meta Reinforcement Learning](../sources/lilianweng/2019-06-23-meta-reinforcement-learning.txt) · Lilian Weng
 - 2019-05-11 · C · [OMSCS CS7646 (Machine Learning for Trading) Review and Tips](../sources/eugeneyan/2019-05-11-omscs-cs7646-machine-learning-for-trading-review-and-tips.txt) · Eugene Yan
 - 2019-05-05 · C · [Domain Randomization for Sim2Real Transfer](../sources/lilianweng/2019-05-05-domain-randomization-for-sim2real-transfer.txt) · Lilian Weng
+- 2019-03-14 · C · [Are Deep Neural Networks Dramatically Overfitted?](../sources/lilianweng/2019-03-14-are-deep-neural-networks-dramatically-overfitted.txt) · Lilian Weng
 - 2019-01-26 · C · [Data Science and Agile (What Works, and What Doesn't)](../sources/eugeneyan/2019-01-26-data-science-and-agile-what-works-and-what-doesn-t.txt) · Eugene Yan
 - 2018-12-27 · C · [Object Detection Part 4: Fast Detection Models](../sources/lilianweng/2018-12-27-object-detection-part-4-fast-detection-models.txt) · Lilian Weng
 - 2018-12-20 · C · [OMSCS CS6601 (Artificial Intelligence) Review and Tips](../sources/eugeneyan/2018-12-20-omscs-cs6601-artificial-intelligence-review-and-tips.txt) · Eugene Yan
