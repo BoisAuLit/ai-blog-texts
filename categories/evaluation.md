@@ -422,7 +422,7 @@
 - undated · B · [Batch processing with the Batch API](../sources/openai-cookbook/undated-batch-processing-with-the-batch-api.txt) · OpenAI Cookbook
 - undated · B · [Build, deploy, and optimize agentic workflows with AgentKit](../sources/openai-cookbook/undated-build-deploy-and-optimize-agentic-workflows-with-agentkit.txt) · OpenAI Cookbook
 - undated · A · [Building Governed AI Agents - A Practical Guide to Agentic Scaffolding](../sources/openai-cookbook/undated-building-governed-ai-agents-a-practical-guide-to-agentic-scaffolding.txt) · OpenAI Cookbook
-- undated · S · [Building resilient prompts using an evaluation flywheel](../sources/openai-cookbook/undated-building-resilient-prompts-using-an-evaluation-flywheel.txt) · OpenAI Cookbook
+- undated · A · [Building resilient prompts using an evaluation flywheel](../sources/openai-cookbook/undated-building-resilient-prompts-using-an-evaluation-flywheel.txt) · OpenAI Cookbook
 - undated · B · [Clustering for transaction classification](../sources/openai-cookbook/undated-clustering-for-transaction-classification.txt) · OpenAI Cookbook
 - undated · B · [Clustering](../sources/openai-cookbook/undated-clustering.txt) · OpenAI Cookbook
 - undated · A · [Custom LLM as a Judge to Detect Hallucinations with Braintrust](../sources/openai-cookbook/undated-custom-llm-as-a-judge-to-detect-hallucinations-with-braintrust.txt) · OpenAI Cookbook
@@ -431,15 +431,15 @@
 - undated · A · [Doing RAG on PDFs using File Search in the Responses API](../sources/openai-cookbook/undated-doing-rag-on-pdfs-using-file-search-in-the-responses-api.txt) · OpenAI Cookbook
 - undated · B · [Enhance your prompts with meta prompting](../sources/openai-cookbook/undated-enhance-your-prompts-with-meta-prompting.txt) · OpenAI Cookbook
 - undated · S · [Eval Driven System Design - From Prototype to Production](../sources/openai-cookbook/undated-eval-driven-system-design-from-prototype-to-production.txt) · OpenAI Cookbook
-- undated · A · [Evals API Use-case - Bulk model and prompt experimentation](../sources/openai-cookbook/undated-evals-api-use-case-bulk-model-and-prompt-experimentation.txt) · OpenAI Cookbook
-- undated · A · [Evals API Use-case - Detecting prompt regressions](../sources/openai-cookbook/undated-evals-api-use-case-detecting-prompt-regressions.txt) · OpenAI Cookbook
-- undated · A · [Evals API Use-case - MCP Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-mcp-evaluation.txt) · OpenAI Cookbook
+- undated · B · [Evals API Use-case - Bulk model and prompt experimentation](../sources/openai-cookbook/undated-evals-api-use-case-bulk-model-and-prompt-experimentation.txt) · OpenAI Cookbook
+- undated · B · [Evals API Use-case - Detecting prompt regressions](../sources/openai-cookbook/undated-evals-api-use-case-detecting-prompt-regressions.txt) · OpenAI Cookbook
+- undated · B · [Evals API Use-case - MCP Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-mcp-evaluation.txt) · OpenAI Cookbook
 - undated · B · [Evals API Use-case - Monitoring stored completions](../sources/openai-cookbook/undated-evals-api-use-case-monitoring-stored-completions.txt) · OpenAI Cookbook
-- undated · A · [Evals API Use-case - Responses Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-responses-evaluation.txt) · OpenAI Cookbook
-- undated · A · [Evals API Use-case - Structured Outputs Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-structured-outputs-evaluation.txt) · OpenAI Cookbook
+- undated · B · [Evals API Use-case - Responses Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-responses-evaluation.txt) · OpenAI Cookbook
+- undated · B · [Evals API Use-case - Structured Outputs Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-structured-outputs-evaluation.txt) · OpenAI Cookbook
 - undated · B · [Evals API Use-case - Tools Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-tools-evaluation.txt) · OpenAI Cookbook
 - undated · B · [Evals API Use-case - Web Search Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-web-search-evaluation.txt) · OpenAI Cookbook
-- undated · A · [Evaluate RAG with LlamaIndex](../sources/openai-cookbook/undated-evaluate-rag-with-llamaindex.txt) · OpenAI Cookbook
+- undated · B · [Evaluate RAG with LlamaIndex](../sources/openai-cookbook/undated-evaluate-rag-with-llamaindex.txt) · OpenAI Cookbook
 - undated · B · [Evaluating Agents with Langfuse](../sources/openai-cookbook/undated-evaluating-agents-with-langfuse.txt) · OpenAI Cookbook
 - undated · A · [Exploring Model Graders for Reinforcement Fine-Tuning](../sources/openai-cookbook/undated-exploring-model-graders-for-reinforcement-fine-tuning.txt) · OpenAI Cookbook
 - undated · B · [Fine-Tuned Q&A - create Q&A](../sources/openai-cookbook/undated-fine-tuned-q-a-create-q-a.txt) · OpenAI Cookbook
@@ -448,10 +448,10 @@
 - undated · A · [Fine-Tuning for retrieval augmented generation (RAG) with Qdrant](../sources/openai-cookbook/undated-fine-tuning-for-retrieval-augmented-generation-rag-with-qdrant.txt) · OpenAI Cookbook
 - undated · C · [Fine-tuning OpenAI models with Weights & Biases](../sources/openai-cookbook/undated-fine-tuning-openai-models-with-weights-biases.txt) · OpenAI Cookbook
 - undated · A · [Fine-Tuning Techniques - Choosing Between SFT, DPO, and RFT (With a Guide to DPO)](../sources/openai-cookbook/undated-fine-tuning-techniques-choosing-between-sft-dpo-and-rft-with-a-guide-t.txt) · OpenAI Cookbook
-- undated · A · [Getting Started with OpenAI Evals](../sources/openai-cookbook/undated-getting-started-with-openai-evals.txt) · OpenAI Cookbook
+- undated · B · [Getting Started with OpenAI Evals](../sources/openai-cookbook/undated-getting-started-with-openai-evals.txt) · OpenAI Cookbook
 - undated · B · [GPT-5.2 Prompting Guide](../sources/openai-cookbook/undated-gpt-5-2-prompting-guide.txt) · OpenAI Cookbook
-- undated · A · [How to evaluate a summarization task](../sources/openai-cookbook/undated-how-to-evaluate-a-summarization-task.txt) · OpenAI Cookbook
-- undated · A · [How to evaluate LLMs for SQL generation](../sources/openai-cookbook/undated-how-to-evaluate-llms-for-sql-generation.txt) · OpenAI Cookbook
+- undated · B · [How to evaluate a summarization task](../sources/openai-cookbook/undated-how-to-evaluate-a-summarization-task.txt) · OpenAI Cookbook
+- undated · B · [How to evaluate LLMs for SQL generation](../sources/openai-cookbook/undated-how-to-evaluate-llms-for-sql-generation.txt) · OpenAI Cookbook
 - undated · A · [How to implement LLM guardrails](../sources/openai-cookbook/undated-how-to-implement-llm-guardrails.txt) · OpenAI Cookbook
 - undated · B · [How to make your completions outputs consistent with the new seed parameter](../sources/openai-cookbook/undated-how-to-make-your-completions-outputs-consistent-with-the-new-seed-para.txt) · OpenAI Cookbook
 - undated · A · [How to parse PDF docs for RAG](../sources/openai-cookbook/undated-how-to-parse-pdf-docs-for-rag.txt) · OpenAI Cookbook
@@ -468,7 +468,7 @@
 - undated · A · [Self-Evolving Agents - A Cookbook for Autonomous Agent Retraining](../sources/openai-cookbook/undated-self-evolving-agents-a-cookbook-for-autonomous-agent-retraining.txt) · OpenAI Cookbook
 - undated · B · [Synthetic data generation (Part 1)](../sources/openai-cookbook/undated-synthetic-data-generation-part-1.txt) · OpenAI Cookbook
 - undated · B · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
-- undated · C · [Using Evals API on Audio Inputs](../sources/openai-cookbook/undated-using-evals-api-on-audio-inputs.txt) · OpenAI Cookbook
+- undated · B · [Using Evals API on Audio Inputs](../sources/openai-cookbook/undated-using-evals-api-on-audio-inputs.txt) · OpenAI Cookbook
 - undated · B · [Using Evals API on Image Inputs](../sources/openai-cookbook/undated-using-evals-api-on-image-inputs.txt) · OpenAI Cookbook
 - undated · A · [Using logprobs](../sources/openai-cookbook/undated-using-logprobs.txt) · OpenAI Cookbook
 - undated · A · [Using reasoning for data validation](../sources/openai-cookbook/undated-using-reasoning-for-data-validation.txt) · OpenAI Cookbook

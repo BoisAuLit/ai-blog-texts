@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-202 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+196 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -135,14 +135,10 @@
 - 2017-06-21 · C · [An Overview of Deep Learning for Curious People](../sources/lilianweng/2017-06-21-an-overview-of-deep-learning-for-curious-people.txt) · Lilian Weng
 - undated · C · [Addressing transcription misspellings: prompt vs post-processing](../sources/openai-cookbook/undated-addressing-transcription-misspellings-prompt-vs-post-processing.txt) · OpenAI Cookbook
 - undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
-- undated · S · [Building resilient prompts using an evaluation flywheel](../sources/openai-cookbook/undated-building-resilient-prompts-using-an-evaluation-flywheel.txt) · OpenAI Cookbook
 - undated · C · [Classification using embeddings](../sources/openai-cookbook/undated-classification-using-embeddings.txt) · OpenAI Cookbook
 - undated · C · [Comparing Speech-to-Text Methods with the OpenAI API](../sources/openai-cookbook/undated-comparing-speech-to-text-methods-with-the-openai-api.txt) · OpenAI Cookbook
 - undated · B · [Data Extraction and Transformation in ELT Workflows using GPT-4o as an OCR Alternative](../sources/openai-cookbook/undated-data-extraction-and-transformation-in-elt-workflows-using-gpt-4o-as-an.txt) · OpenAI Cookbook
 - undated · B · [Enhance your prompts with meta prompting](../sources/openai-cookbook/undated-enhance-your-prompts-with-meta-prompting.txt) · OpenAI Cookbook
-- undated · A · [Evals API Use-case - Bulk model and prompt experimentation](../sources/openai-cookbook/undated-evals-api-use-case-bulk-model-and-prompt-experimentation.txt) · OpenAI Cookbook
-- undated · A · [Evals API Use-case - Responses Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-responses-evaluation.txt) · OpenAI Cookbook
-- undated · A · [Evals API Use-case - Structured Outputs Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-structured-outputs-evaluation.txt) · OpenAI Cookbook
 - undated · A · [Exploring Model Graders for Reinforcement Fine-Tuning](../sources/openai-cookbook/undated-exploring-model-graders-for-reinforcement-fine-tuning.txt) · OpenAI Cookbook
 - undated · B · [Fine-Tuned Q&A - train](../sources/openai-cookbook/undated-fine-tuned-q-a-train.txt) · OpenAI Cookbook
 - undated · C · [Fine tuning classification example](../sources/openai-cookbook/undated-fine-tuning-classification-example.txt) · OpenAI Cookbook
@@ -150,7 +146,6 @@
 - undated · A · [Fine-Tuning for retrieval augmented generation (RAG) with Qdrant](../sources/openai-cookbook/undated-fine-tuning-for-retrieval-augmented-generation-rag-with-qdrant.txt) · OpenAI Cookbook
 - undated · C · [Fine-tuning OpenAI models with Weights & Biases](../sources/openai-cookbook/undated-fine-tuning-openai-models-with-weights-biases.txt) · OpenAI Cookbook
 - undated · A · [Fine-Tuning Techniques - Choosing Between SFT, DPO, and RFT (With a Guide to DPO)](../sources/openai-cookbook/undated-fine-tuning-techniques-choosing-between-sft-dpo-and-rft-with-a-guide-t.txt) · OpenAI Cookbook
-- undated · A · [Getting Started with OpenAI Evals](../sources/openai-cookbook/undated-getting-started-with-openai-evals.txt) · OpenAI Cookbook
 - undated · A · [GPT-4.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook
 - undated · B · [GPT-5.2 Prompting Guide](../sources/openai-cookbook/undated-gpt-5-2-prompting-guide.txt) · OpenAI Cookbook
 - undated · B · [GPT-5 New Params and Tools](../sources/openai-cookbook/undated-gpt-5-new-params-and-tools.txt) · OpenAI Cookbook
@@ -159,7 +154,6 @@
 - undated · A · [Handling Function Calls with Reasoning Models](../sources/openai-cookbook/undated-handling-function-calls-with-reasoning-models.txt) · OpenAI Cookbook
 - undated · C · [How to automate AWS tasks with function calling](../sources/openai-cookbook/undated-how-to-automate-aws-tasks-with-function-calling.txt) · OpenAI Cookbook
 - undated · C · [How to count tokens with Tiktoken](../sources/openai-cookbook/undated-how-to-count-tokens-with-tiktoken.txt) · OpenAI Cookbook
-- undated · A · [How to evaluate LLMs for SQL generation](../sources/openai-cookbook/undated-how-to-evaluate-llms-for-sql-generation.txt) · OpenAI Cookbook
 - undated · C · [How to fine-tune chat models](../sources/openai-cookbook/undated-how-to-fine-tune-chat-models.txt) · OpenAI Cookbook
 - undated · C · [How to format inputs to ChatGPT models](../sources/openai-cookbook/undated-how-to-format-inputs-to-chatgpt-models.txt) · OpenAI Cookbook
 - undated · B · [How to make your completions outputs consistent with the new seed parameter](../sources/openai-cookbook/undated-how-to-make-your-completions-outputs-consistent-with-the-new-seed-para.txt) · OpenAI Cookbook

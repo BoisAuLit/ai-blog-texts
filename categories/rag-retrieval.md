@@ -207,7 +207,7 @@
 - undated · C · [Elasticsearch](../sources/openai-cookbook/undated-elasticsearch.txt) · OpenAI Cookbook
 - undated · B · [Embedding texts that are longer than the model's maximum context length](../sources/openai-cookbook/undated-embedding-texts-that-are-longer-than-the-model-s-maximum-context-lengt.txt) · OpenAI Cookbook
 - undated · B · [Embedding Wikipedia articles for search](../sources/openai-cookbook/undated-embedding-wikipedia-articles-for-search.txt) · OpenAI Cookbook
-- undated · A · [Evaluate RAG with LlamaIndex](../sources/openai-cookbook/undated-evaluate-rag-with-llamaindex.txt) · OpenAI Cookbook
+- undated · B · [Evaluate RAG with LlamaIndex](../sources/openai-cookbook/undated-evaluate-rag-with-llamaindex.txt) · OpenAI Cookbook
 - undated · B · [Filtered search with Milvus and OpenAI](../sources/openai-cookbook/undated-filtered-search-with-milvus-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Filtered Search with Zilliz and OpenAI](../sources/openai-cookbook/undated-filtered-search-with-zilliz-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Financial document analysis with LlamaIndex](../sources/openai-cookbook/undated-financial-document-analysis-with-llamaindex.txt) · OpenAI Cookbook

@@ -145,7 +145,7 @@
 - undated · B · [Building with Realtime Mini](../sources/openai-cookbook/undated-building-with-realtime-mini.txt) · OpenAI Cookbook
 - undated · B · [Deep Research API with the Agents SDK](../sources/openai-cookbook/undated-deep-research-api-with-the-agents-sdk.txt) · OpenAI Cookbook
 - undated · A · [Doing RAG on PDFs using File Search in the Responses API](../sources/openai-cookbook/undated-doing-rag-on-pdfs-using-file-search-in-the-responses-api.txt) · OpenAI Cookbook
-- undated · A · [Evals API Use-case - MCP Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-mcp-evaluation.txt) · OpenAI Cookbook
+- undated · B · [Evals API Use-case - MCP Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-mcp-evaluation.txt) · OpenAI Cookbook
 - undated · B · [Evals API Use-case - Tools Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-tools-evaluation.txt) · OpenAI Cookbook
 - undated · A · [Fine tuning for function calling](../sources/openai-cookbook/undated-fine-tuning-for-function-calling.txt) · OpenAI Cookbook
 - undated · C · [Function calling for nearby places: Leveraging the Google Places API and customer profiles](../sources/openai-cookbook/undated-function-calling-for-nearby-places-leveraging-the-google-places-api-an.txt) · OpenAI Cookbook
