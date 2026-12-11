@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-317 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+316 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -145,15 +145,14 @@
 - 2026-04-16 · B · [Reusable Evaluators and Evaluator Templates in LangSmith](../sources/langchain/2026-04-16-reusable-evaluators-and-evaluator-templates-in-langsmith.txt) · LangChain
 - 2026-04-09 · A · [Human judgment in the agent improvement loop](../sources/langchain/2026-04-09-human-judgment-in-the-agent-improvement-loop.txt) · LangChain
 - 2026-04-08 · A · [Better Harness: A Recipe for Harness Hill-Climbing with Evals](../sources/langchain/2026-04-08-better-harness-a-recipe-for-harness-hill-climbing-with-evals.txt) · LangChain
-- 2026-04-05 · A · [Continual learning for AI agents](../sources/langchain/2026-04-05-continual-learning-for-ai-agents.txt) · LangChain
+- 2026-04-05 · B · [Continual learning for AI agents](../sources/langchain/2026-04-05-continual-learning-for-ai-agents.txt) · LangChain
 - 2026-04-03 · A · [How My Agents Self-Heal in Production](../sources/langchain/2026-04-03-how-my-agents-self-heal-in-production.txt) · LangChain
-- 2026-03-31 · C · [Announcing the LangChain + MongoDB Partnership: The AI Agent Stack That Runs On The Database You Already Trust](../sources/langchain/2026-03-31-announcing-the-langchain-mongodb-partnership-the-ai-agent-stack-that-r.txt) · LangChain
 - 2026-03-31 · A · [The Agent Improvement Loop Starts with a Trace](../sources/langchain/2026-03-31-the-agent-improvement-loop-starts-with-a-trace.txt) · LangChain
 - 2026-03-27 · S · [Agent Evaluation Readiness Checklist](../sources/langchain/2026-03-27-agent-evaluation-readiness-checklist.txt) · LangChain
 - 2026-03-26 · B · [How Kensho built a multi-agent framework with LangGraph to solve trusted financial data retrieval](../sources/langchain/2026-03-26-how-kensho-built-a-multi-agent-framework-with-langgraph-to-solve-trust.txt) · LangChain
-- 2026-03-26 · S · [How we build evals for Deep Agents](../sources/langchain/2026-03-26-how-we-build-evals-for-deep-agents.txt) · LangChain
+- 2026-03-26 · A · [How we build evals for Deep Agents](../sources/langchain/2026-03-26-how-we-build-evals-for-deep-agents.txt) · LangChain
+- 2026-03-26 · B · [How Middleware Lets You Customize Your Agent Harness](../sources/langchain/2026-03-26-how-middleware-lets-you-customize-your-agent-harness.txt) · LangChain
 - 2026-03-26 · A · [The Revenge of the Data Scientist](../sources/hamel/2026-03-26-the-revenge-of-the-data-scientist.txt) · Hamel Husain
-- 2026-03-24 · A · [How Moda Builds Production-Grade AI Design Agents with Deep Agents](../sources/langchain/2026-03-24-how-moda-builds-production-grade-ai-design-agents-with-deep-agents.txt) · LangChain
 - 2026-03-19 · C · [Introducing LangSmith Fleet](../sources/langchain/2026-03-19-introducing-langsmith-fleet.txt) · LangChain
 - 2026-03-18 · C · [Polly is generally available everywhere you work in LangSmith](../sources/langchain/2026-03-18-polly-is-generally-available-everywhere-you-work-in-langsmith.txt) · LangChain
 - 2026-03-16 · C · [Introducing deploy cli](../sources/langchain/2026-03-16-introducing-deploy-cli.txt) · LangChain

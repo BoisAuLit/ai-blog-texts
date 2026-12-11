@@ -84,9 +84,9 @@
 - 2026-04-07 · B · [Arcade.dev tools now in LangSmith Fleet](../sources/langchain/2026-04-07-arcade-dev-tools-now-in-langsmith-fleet.txt) · LangChain
 - 2026-04-07 · A · [Migrate a Legacy Codebase with Sandbox Agents](../sources/openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents.txt) · OpenAI Cookbook
 - 2026-04-03 · A · [How My Agents Self-Heal in Production](../sources/langchain/2026-04-03-how-my-agents-self-heal-in-production.txt) · LangChain
-- 2026-03-26 · A · [How Middleware Lets You Customize Your Agent Harness](../sources/langchain/2026-03-26-how-middleware-lets-you-customize-your-agent-harness.txt) · LangChain
+- 2026-03-26 · B · [How Middleware Lets You Customize Your Agent Harness](../sources/langchain/2026-03-26-how-middleware-lets-you-customize-your-agent-harness.txt) · LangChain
 - 2026-03-25 · S · [How we built Claude Code auto mode: a safer way to skip permissions](../sources/anthropic/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.txt) · Anthropic Engineering
-- 2026-03-23 · C · [Two different types of agent authorization](../sources/langchain/2026-03-23-two-different-types-of-agent-authorization.txt) · LangChain
+- 2026-03-23 · B · [Two different types of agent authorization](../sources/langchain/2026-03-23-two-different-types-of-agent-authorization.txt) · LangChain
 - 2026-03-19 · C · [Introducing LangSmith Fleet](../sources/langchain/2026-03-19-introducing-langsmith-fleet.txt) · LangChain
 - 2026-03-17 · C · [Introducing LangSmith Sandboxes: Secure Code Execution for Agents](../sources/langchain/2026-03-17-introducing-langsmith-sandboxes-secure-code-execution-for-agents.txt) · LangChain
 - 2026-03-06 · A · [Eval awareness in Claude Opus 4.6’s BrowseComp performance](../sources/anthropic/2026-03-06-eval-awareness-in-claude-opus-4-6-s-browsecomp-performance.txt) · Anthropic Engineering

@@ -177,7 +177,7 @@
 - 2026-03-31 · A · [The Agent Improvement Loop Starts with a Trace](../sources/langchain/2026-03-31-the-agent-improvement-loop-starts-with-a-trace.txt) · LangChain
 - 2026-03-27 · S · [Agent Evaluation Readiness Checklist](../sources/langchain/2026-03-27-agent-evaluation-readiness-checklist.txt) · LangChain
 - 2026-03-26 · B · [How Kensho built a multi-agent framework with LangGraph to solve trusted financial data retrieval](../sources/langchain/2026-03-26-how-kensho-built-a-multi-agent-framework-with-langgraph-to-solve-trust.txt) · LangChain
-- 2026-03-26 · S · [How we build evals for Deep Agents](../sources/langchain/2026-03-26-how-we-build-evals-for-deep-agents.txt) · LangChain
+- 2026-03-26 · A · [How we build evals for Deep Agents](../sources/langchain/2026-03-26-how-we-build-evals-for-deep-agents.txt) · LangChain
 - 2026-03-26 · A · [The Revenge of the Data Scientist](../sources/hamel/2026-03-26-the-revenge-of-the-data-scientist.txt) · Hamel Husain
 - 2026-03-25 · S · [How we built Claude Code auto mode: a safer way to skip permissions](../sources/anthropic/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.txt) · Anthropic Engineering
 - 2026-03-24 · S · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering

@@ -55,9 +55,9 @@
 - 2026-04-17 · B · [Agentic Engineering: How Swarms of AI Agents Are Redefining Software Engineering](../sources/langchain/2026-04-17-agentic-engineering-how-swarms-of-ai-agents-are-redefining-software-en.txt) · LangChain
 - 2026-04-07 · A · [Migrate a Legacy Codebase with Sandbox Agents](../sources/openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents.txt) · OpenAI Cookbook
 - 2026-04-03 · A · [How My Agents Self-Heal in Production](../sources/langchain/2026-04-03-how-my-agents-self-heal-in-production.txt) · LangChain
+- 2026-03-31 · A · [The Agent Improvement Loop Starts with a Trace](../sources/langchain/2026-03-31-the-agent-improvement-loop-starts-with-a-trace.txt) · LangChain
 - 2026-03-27 · S · [Agent Evaluation Readiness Checklist](../sources/langchain/2026-03-27-agent-evaluation-readiness-checklist.txt) · LangChain
-- 2026-03-26 · S · [How we build evals for Deep Agents](../sources/langchain/2026-03-26-how-we-build-evals-for-deep-agents.txt) · LangChain
-- 2026-03-25 · C · [Skills in LangSmith Fleet](../sources/langchain/2026-03-25-skills-in-langsmith-fleet.txt) · LangChain
+- 2026-03-25 · B · [Skills in LangSmith Fleet](../sources/langchain/2026-03-25-skills-in-langsmith-fleet.txt) · LangChain
 - 2026-03-24 · S · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
 - 2026-03-17 · C · [Introducing LangSmith Sandboxes: Secure Code Execution for Agents](../sources/langchain/2026-03-17-introducing-langsmith-sandboxes-secure-code-execution-for-agents.txt) · LangChain
 - 2026-03-16 · C · [Introducing My Computer: When Manus Meets Your Desktop](../sources/manus/2026-03-16-introducing-my-computer-when-manus-meets-your-desktop.txt) · Manus

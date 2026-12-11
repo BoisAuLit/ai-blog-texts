@@ -104,10 +104,10 @@
 - 2026-04-09 · A · [Human judgment in the agent improvement loop](../sources/langchain/2026-04-09-human-judgment-in-the-agent-improvement-loop.txt) · LangChain
 - 2026-04-08 · A · [Better Harness: A Recipe for Harness Hill-Climbing with Evals](../sources/langchain/2026-04-08-better-harness-a-recipe-for-harness-hill-climbing-with-evals.txt) · LangChain
 - 2026-04-08 · A · [Scaling Managed Agents: Decoupling the brain from the hands](../sources/anthropic/2026-04-08-scaling-managed-agents-decoupling-the-brain-from-the-hands.txt) · Anthropic Engineering
-- 2026-04-05 · A · [Continual learning for AI agents](../sources/langchain/2026-04-05-continual-learning-for-ai-agents.txt) · LangChain
-- 2026-03-26 · A · [How Middleware Lets You Customize Your Agent Harness](../sources/langchain/2026-03-26-how-middleware-lets-you-customize-your-agent-harness.txt) · LangChain
-- 2026-03-25 · C · [Skills in LangSmith Fleet](../sources/langchain/2026-03-25-skills-in-langsmith-fleet.txt) · LangChain
-- 2026-03-24 · A · [How Moda Builds Production-Grade AI Design Agents with Deep Agents](../sources/langchain/2026-03-24-how-moda-builds-production-grade-ai-design-agents-with-deep-agents.txt) · LangChain
+- 2026-04-05 · B · [Continual learning for AI agents](../sources/langchain/2026-04-05-continual-learning-for-ai-agents.txt) · LangChain
+- 2026-03-26 · B · [How Middleware Lets You Customize Your Agent Harness](../sources/langchain/2026-03-26-how-middleware-lets-you-customize-your-agent-harness.txt) · LangChain
+- 2026-03-25 · B · [Skills in LangSmith Fleet](../sources/langchain/2026-03-25-skills-in-langsmith-fleet.txt) · LangChain
+- 2026-03-24 · B · [How Moda Builds Production-Grade AI Design Agents with Deep Agents](../sources/langchain/2026-03-24-how-moda-builds-production-grade-ai-design-agents-with-deep-agents.txt) · LangChain
 - 2026-03-11 · A · [Autonomous context compression](../sources/langchain/2026-03-11-autonomous-context-compression.txt) · LangChain
 - 2026-03-11 · A · [The Anatomy of an Agent Harness](../sources/langchain/2026-03-11-the-anatomy-of-an-agent-harness.txt) · LangChain
 - 2026-03-05 · A · [Evaluating Skills](../sources/langchain/2026-03-05-evaluating-skills.txt) · LangChain

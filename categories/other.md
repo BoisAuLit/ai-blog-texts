@@ -1,6 +1,6 @@
 # Other（其他）
 
-353 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+355 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -78,6 +78,8 @@
 - 2026-04-06 · C · [The 5 Best AI Agents for Your Desktop in 2026](../sources/manus/2026-04-06-the-5-best-ai-agents-for-your-desktop-in-2026.txt) · Manus
 - 2026-04-02 · C · [Which AI Agent Should You Choose: OpenClaw vs. Manus Desktop](../sources/manus/2026-04-02-which-ai-agent-should-you-choose-openclaw-vs-manus-desktop.txt) · Manus
 - 2026-04-02 · C · [What Music Do You Listen To?](../sources/jxnl/2026-04-02-what-music-do-you-listen-to.txt) · Jason Liu
+- 2026-04-01 · C · [March 2026: LangChain Newsletter](../sources/langchain/2026-04-01-march-2026-langchain-newsletter.txt) · LangChain
+- 2026-03-31 · C · [Announcing the LangChain + MongoDB Partnership: The AI Agent Stack That Runs On The Database You Already Trust](../sources/langchain/2026-03-31-announcing-the-langchain-mongodb-partnership-the-ai-agent-stack-that-r.txt) · LangChain
 - 2026-03-23 · C · [Join LangChain at Google Cloud Next 2026](../sources/langchain/2026-03-23-join-langchain-at-google-cloud-next-2026.txt) · LangChain
 - 2026-03-18 · C · [Connect with Meta Ads Manager Using Manus Connectors](../sources/manus/2026-03-18-connect-with-meta-ads-manager-using-manus-connectors.txt) · Manus
 - 2026-03-18 · C · [Connect with Instagram Using Manus Connectors](../sources/manus/2026-03-18-connect-with-instagram-using-manus-connectors.txt) · Manus
