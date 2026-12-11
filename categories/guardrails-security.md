@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-175 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+173 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -55,7 +55,6 @@
 - 2026-07-04 · A · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
 - 2026-07-01 · A · [Hamel’s Blog](../sources/hamel/2026-07-01-hamel-s-blog.txt) · Hamel Husain
 - 2026-06-30 · A · [How Deep Agents Run Untrusted Code Without a Sandbox](../sources/langchain/2026-06-30-how-deep-agents-run-untrusted-code-without-a-sandbox.txt) · LangChain
-- 2026-06-21 · A · [Patterns for Building Cybersecurity Evals](../sources/eugeneyan/2026-06-21-patterns-for-building-cybersecurity-evals.txt) · Eugene Yan
 - 2026-06-18 · A · [Build a Speaker-Aware Meeting Intelligence Pipeline with Audio Diarization](../sources/openai-cookbook/2026-06-18-build-a-speaker-aware-meeting-intelligence-pipeline-with-audio-diariza.txt) · OpenAI Cookbook
 - 2026-06-18 · B · [Trigger a Workspace Agent from the API](../sources/openai-cookbook/2026-06-18-trigger-a-workspace-agent-from-the-api.txt) · OpenAI Cookbook
 - 2026-06-16 · B · [Three Ways Codex Can Use a Computer](../sources/jxnl/2026-06-16-three-ways-codex-can-use-a-computer.txt) · Jason Liu
@@ -71,7 +70,6 @@
 - 2026-05-11 · A · [Evaluating Grounded Spatial Reasoning with GPT-5.5](../sources/openai-cookbook/2026-05-11-evaluating-grounded-spatial-reasoning-with-gpt-5-5.txt) · OpenAI Cookbook
 - 2026-05-09 · B · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../sources/langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
 - 2026-05-07 · B · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
-- 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-04-22 · B · [Building workspace agents in ChatGPT to complete repeatable, end-to-end work](../sources/openai-cookbook/2026-04-22-building-workspace-agents-in-chatgpt-to-complete-repeatable-end-to-end.txt) · OpenAI Cookbook
 - 2026-04-20 · A · [The Runtime Behind Production Deep Agents](../sources/langchain/2026-04-20-the-runtime-behind-production-deep-agents.txt) · LangChain
 - 2026-04-16 · B · [Reusable Evaluators and Evaluator Templates in LangSmith](../sources/langchain/2026-04-16-reusable-evaluators-and-evaluator-templates-in-langsmith.txt) · LangChain

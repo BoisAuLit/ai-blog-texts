@@ -1,6 +1,6 @@
 # Coding Agents（编码 Agent）
 
-120 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+121 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
@@ -39,6 +39,7 @@
 - 2026-07-01 · B · [OpenWiki: Open Source Repo Documentation for Coding Agents](../sources/langchain/2026-07-01-openwiki-open-source-repo-documentation-for-coding-agents.txt) · LangChain
 - 2026-06-30 · C · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../sources/langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
 - 2026-06-29 · A · [Introducing Dynamic Subagents in Deep Agents](../sources/langchain/2026-06-29-introducing-dynamic-subagents-in-deep-agents.txt) · LangChain
+- 2026-06-21 · A · [Patterns for Building Cybersecurity Evals](../sources/eugeneyan/2026-06-21-patterns-for-building-cybersecurity-evals.txt) · Eugene Yan
 - 2026-06-15 · B · [How LangChain Made Coding Agent Spend Predictable](../sources/langchain/2026-06-15-how-langchain-made-coding-agent-spend-predictable.txt) · LangChain
 - 2026-06-12 · A · [How to Choose the Right Sandbox for AI Agents](../sources/langchain/2026-06-12-how-to-choose-the-right-sandbox-for-ai-agents.txt) · LangChain
 - 2026-06-05 · C · [Give your agent its own computer](../sources/langchain/2026-06-05-give-your-agent-its-own-computer.txt) · LangChain

@@ -93,7 +93,6 @@
 - 2026-05-10 · B · [Codex-maxxing](../sources/jxnl/2026-05-10-codex-maxxing.txt) · Jason Liu
 - 2026-05-09 · A · [Using Goals in Codex](../sources/openai-cookbook/2026-05-09-using-goals-in-codex.txt) · OpenAI Cookbook
 - 2026-05-06 · B · [New: Projects That Learn From Every Task](../sources/manus/2026-05-06-new-projects-that-learn-from-every-task.txt) · Manus
-- 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-05-03 · A · [How to Work and Compound with AI](../sources/eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan
 - 2026-05-01 · B · [Building Reliable Agents with Memory and Compaction](../sources/openai-cookbook/2026-05-01-building-reliable-agents-with-memory-and-compaction.txt) · OpenAI Cookbook
 - 2026-04-29 · B · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
@@ -240,6 +239,7 @@
 - 2023-03-15 · A · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
 - 2023-03-13 · B · [LLMs and SQL](../sources/langchain/2023-03-13-llms-and-sql.txt) · LangChain
 - 2023-01-16 · B · [LangChain Chat](../sources/langchain/2023-01-16-langchain-chat.txt) · LangChain
+- undated · B · [Addressing transcription misspellings: prompt vs post-processing](../sources/openai-cookbook/undated-addressing-transcription-misspellings-prompt-vs-post-processing.txt) · OpenAI Cookbook
 - undated · B · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
 - undated · B · [Context Summarization with Realtime API](../sources/openai-cookbook/undated-context-summarization-with-realtime-api.txt) · OpenAI Cookbook
 - undated · B · [Data Extraction and Transformation in ELT Workflows using GPT-4o as an OCR Alternative](../sources/openai-cookbook/undated-data-extraction-and-transformation-in-elt-workflows-using-gpt-4o-as-an.txt) · OpenAI Cookbook

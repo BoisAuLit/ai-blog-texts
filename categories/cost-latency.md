@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-161 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+160 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -68,7 +68,6 @@
 - 2026-05-13 · B · [New in Deep Agents v0.6](../sources/langchain/2026-05-13-new-in-deep-agents-v0-6.txt) · LangChain
 - 2026-05-13 · B · [LangSmith LLM Gateway: runtime governance built into the agent lifecycle](../sources/langchain/2026-05-13-langsmith-llm-gateway-runtime-governance-built-into-the-agent-lifecycl.txt) · LangChain
 - 2026-05-12 · B · [Delta Channels: How We’re Evolving our Runtime for Long-Running Agents](../sources/langchain/2026-05-12-delta-channels-how-we-re-evolving-our-runtime-for-long-running-agents.txt) · LangChain
-- 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-04-23 · A · [An update on recent Claude Code quality reports](../sources/anthropic/2026-04-23-an-update-on-recent-claude-code-quality-reports.txt) · Anthropic Engineering
 - 2026-04-08 · A · [Scaling Managed Agents: Decoupling the brain from the hands](../sources/anthropic/2026-04-08-scaling-managed-agents-decoupling-the-brain-from-the-hands.txt) · Anthropic Engineering
 - 2026-03-26 · A · [How we build evals for Deep Agents](../sources/langchain/2026-03-26-how-we-build-evals-for-deep-agents.txt) · LangChain

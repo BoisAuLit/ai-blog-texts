@@ -1,6 +1,6 @@
 # Other（其他）
 
-435 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+436 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -436,4 +436,5 @@
 - undated · C · [Visualizing embeddings in Atlas](../sources/openai-cookbook/undated-visualizing-embeddings-in-atlas.txt) · OpenAI Cookbook
 - undated · C · [Visualizing embeddings in Weights and Biases](../sources/openai-cookbook/undated-visualizing-embeddings-in-weights-and-biases.txt) · OpenAI Cookbook
 - undated · C · [Visualizing the embeddings in Kangas](../sources/openai-cookbook/undated-visualizing-the-embeddings-in-kangas.txt) · OpenAI Cookbook
+- undated · C · [Voice Translation into Different Languages](../sources/openai-cookbook/undated-voice-translation-into-different-languages.txt) · OpenAI Cookbook
 - undated · C · [What's new with DALL·E 3?](../sources/openai-cookbook/undated-what-s-new-with-dall-e-3.txt) · OpenAI Cookbook
