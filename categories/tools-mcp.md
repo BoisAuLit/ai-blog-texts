@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-247 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+246 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -42,7 +42,6 @@
 - 2026-07-23 · A · [AML Analysis with the Agents SDK on Amazon Bedrock](../sources/openai-cookbook/2026-07-23-aml-analysis-with-the-agents-sdk-on-amazon-bedrock.txt) · OpenAI Cookbook
 - 2026-07-21 · A · [How Apollo Uses Deep Agents and LangSmith for GTM AI](../sources/langchain/2026-07-21-how-apollo-uses-deep-agents-and-langsmith-for-gtm-ai.txt) · LangChain
 - 2026-07-16 · B · [Enabling Long-Term Agent Memory with Oracle AI Agent Memory](../sources/openai-cookbook/2026-07-16-enabling-long-term-agent-memory-with-oracle-ai-agent-memory.txt) · OpenAI Cookbook
-- 2026-07-15 · C · [Agents need their own computer. Here's how to give them one safely.](../sources/langchain/2026-07-15-agents-need-their-own-computer-here-s-how-to-give-them-one-safely.txt) · LangChain
 - 2026-06-30 · A · [How Deep Agents Run Untrusted Code Without a Sandbox](../sources/langchain/2026-06-30-how-deep-agents-run-untrusted-code-without-a-sandbox.txt) · LangChain
 - 2026-06-18 · C · [Trigger a Workspace Agent from the API](../sources/openai-cookbook/2026-06-18-trigger-a-workspace-agent-from-the-api.txt) · OpenAI Cookbook
 - 2026-06-16 · B · [Three Ways Codex Can Use a Computer](../sources/jxnl/2026-06-16-three-ways-codex-can-use-a-computer.txt) · Jason Liu

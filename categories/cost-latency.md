@@ -52,9 +52,9 @@
 - 2026-07-21 · C · [vLLM & large models](../sources/hamel/2026-07-21-vllm-large-models.txt) · Hamel Husain
 - 2026-07-21 · C · [Optimizing latency](../sources/hamel/2026-07-21-optimizing-latency.txt) · Hamel Husain
 - 2026-07-20 · C · [Estimating vRAM](../sources/hamel/2026-07-20-estimating-vram.txt) · Hamel Husain
-- 2026-07-20 · C · [Building Governed Agents: A Framework for Cost, Control, and Compliance](../sources/langchain/2026-07-20-building-governed-agents-a-framework-for-cost-control-and-compliance.txt) · LangChain
+- 2026-07-20 · B · [Building Governed Agents: A Framework for Cost, Control, and Compliance](../sources/langchain/2026-07-20-building-governed-agents-a-framework-for-cost-control-and-compliance.txt) · LangChain
 - 2026-07-08 · A · [Tuning the harness, not the model: a Nemotron 3 Ultra playbook](../sources/langchain/2026-07-08-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook.txt) · LangChain
-- 2026-07-07 · A · [Improving Agents is a Data Mining Problem](../sources/langchain/2026-07-07-improving-agents-is-a-data-mining-problem.txt) · LangChain
+- 2026-07-07 · B · [Improving Agents is a Data Mining Problem](../sources/langchain/2026-07-07-improving-agents-is-a-data-mining-problem.txt) · LangChain
 - 2026-07-02 · C · [Your coding agent bill doubled. Here’s how to fix it.](../sources/langchain/2026-07-02-your-coding-agent-bill-doubled-here-s-how-to-fix-it.txt) · LangChain
 - 2026-07-01 · A · [How to Use RLMs in Deep Agents](../sources/langchain/2026-07-01-how-to-use-rlms-in-deep-agents.txt) · LangChain
 - 2026-06-26 · A · [Prompt Caching with Deep Agents](../sources/langchain/2026-06-26-prompt-caching-with-deep-agents.txt) · LangChain

@@ -51,7 +51,7 @@
 - 2026-08-05 · A · [Combining security scanners with the Agents SDK](../sources/openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook
 - 2026-08-03 · A · [Iterating Development Workflows with Codex](../sources/openai-cookbook/2026-08-03-iterating-development-workflows-with-codex.txt) · OpenAI Cookbook
 - 2026-07-23 · A · [AML Analysis with the Agents SDK on Amazon Bedrock](../sources/openai-cookbook/2026-07-23-aml-analysis-with-the-agents-sdk-on-amazon-bedrock.txt) · OpenAI Cookbook
-- 2026-07-20 · C · [Building Governed Agents: A Framework for Cost, Control, and Compliance](../sources/langchain/2026-07-20-building-governed-agents-a-framework-for-cost-control-and-compliance.txt) · LangChain
+- 2026-07-20 · B · [Building Governed Agents: A Framework for Cost, Control, and Compliance](../sources/langchain/2026-07-20-building-governed-agents-a-framework-for-cost-control-and-compliance.txt) · LangChain
 - 2026-07-15 · C · [Agents need their own computer. Here's how to give them one safely.](../sources/langchain/2026-07-15-agents-need-their-own-computer-here-s-how-to-give-them-one-safely.txt) · LangChain
 - 2026-07-08 · C · [Deep Agents Code on NVIDIA NemoClaw](../sources/langchain/2026-07-08-deep-agents-code-on-nvidia-nemoclaw.txt) · LangChain
 - 2026-07-04 · A · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng

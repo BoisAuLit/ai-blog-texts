@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-301 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+302 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -41,6 +41,7 @@
 - 2026-07-28 · A · [How LangChain Built an Agent-First Data Stack](../sources/langchain/2026-07-28-how-langchain-built-an-agent-first-data-stack.txt) · LangChain
 - 2026-07-20 · B · [LangChain DocumentLoaders](../sources/hamel/2026-07-20-langchain-documentloaders.txt) · Hamel Husain
 - 2026-07-16 · B · [OpenWiki 0.2 brings OKF to codebase documentation](../sources/langchain/2026-07-16-openwiki-0-2-brings-okf-to-codebase-documentation.txt) · LangChain
+- 2026-07-10 · B · [OpenWiki Brains: Proactive Memory for AI Agents](../sources/langchain/2026-07-10-openwiki-brains-proactive-memory-for-ai-agents.txt) · LangChain
 - 2026-06-25 · C · [How we built SmithDB’s inverted index for full-text search](../sources/langchain/2026-06-25-how-we-built-smithdb-s-inverted-index-for-full-text-search.txt) · LangChain
 - 2026-06-12 · A · [How Box AI built enterprise content agents with Deep Agents](../sources/langchain/2026-06-12-how-box-ai-built-enterprise-content-agents-with-deep-agents.txt) · LangChain
 - 2026-06-10 · C · [Full Text Search in SmithDB: Designing an Inverted Index for Object Storage](../sources/langchain/2026-06-10-full-text-search-in-smithdb-designing-an-inverted-index-for-object-sto.txt) · LangChain

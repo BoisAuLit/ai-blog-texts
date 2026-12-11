@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-320 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+319 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -100,15 +100,14 @@
 - 2026-07-21 · B · [Trace voice agents in LangSmith](../sources/langchain/2026-07-21-trace-voice-agents-in-langsmith.txt) · LangChain
 - 2026-07-21 · A · [Tame Complexity By Scoping LLM Evals](../sources/hamel/2026-07-21-tame-complexity-by-scoping-llm-evals.txt) · Hamel Husain
 - 2026-07-20 · A · [IssueBench - How We Evaluate Engine](../sources/langchain/2026-07-20-issuebench-how-we-evaluate-engine.txt) · LangChain
-- 2026-07-20 · C · [Building Governed Agents: A Framework for Cost, Control, and Compliance](../sources/langchain/2026-07-20-building-governed-agents-a-framework-for-cost-control-and-compliance.txt) · LangChain
+- 2026-07-20 · B · [Building Governed Agents: A Framework for Cost, Control, and Compliance](../sources/langchain/2026-07-20-building-governed-agents-a-framework-for-cost-control-and-compliance.txt) · LangChain
 - 2026-07-15 · C · [Agents need their own computer. Here's how to give them one safely.](../sources/langchain/2026-07-15-agents-need-their-own-computer-here-s-how-to-give-them-one-safely.txt) · LangChain
 - 2026-07-14 · C · [How to Debug Coding Agents with LangSmith Traces](../sources/langchain/2026-07-14-how-to-debug-coding-agents-with-langsmith-traces.txt) · LangChain
-- 2026-07-08 · A · [Tuning the harness, not the model: a Nemotron 3 Ultra playbook](../sources/langchain/2026-07-08-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook.txt) · LangChain
-- 2026-07-07 · A · [Improving Agents is a Data Mining Problem](../sources/langchain/2026-07-07-improving-agents-is-a-data-mining-problem.txt) · LangChain
-- 2026-07-07 · C · [How Schneider Electric Built Their LLMOps Foundations With LangSmith](../sources/langchain/2026-07-07-how-schneider-electric-built-their-llmops-foundations-with-langsmith.txt) · LangChain
+- 2026-07-07 · B · [Improving Agents is a Data Mining Problem](../sources/langchain/2026-07-07-improving-agents-is-a-data-mining-problem.txt) · LangChain
+- 2026-07-07 · B · [How Schneider Electric Built Their LLMOps Foundations With LangSmith](../sources/langchain/2026-07-07-how-schneider-electric-built-their-llmops-foundations-with-langsmith.txt) · LangChain
 - 2026-07-04 · A · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
 - 2026-07-02 · C · [Your coding agent bill doubled. Here’s how to fix it.](../sources/langchain/2026-07-02-your-coding-agent-bill-doubled-here-s-how-to-fix-it.txt) · LangChain
-- 2026-07-01 · C · [How Pendo uses LangSmith to trace Novus from user behavior to code fixes](../sources/langchain/2026-07-01-how-pendo-uses-langsmith-to-trace-novus-from-user-behavior-to-code-fix.txt) · LangChain
+- 2026-07-01 · B · [How Pendo uses LangSmith to trace Novus from user behavior to code fixes](../sources/langchain/2026-07-01-how-pendo-uses-langsmith-to-trace-novus-from-user-behavior-to-code-fix.txt) · LangChain
 - 2026-06-30 · A · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../sources/langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
 - 2026-06-26 · A · [Prompt Caching with Deep Agents](../sources/langchain/2026-06-26-prompt-caching-with-deep-agents.txt) · LangChain
 - 2026-06-25 · C · [June 2026: LangChain Newsletter — Fleet On-Call Copilot, Deep Agents Rubrics, and More](../sources/langchain/2026-06-25-june-2026-langchain-newsletter-fleet-on-call-copilot-deep-agents-rubri.txt) · LangChain

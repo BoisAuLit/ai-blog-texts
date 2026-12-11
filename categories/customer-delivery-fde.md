@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-85 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+86 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -26,7 +26,8 @@
 - 2026-07-28 · A · [How LangChain Built an Agent-First Data Stack](../sources/langchain/2026-07-28-how-langchain-built-an-agent-first-data-stack.txt) · LangChain
 - 2026-07-25 · B · [Own Your Intelligence: The Key to Lasting AI Advantage](../sources/langchain/2026-07-25-own-your-intelligence-the-key-to-lasting-ai-advantage.txt) · LangChain
 - 2026-07-22 · C · [7 Best AI Agents for Customer Service in 2026: Reviewed and Compared](../sources/manus/2026-07-22-7-best-ai-agents-for-customer-service-in-2026-reviewed-and-compared.txt) · Manus
-- 2026-07-07 · C · [How Schneider Electric Built Their LLMOps Foundations With LangSmith](../sources/langchain/2026-07-07-how-schneider-electric-built-their-llmops-foundations-with-langsmith.txt) · LangChain
+- 2026-07-20 · B · [Building Governed Agents: A Framework for Cost, Control, and Compliance](../sources/langchain/2026-07-20-building-governed-agents-a-framework-for-cost-control-and-compliance.txt) · LangChain
+- 2026-07-07 · B · [How Schneider Electric Built Their LLMOps Foundations With LangSmith](../sources/langchain/2026-07-07-how-schneider-electric-built-their-llmops-foundations-with-langsmith.txt) · LangChain
 - 2026-06-29 · A · [“It’s Hard to Eval” Is a Product Smell](../sources/hamel/2026-06-29-it-s-hard-to-eval-is-a-product-smell.txt) · Hamel Husain
 - 2026-06-18 · A · [Build a Speaker-Aware Meeting Intelligence Pipeline with Audio Diarization](../sources/openai-cookbook/2026-06-18-build-a-speaker-aware-meeting-intelligence-pipeline-with-audio-diariza.txt) · OpenAI Cookbook
 - 2026-05-27 · A · [How Lyft Built a Self-Serve AI Agent Platform with LangGraph and LangSmith](../sources/langchain/2026-05-27-how-lyft-built-a-self-serve-ai-agent-platform-with-langgraph-and-langs.txt) · LangChain

@@ -1,6 +1,6 @@
 # Coding Agents（编码 Agent）
 
-120 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+122 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
@@ -30,10 +30,12 @@
 - 2026-07-23 · A · [How We Benchmark Deep Agents](../sources/langchain/2026-07-23-how-we-benchmark-deep-agents.txt) · LangChain
 - 2026-07-22 · A · [Eval Engineering Skill: Build Evals From Repo Context and Traces](../sources/langchain/2026-07-22-eval-engineering-skill-build-evals-from-repo-context-and-traces.txt) · LangChain
 - 2026-07-22 · B · [3 Years of Graph Engineering with LangGraph](../sources/langchain/2026-07-22-3-years-of-graph-engineering-with-langgraph.txt) · LangChain
+- 2026-07-16 · B · [OpenWiki 0.2 brings OKF to codebase documentation](../sources/langchain/2026-07-16-openwiki-0-2-brings-okf-to-codebase-documentation.txt) · LangChain
 - 2026-07-15 · C · [Agents need their own computer. Here's how to give them one safely.](../sources/langchain/2026-07-15-agents-need-their-own-computer-here-s-how-to-give-them-one-safely.txt) · LangChain
 - 2026-07-14 · C · [How to Debug Coding Agents with LangSmith Traces](../sources/langchain/2026-07-14-how-to-debug-coding-agents-with-langsmith-traces.txt) · LangChain
 - 2026-07-08 · C · [Deep Agents Code on NVIDIA NemoClaw](../sources/langchain/2026-07-08-deep-agents-code-on-nvidia-nemoclaw.txt) · LangChain
 - 2026-07-04 · A · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
+- 2026-07-02 · C · [Your coding agent bill doubled. Here’s how to fix it.](../sources/langchain/2026-07-02-your-coding-agent-bill-doubled-here-s-how-to-fix-it.txt) · LangChain
 - 2026-07-01 · B · [OpenWiki: Open Source Repo Documentation for Coding Agents](../sources/langchain/2026-07-01-openwiki-open-source-repo-documentation-for-coding-agents.txt) · LangChain
 - 2026-06-30 · A · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../sources/langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
 - 2026-06-29 · A · [Introducing Dynamic Subagents in Deep Agents](../sources/langchain/2026-06-29-introducing-dynamic-subagents-in-deep-agents.txt) · LangChain

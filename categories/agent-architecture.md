@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-419 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+416 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -108,11 +108,8 @@
 - 2026-07-20 · A · [IssueBench - How We Evaluate Engine](../sources/langchain/2026-07-20-issuebench-how-we-evaluate-engine.txt) · LangChain
 - 2026-07-17 · C · [How Manus became “James,” the AI chief of staff behind Ascendea’s 90× output shift](../sources/manus/2026-07-17-how-manus-became-james-the-ai-chief-of-staff-behind-ascendea-s-90-outp.txt) · Manus
 - 2026-07-16 · B · [Enabling Long-Term Agent Memory with Oracle AI Agent Memory](../sources/openai-cookbook/2026-07-16-enabling-long-term-agent-memory-with-oracle-ai-agent-memory.txt) · OpenAI Cookbook
-- 2026-07-15 · C · [Agents need their own computer. Here's how to give them one safely.](../sources/langchain/2026-07-15-agents-need-their-own-computer-here-s-how-to-give-them-one-safely.txt) · LangChain
-- 2026-07-10 · B · [OpenWiki Brains: Proactive Memory for AI Agents](../sources/langchain/2026-07-10-openwiki-brains-proactive-memory-for-ai-agents.txt) · LangChain
 - 2026-07-08 · A · [Tuning the harness, not the model: a Nemotron 3 Ultra playbook](../sources/langchain/2026-07-08-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook.txt) · LangChain
-- 2026-07-07 · A · [Improving Agents is a Data Mining Problem](../sources/langchain/2026-07-07-improving-agents-is-a-data-mining-problem.txt) · LangChain
-- 2026-07-07 · C · [How Schneider Electric Built Their LLMOps Foundations With LangSmith](../sources/langchain/2026-07-07-how-schneider-electric-built-their-llmops-foundations-with-langsmith.txt) · LangChain
+- 2026-07-07 · B · [Improving Agents is a Data Mining Problem](../sources/langchain/2026-07-07-improving-agents-is-a-data-mining-problem.txt) · LangChain
 - 2026-07-04 · A · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
 - 2026-07-01 · A · [Hamel’s Blog](../sources/hamel/2026-07-01-hamel-s-blog.txt) · Hamel Husain
 - 2026-07-01 · A · [How to Use RLMs in Deep Agents](../sources/langchain/2026-07-01-how-to-use-rlms-in-deep-agents.txt) · LangChain
