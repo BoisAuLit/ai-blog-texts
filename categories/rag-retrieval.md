@@ -197,10 +197,10 @@
 - undated · C · [Building a Bring Your Own Browser (BYOB) Tool for Web Browsing and Summarization](../sources/openai-cookbook/undated-building-a-bring-your-own-browser-byob-tool-for-web-browsing-and-summa.txt) · OpenAI Cookbook
 - undated · B · [Building a Deep Research MCP Server](../sources/openai-cookbook/undated-building-a-deep-research-mcp-server.txt) · OpenAI Cookbook
 - undated · B · [Building a Voice Assistant with the Agents SDK](../sources/openai-cookbook/undated-building-a-voice-assistant-with-the-agents-sdk.txt) · OpenAI Cookbook
-- undated · C · [CLIP embeddings to improve multimodal RAG with GPT-4 Vision](../sources/openai-cookbook/undated-clip-embeddings-to-improve-multimodal-rag-with-gpt-4-vision.txt) · OpenAI Cookbook
+- undated · B · [CLIP embeddings to improve multimodal RAG with GPT-4 Vision](../sources/openai-cookbook/undated-clip-embeddings-to-improve-multimodal-rag-with-gpt-4-vision.txt) · OpenAI Cookbook
 - undated · B · [Clustering for transaction classification](../sources/openai-cookbook/undated-clustering-for-transaction-classification.txt) · OpenAI Cookbook
 - undated · B · [Clustering](../sources/openai-cookbook/undated-clustering.txt) · OpenAI Cookbook
-- undated · B · [Code search using embeddings](../sources/openai-cookbook/undated-code-search-using-embeddings.txt) · OpenAI Cookbook
+- undated · C · [Code search using embeddings](../sources/openai-cookbook/undated-code-search-using-embeddings.txt) · OpenAI Cookbook
 - undated · A · [Customizing embeddings](../sources/openai-cookbook/undated-customizing-embeddings.txt) · OpenAI Cookbook
 - undated · A · [Doing RAG on PDFs using File Search in the Responses API](../sources/openai-cookbook/undated-doing-rag-on-pdfs-using-file-search-in-the-responses-api.txt) · OpenAI Cookbook
 - undated · C · [Elasticsearch](../sources/openai-cookbook/undated-elasticsearch.txt) · OpenAI Cookbook

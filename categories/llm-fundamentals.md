@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-209 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+206 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -137,10 +137,7 @@
 - undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
 - undated · S · [Building resilient prompts using an evaluation flywheel](../sources/openai-cookbook/undated-building-resilient-prompts-using-an-evaluation-flywheel.txt) · OpenAI Cookbook
 - undated · C · [Classification using embeddings](../sources/openai-cookbook/undated-classification-using-embeddings.txt) · OpenAI Cookbook
-- undated · B · [Clustering for transaction classification](../sources/openai-cookbook/undated-clustering-for-transaction-classification.txt) · OpenAI Cookbook
-- undated · B · [Clustering](../sources/openai-cookbook/undated-clustering.txt) · OpenAI Cookbook
 - undated · C · [Comparing Speech-to-Text Methods with the OpenAI API](../sources/openai-cookbook/undated-comparing-speech-to-text-methods-with-the-openai-api.txt) · OpenAI Cookbook
-- undated · B · [Context Summarization with Realtime API](../sources/openai-cookbook/undated-context-summarization-with-realtime-api.txt) · OpenAI Cookbook
 - undated · S · [Custom LLM as a Judge to Detect Hallucinations with Braintrust](../sources/openai-cookbook/undated-custom-llm-as-a-judge-to-detect-hallucinations-with-braintrust.txt) · OpenAI Cookbook
 - undated · A · [Customizing embeddings](../sources/openai-cookbook/undated-customizing-embeddings.txt) · OpenAI Cookbook
 - undated · C · [Data Extraction and Transformation in ELT Workflows using GPT-4o as an OCR Alternative](../sources/openai-cookbook/undated-data-extraction-and-transformation-in-elt-workflows-using-gpt-4o-as-an.txt) · OpenAI Cookbook

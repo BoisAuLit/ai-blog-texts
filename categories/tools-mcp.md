@@ -130,12 +130,12 @@
 - 2023-03-13 · B · [LLMs and SQL](../sources/langchain/2023-03-13-llms-and-sql.txt) · LangChain
 - 2023-03-01 · C · [Agent Toolkits](../sources/langchain/2023-03-01-agent-toolkits.txt) · LangChain
 - undated · C · [Assistants API Overview (Python SDK)](../sources/openai-cookbook/undated-assistants-api-overview-python-sdk.txt) · OpenAI Cookbook
-- undated · B · [Automate Jira ↔ GitHub with Codex](../sources/openai-cookbook/undated-automate-jira-github-with-codex.txt) · OpenAI Cookbook
 - undated · B · [Automating Dispute Management with Agents SDK and Stripe API](../sources/openai-cookbook/undated-automating-dispute-management-with-agents-sdk-and-stripe-api.txt) · OpenAI Cookbook
 - undated · B · [Azure AI Search with Azure Functions and GPT Actions in ChatGPT](../sources/openai-cookbook/undated-azure-ai-search-with-azure-functions-and-gpt-actions-in-chatgpt.txt) · OpenAI Cookbook
 - undated · C · [Azure functions example](../sources/openai-cookbook/undated-azure-functions-example.txt) · OpenAI Cookbook
 - undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
 - undated · B · [Build a coding agent with GPT 5.1](../sources/openai-cookbook/undated-build-a-coding-agent-with-gpt-5-1.txt) · OpenAI Cookbook
+- undated · B · [Build Code Review with the Codex SDK](../sources/openai-cookbook/undated-build-code-review-with-the-codex-sdk.txt) · OpenAI Cookbook
 - undated · A · [Build Your Own Code Interpreter - Dynamic Tool Generation and Execution With o3-mini](../sources/openai-cookbook/undated-build-your-own-code-interpreter-dynamic-tool-generation-and-execution.txt) · OpenAI Cookbook
 - undated · C · [Building a Bring Your Own Browser (BYOB) Tool for Web Browsing and Summarization](../sources/openai-cookbook/undated-building-a-bring-your-own-browser-byob-tool-for-web-browsing-and-summa.txt) · OpenAI Cookbook
 - undated · B · [Building a Deep Research MCP Server](../sources/openai-cookbook/undated-building-a-deep-research-mcp-server.txt) · OpenAI Cookbook
