@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-209 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+208 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -131,7 +131,7 @@
 - 2023-03-01 · C · [Agent Toolkits](../sources/langchain/2023-03-01-agent-toolkits.txt) · LangChain
 - undated · C · [Assistants API Overview (Python SDK)](../sources/openai-cookbook/undated-assistants-api-overview-python-sdk.txt) · OpenAI Cookbook
 - undated · B · [Automate Jira ↔ GitHub with Codex](../sources/openai-cookbook/undated-automate-jira-github-with-codex.txt) · OpenAI Cookbook
-- undated · C · [Automating Dispute Management with Agents SDK and Stripe API](../sources/openai-cookbook/undated-automating-dispute-management-with-agents-sdk-and-stripe-api.txt) · OpenAI Cookbook
+- undated · B · [Automating Dispute Management with Agents SDK and Stripe API](../sources/openai-cookbook/undated-automating-dispute-management-with-agents-sdk-and-stripe-api.txt) · OpenAI Cookbook
 - undated · B · [Azure AI Search with Azure Functions and GPT Actions in ChatGPT](../sources/openai-cookbook/undated-azure-ai-search-with-azure-functions-and-gpt-actions-in-chatgpt.txt) · OpenAI Cookbook
 - undated · C · [Azure functions example](../sources/openai-cookbook/undated-azure-functions-example.txt) · OpenAI Cookbook
 - undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
@@ -190,17 +190,16 @@
 - undated · C · [How to build a tool-using agent with LangChain](../sources/openai-cookbook/undated-how-to-build-a-tool-using-agent-with-langchain.txt) · OpenAI Cookbook
 - undated · C · [How to build an agent with the OpenAI Node.js SDK](../sources/openai-cookbook/undated-how-to-build-an-agent-with-the-openai-node-js-sdk.txt) · OpenAI Cookbook
 - undated · B · [How to call functions with chat models](../sources/openai-cookbook/undated-how-to-call-functions-with-chat-models.txt) · OpenAI Cookbook
-- undated · C · [How to run gpt-oss with vLLM](../sources/openai-cookbook/undated-how-to-run-gpt-oss-with-vllm.txt) · OpenAI Cookbook
+- undated · B · [How to run gpt-oss with vLLM](../sources/openai-cookbook/undated-how-to-run-gpt-oss-with-vllm.txt) · OpenAI Cookbook
 - undated · B · [How to use functions with a knowledge base](../sources/openai-cookbook/undated-how-to-use-functions-with-a-knowledge-base.txt) · OpenAI Cookbook
 - undated · C · [Introduction to deep research in the OpenAI API](../sources/openai-cookbook/undated-introduction-to-deep-research-in-the-openai-api.txt) · OpenAI Cookbook
 - undated · A · [Introduction to Structured Outputs](../sources/openai-cookbook/undated-introduction-to-structured-outputs.txt) · OpenAI Cookbook
 - undated · B · [MCP-Powered Agentic Voice Framework](../sources/openai-cookbook/undated-mcp-powered-agentic-voice-framework.txt) · OpenAI Cookbook
-- undated · A · [Multi-Agent Portfolio Collaboration with OpenAI Agents SDK](../sources/openai-cookbook/undated-multi-agent-portfolio-collaboration-with-openai-agents-sdk.txt) · OpenAI Cookbook
+- undated · B · [Multi-Agent Portfolio Collaboration with OpenAI Agents SDK](../sources/openai-cookbook/undated-multi-agent-portfolio-collaboration-with-openai-agents-sdk.txt) · OpenAI Cookbook
 - undated · B · [Multi-Tool Orchestration with RAG approach using OpenAI's Responses API](../sources/openai-cookbook/undated-multi-tool-orchestration-with-rag-approach-using-openai-s-responses-ap.txt) · OpenAI Cookbook
 - undated · C · [Named Entity Recognition to Enrich Text](../sources/openai-cookbook/undated-named-entity-recognition-to-enrich-text.txt) · OpenAI Cookbook
 - undated · A · [o3/o4-mini Function Calling Guide](../sources/openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
 - undated · A · [Orchestrating Agents: Routines and Handoffs](../sources/openai-cookbook/undated-orchestrating-agents-routines-and-handoffs.txt) · OpenAI Cookbook
-- undated · B · [Parallel Agents with the OpenAI Agents SDK](../sources/openai-cookbook/undated-parallel-agents-with-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - undated · A · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
 - undated · A · [Practical guide to data-intensive apps with the Realtime API](../sources/openai-cookbook/undated-practical-guide-to-data-intensive-apps-with-the-realtime-api.txt) · OpenAI Cookbook
 - undated · A · [Prompt Caching 201](../sources/openai-cookbook/undated-prompt-caching-201.txt) · OpenAI Cookbook

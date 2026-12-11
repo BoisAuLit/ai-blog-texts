@@ -1,6 +1,6 @@
 # Other（其他）
 
-416 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+417 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -412,9 +412,10 @@
 - undated · C · [MongoDB Atlas Vector Search](../sources/openai-cookbook/undated-mongodb-atlas-vector-search.txt) · OpenAI Cookbook
 - undated · C · [OpenAI Compliance Logs Platform quickstart](../sources/openai-cookbook/undated-openai-compliance-logs-platform-quickstart.txt) · OpenAI Cookbook
 - undated · C · [Pinecone vector database](../sources/openai-cookbook/undated-pinecone-vector-database.txt) · OpenAI Cookbook
+- undated · C · [Related resources from around the web](../sources/openai-cookbook/undated-related-resources-from-around-the-web.txt) · OpenAI Cookbook
 - undated · C · [SingleStoreDB](../sources/openai-cookbook/undated-singlestoredb.txt) · OpenAI Cookbook
 - undated · C · [Sora 2 Prompting Guide](../sources/openai-cookbook/undated-sora-2-prompting-guide.txt) · OpenAI Cookbook
 - undated · C · [Steering Text-to-Speech for more dynamic audio generation](../sources/openai-cookbook/undated-steering-text-to-speech-for-more-dynamic-audio-generation.txt) · OpenAI Cookbook
+- undated · C · [Using NVIDIA TensorRT-LLM to run gpt-oss-20b](../sources/openai-cookbook/undated-using-nvidia-tensorrt-llm-to-run-gpt-oss-20b.txt) · OpenAI Cookbook
 - undated · C · [Vector databases](../sources/openai-cookbook/undated-vector-databases.txt) · OpenAI Cookbook
-- undated · B · [What makes documentation good](../sources/openai-cookbook/undated-what-makes-documentation-good.txt) · OpenAI Cookbook
 - undated · C · [What's new with DALL·E 3?](../sources/openai-cookbook/undated-what-s-new-with-dall-e-3.txt) · OpenAI Cookbook

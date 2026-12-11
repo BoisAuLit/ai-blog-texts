@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-289 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+290 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -196,6 +196,7 @@
 - undated · C · [Azure Chat Completion models with your own data (preview)](../sources/openai-cookbook/undated-azure-chat-completion-models-with-your-own-data-preview.txt) · OpenAI Cookbook
 - undated · C · [Building a Bring Your Own Browser (BYOB) Tool for Web Browsing and Summarization](../sources/openai-cookbook/undated-building-a-bring-your-own-browser-byob-tool-for-web-browsing-and-summa.txt) · OpenAI Cookbook
 - undated · B · [Building a Deep Research MCP Server](../sources/openai-cookbook/undated-building-a-deep-research-mcp-server.txt) · OpenAI Cookbook
+- undated · B · [Building a Voice Assistant with the Agents SDK](../sources/openai-cookbook/undated-building-a-voice-assistant-with-the-agents-sdk.txt) · OpenAI Cookbook
 - undated · C · [CLIP embeddings to improve multimodal RAG with GPT-4 Vision](../sources/openai-cookbook/undated-clip-embeddings-to-improve-multimodal-rag-with-gpt-4-vision.txt) · OpenAI Cookbook
 - undated · B · [Clustering for transaction classification](../sources/openai-cookbook/undated-clustering-for-transaction-classification.txt) · OpenAI Cookbook
 - undated · B · [Clustering](../sources/openai-cookbook/undated-clustering.txt) · OpenAI Cookbook
@@ -262,7 +263,7 @@
 - undated · B · [Semantic text search using embeddings](../sources/openai-cookbook/undated-semantic-text-search-using-embeddings.txt) · OpenAI Cookbook
 - undated · B · [Supabase Vector Database](../sources/openai-cookbook/undated-supabase-vector-database.txt) · OpenAI Cookbook
 - undated · C · [Typesense](../sources/openai-cookbook/undated-typesense.txt) · OpenAI Cookbook
-- undated · B · [Use cases for embeddings](../sources/openai-cookbook/undated-use-cases-for-embeddings.txt) · OpenAI Cookbook
+- undated · C · [Use cases for embeddings](../sources/openai-cookbook/undated-use-cases-for-embeddings.txt) · OpenAI Cookbook
 - undated · C · [Using AnalyticDB as a vector database for OpenAI embeddings](../sources/openai-cookbook/undated-using-analyticdb-as-a-vector-database-for-openai-embeddings.txt) · OpenAI Cookbook
 - undated · B · [Using Chroma for embeddings search](../sources/openai-cookbook/undated-using-chroma-for-embeddings-search.txt) · OpenAI Cookbook
 - undated · C · [Using embeddings](../sources/openai-cookbook/undated-using-embeddings.txt) · OpenAI Cookbook

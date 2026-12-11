@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-265 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+266 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -267,3 +267,4 @@
 - undated · C · [Translate a book writen in LaTeX from Slovenian into English](../sources/openai-cookbook/undated-translate-a-book-writen-in-latex-from-slovenian-into-english.txt) · OpenAI Cookbook
 - undated · A · [Using PLANS.md for multi-hour problem solving](../sources/openai-cookbook/undated-using-plans-md-for-multi-hour-problem-solving.txt) · OpenAI Cookbook
 - undated · A · [Using reasoning for routine generation](../sources/openai-cookbook/undated-using-reasoning-for-routine-generation.txt) · OpenAI Cookbook
+- undated · B · [What makes documentation good](../sources/openai-cookbook/undated-what-makes-documentation-good.txt) · OpenAI Cookbook

@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-95 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+96 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -97,3 +97,4 @@
 - undated · B · [GPT Actions library - Salesforce](../sources/openai-cookbook/undated-gpt-actions-library-salesforce.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Sharepoint (Return Docs)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-docs.txt) · OpenAI Cookbook
 - undated · A · [Selecting a Model Based on Stripe Conversion – A Practical Eval for Startups](../sources/openai-cookbook/undated-selecting-a-model-based-on-stripe-conversion-a-practical-eval-for-star.txt) · OpenAI Cookbook
+- undated · B · [What makes documentation good](../sources/openai-cookbook/undated-what-makes-documentation-good.txt) · OpenAI Cookbook

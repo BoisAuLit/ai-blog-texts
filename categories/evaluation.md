@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-469 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+470 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -419,7 +419,7 @@
 - 2020-05-18 · A · [6 Little-Known Challenges After Deploying Machine Learning](../sources/eugeneyan/2020-05-18-6-little-known-challenges-after-deploying-machine-learning.txt) · Eugene Yan
 - 2020-04-26 · C · [Serendipity: Accuracy’s Unpopular Best Friend in Recommenders](../sources/eugeneyan/2020-04-26-serendipity-accuracy-s-unpopular-best-friend-in-recommenders.txt) · Eugene Yan
 - 2020-01-06 · C · [Building a Strong Baseline Recommender in PyTorch, on a Laptop](../sources/eugeneyan/2020-01-06-building-a-strong-baseline-recommender-in-pytorch-on-a-laptop.txt) · Eugene Yan
-- undated · C · [Build, deploy, and optimize agentic workflows with AgentKit](../sources/openai-cookbook/undated-build-deploy-and-optimize-agentic-workflows-with-agentkit.txt) · OpenAI Cookbook
+- undated · B · [Build, deploy, and optimize agentic workflows with AgentKit](../sources/openai-cookbook/undated-build-deploy-and-optimize-agentic-workflows-with-agentkit.txt) · OpenAI Cookbook
 - undated · A · [Building Governed AI Agents - A Practical Guide to Agentic Scaffolding](../sources/openai-cookbook/undated-building-governed-ai-agents-a-practical-guide-to-agentic-scaffolding.txt) · OpenAI Cookbook
 - undated · S · [Building resilient prompts using an evaluation flywheel](../sources/openai-cookbook/undated-building-resilient-prompts-using-an-evaluation-flywheel.txt) · OpenAI Cookbook
 - undated · S · [Custom LLM as a Judge to Detect Hallucinations with Braintrust](../sources/openai-cookbook/undated-custom-llm-as-a-judge-to-detect-hallucinations-with-braintrust.txt) · OpenAI Cookbook
@@ -437,7 +437,7 @@
 - undated · B · [Evals API Use-case - Tools Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-tools-evaluation.txt) · OpenAI Cookbook
 - undated · B · [Evals API Use-case - Web Search Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-web-search-evaluation.txt) · OpenAI Cookbook
 - undated · A · [Evaluate RAG with LlamaIndex](../sources/openai-cookbook/undated-evaluate-rag-with-llamaindex.txt) · OpenAI Cookbook
-- undated · A · [Evaluating Agents with Langfuse](../sources/openai-cookbook/undated-evaluating-agents-with-langfuse.txt) · OpenAI Cookbook
+- undated · B · [Evaluating Agents with Langfuse](../sources/openai-cookbook/undated-evaluating-agents-with-langfuse.txt) · OpenAI Cookbook
 - undated · A · [Exploring Model Graders for Reinforcement Fine-Tuning](../sources/openai-cookbook/undated-exploring-model-graders-for-reinforcement-fine-tuning.txt) · OpenAI Cookbook
 - undated · B · [Fine-Tuned Q&A - create Q&A](../sources/openai-cookbook/undated-fine-tuned-q-a-create-q-a.txt) · OpenAI Cookbook
 - undated · B · [Fine-Tuned Q&A - train](../sources/openai-cookbook/undated-fine-tuned-q-a-train.txt) · OpenAI Cookbook
@@ -464,6 +464,7 @@
 - undated · A · [Selecting a Model Based on Stripe Conversion – A Practical Eval for Startups](../sources/openai-cookbook/undated-selecting-a-model-based-on-stripe-conversion-a-practical-eval-for-star.txt) · OpenAI Cookbook
 - undated · A · [Self-Evolving Agents - A Cookbook for Autonomous Agent Retraining](../sources/openai-cookbook/undated-self-evolving-agents-a-cookbook-for-autonomous-agent-retraining.txt) · OpenAI Cookbook
 - undated · B · [Synthetic data generation (Part 1)](../sources/openai-cookbook/undated-synthetic-data-generation-part-1.txt) · OpenAI Cookbook
+- undated · B · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
 - undated · C · [Using Evals API on Audio Inputs](../sources/openai-cookbook/undated-using-evals-api-on-audio-inputs.txt) · OpenAI Cookbook
 - undated · B · [Using Evals API on Image Inputs](../sources/openai-cookbook/undated-using-evals-api-on-image-inputs.txt) · OpenAI Cookbook
 - undated · A · [Using logprobs](../sources/openai-cookbook/undated-using-logprobs.txt) · OpenAI Cookbook

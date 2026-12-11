@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-366 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+364 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -326,12 +326,11 @@
 - 2023-04-09 · A · [Experimenting with LLMs to Research, Reflect, and Plan](../sources/eugeneyan/2023-04-09-experimenting-with-llms-to-research-reflect-and-plan.txt) · Eugene Yan
 - 2023-04-03 · C · [Custom Agents](../sources/langchain/2023-04-03-custom-agents.txt) · LangChain
 - 2023-03-15 · A · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
-- undated · C · [Assistants API Overview (Python SDK)](../sources/openai-cookbook/undated-assistants-api-overview-python-sdk.txt) · OpenAI Cookbook
-- undated · C · [Automating Dispute Management with Agents SDK and Stripe API](../sources/openai-cookbook/undated-automating-dispute-management-with-agents-sdk-and-stripe-api.txt) · OpenAI Cookbook
+- undated · B · [Automating Dispute Management with Agents SDK and Stripe API](../sources/openai-cookbook/undated-automating-dispute-management-with-agents-sdk-and-stripe-api.txt) · OpenAI Cookbook
 - undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
 - undated · A · [Build a coding agent with GPT 5.1](../sources/openai-cookbook/undated-build-a-coding-agent-with-gpt-5-1.txt) · OpenAI Cookbook
 - undated · A · [Build Code Review with the Codex SDK](../sources/openai-cookbook/undated-build-code-review-with-the-codex-sdk.txt) · OpenAI Cookbook
-- undated · C · [Build, deploy, and optimize agentic workflows with AgentKit](../sources/openai-cookbook/undated-build-deploy-and-optimize-agentic-workflows-with-agentkit.txt) · OpenAI Cookbook
+- undated · B · [Build, deploy, and optimize agentic workflows with AgentKit](../sources/openai-cookbook/undated-build-deploy-and-optimize-agentic-workflows-with-agentkit.txt) · OpenAI Cookbook
 - undated · A · [Build Your Own Code Interpreter - Dynamic Tool Generation and Execution With o3-mini](../sources/openai-cookbook/undated-build-your-own-code-interpreter-dynamic-tool-generation-and-execution.txt) · OpenAI Cookbook
 - undated · B · [Building a Supply-Chain Copilot with OpenAI Agent SDK and Databricks MCP Servers](../sources/openai-cookbook/undated-building-a-supply-chain-copilot-with-openai-agent-sdk-and-databricks-m.txt) · OpenAI Cookbook
 - undated · B · [Building a Voice Assistant with the Agents SDK](../sources/openai-cookbook/undated-building-a-voice-assistant-with-the-agents-sdk.txt) · OpenAI Cookbook
@@ -350,7 +349,7 @@
 - undated · B · [How to call functions with chat models](../sources/openai-cookbook/undated-how-to-call-functions-with-chat-models.txt) · OpenAI Cookbook
 - undated · C · [Introduction to deep research in the OpenAI API](../sources/openai-cookbook/undated-introduction-to-deep-research-in-the-openai-api.txt) · OpenAI Cookbook
 - undated · B · [MCP-Powered Agentic Voice Framework](../sources/openai-cookbook/undated-mcp-powered-agentic-voice-framework.txt) · OpenAI Cookbook
-- undated · A · [Multi-Agent Portfolio Collaboration with OpenAI Agents SDK](../sources/openai-cookbook/undated-multi-agent-portfolio-collaboration-with-openai-agents-sdk.txt) · OpenAI Cookbook
+- undated · B · [Multi-Agent Portfolio Collaboration with OpenAI Agents SDK](../sources/openai-cookbook/undated-multi-agent-portfolio-collaboration-with-openai-agents-sdk.txt) · OpenAI Cookbook
 - undated · B · [Multi-Tool Orchestration with RAG approach using OpenAI's Responses API](../sources/openai-cookbook/undated-multi-tool-orchestration-with-rag-approach-using-openai-s-responses-ap.txt) · OpenAI Cookbook
 - undated · A · [o3/o4-mini Function Calling Guide](../sources/openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
 - undated · A · [Optimize Prompts](../sources/openai-cookbook/undated-optimize-prompts.txt) · OpenAI Cookbook
@@ -359,10 +358,9 @@
 - undated · A · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
 - undated · B · [RAG with a Graph database](../sources/openai-cookbook/undated-rag-with-a-graph-database.txt) · OpenAI Cookbook
 - undated · A · [Realtime Prompting Guide](../sources/openai-cookbook/undated-realtime-prompting-guide.txt) · OpenAI Cookbook
-- undated · C · [Related resources from around the web](../sources/openai-cookbook/undated-related-resources-from-around-the-web.txt) · OpenAI Cookbook
 - undated · A · [Self-Evolving Agents - A Cookbook for Autonomous Agent Retraining](../sources/openai-cookbook/undated-self-evolving-agents-a-cookbook-for-autonomous-agent-retraining.txt) · OpenAI Cookbook
 - undated · B · [Structured Outputs for Multi-Agent Systems](../sources/openai-cookbook/undated-structured-outputs-for-multi-agent-systems.txt) · OpenAI Cookbook
-- undated · A · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
+- undated · B · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
 - undated · C · [Unit test writing using a multi-step prompt with legacy Completions](../sources/openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt-with-legacy-completions.txt) · OpenAI Cookbook
 - undated · B · [Unit test writing using a multi-step prompt](../sources/openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt.txt) · OpenAI Cookbook
 - undated · A · [Using PLANS.md for multi-hour problem solving](../sources/openai-cookbook/undated-using-plans-md-for-multi-hour-problem-solving.txt) · OpenAI Cookbook

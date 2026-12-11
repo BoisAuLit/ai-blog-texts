@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-216 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+212 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -174,7 +174,6 @@
 - undated · C · [How to fine-tune chat models](../sources/openai-cookbook/undated-how-to-fine-tune-chat-models.txt) · OpenAI Cookbook
 - undated · C · [How to format inputs to ChatGPT models](../sources/openai-cookbook/undated-how-to-format-inputs-to-chatgpt-models.txt) · OpenAI Cookbook
 - undated · B · [How to make your completions outputs consistent with the new seed parameter](../sources/openai-cookbook/undated-how-to-make-your-completions-outputs-consistent-with-the-new-seed-para.txt) · OpenAI Cookbook
-- undated · C · [How to run gpt-oss with vLLM](../sources/openai-cookbook/undated-how-to-run-gpt-oss-with-vllm.txt) · OpenAI Cookbook
 - undated · B · [How to stream completions](../sources/openai-cookbook/undated-how-to-stream-completions.txt) · OpenAI Cookbook
 - undated · C · [How to work with large language models](../sources/openai-cookbook/undated-how-to-work-with-large-language-models.txt) · OpenAI Cookbook
 - undated · C · [Introduction to GPT-4o and GPT-4o mini](../sources/openai-cookbook/undated-introduction-to-gpt-4o-and-gpt-4o-mini.txt) · OpenAI Cookbook
@@ -198,21 +197,18 @@
 - undated · B · [Redis as a context store with Chat Completions](../sources/openai-cookbook/undated-redis-as-a-context-store-with-chat-completions.txt) · OpenAI Cookbook
 - undated · C · [Regression using the embeddings](../sources/openai-cookbook/undated-regression-using-the-embeddings.txt) · OpenAI Cookbook
 - undated · A · [Reinforcement Fine-Tuning for Conversational Reasoning with the OpenAI API](../sources/openai-cookbook/undated-reinforcement-fine-tuning-for-conversational-reasoning-with-the-openai.txt) · OpenAI Cookbook
-- undated · C · [Related resources from around the web](../sources/openai-cookbook/undated-related-resources-from-around-the-web.txt) · OpenAI Cookbook
 - undated · B · [Search reranking with cross-encoders](../sources/openai-cookbook/undated-search-reranking-with-cross-encoders.txt) · OpenAI Cookbook
 - undated · B · [Semantic search with Pinecone and OpenAI](../sources/openai-cookbook/undated-semantic-search-with-pinecone-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Semantic text search using embeddings](../sources/openai-cookbook/undated-semantic-text-search-using-embeddings.txt) · OpenAI Cookbook
 - undated · B · [Synthetic data generation (Part 1)](../sources/openai-cookbook/undated-synthetic-data-generation-part-1.txt) · OpenAI Cookbook
-- undated · A · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
+- undated · B · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
 - undated · C · [Transcribing User Audio with a Separate Realtime Request](../sources/openai-cookbook/undated-transcribing-user-audio-with-a-separate-realtime-request.txt) · OpenAI Cookbook
 - undated · C · [Unit test writing using a multi-step prompt with legacy Completions](../sources/openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt-with-legacy-completions.txt) · OpenAI Cookbook
-- undated · B · [Use cases for embeddings](../sources/openai-cookbook/undated-use-cases-for-embeddings.txt) · OpenAI Cookbook
 - undated · C · [User and product embeddings](../sources/openai-cookbook/undated-user-and-product-embeddings.txt) · OpenAI Cookbook
 - undated · C · [Using chained calls for o1 structured outputs](../sources/openai-cookbook/undated-using-chained-calls-for-o1-structured-outputs.txt) · OpenAI Cookbook
 - undated · B · [Using GPT4 Vision with Function Calling](../sources/openai-cookbook/undated-using-gpt4-vision-with-function-calling.txt) · OpenAI Cookbook
 - undated · C · [Using GPT4o mini to tag and caption images](../sources/openai-cookbook/undated-using-gpt4o-mini-to-tag-and-caption-images.txt) · OpenAI Cookbook
 - undated · A · [Using logprobs](../sources/openai-cookbook/undated-using-logprobs.txt) · OpenAI Cookbook
-- undated · C · [Using NVIDIA TensorRT-LLM to run gpt-oss-20b](../sources/openai-cookbook/undated-using-nvidia-tensorrt-llm-to-run-gpt-oss-20b.txt) · OpenAI Cookbook
 - undated · A · [Using reasoning for data validation](../sources/openai-cookbook/undated-using-reasoning-for-data-validation.txt) · OpenAI Cookbook
 - undated · A · [Vision Fine-tuning on GPT-4o for Visual Question Answering](../sources/openai-cookbook/undated-vision-fine-tuning-on-gpt-4o-for-visual-question-answering.txt) · OpenAI Cookbook
 - undated · C · [Web Search and States with Responses API](../sources/openai-cookbook/undated-web-search-and-states-with-responses-api.txt) · OpenAI Cookbook
