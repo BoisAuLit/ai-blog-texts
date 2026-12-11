@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-185 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+184 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -66,10 +66,9 @@
 - 2026-06-03 · B · [How to Build a Custom Agent Harness](../sources/langchain/2026-06-03-how-to-build-a-custom-agent-harness.txt) · LangChain
 - 2026-06-02 · A · [Designing Efficient Verifiers for Legal Agents](../sources/langchain/2026-06-02-designing-efficient-verifiers-for-legal-agents.txt) · LangChain
 - 2026-05-31 · B · [Getting Started with OpenAI Models on Amazon Bedrock](../sources/openai-cookbook/2026-05-31-getting-started-with-openai-models-on-amazon-bedrock.txt) · OpenAI Cookbook
-- 2026-05-20 · A · [Interpreters in Deep Agents: Code Between Tool Calls and Sandboxes](../sources/langchain/2026-05-20-interpreters-in-deep-agents-code-between-tool-calls-and-sandboxes.txt) · LangChain
-- 2026-05-13 · C · [New in Deep Agents v0.6](../sources/langchain/2026-05-13-new-in-deep-agents-v0-6.txt) · LangChain
-- 2026-05-13 · C · [LangSmith LLM Gateway: runtime governance built into the agent lifecycle](../sources/langchain/2026-05-13-langsmith-llm-gateway-runtime-governance-built-into-the-agent-lifecycl.txt) · LangChain
-- 2026-05-12 · A · [Delta Channels: How We’re Evolving our Runtime for Long-Running Agents](../sources/langchain/2026-05-12-delta-channels-how-we-re-evolving-our-runtime-for-long-running-agents.txt) · LangChain
+- 2026-05-13 · B · [New in Deep Agents v0.6](../sources/langchain/2026-05-13-new-in-deep-agents-v0-6.txt) · LangChain
+- 2026-05-13 · B · [LangSmith LLM Gateway: runtime governance built into the agent lifecycle](../sources/langchain/2026-05-13-langsmith-llm-gateway-runtime-governance-built-into-the-agent-lifecycl.txt) · LangChain
+- 2026-05-12 · B · [Delta Channels: How We’re Evolving our Runtime for Long-Running Agents](../sources/langchain/2026-05-12-delta-channels-how-we-re-evolving-our-runtime-for-long-running-agents.txt) · LangChain
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-04-23 · A · [An update on recent Claude Code quality reports](../sources/anthropic/2026-04-23-an-update-on-recent-claude-code-quality-reports.txt) · Anthropic Engineering
 - 2026-04-08 · A · [Scaling Managed Agents: Decoupling the brain from the hands](../sources/anthropic/2026-04-08-scaling-managed-agents-decoupling-the-brain-from-the-hands.txt) · Anthropic Engineering

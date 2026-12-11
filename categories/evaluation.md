@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-475 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+474 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -156,19 +156,18 @@
 - 2026-05-29 · A · [Interpreter Skills: Building Workflows for Agents](../sources/langchain/2026-05-29-interpreter-skills-building-workflows-for-agents.txt) · LangChain
 - 2026-05-27 · A · [How Lyft Built a Self-Serve AI Agent Platform with LangGraph and LangSmith](../sources/langchain/2026-05-27-how-lyft-built-a-self-serve-ai-agent-platform-with-langgraph-and-langs.txt) · LangChain
 - 2026-05-19 · A · [Macro Evals for Agentic Systems](../sources/openai-cookbook/2026-05-19-macro-evals-for-agentic-systems.txt) · OpenAI Cookbook
-- 2026-05-14 · C · [Everything we shipped at Interrupt](../sources/langchain/2026-05-14-everything-we-shipped-at-interrupt.txt) · LangChain
-- 2026-05-14 · C · [Introducing LangChain Labs](../sources/langchain/2026-05-14-introducing-langchain-labs.txt) · LangChain
-- 2026-05-13 · C · [Introducing Langsmith Engine](../sources/langchain/2026-05-13-introducing-langsmith-engine.txt) · LangChain
+- 2026-05-14 · B · [Everything we shipped at Interrupt](../sources/langchain/2026-05-14-everything-we-shipped-at-interrupt.txt) · LangChain
+- 2026-05-13 · B · [Introducing Langsmith Engine](../sources/langchain/2026-05-13-introducing-langsmith-engine.txt) · LangChain
 - 2026-05-12 · A · [Build an Agent Improvement Loop with Traces, Evals, and Codex](../sources/openai-cookbook/2026-05-12-build-an-agent-improvement-loop-with-traces-evals-and-codex.txt) · OpenAI Cookbook
 - 2026-05-11 · A · [Build iterative repair loops with Codex](../sources/openai-cookbook/2026-05-11-build-iterative-repair-loops-with-codex.txt) · OpenAI Cookbook
 - 2026-05-11 · A · [Evaluating Grounded Spatial Reasoning with GPT-5.5](../sources/openai-cookbook/2026-05-11-evaluating-grounded-spatial-reasoning-with-gpt-5-5.txt) · OpenAI Cookbook
-- 2026-05-09 · A · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../sources/langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
+- 2026-05-09 · B · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../sources/langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
 - 2026-05-09 · A · [Using Goals in Codex](../sources/openai-cookbook/2026-05-09-using-goals-in-codex.txt) · OpenAI Cookbook
 - 2026-05-07 · C · [Build Live Translation Apps with gpt-realtime-translate](../sources/openai-cookbook/2026-05-07-build-live-translation-apps-with-gpt-realtime-translate.txt) · OpenAI Cookbook
 - 2026-05-05 · A · [LLMs on the command line](../sources/applied-llms/2026-05-05-llms-on-the-command-line.txt) · Applied LLMs
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-05-03 · A · [How to Work and Compound with AI](../sources/eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan
-- 2026-04-29 · A · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
+- 2026-04-29 · B · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
 - 2026-04-29 · C · [How Madrigal Built a Flexible and Scalable Multi-Agent Research and Intelligence Platform for Pharma with LangChain and LangSmith](../sources/langchain/2026-04-29-how-madrigal-built-a-flexible-and-scalable-multi-agent-research-and-in.txt) · LangChain
 - 2026-04-27 · A · [Stop Saying RAG Is Dead](../sources/hamel/2026-04-27-stop-saying-rag-is-dead.txt) · Hamel Husain
 - 2026-04-27 · C · [April 2026: LangChain Newsletter](../sources/langchain/2026-04-27-april-2026-langchain-newsletter.txt) · LangChain

@@ -65,15 +65,15 @@
 - 2026-06-05 · C · [One Prompt to Search, Update, and Report Across Your Entire Airtable Base](../sources/manus/2026-06-05-one-prompt-to-search-update-and-report-across-your-entire-airtable-bas.txt) · Manus
 - 2026-06-05 · A · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../sources/openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook
 - 2026-06-03 · B · [How to Build a Custom Agent Harness](../sources/langchain/2026-06-03-how-to-build-a-custom-agent-harness.txt) · LangChain
-- 2026-05-21 · A · [How Auth Proxy secures LangSmith agent sandboxes](../sources/langchain/2026-05-21-how-auth-proxy-secures-langsmith-agent-sandboxes.txt) · LangChain
+- 2026-05-21 · B · [How Auth Proxy secures LangSmith agent sandboxes](../sources/langchain/2026-05-21-how-auth-proxy-secures-langsmith-agent-sandboxes.txt) · LangChain
 - 2026-05-20 · A · [Interpreters in Deep Agents: Code Between Tool Calls and Sandboxes](../sources/langchain/2026-05-20-interpreters-in-deep-agents-code-between-tool-calls-and-sandboxes.txt) · LangChain
-- 2026-05-14 · C · [Everything we shipped at Interrupt](../sources/langchain/2026-05-14-everything-we-shipped-at-interrupt.txt) · LangChain
-- 2026-05-13 · C · [LangSmith Sandboxes are Generally Available](../sources/langchain/2026-05-13-langsmith-sandboxes-are-generally-available.txt) · LangChain
-- 2026-05-13 · C · [LangSmith LLM Gateway: runtime governance built into the agent lifecycle](../sources/langchain/2026-05-13-langsmith-llm-gateway-runtime-governance-built-into-the-agent-lifecycl.txt) · LangChain
+- 2026-05-14 · B · [Everything we shipped at Interrupt](../sources/langchain/2026-05-14-everything-we-shipped-at-interrupt.txt) · LangChain
+- 2026-05-13 · B · [LangSmith Sandboxes are Generally Available](../sources/langchain/2026-05-13-langsmith-sandboxes-are-generally-available.txt) · LangChain
+- 2026-05-13 · B · [LangSmith LLM Gateway: runtime governance built into the agent lifecycle](../sources/langchain/2026-05-13-langsmith-llm-gateway-runtime-governance-built-into-the-agent-lifecycl.txt) · LangChain
 - 2026-05-12 · A · [Build an Agent Improvement Loop with Traces, Evals, and Codex](../sources/openai-cookbook/2026-05-12-build-an-agent-improvement-loop-with-traces-evals-and-codex.txt) · OpenAI Cookbook
 - 2026-05-11 · A · [Build iterative repair loops with Codex](../sources/openai-cookbook/2026-05-11-build-iterative-repair-loops-with-codex.txt) · OpenAI Cookbook
 - 2026-05-11 · A · [Evaluating Grounded Spatial Reasoning with GPT-5.5](../sources/openai-cookbook/2026-05-11-evaluating-grounded-spatial-reasoning-with-gpt-5-5.txt) · OpenAI Cookbook
-- 2026-05-09 · A · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../sources/langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
+- 2026-05-09 · B · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../sources/langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
 - 2026-05-07 · A · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-04-22 · C · [Building workspace agents in ChatGPT to complete repeatable, end-to-end work](../sources/openai-cookbook/2026-04-22-building-workspace-agents-in-chatgpt-to-complete-repeatable-end-to-end.txt) · OpenAI Cookbook

@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-243 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+241 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -50,12 +50,10 @@
 - 2026-05-29 · C · [k-ID Builds its Compliance Engine with Manus](../sources/manus/2026-05-29-k-id-builds-its-compliance-engine-with-manus.txt) · Manus
 - 2026-05-29 · A · [Interpreter Skills: Building Workflows for Agents](../sources/langchain/2026-05-29-interpreter-skills-building-workflows-for-agents.txt) · LangChain
 - 2026-05-28 · C · [The Connector That Turns Notion Into a Workflow Engine](../sources/manus/2026-05-28-the-connector-that-turns-notion-into-a-workflow-engine.txt) · Manus
-- 2026-05-21 · A · [How Auth Proxy secures LangSmith agent sandboxes](../sources/langchain/2026-05-21-how-auth-proxy-secures-langsmith-agent-sandboxes.txt) · LangChain
 - 2026-05-20 · A · [Interpreters in Deep Agents: Code Between Tool Calls and Sandboxes](../sources/langchain/2026-05-20-interpreters-in-deep-agents-code-between-tool-calls-and-sandboxes.txt) · LangChain
-- 2026-05-13 · C · [New in Deep Agents v0.6](../sources/langchain/2026-05-13-new-in-deep-agents-v0-6.txt) · LangChain
+- 2026-05-13 · B · [New in Deep Agents v0.6](../sources/langchain/2026-05-13-new-in-deep-agents-v0-6.txt) · LangChain
 - 2026-05-07 · A · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - 2026-05-05 · A · [LLMs on the command line](../sources/applied-llms/2026-05-05-llms-on-the-command-line.txt) · Applied LLMs
-- 2026-04-29 · A · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
 - 2026-04-22 · C · [Building workspace agents in ChatGPT to complete repeatable, end-to-end work](../sources/openai-cookbook/2026-04-22-building-workspace-agents-in-chatgpt-to-complete-repeatable-end-to-end.txt) · OpenAI Cookbook
 - 2026-04-20 · C · [The Runtime Behind Production Deep Agents](../sources/langchain/2026-04-20-the-runtime-behind-production-deep-agents.txt) · LangChain
 - 2026-04-19 · A · [Computer Use Agents in Daytona Sandboxes](../sources/openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes.txt) · OpenAI Cookbook
