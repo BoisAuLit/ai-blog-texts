@@ -86,9 +86,9 @@
 - 2021-03-07 · A · [How to Write Design Docs for Machine Learning Systems](../sources/eugeneyan/2021-03-07-how-to-write-design-docs-for-machine-learning-systems.txt) · Eugene Yan
 - 2021-02-28 · B · [How to Write Better with The Why, What, How Framework](../sources/eugeneyan/2021-02-28-how-to-write-better-with-the-why-what-how-framework.txt) · Eugene Yan
 - 2021-02-14 · C · [How to Win a Data Hackathon (Hacklytics 2021)](../sources/eugeneyan/2021-02-14-how-to-win-a-data-hackathon-hacklytics-2021.txt) · Eugene Yan
-- 2020-10-11 · A · [How Prototyping Can Help You to Get Buy-In](../sources/eugeneyan/2020-10-11-how-prototyping-can-help-you-to-get-buy-in.txt) · Eugene Yan
-- 2020-10-04 · A · [Is Writing as Important as Coding?](../sources/eugeneyan/2020-10-04-is-writing-as-important-as-coding.txt) · Eugene Yan
-- 2020-08-09 · A · [Unpopular Opinion: Data Scientists Should be More End-to-End](../sources/eugeneyan/2020-08-09-unpopular-opinion-data-scientists-should-be-more-end-to-end.txt) · Eugene Yan
+- 2020-10-11 · B · [How Prototyping Can Help You to Get Buy-In](../sources/eugeneyan/2020-10-11-how-prototyping-can-help-you-to-get-buy-in.txt) · Eugene Yan
+- 2020-10-04 · B · [Is Writing as Important as Coding?](../sources/eugeneyan/2020-10-04-is-writing-as-important-as-coding.txt) · Eugene Yan
+- 2020-08-09 · B · [Unpopular Opinion: Data Scientists Should be More End-to-End](../sources/eugeneyan/2020-08-09-unpopular-opinion-data-scientists-should-be-more-end-to-end.txt) · Eugene Yan
 - 2020-07-12 · C · [What I Do During A Data Science Project To Deliver Success](../sources/eugeneyan/2020-07-12-what-i-do-during-a-data-science-project-to-deliver-success.txt) · Eugene Yan
 - 2020-06-21 · C · [Mailbag: Qns on the Intersection of Data Science and Business](../sources/eugeneyan/2020-06-21-mailbag-qns-on-the-intersection-of-data-science-and-business.txt) · Eugene Yan
 - 2020-06-15 · A · [What I Do Before a Data Science Project to Ensure Success](../sources/eugeneyan/2020-06-15-what-i-do-before-a-data-science-project-to-ensure-success.txt) · Eugene Yan

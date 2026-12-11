@@ -414,7 +414,7 @@
 - 2021-03-07 · A · [How to Write Design Docs for Machine Learning Systems](../sources/eugeneyan/2021-03-07-how-to-write-design-docs-for-machine-learning-systems.txt) · Eugene Yan
 - 2020-10-29 · A · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
 - 2020-09-27 · B · [RecSys 2020: Takeaways and Notable Papers](../sources/eugeneyan/2020-09-27-recsys-2020-takeaways-and-notable-papers.txt) · Eugene Yan
-- 2020-09-06 · A · [How to Test Machine Learning Code and Systems](../sources/eugeneyan/2020-09-06-how-to-test-machine-learning-code-and-systems.txt) · Eugene Yan
+- 2020-09-06 · B · [How to Test Machine Learning Code and Systems](../sources/eugeneyan/2020-09-06-how-to-test-machine-learning-code-and-systems.txt) · Eugene Yan
 - 2020-05-25 · A · [A Practical Guide to Maintaining Machine Learning in Production](../sources/eugeneyan/2020-05-25-a-practical-guide-to-maintaining-machine-learning-in-production.txt) · Eugene Yan
 - 2020-05-18 · A · [6 Little-Known Challenges After Deploying Machine Learning](../sources/eugeneyan/2020-05-18-6-little-known-challenges-after-deploying-machine-learning.txt) · Eugene Yan
 - 2020-04-26 · C · [Serendipity: Accuracy’s Unpopular Best Friend in Recommenders](../sources/eugeneyan/2020-04-26-serendipity-accuracy-s-unpopular-best-friend-in-recommenders.txt) · Eugene Yan

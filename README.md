@@ -28,6 +28,6 @@ An article can be in several categories. Articles still waiting for analysis are
 - [Guardrails & Security（安全）](categories/guardrails-security.md) · 172 articles
 - [Observability & Production（可观测性与上线）](categories/observability-production.md) · 300 articles
 - [Cost & Latency（成本与延迟）](categories/cost-latency.md) · 159 articles
-- [LLM Fundamentals（LLM 基础）](categories/llm-fundamentals.md) · 134 articles
+- [LLM Fundamentals（LLM 基础）](categories/llm-fundamentals.md) · 132 articles
 - [Customer Delivery / FDE（客户交付）](categories/customer-delivery-fde.md) · 103 articles
-- [Other（其他）](categories/other.md) · 439 articles
+- [Other（其他）](categories/other.md) · 440 articles

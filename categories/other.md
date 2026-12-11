@@ -1,6 +1,6 @@
 # Other（其他）
 
-439 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+440 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -348,7 +348,8 @@
 - 2020-09-20 · C · [Routines and Tools to Optimize My Day (Guest Post by Susan Shu)](../sources/eugeneyan/2020-09-20-routines-and-tools-to-optimize-my-day-guest-post-by-susan-shu.txt) · Eugene Yan
 - 2020-09-13 · C · [How to Accomplish More with Less - Useful Tools & Routines](../sources/eugeneyan/2020-09-13-how-to-accomplish-more-with-less-useful-tools-routines.txt) · Eugene Yan
 - 2020-09-07 · C · [Migrating Site Comments to Utterances](../sources/eugeneyan/2020-09-07-migrating-site-comments-to-utterances.txt) · Eugene Yan
-- 2020-08-30 · C · [How Reading Papers Helps You Be a More Effective Data Scientist](../sources/eugeneyan/2020-08-30-how-reading-papers-helps-you-be-a-more-effective-data-scientist.txt) · Eugene Yan
+- 2020-09-04 · C · [Mailbag: Parsing Fields from PDFs—When to Use Machine Learning?](../sources/eugeneyan/2020-09-04-mailbag-parsing-fields-from-pdfs-when-to-use-machine-learning.txt) · Eugene Yan
+- 2020-08-30 · B · [How Reading Papers Helps You Be a More Effective Data Scientist](../sources/eugeneyan/2020-08-30-how-reading-papers-helps-you-be-a-more-effective-data-scientist.txt) · Eugene Yan
 - 2020-08-27 · C · [Mailbag: I'm Now a Senior DS—How should I Approach this?](../sources/eugeneyan/2020-08-27-mailbag-i-m-now-a-senior-ds-how-should-i-approach-this.txt) · Eugene Yan
 - 2020-08-23 · C · [Embrace Beginner's Mind; Avoid The Wrong Way To Be An Expert](../sources/eugeneyan/2020-08-23-embrace-beginner-s-mind-avoid-the-wrong-way-to-be-an-expert.txt) · Eugene Yan
 - 2020-08-05 · C · [Adding a Checkbox & Download Button to a FastAPI-HTML app](../sources/eugeneyan/2020-08-05-adding-a-checkbox-download-button-to-a-fastapi-html-app.txt) · Eugene Yan

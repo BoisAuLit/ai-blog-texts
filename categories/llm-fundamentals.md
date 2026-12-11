@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-134 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+132 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -86,8 +86,6 @@
 - 2021-03-21 · B · [Reducing Toxicity in Language Models](../sources/lilianweng/2021-03-21-reducing-toxicity-in-language-models.txt) · Lilian Weng
 - 2021-01-02 · C · [Controllable Neural Text Generation](../sources/lilianweng/2021-01-02-controllable-neural-text-generation.txt) · Lilian Weng
 - 2020-10-29 · A · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
-- 2020-09-06 · A · [How to Test Machine Learning Code and Systems](../sources/eugeneyan/2020-09-06-how-to-test-machine-learning-code-and-systems.txt) · Eugene Yan
-- 2020-09-04 · C · [Mailbag: Parsing Fields from PDFs—When to Use Machine Learning?](../sources/eugeneyan/2020-09-04-mailbag-parsing-fields-from-pdfs-when-to-use-machine-learning.txt) · Eugene Yan
 - 2020-08-16 · C · [NLP for Supervised Learning - A Brief Survey](../sources/eugeneyan/2020-08-16-nlp-for-supervised-learning-a-brief-survey.txt) · Eugene Yan
 - 2020-08-06 · C · [Neural Architecture Search](../sources/lilianweng/2020-08-06-neural-architecture-search.txt) · Lilian Weng
 - 2020-06-28 · C · [My Notes From Spark+AI Summit 2020 (Application-Agnostic Talks)](../sources/eugeneyan/2020-06-28-my-notes-from-spark-ai-summit-2020-application-agnostic-talks.txt) · Eugene Yan
