@@ -60,14 +60,14 @@
 - 2025-09-11 · A · [Rethinking RAG Architecture for the Age of Agents](../sources/jxnl/2025-09-11-rethinking-rag-architecture-for-the-age-of-agents.txt) · Jason Liu
 - 2025-09-11 · A · [Stop Trusting MTEB Rankings (Kelly Hong, Chroma)](../sources/jxnl/2025-09-11-stop-trusting-mteb-rankings-kelly-hong-chroma.txt) · Jason Liu
 - 2025-09-11 · A · [Text Chunking Strategies for RAG Applications](../sources/jxnl/2025-09-11-text-chunking-strategies-for-rag-applications.txt) · Jason Liu
-- 2025-09-11 · A · [The 12% RAG Performance Boost You're Missing (Ayush, LanceDB)](../sources/jxnl/2025-09-11-the-12-rag-performance-boost-you-re-missing-ayush-lancedb.txt) · Jason Liu
+- 2025-09-11 · B · [The 12% RAG Performance Boost You're Missing (Ayush, LanceDB)](../sources/jxnl/2025-09-11-the-12-rag-performance-boost-you-re-missing-ayush-lancedb.txt) · Jason Liu
 - 2025-09-11 · A · [The RAG Mistakes That Are Killing Your AI (Skylar Payne)](../sources/jxnl/2025-09-11-the-rag-mistakes-that-are-killing-your-ai-skylar-payne.txt) · Jason Liu
 - 2025-09-11 · A · [TurboPuffer: Object Storage-First Vector Database Architecture](../sources/jxnl/2025-09-11-turbopuffer-object-storage-first-vector-database-architecture.txt) · Jason Liu
-- 2025-09-11 · A · [Why Glean Builds Custom Embedding Models for Every Customer](../sources/jxnl/2025-09-11-why-glean-builds-custom-embedding-models-for-every-customer.txt) · Jason Liu
+- 2025-09-11 · B · [Why Glean Builds Custom Embedding Models for Every Customer](../sources/jxnl/2025-09-11-why-glean-builds-custom-embedding-models-for-every-customer.txt) · Jason Liu
 - 2025-09-11 · B · [Why Google Search Sucks for AI (Will Bryk, Exa)](../sources/jxnl/2025-09-11-why-google-search-sucks-for-ai-will-bryk-exa.txt) · Jason Liu
 - 2025-09-11 · A · [Why Grep Beat Embeddings in Our SWE-Bench Agent (Lessons from Augment)](../sources/jxnl/2025-09-11-why-grep-beat-embeddings-in-our-swe-bench-agent-lessons-from-augment.txt) · Jason Liu
 - 2025-09-11 · A · [Why I Stopped Using RAG for Coding Agents (And You Should Too)](../sources/jxnl/2025-09-11-why-i-stopped-using-rag-for-coding-agents-and-you-should-too.txt) · Jason Liu
-- 2025-09-11 · A · [Why Most Document Parsing Sucks (Adit, Reducto)](../sources/jxnl/2025-09-11-why-most-document-parsing-sucks-adit-reducto.txt) · Jason Liu
+- 2025-09-11 · B · [Why Most Document Parsing Sucks (Adit, Reducto)](../sources/jxnl/2025-09-11-why-most-document-parsing-sucks-adit-reducto.txt) · Jason Liu
 - 2025-08-28 · A · [Context Engineering Series: Building Better Agentic RAG Systems](../sources/jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
 - 2025-08-27 · A · [Beyond Chunks: Why Context Engineering is the Future of RAG](../sources/jxnl/2025-08-27-beyond-chunks-why-context-engineering-is-the-future-of-rag.txt) · Jason Liu
 - 2025-08-17 · A · [Q: How do we evaluate a model’s ability to express uncertainty or “know what it doesn’t know”?](../sources/hamel/2025-08-17-q-how-do-we-evaluate-a-model-s-ability-to-express-uncertainty-or-know.txt) · Hamel Husain

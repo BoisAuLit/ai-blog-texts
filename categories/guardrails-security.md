@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-170 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+172 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -98,7 +98,9 @@
 - 2025-10-20 · A · [Beyond permission prompts: making Claude Code more secure and autonomous](../sources/anthropic/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomou.txt) · Anthropic Engineering
 - 2025-10-16 · A · [Equipping agents for the real world with Agent Skills](../sources/anthropic/2025-10-16-equipping-agents-for-the-real-world-with-agent-skills.txt) · Anthropic Engineering
 - 2025-10-13 · B · [Securing your agents with authentication and authorization](../sources/langchain/2025-10-13-securing-your-agents-with-authentication-and-authorization.txt) · LangChain
+- 2025-09-11 · A · [Data Organization and Query Routing for RAG Systems](../sources/jxnl/2025-09-11-data-organization-and-query-routing-for-rag-systems.txt) · Jason Liu
 - 2025-09-11 · A · [How Extend Achieves 95%+ Document Automation (Lessons from Eli Badgio)](../sources/jxnl/2025-09-11-how-extend-achieves-95-document-automation-lessons-from-eli-badgio.txt) · Jason Liu
+- 2025-09-11 · B · [How OpenBB Ditched APIs and Put RAG in the Browser (Michael Struwig)](../sources/jxnl/2025-09-11-how-openbb-ditched-apis-and-put-rag-in-the-browser-michael-struwig.txt) · Jason Liu
 - 2025-09-11 · A · [The RAG Mistakes That Are Killing Your AI (Skylar Payne)](../sources/jxnl/2025-09-11-the-rag-mistakes-that-are-killing-your-ai-skylar-payne.txt) · Jason Liu
 - 2025-09-08 · B · [Agent Middleware](../sources/langchain/2025-09-08-agent-middleware.txt) · LangChain
 - 2025-08-29 · B · [Automating Code Quality and Security Fixes with Codex CLI on GitLab](../sources/openai-cookbook/2025-08-29-automating-code-quality-and-security-fixes-with-codex-cli-on-gitlab.txt) · OpenAI Cookbook
