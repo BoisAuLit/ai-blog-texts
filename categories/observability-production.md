@@ -91,13 +91,13 @@
 - 2026-08-07 · B · [Managed Deep Agents is now in public beta](../sources/langchain/2026-08-07-managed-deep-agents-is-now-in-public-beta.txt) · LangChain
 - 2026-08-04 · A · [How to Evaluate Voice Agents with LangSmith](../sources/langchain/2026-08-04-how-to-evaluate-voice-agents-with-langsmith.txt) · LangChain
 - 2026-08-04 · A · [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](../sources/langchain/2026-08-04-customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone.txt) · LangChain
-- 2026-08-01 · A · [What is an AI agent?](../sources/langchain/2026-08-01-what-is-an-ai-agent.txt) · LangChain
+- 2026-08-01 · B · [What is an AI agent?](../sources/langchain/2026-08-01-what-is-an-ai-agent.txt) · LangChain
 - 2026-07-29 · A · [How Similarweb Evaluates Agent Reports with LangSmith](../sources/langchain/2026-07-29-how-similarweb-evaluates-agent-reports-with-langsmith.txt) · LangChain
 - 2026-07-28 · A · [How LangChain Built an Agent-First Data Stack](../sources/langchain/2026-07-28-how-langchain-built-an-agent-first-data-stack.txt) · LangChain
 - 2026-07-25 · B · [Own Your Intelligence: The Key to Lasting AI Advantage](../sources/langchain/2026-07-25-own-your-intelligence-the-key-to-lasting-ai-advantage.txt) · LangChain
 - 2026-07-22 · A · [Eval Engineering Skill: Build Evals From Repo Context and Traces](../sources/langchain/2026-07-22-eval-engineering-skill-build-evals-from-repo-context-and-traces.txt) · LangChain
 - 2026-07-21 · A · [How Apollo Uses Deep Agents and LangSmith for GTM AI](../sources/langchain/2026-07-21-how-apollo-uses-deep-agents-and-langsmith-for-gtm-ai.txt) · LangChain
-- 2026-07-21 · C · [Trace voice agents in LangSmith](../sources/langchain/2026-07-21-trace-voice-agents-in-langsmith.txt) · LangChain
+- 2026-07-21 · B · [Trace voice agents in LangSmith](../sources/langchain/2026-07-21-trace-voice-agents-in-langsmith.txt) · LangChain
 - 2026-07-21 · A · [Tame Complexity By Scoping LLM Evals](../sources/hamel/2026-07-21-tame-complexity-by-scoping-llm-evals.txt) · Hamel Husain
 - 2026-07-20 · A · [IssueBench - How We Evaluate Engine](../sources/langchain/2026-07-20-issuebench-how-we-evaluate-engine.txt) · LangChain
 - 2026-07-20 · C · [Building Governed Agents: A Framework for Cost, Control, and Compliance](../sources/langchain/2026-07-20-building-governed-agents-a-framework-for-cost-control-and-compliance.txt) · LangChain

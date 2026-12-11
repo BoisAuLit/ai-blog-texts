@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-250 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+249 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -14,7 +14,6 @@
 - 2026-08-14 · A · [Turn Eval Results Into a Better Model](../sources/hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain
 - 2026-08-14 · A · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
 - 2026-08-14 · C · [Open Weight Model Economics](../sources/hamel/2026-08-14-open-weight-model-economics.txt) · Hamel Husain
-- 2026-08-01 · A · [What is an AI agent?](../sources/langchain/2026-08-01-what-is-an-ai-agent.txt) · LangChain
 - 2026-07-21 · C · [vLLM & large models](../sources/hamel/2026-07-21-vllm-large-models.txt) · Hamel Husain
 - 2026-07-21 · C · [Optimizing latency](../sources/hamel/2026-07-21-optimizing-latency.txt) · Hamel Husain
 - 2026-07-20 · C · [Estimating vRAM](../sources/hamel/2026-07-20-estimating-vram.txt) · Hamel Husain

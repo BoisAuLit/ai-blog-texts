@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-185 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+186 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -45,9 +45,10 @@
 - 2026-08-14 · A · [How to Optimize Retrieval Embeddings](../sources/hamel/2026-08-14-how-to-optimize-retrieval-embeddings.txt) · Hamel Husain
 - 2026-08-11 · A · [How many of your agent's calls actually need a frontier model?](../sources/langchain/2026-08-11-how-many-of-your-agent-s-calls-actually-need-a-frontier-model.txt) · LangChain
 - 2026-08-05 · A · [How we built an autonomous SRE agent for Kubernetes](../sources/langchain/2026-08-05-how-we-built-an-autonomous-sre-agent-for-kubernetes.txt) · LangChain
-- 2026-07-29 · A · [Deep Agents v0.7](../sources/langchain/2026-07-29-deep-agents-v0-7.txt) · LangChain
+- 2026-07-29 · B · [Deep Agents v0.7](../sources/langchain/2026-07-29-deep-agents-v0-7.txt) · LangChain
 - 2026-07-28 · C · [Migrate from Whisper to GPT-Transcribe and GPT-Live-Transcribe](../sources/openai-cookbook/2026-07-28-migrate-from-whisper-to-gpt-transcribe-and-gpt-live-transcribe.txt) · OpenAI Cookbook
-- 2026-07-25 · B · [Own Your Intelligence: The Key to Lasting AI Advantage](../sources/langchain/2026-07-25-own-your-intelligence-the-key-to-lasting-ai-advantage.txt) · LangChain
+- 2026-07-23 · A · [How We Benchmark Deep Agents](../sources/langchain/2026-07-23-how-we-benchmark-deep-agents.txt) · LangChain
+- 2026-07-21 · B · [Trace voice agents in LangSmith](../sources/langchain/2026-07-21-trace-voice-agents-in-langsmith.txt) · LangChain
 - 2026-07-21 · C · [vLLM & large models](../sources/hamel/2026-07-21-vllm-large-models.txt) · Hamel Husain
 - 2026-07-21 · C · [Optimizing latency](../sources/hamel/2026-07-21-optimizing-latency.txt) · Hamel Husain
 - 2026-07-20 · C · [Estimating vRAM](../sources/hamel/2026-07-20-estimating-vram.txt) · Hamel Husain

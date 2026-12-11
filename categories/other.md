@@ -1,6 +1,6 @@
 # Other（其他）
 
-348 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+349 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -32,6 +32,7 @@
 - 2026-08-11 · C · [A Note to Our Users](../sources/manus/2026-08-11-a-note-to-our-users.txt) · Manus
 - 2026-08-03 · C · [Introducing ElevenLabs on Manus: Give Your Ideas a Voice From One Chat](../sources/manus/2026-08-03-introducing-elevenlabs-on-manus-give-your-ideas-a-voice-from-one-chat.txt) · Manus
 - 2026-07-24 · C · [10 Best AI Agents for Enterprise in 2026: Reviewed and Compared](../sources/manus/2026-07-24-10-best-ai-agents-for-enterprise-in-2026-reviewed-and-compared.txt) · Manus
+- 2026-07-23 · C · [July 2026: LangChain Newsletter — NemoClaw Blueprint, OpenWiki Brains, and More](../sources/langchain/2026-07-23-july-2026-langchain-newsletter-nemoclaw-blueprint-openwiki-brains-and.txt) · LangChain
 - 2026-07-21 · C · [10 Best AI Agents in 2026: Reviewed and Compared](../sources/manus/2026-07-21-10-best-ai-agents-in-2026-reviewed-and-compared.txt) · Manus
 - 2026-07-15 · C · [New in Fleet: Deploy AI agents to Slack in one click](../sources/langchain/2026-07-15-new-in-fleet-deploy-ai-agents-to-slack-in-one-click.txt) · LangChain
 - 2026-07-14 · C · [Introducing PowerPoint Slides on Manus](../sources/manus/2026-07-14-introducing-powerpoint-slides-on-manus.txt) · Manus
