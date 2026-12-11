@@ -8,13 +8,13 @@
 - 2026-12-03 · A · [Toward goal-oriented agent improvement with LangSmith Engine](../sources/langchain/2026-12-03-toward-goal-oriented-agent-improvement-with-langsmith-engine.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
+- 2026-11-18 · B · [Catch product and campaign mistakes with the Decisions API](../sources/openai-cookbook/2026-11-18-catch-product-and-campaign-mistakes-with-the-decisions-api.txt) · OpenAI Cookbook
 - 2026-11-17 · A · [What We’ve Learned Building Proactive Agents](../sources/langchain/2026-11-17-what-we-ve-learned-building-proactive-agents.txt) · LangChain
 - 2026-11-16 · A · [From tasks to goals](../sources/langchain/2026-11-16-from-tasks-to-goals.txt) · LangChain
 - 2026-11-14 · B · [Goal Engineering](../sources/langchain/2026-11-14-goal-engineering.txt) · LangChain
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-11-05 · B · [Agents Are Going Async](../sources/langchain/2026-11-05-agents-are-going-async.txt) · LangChain
-- 2026-11-03 · S · [Why human insight is a strategic advantage for building better agents](../sources/langchain/2026-11-03-why-human-insight-is-a-strategic-advantage-for-building-better-agents.txt) · LangChain
-- 2026-11-02 · A · [New context engineering challenges in late 2026](../sources/langchain/2026-11-02-new-context-engineering-challenges-in-late-2026.txt) · LangChain
+- 2026-11-02 · B · [New context engineering challenges in late 2026](../sources/langchain/2026-11-02-new-context-engineering-challenges-in-late-2026.txt) · LangChain
 - 2026-10-30 · C · [Managed Deep Agents v0.10: Browser Use and Async Subagents](../sources/langchain/2026-10-30-managed-deep-agents-v0-10-browser-use-and-async-subagents.txt) · LangChain
 - 2026-10-29 · C · [Browser Use in Managed Deep Agents](../sources/langchain/2026-10-29-browser-use-in-managed-deep-agents.txt) · LangChain
 - 2026-10-29 · A · [How We Built LangChain’s Paid Media Agent](../sources/langchain/2026-10-29-how-we-built-langchain-s-paid-media-agent.txt) · LangChain
@@ -34,7 +34,7 @@
 - 2026-10-13 · B · [Open Models have crossed a threshold](../sources/langchain/2026-10-13-open-models-have-crossed-a-threshold.txt) · LangChain
 - 2026-10-13 · A · [Open SWE: An Open-Source Framework for Internal Coding Agents](../sources/langchain/2026-10-13-open-swe-an-open-source-framework-for-internal-coding-agents.txt) · LangChain
 - 2026-10-13 · C · [Building Long-Running Agents with ScaleDown and Deep Agents](../sources/langchain/2026-10-13-building-long-running-agents-with-scaledown-and-deep-agents.txt) · LangChain
-- 2026-10-13 · A · [Redesigning source control at Anthropic](../sources/anthropic/2026-10-13-redesigning-source-control-at-anthropic.txt) · Anthropic Engineering
+- 2026-10-13 · B · [Redesigning source control at Anthropic](../sources/anthropic/2026-10-13-redesigning-source-control-at-anthropic.txt) · Anthropic Engineering
 - 2026-10-09 · A · [How to Build a Model Router in the Harness](../sources/langchain/2026-10-09-how-to-build-a-model-router-in-the-harness.txt) · LangChain
 - 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../sources/langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
 - 2026-10-08 · A · [Agents that can pay: building Restock with Stripe's Link and Managed Deep Agents](../sources/langchain/2026-10-08-agents-that-can-pay-building-restock-with-stripe-s-link-and-managed-de.txt) · LangChain
@@ -190,7 +190,7 @@
 - 2026-03-26 · A · [How Middleware Lets You Customize Your Agent Harness](../sources/langchain/2026-03-26-how-middleware-lets-you-customize-your-agent-harness.txt) · LangChain
 - 2026-03-25 · S · [How we built Claude Code auto mode: a safer way to skip permissions](../sources/anthropic/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.txt) · Anthropic Engineering
 - 2026-03-24 · A · [How Moda Builds Production-Grade AI Design Agents with Deep Agents](../sources/langchain/2026-03-24-how-moda-builds-production-grade-ai-design-agents-with-deep-agents.txt) · LangChain
-- 2026-03-24 · A · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
+- 2026-03-24 · S · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
 - 2026-03-23 · C · [Two different types of agent authorization](../sources/langchain/2026-03-23-two-different-types-of-agent-authorization.txt) · LangChain
 - 2026-03-11 · A · [Autonomous context compression](../sources/langchain/2026-03-11-autonomous-context-compression.txt) · LangChain
 - 2026-03-11 · A · [The Anatomy of an Agent Harness](../sources/langchain/2026-03-11-the-anatomy-of-an-agent-harness.txt) · LangChain

@@ -1,12 +1,11 @@
 # Customer Delivery / FDE（客户交付）
 
-77 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+76 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
 - 2026-11-25 · B · [How We Achieved ISO 42001 with LangSmith](../sources/langchain/2026-11-25-how-we-achieved-iso-42001-with-langsmith.txt) · LangChain
 - 2026-11-19 · B · [LangSmith Tool Gateway: Secure, governed tool use for agents](../sources/langchain/2026-11-19-langsmith-tool-gateway-secure-governed-tool-use-for-agents.txt) · LangChain
-- 2026-11-18 · A · [Catch product and campaign mistakes with the Decisions API](../sources/openai-cookbook/2026-11-18-catch-product-and-campaign-mistakes-with-the-decisions-api.txt) · OpenAI Cookbook
 - 2026-11-17 · B · [Protect sensitive data in your traces: new controls in LangSmith](../sources/langchain/2026-11-17-protect-sensitive-data-in-your-traces-new-controls-in-langsmith.txt) · LangChain
 - 2026-11-14 · B · [Goal Engineering](../sources/langchain/2026-11-14-goal-engineering.txt) · LangChain
 - 2026-11-12 · B · [How our GTM Agent builds consistent, high-quality sales artifacts](../sources/langchain/2026-11-12-how-our-gtm-agent-builds-consistent-high-quality-sales-artifacts.txt) · LangChain

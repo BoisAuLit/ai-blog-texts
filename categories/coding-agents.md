@@ -1,9 +1,10 @@
 # Coding Agents（编码 Agent）
 
-122 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+121 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
+- 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
 - 2026-10-29 · A · [How We Built Our Design Agent](../sources/langchain/2026-10-29-how-we-built-our-design-agent.txt) · LangChain
 - 2026-10-26 · A · [The five components of building a "company harness"](../sources/langchain/2026-10-26-the-five-components-of-building-a-company-harness.txt) · LangChain
@@ -12,7 +13,7 @@
 - 2026-10-13 · B · [How We Made Our Docs Test Themselves](../sources/langchain/2026-10-13-how-we-made-our-docs-test-themselves.txt) · LangChain
 - 2026-10-13 · A · [Improving Deep Agents with harness engineering](../sources/langchain/2026-10-13-improving-deep-agents-with-harness-engineering.txt) · LangChain
 - 2026-10-13 · A · [Open SWE: An Open-Source Framework for Internal Coding Agents](../sources/langchain/2026-10-13-open-swe-an-open-source-framework-for-internal-coding-agents.txt) · LangChain
-- 2026-10-13 · A · [Redesigning source control at Anthropic](../sources/anthropic/2026-10-13-redesigning-source-control-at-anthropic.txt) · Anthropic Engineering
+- 2026-10-13 · B · [Redesigning source control at Anthropic](../sources/anthropic/2026-10-13-redesigning-source-control-at-anthropic.txt) · Anthropic Engineering
 - 2026-10-09 · A · [How to Build a Model Router in the Harness](../sources/langchain/2026-10-09-how-to-build-a-model-router-in-the-harness.txt) · LangChain
 - 2026-09-30 · A · [Claude’s new auto eval tool](../sources/hamel/2026-09-30-claude-s-new-auto-eval-tool.txt) · Hamel Husain
 - 2026-09-29 · B · [Run Agents API sandboxes on AWS Lambda MicroVMs](../sources/openai-cookbook/2026-09-29-run-agents-api-sandboxes-on-aws-lambda-microvms.txt) · OpenAI Cookbook
@@ -48,15 +49,13 @@
 - 2026-05-07 · A · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - 2026-05-03 · A · [How to Work and Compound with AI](../sources/eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan
 - 2026-04-29 · A · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
-- 2026-04-23 · A · [An update on recent Claude Code quality reports](../sources/anthropic/2026-04-23-an-update-on-recent-claude-code-quality-reports.txt) · Anthropic Engineering
 - 2026-04-17 · A · [Agentic Engineering: How Swarms of AI Agents Are Redefining Software Engineering](../sources/langchain/2026-04-17-agentic-engineering-how-swarms-of-ai-agents-are-redefining-software-en.txt) · LangChain
 - 2026-04-07 · A · [Migrate a Legacy Codebase with Sandbox Agents](../sources/openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents.txt) · OpenAI Cookbook
 - 2026-04-03 · A · [How My Agents Self-Heal in Production](../sources/langchain/2026-04-03-how-my-agents-self-heal-in-production.txt) · LangChain
 - 2026-03-27 · S · [Agent Evaluation Readiness Checklist](../sources/langchain/2026-03-27-agent-evaluation-readiness-checklist.txt) · LangChain
 - 2026-03-26 · S · [How we build evals for Deep Agents](../sources/langchain/2026-03-26-how-we-build-evals-for-deep-agents.txt) · LangChain
 - 2026-03-25 · C · [Skills in LangSmith Fleet](../sources/langchain/2026-03-25-skills-in-langsmith-fleet.txt) · LangChain
-- 2026-03-25 · S · [How we built Claude Code auto mode: a safer way to skip permissions](../sources/anthropic/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.txt) · Anthropic Engineering
-- 2026-03-24 · A · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
+- 2026-03-24 · S · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
 - 2026-03-17 · C · [Introducing LangSmith Sandboxes: Secure Code Execution for Agents](../sources/langchain/2026-03-17-introducing-langsmith-sandboxes-secure-code-execution-for-agents.txt) · LangChain
 - 2026-03-16 · C · [Introducing My Computer: When Manus Meets Your Desktop](../sources/manus/2026-03-16-introducing-my-computer-when-manus-meets-your-desktop.txt) · Manus
 - 2026-03-11 · A · [Autonomous context compression](../sources/langchain/2026-03-11-autonomous-context-compression.txt) · LangChain
