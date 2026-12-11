@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-381 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+377 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -288,17 +288,13 @@
 - 2024-09-19 · C · [Launching LangGraph Templates](../sources/langchain/2024-09-19-launching-langgraph-templates.txt) · LangChain
 - 2024-09-12 · B · [Building a Data Visualization Agent with LangGraph Cloud](../sources/langchain/2024-09-12-building-a-data-visualization-agent-with-langgraph-cloud.txt) · LangChain
 - 2024-09-03 · C · [Build reliable agents in JavaScript with LangGraph.js v0.2: Now supporting Cloud and Studio](../sources/langchain/2024-09-03-build-reliable-agents-in-javascript-with-langgraph-js-v0-2-now-support.txt) · LangChain
-- 2024-08-10 · C · [UX for Agents, Part 3: Spreadsheet, Generative, and Collaborative UI/UX](../sources/langchain/2024-08-10-ux-for-agents-part-3-spreadsheet-generative-and-collaborative-ui-ux.txt) · LangChain
-- 2024-08-07 · C · [LangGraph v0.2: Increased customization with new checkpointer libraries](../sources/langchain/2024-08-07-langgraph-v0-2-increased-customization-with-new-checkpointer-libraries.txt) · LangChain
+- 2024-08-10 · B · [UX for Agents, Part 3: Spreadsheet, Generative, and Collaborative UI/UX](../sources/langchain/2024-08-10-ux-for-agents-part-3-spreadsheet-generative-and-collaborative-ui-ux.txt) · LangChain
+- 2024-08-07 · B · [LangGraph v0.2: Increased customization with new checkpointer libraries](../sources/langchain/2024-08-07-langgraph-v0-2-increased-customization-with-new-checkpointer-libraries.txt) · LangChain
 - 2024-08-03 · B · [UX for Agents, Part 2: Ambient](../sources/langchain/2024-08-03-ux-for-agents-part-2-ambient.txt) · LangChain
 - 2024-08-01 · C · [LangGraph Studio: The first agent IDE](../sources/langchain/2024-08-01-langgraph-studio-the-first-agent-ide.txt) · LangChain
 - 2024-07-27 · B · [UX for Agents, Part 1: Chat](../sources/langchain/2024-07-27-ux-for-agents-part-1-chat.txt) · LangChain
-- 2024-07-24 · A · [Few-shot prompting to improve tool-calling performance](../sources/langchain/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.txt) · LangChain
-- 2024-07-22 · C · [How Athena Intelligence optimized research reports with LangSmith, LangChain, and LangGraph](../sources/langchain/2024-07-22-how-athena-intelligence-optimized-research-reports-with-langsmith-lang.txt) · LangChain
-- 2024-07-20 · A · [Planning for Agents](../sources/langchain/2024-07-20-planning-for-agents.txt) · LangChain
-- 2024-07-18 · B · [Improving core tool interfaces and docs in LangChain](../sources/langchain/2024-07-18-improving-core-tool-interfaces-and-docs-in-langchain.txt) · LangChain
-- 2024-07-15 · C · [How We Deployed our Multi-Agent Flow to LangGraph Cloud](../sources/langchain/2024-07-15-how-we-deployed-our-multi-agent-flow-to-langgraph-cloud.txt) · LangChain
-- 2024-07-13 · C · [Why you should outsource your agentic infrastructure, but own your cognitive architecture](../sources/langchain/2024-07-13-why-you-should-outsource-your-agentic-infrastructure-but-own-your-cogn.txt) · LangChain
+- 2024-07-20 · B · [Planning for Agents](../sources/langchain/2024-07-20-planning-for-agents.txt) · LangChain
+- 2024-07-13 · B · [Why you should outsource your agentic infrastructure, but own your cognitive architecture](../sources/langchain/2024-07-13-why-you-should-outsource-your-agentic-infrastructure-but-own-your-cogn.txt) · LangChain
 - 2024-07-06 · C · [What is a "cognitive architecture"?](../sources/langchain/2024-07-06-what-is-a-cognitive-architecture.txt) · LangChain
 - 2024-07-03 · C · [Jockey: A Conversational Video Agent Powered by Twelve Labs APIs and LangGraph](../sources/langchain/2024-07-03-jockey-a-conversational-video-agent-powered-by-twelve-labs-apis-and-la.txt) · LangChain
 - 2024-05-10 · C · [LangChain v0.2: A Leap Towards Stability](../sources/langchain/2024-05-10-langchain-v0-2-a-leap-towards-stability.txt) · LangChain

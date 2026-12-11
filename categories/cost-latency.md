@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-180 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+181 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -112,6 +112,7 @@
 - 2024-09-19 · A · [Introducing Contextual Retrieval](../sources/anthropic/2024-09-19-introducing-contextual-retrieval.txt) · Anthropic Engineering
 - 2024-09-04 · C · [How Paradigm runs and monitors thousands of agents in parallel with LangChain and LangSmith](../sources/langchain/2024-09-04-how-paradigm-runs-and-monitors-thousands-of-agents-in-parallel-with-la.txt) · LangChain
 - 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../sources/eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan
+- 2024-07-24 · A · [Few-shot prompting to improve tool-calling performance](../sources/langchain/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.txt) · LangChain
 - 2024-07-09 · C · [LangSmith for the full product lifecycle: How Wordsmith quickly builds, debugs, and evaluates LLM performance in production](../sources/langchain/2024-07-09-langsmith-for-the-full-product-lifecycle-how-wordsmith-quickly-builds.txt) · LangChain
 - 2024-05-26 · A · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
 - 2024-05-22 · A · [Systematically Improving Your RAG](../sources/jxnl/2024-05-22-systematically-improving-your-rag.txt) · Jason Liu

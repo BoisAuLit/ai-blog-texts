@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-95 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+96 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -63,6 +63,7 @@
 - 2024-09-27 · C · [Why Freelancers Will Win the AI Gold Rush](../sources/jxnl/2024-09-27-why-freelancers-will-win-the-ai-gold-rush.txt) · Jason Liu
 - 2024-09-17 · C · [A surprising reason to not list your consulting prices](../sources/jxnl/2024-09-17-a-surprising-reason-to-not-list-your-consulting-prices.txt) · Jason Liu
 - 2024-08-26 · C · [Everything I Learned from AI Consulting](../sources/jxnl/2024-08-26-everything-i-learned-from-ai-consulting.txt) · Jason Liu
+- 2024-08-10 · B · [UX for Agents, Part 3: Spreadsheet, Generative, and Collaborative UI/UX](../sources/langchain/2024-08-10-ux-for-agents-part-3-spreadsheet-generative-and-collaborative-ui-ux.txt) · LangChain
 - 2024-07-07 · A · [How to Interview and Hire ML/AI Engineers](../sources/eugeneyan/2024-07-07-how-to-interview-and-hire-ml-ai-engineers.txt) · Eugene Yan
 - 2024-06-05 · B · [Predictions for the Future of RAG](../sources/jxnl/2024-06-05-predictions-for-the-future-of-rag.txt) · Jason Liu
 - 2024-05-29 · C · [Thoughts on Marketing, Positioning, and Scaling my Consulting](../sources/jxnl/2024-05-29-thoughts-on-marketing-positioning-and-scaling-my-consulting.txt) · Jason Liu

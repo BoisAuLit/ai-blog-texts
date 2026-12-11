@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-175 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+176 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -128,6 +128,7 @@
 - 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
 - 2024-11-03 · A · [39 Lessons on Building ML Systems, Scaling, Execution, and More](../sources/eugeneyan/2024-11-03-39-lessons-on-building-ml-systems-scaling-execution-and-more.txt) · Eugene Yan
 - 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../sources/eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan
+- 2024-07-18 · B · [Improving core tool interfaces and docs in LangChain](../sources/langchain/2024-07-18-improving-core-tool-interfaces-and-docs-in-langchain.txt) · LangChain
 - 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
 - 2024-05-16 · C · [Integrating LangChain with Azure Container Apps dynamic sessions](../sources/langchain/2024-05-16-integrating-langchain-with-azure-container-apps-dynamic-sessions.txt) · LangChain
 - 2024-04-22 · C · [Empowering Development with FlowTestAI: Bridging APIs and LLMs for Enhanced Testing and Privacy](../sources/langchain/2024-04-22-empowering-development-with-flowtestai-bridging-apis-and-llms-for-enha.txt) · LangChain

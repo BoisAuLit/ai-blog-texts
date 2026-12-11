@@ -324,7 +324,7 @@
 - 2024-08-21 · A · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu
 - 2024-08-19 · A · [The RAG Playbook](../sources/jxnl/2024-08-19-the-rag-playbook.txt) · Jason Liu
 - 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../sources/eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan
-- 2024-07-31 · C · [Dataset schemas for fast and iterative data curation in LangSmith](../sources/langchain/2024-07-31-dataset-schemas-for-fast-and-iterative-data-curation-in-langsmith.txt) · LangChain
+- 2024-07-31 · B · [Dataset schemas for fast and iterative data curation in LangSmith](../sources/langchain/2024-07-31-dataset-schemas-for-fast-and-iterative-data-curation-in-langsmith.txt) · LangChain
 - 2024-07-29 · A · [An Open Course on LLMs, Led by Practitioners](../sources/hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
 - 2024-07-24 · A · [Few-shot prompting to improve tool-calling performance](../sources/langchain/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.txt) · LangChain
 - 2024-07-12 · C · [\[Week of 7/8\] LangChain Release Notes](../sources/langchain/2024-07-12-week-of-7-8-langchain-release-notes.txt) · LangChain

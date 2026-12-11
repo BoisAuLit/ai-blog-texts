@@ -1,6 +1,6 @@
 # Other（其他）
 
-378 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+379 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -207,6 +207,7 @@
 - 2024-09-07 · C · [Content Creation Mastery: 9 Strategies to 10x Your Impact](../sources/jxnl/2024-09-07-content-creation-mastery-9-strategies-to-10x-your-impact.txt) · Jason Liu
 - 2024-08-23 · C · [Best Tools for Indie Consultants](../sources/jxnl/2024-08-23-best-tools-for-indie-consultants.txt) · Jason Liu
 - 2024-08-14 · C · [LangChain Integration Docs: Find information faster with revamped pages & API references](../sources/langchain/2024-08-14-langchain-integration-docs-find-information-faster-with-revamped-pages.txt) · LangChain
+- 2024-07-15 · C · [How We Deployed our Multi-Agent Flow to LangGraph Cloud](../sources/langchain/2024-07-15-how-we-deployed-our-multi-agent-flow-to-langgraph-cloud.txt) · LangChain
 - 2024-06-30 · C · [How I want you to write](../sources/jxnl/2024-06-30-how-i-want-you-to-write.txt) · Jason Liu
 - 2024-06-30 · C · [Living My Best Life: A $20 Million Daydream](../sources/jxnl/2024-06-30-living-my-best-life-a-20-million-daydream.txt) · Jason Liu
 - 2024-06-30 · C · [On Getting Recognized: The Unexpected Price of Online Success](../sources/jxnl/2024-06-30-on-getting-recognized-the-unexpected-price-of-online-success.txt) · Jason Liu

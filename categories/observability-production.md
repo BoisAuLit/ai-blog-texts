@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-304 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+302 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -239,13 +239,11 @@
 - 2024-10-26 · B · [Communication is all you need](../sources/langchain/2024-10-26-communication-is-all-you-need.txt) · LangChain
 - 2024-10-08 · B · [Unify Launches Agents for Account Qualification using LangGraph and LangSmith](../sources/langchain/2024-10-08-unify-launches-agents-for-account-qualification-using-langgraph-and-la.txt) · LangChain
 - 2024-09-04 · C · [How Paradigm runs and monitors thousands of agents in parallel with LangChain and LangSmith](../sources/langchain/2024-09-04-how-paradigm-runs-and-monitors-thousands-of-agents-in-parallel-with-la.txt) · LangChain
-- 2024-09-03 · C · [Build reliable agents in JavaScript with LangGraph.js v0.2: Now supporting Cloud and Studio](../sources/langchain/2024-09-03-build-reliable-agents-in-javascript-with-langgraph-js-v0-2-now-support.txt) · LangChain
 - 2024-08-19 · A · [The RAG Playbook](../sources/jxnl/2024-08-19-the-rag-playbook.txt) · Jason Liu
+- 2024-08-07 · B · [LangGraph v0.2: Increased customization with new checkpointer libraries](../sources/langchain/2024-08-07-langgraph-v0-2-increased-customization-with-new-checkpointer-libraries.txt) · LangChain
 - 2024-08-03 · B · [UX for Agents, Part 2: Ambient](../sources/langchain/2024-08-03-ux-for-agents-part-2-ambient.txt) · LangChain
 - 2024-08-01 · C · [LangGraph Studio: The first agent IDE](../sources/langchain/2024-08-01-langgraph-studio-the-first-agent-ide.txt) · LangChain
-- 2024-07-31 · C · [Dataset schemas for fast and iterative data curation in LangSmith](../sources/langchain/2024-07-31-dataset-schemas-for-fast-and-iterative-data-curation-in-langsmith.txt) · LangChain
 - 2024-07-22 · C · [How Athena Intelligence optimized research reports with LangSmith, LangChain, and LangGraph](../sources/langchain/2024-07-22-how-athena-intelligence-optimized-research-reports-with-langsmith-lang.txt) · LangChain
-- 2024-07-15 · C · [How We Deployed our Multi-Agent Flow to LangGraph Cloud](../sources/langchain/2024-07-15-how-we-deployed-our-multi-agent-flow-to-langgraph-cloud.txt) · LangChain
 - 2024-07-09 · C · [LangSmith for the full product lifecycle: How Wordsmith quickly builds, debugs, and evaluates LLM performance in production](../sources/langchain/2024-07-09-langsmith-for-the-full-product-lifecycle-how-wordsmith-quickly-builds.txt) · LangChain
 - 2024-05-22 · A · [Systematically Improving Your RAG](../sources/jxnl/2024-05-22-systematically-improving-your-rag.txt) · Jason Liu
 - 2024-05-11 · A · [Low-Hanging Fruit for RAG Search](../sources/jxnl/2024-05-11-low-hanging-fruit-for-rag-search.txt) · Jason Liu

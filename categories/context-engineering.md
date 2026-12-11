@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-273 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+274 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -204,7 +204,8 @@
 - 2024-08-30 · C · [Implementing Naturalistic Dialogue in AI Companions](../sources/jxnl/2024-08-30-implementing-naturalistic-dialogue-in-ai-companions.txt) · Jason Liu
 - 2024-08-21 · A · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu
 - 2024-07-24 · A · [Few-shot prompting to improve tool-calling performance](../sources/langchain/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.txt) · LangChain
-- 2024-07-20 · A · [Planning for Agents](../sources/langchain/2024-07-20-planning-for-agents.txt) · LangChain
+- 2024-07-20 · B · [Planning for Agents](../sources/langchain/2024-07-20-planning-for-agents.txt) · LangChain
+- 2024-07-18 · B · [Improving core tool interfaces and docs in LangChain](../sources/langchain/2024-07-18-improving-core-tool-interfaces-and-docs-in-langchain.txt) · LangChain
 - 2024-07-02 · C · [Improving Memory Retrieval: How New Computer achieved 50% higher recall with LangSmith](../sources/langchain/2024-07-02-improving-memory-retrieval-how-new-computer-achieved-50-higher-recall.txt) · LangChain
 - 2024-05-26 · A · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
 - 2024-05-09 · A · [How to Build the Ultimate AI Automation with Multi-Agent Collaboration](../sources/langchain/2024-05-09-how-to-build-the-ultimate-ai-automation-with-multi-agent-collaboration.txt) · LangChain
