@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-470 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+471 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -419,6 +419,7 @@
 - 2020-05-18 · A · [6 Little-Known Challenges After Deploying Machine Learning](../sources/eugeneyan/2020-05-18-6-little-known-challenges-after-deploying-machine-learning.txt) · Eugene Yan
 - 2020-04-26 · C · [Serendipity: Accuracy’s Unpopular Best Friend in Recommenders](../sources/eugeneyan/2020-04-26-serendipity-accuracy-s-unpopular-best-friend-in-recommenders.txt) · Eugene Yan
 - 2020-01-06 · C · [Building a Strong Baseline Recommender in PyTorch, on a Laptop](../sources/eugeneyan/2020-01-06-building-a-strong-baseline-recommender-in-pytorch-on-a-laptop.txt) · Eugene Yan
+- undated · B · [Batch processing with the Batch API](../sources/openai-cookbook/undated-batch-processing-with-the-batch-api.txt) · OpenAI Cookbook
 - undated · B · [Build, deploy, and optimize agentic workflows with AgentKit](../sources/openai-cookbook/undated-build-deploy-and-optimize-agentic-workflows-with-agentkit.txt) · OpenAI Cookbook
 - undated · A · [Building Governed AI Agents - A Practical Guide to Agentic Scaffolding](../sources/openai-cookbook/undated-building-governed-ai-agents-a-practical-guide-to-agentic-scaffolding.txt) · OpenAI Cookbook
 - undated · S · [Building resilient prompts using an evaluation flywheel](../sources/openai-cookbook/undated-building-resilient-prompts-using-an-evaluation-flywheel.txt) · OpenAI Cookbook

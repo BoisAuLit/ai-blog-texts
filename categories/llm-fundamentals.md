@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-212 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+209 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -134,9 +134,6 @@
 - 2017-07-08 · C · [Predict Stock Prices Using RNN: Part 1](../sources/lilianweng/2017-07-08-predict-stock-prices-using-rnn-part-1.txt) · Lilian Weng
 - 2017-06-21 · C · [An Overview of Deep Learning for Curious People](../sources/lilianweng/2017-06-21-an-overview-of-deep-learning-for-curious-people.txt) · Lilian Weng
 - undated · C · [Addressing transcription misspellings: prompt vs post-processing](../sources/openai-cookbook/undated-addressing-transcription-misspellings-prompt-vs-post-processing.txt) · OpenAI Cookbook
-- undated · C · [Azure embeddings example](../sources/openai-cookbook/undated-azure-embeddings-example.txt) · OpenAI Cookbook
-- undated · C · [Azure functions example](../sources/openai-cookbook/undated-azure-functions-example.txt) · OpenAI Cookbook
-- undated · B · [Batch processing with the Batch API](../sources/openai-cookbook/undated-batch-processing-with-the-batch-api.txt) · OpenAI Cookbook
 - undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
 - undated · S · [Building resilient prompts using an evaluation flywheel](../sources/openai-cookbook/undated-building-resilient-prompts-using-an-evaluation-flywheel.txt) · OpenAI Cookbook
 - undated · C · [Classification using embeddings](../sources/openai-cookbook/undated-classification-using-embeddings.txt) · OpenAI Cookbook
@@ -147,7 +144,6 @@
 - undated · S · [Custom LLM as a Judge to Detect Hallucinations with Braintrust](../sources/openai-cookbook/undated-custom-llm-as-a-judge-to-detect-hallucinations-with-braintrust.txt) · OpenAI Cookbook
 - undated · A · [Customizing embeddings](../sources/openai-cookbook/undated-customizing-embeddings.txt) · OpenAI Cookbook
 - undated · C · [Data Extraction and Transformation in ELT Workflows using GPT-4o as an OCR Alternative](../sources/openai-cookbook/undated-data-extraction-and-transformation-in-elt-workflows-using-gpt-4o-as-an.txt) · OpenAI Cookbook
-- undated · B · [Data preparation and analysis for chat model fine-tuning](../sources/openai-cookbook/undated-data-preparation-and-analysis-for-chat-model-fine-tuning.txt) · OpenAI Cookbook
 - undated · A · [Developing Hallucination Guardrails](../sources/openai-cookbook/undated-developing-hallucination-guardrails.txt) · OpenAI Cookbook
 - undated · B · [Embedding texts that are longer than the model's maximum context length](../sources/openai-cookbook/undated-embedding-texts-that-are-longer-than-the-model-s-maximum-context-lengt.txt) · OpenAI Cookbook
 - undated · B · [Enhance your prompts with meta prompting](../sources/openai-cookbook/undated-enhance-your-prompts-with-meta-prompting.txt) · OpenAI Cookbook
@@ -203,6 +199,7 @@
 - undated · B · [Synthetic data generation (Part 1)](../sources/openai-cookbook/undated-synthetic-data-generation-part-1.txt) · OpenAI Cookbook
 - undated · B · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
 - undated · C · [Transcribing User Audio with a Separate Realtime Request](../sources/openai-cookbook/undated-transcribing-user-audio-with-a-separate-realtime-request.txt) · OpenAI Cookbook
+- undated · C · [Translate a book writen in LaTeX from Slovenian into English](../sources/openai-cookbook/undated-translate-a-book-writen-in-latex-from-slovenian-into-english.txt) · OpenAI Cookbook
 - undated · C · [Unit test writing using a multi-step prompt with legacy Completions](../sources/openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt-with-legacy-completions.txt) · OpenAI Cookbook
 - undated · C · [User and product embeddings](../sources/openai-cookbook/undated-user-and-product-embeddings.txt) · OpenAI Cookbook
 - undated · C · [Using chained calls for o1 structured outputs](../sources/openai-cookbook/undated-using-chained-calls-for-o1-structured-outputs.txt) · OpenAI Cookbook

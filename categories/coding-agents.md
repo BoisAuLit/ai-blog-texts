@@ -110,7 +110,7 @@
 - 2024-02-21 · B · [Reflection Agents](../sources/langchain/2024-02-21-reflection-agents.txt) · LangChain
 - 2023-11-21 · B · [Introducing Dream – an AI no-code tool to build fully functional web apps and components with natural language](../sources/langchain/2023-11-21-introducing-dream-an-ai-no-code-tool-to-build-fully-functional-web-app.txt) · LangChain
 - undated · B · [Automate Jira ↔ GitHub with Codex](../sources/openai-cookbook/undated-automate-jira-github-with-codex.txt) · OpenAI Cookbook
-- undated · A · [Build a coding agent with GPT 5.1](../sources/openai-cookbook/undated-build-a-coding-agent-with-gpt-5-1.txt) · OpenAI Cookbook
+- undated · B · [Build a coding agent with GPT 5.1](../sources/openai-cookbook/undated-build-a-coding-agent-with-gpt-5-1.txt) · OpenAI Cookbook
 - undated · A · [Build Code Review with the Codex SDK](../sources/openai-cookbook/undated-build-code-review-with-the-codex-sdk.txt) · OpenAI Cookbook
 - undated · A · [Build Your Own Code Interpreter - Dynamic Tool Generation and Execution With o3-mini](../sources/openai-cookbook/undated-build-your-own-code-interpreter-dynamic-tool-generation-and-execution.txt) · OpenAI Cookbook
 - undated · B · [Building Consistent Workflows with Codex CLI & Agents SDK](../sources/openai-cookbook/undated-building-consistent-workflows-with-codex-cli-agents-sdk.txt) · OpenAI Cookbook

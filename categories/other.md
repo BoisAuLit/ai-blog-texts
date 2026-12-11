@@ -1,6 +1,6 @@
 # Other（其他）
 
-417 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+421 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -397,13 +397,17 @@
 - 2016-07-31 · C · [Thoughts on Functional Programming in Scala Course (Coursera)](../sources/eugeneyan/2016-07-31-thoughts-on-functional-programming-in-scala-course-coursera.txt) · Eugene Yan
 - 2016-07-06 · C · [First post!](../sources/eugeneyan/2016-07-06-first-post.txt) · Eugene Yan
 - 2015-09-17 · C · [DataKind Singapore’s Latest Project Accelerator](../sources/eugeneyan/2015-09-17-datakind-singapore-s-latest-project-accelerator.txt) · Eugene Yan
+- undated · C · [Azure Chat Completions example (preview)](../sources/openai-cookbook/undated-azure-chat-completions-example-preview.txt) · OpenAI Cookbook
+- undated · C · [Azure embeddings example](../sources/openai-cookbook/undated-azure-embeddings-example.txt) · OpenAI Cookbook
 - undated · C · [Cassandra / Astra DB](../sources/openai-cookbook/undated-cassandra-astra-db.txt) · OpenAI Cookbook
 - undated · C · [Creating slides with the Assistants API and DALL·E 3](../sources/openai-cookbook/undated-creating-slides-with-the-assistants-api-and-dall-e-3.txt) · OpenAI Cookbook
+- undated · C · [Data preparation and analysis for chat model fine-tuning](../sources/openai-cookbook/undated-data-preparation-and-analysis-for-chat-model-fine-tuning.txt) · OpenAI Cookbook
 - undated · C · [ElatoAI - Realtime Speech AI Agents for ESP32 on Arduino](../sources/openai-cookbook/undated-elatoai-realtime-speech-ai-agents-for-esp32-on-arduino.txt) · OpenAI Cookbook
 - undated · C · [Enhancing Whisper transcriptions: pre- & post-processing techniques](../sources/openai-cookbook/undated-enhancing-whisper-transcriptions-pre-post-processing-techniques.txt) · OpenAI Cookbook
 - undated · C · [Fine-tune gpt-oss for better Korean language performance](../sources/openai-cookbook/undated-fine-tune-gpt-oss-for-better-korean-language-performance.txt) · OpenAI Cookbook
 - undated · C · [Generate images with GPT Image](../sources/openai-cookbook/undated-generate-images-with-gpt-image.txt) · OpenAI Cookbook
 - undated · C · [Generate images with high input fidelity](../sources/openai-cookbook/undated-generate-images-with-high-input-fidelity.txt) · OpenAI Cookbook
+- undated · C · [GPT Actions library - getting started](../sources/openai-cookbook/undated-gpt-actions-library-getting-started.txt) · OpenAI Cookbook
 - undated · C · [GPT Actions library - Tray.ai APIM](../sources/openai-cookbook/undated-gpt-actions-library-tray-ai-apim.txt) · OpenAI Cookbook
 - undated · C · [How to create dynamic masks with DALL·E and Segment Anything](../sources/openai-cookbook/undated-how-to-create-dynamic-masks-with-dall-e-and-segment-anything.txt) · OpenAI Cookbook
 - undated · C · [How to run gpt-oss-20b on Google Colab](../sources/openai-cookbook/undated-how-to-run-gpt-oss-20b-on-google-colab.txt) · OpenAI Cookbook
