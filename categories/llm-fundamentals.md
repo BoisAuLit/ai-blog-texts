@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-108 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+106 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
 - 2026-08-14 · B · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
@@ -18,8 +18,6 @@
 - 2025-07-14 · C · [Iterative Prompt Development](../sources/hamel/2025-07-14-iterative-prompt-development.txt) · Hamel Husain
 - 2025-07-14 · C · [Summarizing](../sources/hamel/2025-07-14-summarizing.txt) · Hamel Husain
 - 2025-07-14 · C · [Tokenization Gotchas](../sources/hamel/2025-07-14-tokenization-gotchas.txt) · Hamel Husain
-- 2025-06-06 · A · [Q: How do I choose the right chunk size for my document processing tasks?](../sources/hamel/2025-06-06-q-how-do-i-choose-the-right-chunk-size-for-my-document-processing-task.txt) · Hamel Husain
-- 2025-06-01 · S · [Q: What is the best approach for generating synthetic data?](../sources/hamel/2025-06-01-q-what-is-the-best-approach-for-generating-synthetic-data.txt) · Hamel Husain
 - 2025-05-28 · A · [Q: Can I use the same model for both the main task and evaluation?](../sources/hamel/2025-05-28-q-can-i-use-the-same-model-for-both-the-main-task-and-evaluation.txt) · Hamel Husain
 - 2025-05-01 · A · [Why We Think](../sources/lilianweng/2025-05-01-why-we-think.txt) · Lilian Weng
 - 2025-03-24 · S · [A Field Guide to Rapidly Improving AI Products](../sources/hamel/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.txt) · Hamel Husain

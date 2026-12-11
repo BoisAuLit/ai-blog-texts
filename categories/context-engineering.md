@@ -177,7 +177,7 @@
 - 2025-06-13 · S · [How we built our multi-agent research system](../sources/anthropic/2025-06-13-how-we-built-our-multi-agent-research-system.txt) · Anthropic Engineering
 - 2025-06-11 · A · [Benchmarking Multi-Agent Architectures](../sources/langchain/2025-06-11-benchmarking-multi-agent-architectures.txt) · LangChain
 - 2025-06-11 · A · [RAG Anti-Patterns with Skylar Payne](../sources/jxnl/2025-06-11-rag-anti-patterns-with-skylar-payne.txt) · Jason Liu
-- 2025-06-06 · A · [Q: How do I choose the right chunk size for my document processing tasks?](../sources/hamel/2025-06-06-q-how-do-i-choose-the-right-chunk-size-for-my-document-processing-task.txt) · Hamel Husain
+- 2025-06-06 · B · [Q: How do I choose the right chunk size for my document processing tasks?](../sources/hamel/2025-06-06-q-how-do-i-choose-the-right-chunk-size-for-my-document-processing-task.txt) · Hamel Husain
 - 2025-05-28 · A · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
 - 2025-04-20 · A · [How to think about agent frameworks](../sources/langchain/2025-04-20-how-to-think-about-agent-frameworks.txt) · LangChain
 - 2025-04-18 · A · [Claude Code: Best practices for agentic coding](../sources/anthropic/2025-04-18-claude-code-best-practices-for-agentic-coding.txt) · Anthropic Engineering

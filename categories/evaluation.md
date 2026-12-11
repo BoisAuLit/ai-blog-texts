@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-477 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+476 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -276,19 +276,18 @@
 - 2025-06-13 · S · [How we built our multi-agent research system](../sources/anthropic/2025-06-13-how-we-built-our-multi-agent-research-system.txt) · Anthropic Engineering
 - 2025-06-11 · A · [Benchmarking Multi-Agent Architectures](../sources/langchain/2025-06-11-benchmarking-multi-agent-architectures.txt) · LangChain
 - 2025-06-11 · A · [RAG Anti-Patterns with Skylar Payne](../sources/jxnl/2025-06-11-rag-anti-patterns-with-skylar-payne.txt) · Jason Liu
-- 2025-06-10 · S · [Q: How should I approach evaluating my RAG system?](../sources/hamel/2025-06-10-q-how-should-i-approach-evaluating-my-rag-system.txt) · Hamel Husain
-- 2025-06-06 · A · [Q: How do I choose the right chunk size for my document processing tasks?](../sources/hamel/2025-06-06-q-how-do-i-choose-the-right-chunk-size-for-my-document-processing-task.txt) · Hamel Husain
-- 2025-06-05 · A · [Q: How do I approach evaluation when my system handles diverse user queries?](../sources/hamel/2025-06-05-q-how-do-i-approach-evaluation-when-my-system-handles-diverse-user-que.txt) · Hamel Husain
+- 2025-06-10 · A · [Q: How should I approach evaluating my RAG system?](../sources/hamel/2025-06-10-q-how-should-i-approach-evaluating-my-rag-system.txt) · Hamel Husain
+- 2025-06-05 · B · [Q: How do I approach evaluation when my system handles diverse user queries?](../sources/hamel/2025-06-05-q-how-do-i-approach-evaluation-when-my-system-handles-diverse-user-que.txt) · Hamel Husain
 - 2025-06-01 · A · [Q: What gaps in eval tooling should I be prepared to fill myself?](../sources/hamel/2025-06-01-q-what-gaps-in-eval-tooling-should-i-be-prepared-to-fill-myself.txt) · Hamel Husain
-- 2025-06-01 · S · [Q: What is the best approach for generating synthetic data?](../sources/hamel/2025-06-01-q-what-is-the-best-approach-for-generating-synthetic-data.txt) · Hamel Husain
+- 2025-06-01 · A · [Q: What is the best approach for generating synthetic data?](../sources/hamel/2025-06-01-q-what-is-the-best-approach-for-generating-synthetic-data.txt) · Hamel Husain
 - 2025-05-31 · A · [Q: How many people should annotate my LLM outputs?](../sources/hamel/2025-05-31-q-how-many-people-should-annotate-my-llm-outputs.txt) · Hamel Husain
 - 2025-05-30 · A · [Q: Should I build automated evaluators for every failure mode I find?](../sources/hamel/2025-05-30-q-should-i-build-automated-evaluators-for-every-failure-mode-i-find.txt) · Hamel Husain
 - 2025-05-29 · A · [Q: How do I debug multi-turn conversation traces?](../sources/hamel/2025-05-29-q-how-do-i-debug-multi-turn-conversation-traces.txt) · Hamel Husain
-- 2025-05-29 · A · [Q: Should I build a custom annotation tool or use something off-the-shelf?](../sources/hamel/2025-05-29-q-should-i-build-a-custom-annotation-tool-or-use-something-off-the-she.txt) · Hamel Husain
-- 2025-05-29 · S · [Q: Why do you recommend binary (pass/fail) evaluations instead of 1-5 ratings (Likert scales)?](../sources/hamel/2025-05-29-q-why-do-you-recommend-binary-pass-fail-evaluations-instead-of-1-5-rat.txt) · Hamel Husain
+- 2025-05-29 · B · [Q: Should I build a custom annotation tool or use something off-the-shelf?](../sources/hamel/2025-05-29-q-should-i-build-a-custom-annotation-tool-or-use-something-off-the-she.txt) · Hamel Husain
+- 2025-05-29 · A · [Q: Why do you recommend binary (pass/fail) evaluations instead of 1-5 ratings (Likert scales)?](../sources/hamel/2025-05-29-q-why-do-you-recommend-binary-pass-fail-evaluations-instead-of-1-5-rat.txt) · Hamel Husain
 - 2025-05-29 · A · [Systematically Improving RAG with Raindrop and Oleve](../sources/jxnl/2025-05-29-systematically-improving-rag-with-raindrop-and-oleve.txt) · Jason Liu
 - 2025-05-28 · A · [Q: Can I use the same model for both the main task and evaluation?](../sources/hamel/2025-05-28-q-can-i-use-the-same-model-for-both-the-main-task-and-evaluation.txt) · Hamel Husain
-- 2025-05-28 · C · [Q: How much time should I spend on model selection?](../sources/hamel/2025-05-28-q-how-much-time-should-i-spend-on-model-selection.txt) · Hamel Husain
+- 2025-05-28 · B · [Q: How much time should I spend on model selection?](../sources/hamel/2025-05-28-q-how-much-time-should-i-spend-on-model-selection.txt) · Hamel Husain
 - 2025-05-19 · A · [There Are Only 6 RAG Evals](../sources/jxnl/2025-05-19-there-are-only-6-rag-evals.txt) · Jason Liu
 - 2025-05-01 · A · [Why We Think](../sources/lilianweng/2025-05-01-why-we-think.txt) · Lilian Weng
 - 2025-04-22 · C · [How Trellix cut log parsing time from days to minutes with LangGraph Studio and LangSmith](../sources/langchain/2025-04-22-how-trellix-cut-log-parsing-time-from-days-to-minutes-with-langgraph-s.txt) · LangChain

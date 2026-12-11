@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-281 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+282 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -82,7 +82,8 @@
 - 2025-06-22 · S · [Evaluating Long-Context Question & Answer Systems](../sources/eugeneyan/2025-06-22-evaluating-long-context-question-answer-systems.txt) · Eugene Yan
 - 2025-06-19 · B · [RAG for Coding Agents Lightning Series](../sources/jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
 - 2025-06-11 · A · [RAG Anti-Patterns with Skylar Payne](../sources/jxnl/2025-06-11-rag-anti-patterns-with-skylar-payne.txt) · Jason Liu
-- 2025-06-10 · S · [Q: How should I approach evaluating my RAG system?](../sources/hamel/2025-06-10-q-how-should-i-approach-evaluating-my-rag-system.txt) · Hamel Husain
+- 2025-06-10 · A · [Q: How should I approach evaluating my RAG system?](../sources/hamel/2025-06-10-q-how-should-i-approach-evaluating-my-rag-system.txt) · Hamel Husain
+- 2025-06-06 · B · [Q: How do I choose the right chunk size for my document processing tasks?](../sources/hamel/2025-06-06-q-how-do-i-choose-the-right-chunk-size-for-my-document-processing-task.txt) · Hamel Husain
 - 2025-05-29 · A · [Systematically Improving RAG with Raindrop and Oleve](../sources/jxnl/2025-05-29-systematically-improving-rag-with-raindrop-and-oleve.txt) · Jason Liu
 - 2025-05-28 · A · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
 - 2025-05-19 · A · [There Are Only 6 RAG Evals](../sources/jxnl/2025-05-19-there-are-only-6-rag-evals.txt) · Jason Liu
