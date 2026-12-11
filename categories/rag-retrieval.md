@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-301 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+300 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -88,7 +88,6 @@
 - 2025-05-29 · A · [Systematically Improving RAG with Raindrop and Oleve](../sources/jxnl/2025-05-29-systematically-improving-rag-with-raindrop-and-oleve.txt) · Jason Liu
 - 2025-05-28 · A · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
 - 2025-05-19 · A · [There Are Only 6 RAG Evals](../sources/jxnl/2025-05-19-there-are-only-6-rag-evals.txt) · Jason Liu
-- 2025-03-24 · C · [Vodafone transforms data operations with AI using LangChain and LangGraph](../sources/langchain/2025-03-24-vodafone-transforms-data-operations-with-ai-using-langchain-and-langgr.txt) · LangChain
 - 2025-03-16 · A · [Improving Recommendation Systems & Search in the Age of LLMs](../sources/eugeneyan/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.txt) · Eugene Yan
 - 2025-03-06 · A · [Authority in RAG Systems: The Missing Piece in Your Retrieval Strategy](../sources/jxnl/2025-03-06-authority-in-rag-systems-the-missing-piece-in-your-retrieval-strategy.txt) · Jason Liu
 - 2025-03-06 · A · [Fine-Tuning Embedding Models for Enterprise RAG: Lessons from Glean](../sources/jxnl/2025-03-06-fine-tuning-embedding-models-for-enterprise-rag-lessons-from-glean.txt) · Jason Liu

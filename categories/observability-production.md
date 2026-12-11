@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-312 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+308 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -214,17 +214,13 @@
 - 2025-05-29 · A · [Q: How do I debug multi-turn conversation traces?](../sources/hamel/2025-05-29-q-how-do-i-debug-multi-turn-conversation-traces.txt) · Hamel Husain
 - 2025-05-29 · A · [Systematically Improving RAG with Raindrop and Oleve](../sources/jxnl/2025-05-29-systematically-improving-rag-with-raindrop-and-oleve.txt) · Jason Liu
 - 2025-05-22 · C · [Why do I need LangGraph Platform for agent deployment?](../sources/langchain/2025-05-22-why-do-i-need-langgraph-platform-for-agent-deployment.txt) · LangChain
-- 2025-05-15 · C · [Recap of Interrupt 2025: The AI Agent Conference by LangChain](../sources/langchain/2025-05-15-recap-of-interrupt-2025-the-ai-agent-conference-by-langchain.txt) · LangChain
-- 2025-04-29 · B · [How DocentPro Built a Multi-Agent Travel Companion with LangGraph](../sources/langchain/2025-04-29-how-docentpro-built-a-multi-agent-travel-companion-with-langgraph.txt) · LangChain
 - 2025-04-22 · C · [Catch production failures early with LangSmith Alerts](../sources/langchain/2025-04-22-catch-production-failures-early-with-langsmith-alerts.txt) · LangChain
 - 2025-04-22 · C · [How Trellix cut log parsing time from days to minutes with LangGraph Studio and LangSmith](../sources/langchain/2025-04-22-how-trellix-cut-log-parsing-time-from-days-to-minutes-with-langgraph-s.txt) · LangChain
 - 2025-04-20 · A · [How to think about agent frameworks](../sources/langchain/2025-04-20-how-to-think-about-agent-frameworks.txt) · LangChain
 - 2025-04-20 · A · [An LLM-as-Judge Won't Save The Product—Fixing Your Process Will](../sources/eugeneyan/2025-04-20-an-llm-as-judge-won-t-save-the-product-fixing-your-process-will.txt) · Eugene Yan
-- 2025-04-13 · C · [How Harmonic built an investment agent with LangGraph and LangSmith— so VCs can focus on founders](../sources/langchain/2025-04-13-how-harmonic-built-an-investment-agent-with-langgraph-and-langsmith-so.txt) · LangChain
-- 2025-03-27 · C · [Introducing End-to-End OpenTelemetry Support in LangSmith](../sources/langchain/2025-03-27-introducing-end-to-end-opentelemetry-support-in-langsmith.txt) · LangChain
+- 2025-03-27 · B · [Introducing End-to-End OpenTelemetry Support in LangSmith](../sources/langchain/2025-03-27-introducing-end-to-end-opentelemetry-support-in-langsmith.txt) · LangChain
 - 2025-03-25 · C · [How Lovable uses LangSmith to debug & monitor agents in production](../sources/langchain/2025-03-25-how-lovable-uses-langsmith-to-debug-monitor-agents-in-production.txt) · LangChain
 - 2025-03-24 · S · [A Field Guide to Rapidly Improving AI Products](../sources/hamel/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.txt) · Hamel Husain
-- 2025-03-10 · C · [How C.H. Robinson is transforming the logistics industry with LangChain](../sources/langchain/2025-03-10-how-c-h-robinson-is-transforming-the-logistics-industry-with-langchain.txt) · LangChain
 - 2025-02-12 · C · [How Klarna's AI assistant redefined customer support at scale for 85 million active users](../sources/langchain/2025-02-12-how-klarna-s-ai-assistant-redefined-customer-support-at-scale-for-85-m.txt) · LangChain
 - 2025-02-10 · C · [How Vizient empowers healthcare providers with reliable GenAI insights using LangGraph and LangSmith](../sources/langchain/2025-02-10-how-vizient-empowers-healthcare-providers-with-reliable-genai-insights.txt) · LangChain
 - 2025-02-06 · C · [How Infor is Transforming Enterprise AI using LangGraph and LangSmith](../sources/langchain/2025-02-06-how-infor-is-transforming-enterprise-ai-using-langgraph-and-langsmith.txt) · LangChain

@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-471 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+469 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -285,11 +285,9 @@
 - 2025-05-28 · A · [Q: Can I use the same model for both the main task and evaluation?](../sources/hamel/2025-05-28-q-can-i-use-the-same-model-for-both-the-main-task-and-evaluation.txt) · Hamel Husain
 - 2025-05-28 · C · [Q: How much time should I spend on model selection?](../sources/hamel/2025-05-28-q-how-much-time-should-i-spend-on-model-selection.txt) · Hamel Husain
 - 2025-05-19 · A · [There Are Only 6 RAG Evals](../sources/jxnl/2025-05-19-there-are-only-6-rag-evals.txt) · Jason Liu
-- 2025-05-15 · C · [Recap of Interrupt 2025: The AI Agent Conference by LangChain](../sources/langchain/2025-05-15-recap-of-interrupt-2025-the-ai-agent-conference-by-langchain.txt) · LangChain
 - 2025-05-01 · A · [Why We Think](../sources/lilianweng/2025-05-01-why-we-think.txt) · Lilian Weng
 - 2025-04-22 · C · [How Trellix cut log parsing time from days to minutes with LangGraph Studio and LangSmith](../sources/langchain/2025-04-22-how-trellix-cut-log-parsing-time-from-days-to-minutes-with-langgraph-s.txt) · LangChain
 - 2025-04-20 · A · [An LLM-as-Judge Won't Save The Product—Fixing Your Process Will](../sources/eugeneyan/2025-04-20-an-llm-as-judge-won-t-save-the-product-fixing-your-process-will.txt) · Eugene Yan
-- 2025-04-13 · C · [How Harmonic built an investment agent with LangGraph and LangSmith— so VCs can focus on founders](../sources/langchain/2025-04-13-how-harmonic-built-an-investment-agent-with-langgraph-and-langsmith-so.txt) · LangChain
 - 2025-03-24 · S · [A Field Guide to Rapidly Improving AI Products](../sources/hamel/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.txt) · Hamel Husain
 - 2025-03-20 · B · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../sources/anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
 - 2025-03-16 · A · [Improving Recommendation Systems & Search in the Age of LLMs](../sources/eugeneyan/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.txt) · Eugene Yan

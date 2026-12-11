@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-401 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+395 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -255,18 +255,12 @@
 - 2025-05-29 · A · [Q: How do I debug multi-turn conversation traces?](../sources/hamel/2025-05-29-q-how-do-i-debug-multi-turn-conversation-traces.txt) · Hamel Husain
 - 2025-05-22 · C · [Why do I need LangGraph Platform for agent deployment?](../sources/langchain/2025-05-22-why-do-i-need-langgraph-platform-for-agent-deployment.txt) · LangChain
 - 2025-05-19 · C · [How Webtoon Entertainment built agentic workflows with LangGraph to scale story understanding](../sources/langchain/2025-05-19-how-webtoon-entertainment-built-agentic-workflows-with-langgraph-to-sc.txt) · LangChain
-- 2025-05-04 · C · [How Outshift by Cisco achieved a 10x productivity boost with their Agentic AI Platform Engineer](../sources/langchain/2025-05-04-how-outshift-by-cisco-achieved-a-10x-productivity-boost-with-their-age.txt) · LangChain
 - 2025-05-04 · C · [Building News Agents for Daily News Recaps with MCP, Q, and tmux](../sources/eugeneyan/2025-05-04-building-news-agents-for-daily-news-recaps-with-mcp-q-and-tmux.txt) · Eugene Yan
-- 2025-04-29 · B · [How DocentPro Built a Multi-Agent Travel Companion with LangGraph](../sources/langchain/2025-04-29-how-docentpro-built-a-multi-agent-travel-companion-with-langgraph.txt) · LangChain
-- 2025-04-22 · C · [How Trellix cut log parsing time from days to minutes with LangGraph Studio and LangSmith](../sources/langchain/2025-04-22-how-trellix-cut-log-parsing-time-from-days-to-minutes-with-langgraph-s.txt) · LangChain
+- 2025-04-29 · C · [How DocentPro Built a Multi-Agent Travel Companion with LangGraph](../sources/langchain/2025-04-29-how-docentpro-built-a-multi-agent-travel-companion-with-langgraph.txt) · LangChain
 - 2025-04-20 · A · [How to think about agent frameworks](../sources/langchain/2025-04-20-how-to-think-about-agent-frameworks.txt) · LangChain
 - 2025-04-18 · A · [Claude Code: Best practices for agentic coding](../sources/anthropic/2025-04-18-claude-code-best-practices-for-agentic-coding.txt) · Anthropic Engineering
-- 2025-04-15 · C · [TAMM AI Assistant: Transforming Government Services in Abu Dhabi with LangChain and LangGraph"](../sources/langchain/2025-04-15-tamm-ai-assistant-transforming-government-services-in-abu-dhabi-with-l.txt) · LangChain
-- 2025-04-13 · C · [How Harmonic built an investment agent with LangGraph and LangSmith— so VCs can focus on founders](../sources/langchain/2025-04-13-how-harmonic-built-an-investment-agent-with-langgraph-and-langsmith-so.txt) · LangChain
-- 2025-04-07 · C · [Why Definely chose LangGraph for building their multi-agent AI system](../sources/langchain/2025-04-07-why-definely-chose-langgraph-for-building-their-multi-agent-ai-system.txt) · LangChain
-- 2025-03-24 · C · [Vodafone transforms data operations with AI using LangChain and LangGraph](../sources/langchain/2025-03-24-vodafone-transforms-data-operations-with-ai-using-langchain-and-langgr.txt) · LangChain
 - 2025-03-20 · B · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../sources/anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
-- 2025-03-19 · C · [How Inconvo is improving customer-facing analytics with conversational AI built on LangGraph](../sources/langchain/2025-03-19-how-inconvo-is-improving-customer-facing-analytics-with-conversational.txt) · LangChain
+- 2025-03-08 · B · [MCP: Flash in the Pan or Future Standard?](../sources/langchain/2025-03-08-mcp-flash-in-the-pan-or-future-standard.txt) · LangChain
 - 2025-03-05 · B · [How Build.inc used LangGraph to launch a Multi-Agent Architecture for automating critical CRE workflows for Data Center Development.](../sources/langchain/2025-03-05-how-build-inc-used-langgraph-to-launch-a-multi-agent-architecture-for.txt) · LangChain
 - 2025-02-27 · C · [LangGraph 0.3 Release: Prebuilt Agents](../sources/langchain/2025-02-27-langgraph-0-3-release-prebuilt-agents.txt) · LangChain
 - 2025-02-26 · A · [Evaluating Large Language Models With OpenEvals](../sources/langchain/2025-02-26-evaluating-large-language-models-with-openevals.txt) · LangChain
