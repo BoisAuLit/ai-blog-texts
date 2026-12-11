@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-291 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+290 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -225,13 +225,12 @@
 - undated · B · [How to combine GPT4o mini with RAG to create a clothing matchmaker app](../sources/openai-cookbook/undated-how-to-combine-gpt4o-mini-with-rag-to-create-a-clothing-matchmaker-app.txt) · OpenAI Cookbook
 - undated · A · [How to parse PDF docs for RAG](../sources/openai-cookbook/undated-how-to-parse-pdf-docs-for-rag.txt) · OpenAI Cookbook
 - undated · B · [How to use functions with a knowledge base](../sources/openai-cookbook/undated-how-to-use-functions-with-a-knowledge-base.txt) · OpenAI Cookbook
-- undated · C · [Image Understanding with RAG](../sources/openai-cookbook/undated-image-understanding-with-rag.txt) · OpenAI Cookbook
+- undated · B · [Image Understanding with RAG](../sources/openai-cookbook/undated-image-understanding-with-rag.txt) · OpenAI Cookbook
 - undated · C · [Kusto as a vector database for embeddings](../sources/openai-cookbook/undated-kusto-as-a-vector-database-for-embeddings.txt) · OpenAI Cookbook
 - undated · C · [Kusto as a vector database](../sources/openai-cookbook/undated-kusto-as-a-vector-database.txt) · OpenAI Cookbook
 - undated · C · [Long document content extraction](../sources/openai-cookbook/undated-long-document-content-extraction.txt) · OpenAI Cookbook
 - undated · B · [MCP-Powered Agentic Voice Framework](../sources/openai-cookbook/undated-mcp-powered-agentic-voice-framework.txt) · OpenAI Cookbook
 - undated · B · [Multi-Tool Orchestration with RAG approach using OpenAI's Responses API](../sources/openai-cookbook/undated-multi-tool-orchestration-with-rag-approach-using-openai-s-responses-ap.txt) · OpenAI Cookbook
-- undated · B · [Multiclass Classification for Transactions](../sources/openai-cookbook/undated-multiclass-classification-for-transactions.txt) · OpenAI Cookbook
 - undated · C · [Neon as a vector database](../sources/openai-cookbook/undated-neon-as-a-vector-database.txt) · OpenAI Cookbook
 - undated · B · [Optimizing Retrieval-Augmented Generation using GPT-4o Vision Modality](../sources/openai-cookbook/undated-optimizing-retrieval-augmented-generation-using-gpt-4o-vision-modality.txt) · OpenAI Cookbook
 - undated · B · [Philosophy with vector embeddings, OpenAI and Cassandra / Astra DB](../sources/openai-cookbook/undated-philosophy-with-vector-embeddings-openai-and-cassandra-astra-db-1468.txt) · OpenAI Cookbook

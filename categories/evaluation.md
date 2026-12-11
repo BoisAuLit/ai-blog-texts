@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-474 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+475 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -451,13 +451,14 @@
 - undated · B · [Getting Started with OpenAI Evals](../sources/openai-cookbook/undated-getting-started-with-openai-evals.txt) · OpenAI Cookbook
 - undated · B · [GPT-5.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-5-1-prompting-guide.txt) · OpenAI Cookbook
 - undated · B · [GPT-5.2 Prompting Guide](../sources/openai-cookbook/undated-gpt-5-2-prompting-guide.txt) · OpenAI Cookbook
+- undated · B · [Gpt-image-1.5 Prompting Guide](../sources/openai-cookbook/undated-gpt-image-1-5-prompting-guide.txt) · OpenAI Cookbook
 - undated · B · [How to evaluate a summarization task](../sources/openai-cookbook/undated-how-to-evaluate-a-summarization-task.txt) · OpenAI Cookbook
 - undated · B · [How to evaluate LLMs for SQL generation](../sources/openai-cookbook/undated-how-to-evaluate-llms-for-sql-generation.txt) · OpenAI Cookbook
 - undated · A · [How to implement LLM guardrails](../sources/openai-cookbook/undated-how-to-implement-llm-guardrails.txt) · OpenAI Cookbook
 - undated · B · [How to make your completions outputs consistent with the new seed parameter](../sources/openai-cookbook/undated-how-to-make-your-completions-outputs-consistent-with-the-new-seed-para.txt) · OpenAI Cookbook
 - undated · A · [How to parse PDF docs for RAG](../sources/openai-cookbook/undated-how-to-parse-pdf-docs-for-rag.txt) · OpenAI Cookbook
-- undated · C · [Image Understanding with RAG](../sources/openai-cookbook/undated-image-understanding-with-rag.txt) · OpenAI Cookbook
-- undated · C · [Leveraging model distillation to fine-tune a model](../sources/openai-cookbook/undated-leveraging-model-distillation-to-fine-tune-a-model.txt) · OpenAI Cookbook
+- undated · B · [Image Understanding with RAG](../sources/openai-cookbook/undated-image-understanding-with-rag.txt) · OpenAI Cookbook
+- undated · B · [Leveraging model distillation to fine-tune a model](../sources/openai-cookbook/undated-leveraging-model-distillation-to-fine-tune-a-model.txt) · OpenAI Cookbook
 - undated · B · [Multiclass Classification for Transactions](../sources/openai-cookbook/undated-multiclass-classification-for-transactions.txt) · OpenAI Cookbook
 - undated · A · [o3/o4-mini Function Calling Guide](../sources/openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
 - undated · A · [Optimize Prompts](../sources/openai-cookbook/undated-optimize-prompts.txt) · OpenAI Cookbook
@@ -474,5 +475,5 @@
 - undated · A · [Using logprobs](../sources/openai-cookbook/undated-using-logprobs.txt) · OpenAI Cookbook
 - undated · A · [Using reasoning for data validation](../sources/openai-cookbook/undated-using-reasoning-for-data-validation.txt) · OpenAI Cookbook
 - undated · A · [Using tool required for customer service](../sources/openai-cookbook/undated-using-tool-required-for-customer-service.txt) · OpenAI Cookbook
-- undated · A · [Vision Fine-tuning on GPT-4o for Visual Question Answering](../sources/openai-cookbook/undated-vision-fine-tuning-on-gpt-4o-for-visual-question-answering.txt) · OpenAI Cookbook
+- undated · B · [Vision Fine-tuning on GPT-4o for Visual Question Answering](../sources/openai-cookbook/undated-vision-fine-tuning-on-gpt-4o-for-visual-question-answering.txt) · OpenAI Cookbook
 - undated · C · [Voice Translation into Different Languages](../sources/openai-cookbook/undated-voice-translation-into-different-languages.txt) · OpenAI Cookbook

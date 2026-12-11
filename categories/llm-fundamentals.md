@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-186 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+181 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -146,14 +146,11 @@
 - undated · A · [Handling Function Calls with Reasoning Models](../sources/openai-cookbook/undated-handling-function-calls-with-reasoning-models.txt) · OpenAI Cookbook
 - undated · C · [How to automate AWS tasks with function calling](../sources/openai-cookbook/undated-how-to-automate-aws-tasks-with-function-calling.txt) · OpenAI Cookbook
 - undated · B · [How to count tokens with Tiktoken](../sources/openai-cookbook/undated-how-to-count-tokens-with-tiktoken.txt) · OpenAI Cookbook
-- undated · C · [How to fine-tune chat models](../sources/openai-cookbook/undated-how-to-fine-tune-chat-models.txt) · OpenAI Cookbook
 - undated · C · [How to format inputs to ChatGPT models](../sources/openai-cookbook/undated-how-to-format-inputs-to-chatgpt-models.txt) · OpenAI Cookbook
 - undated · B · [How to make your completions outputs consistent with the new seed parameter](../sources/openai-cookbook/undated-how-to-make-your-completions-outputs-consistent-with-the-new-seed-para.txt) · OpenAI Cookbook
-- undated · B · [How to stream completions](../sources/openai-cookbook/undated-how-to-stream-completions.txt) · OpenAI Cookbook
 - undated · C · [How to work with large language models](../sources/openai-cookbook/undated-how-to-work-with-large-language-models.txt) · OpenAI Cookbook
 - undated · C · [Introduction to GPT-4o and GPT-4o mini](../sources/openai-cookbook/undated-introduction-to-gpt-4o-and-gpt-4o-mini.txt) · OpenAI Cookbook
 - undated · A · [Introduction to Structured Outputs](../sources/openai-cookbook/undated-introduction-to-structured-outputs.txt) · OpenAI Cookbook
-- undated · C · [Leveraging model distillation to fine-tune a model](../sources/openai-cookbook/undated-leveraging-model-distillation-to-fine-tune-a-model.txt) · OpenAI Cookbook
 - undated · C · [Multi-Language One-Way Translation with the Realtime API](../sources/openai-cookbook/undated-multi-language-one-way-translation-with-the-realtime-api.txt) · OpenAI Cookbook
 - undated · B · [Multiclass Classification for Transactions](../sources/openai-cookbook/undated-multiclass-classification-for-transactions.txt) · OpenAI Cookbook
 - undated · C · [Named Entity Recognition to Enrich Text](../sources/openai-cookbook/undated-named-entity-recognition-to-enrich-text.txt) · OpenAI Cookbook
@@ -180,11 +177,9 @@
 - undated · C · [Unit test writing using a multi-step prompt with legacy Completions](../sources/openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt-with-legacy-completions.txt) · OpenAI Cookbook
 - undated · C · [User and product embeddings](../sources/openai-cookbook/undated-user-and-product-embeddings.txt) · OpenAI Cookbook
 - undated · C · [Using chained calls for o1 structured outputs](../sources/openai-cookbook/undated-using-chained-calls-for-o1-structured-outputs.txt) · OpenAI Cookbook
-- undated · B · [Using GPT4 Vision with Function Calling](../sources/openai-cookbook/undated-using-gpt4-vision-with-function-calling.txt) · OpenAI Cookbook
 - undated · C · [Using GPT4o mini to tag and caption images](../sources/openai-cookbook/undated-using-gpt4o-mini-to-tag-and-caption-images.txt) · OpenAI Cookbook
 - undated · A · [Using logprobs](../sources/openai-cookbook/undated-using-logprobs.txt) · OpenAI Cookbook
 - undated · A · [Using reasoning for data validation](../sources/openai-cookbook/undated-using-reasoning-for-data-validation.txt) · OpenAI Cookbook
-- undated · A · [Vision Fine-tuning on GPT-4o for Visual Question Answering](../sources/openai-cookbook/undated-vision-fine-tuning-on-gpt-4o-for-visual-question-answering.txt) · OpenAI Cookbook
 - undated · C · [Web Search and States with Responses API](../sources/openai-cookbook/undated-web-search-and-states-with-responses-api.txt) · OpenAI Cookbook
 - undated · C · [Whisper prompting guide](../sources/openai-cookbook/undated-whisper-prompting-guide.txt) · OpenAI Cookbook
 - undated · C · [Zero-shot classification with embeddings](../sources/openai-cookbook/undated-zero-shot-classification-with-embeddings.txt) · OpenAI Cookbook

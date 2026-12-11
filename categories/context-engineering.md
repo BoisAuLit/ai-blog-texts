@@ -250,7 +250,7 @@
 - undated · A · [GPT-5 prompting guide](../sources/openai-cookbook/undated-gpt-5-prompting-guide.txt) · OpenAI Cookbook
 - undated · B · [GPT-5 Troubleshooting Guide](../sources/openai-cookbook/undated-gpt-5-troubleshooting-guide.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Sharepoint (Return Text)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-text.txt) · OpenAI Cookbook
-- undated · A · [Guide to Using the Responses API's MCP Tool](../sources/openai-cookbook/undated-guide-to-using-the-responses-api-s-mcp-tool.txt) · OpenAI Cookbook
+- undated · B · [Guide to Using the Responses API's MCP Tool](../sources/openai-cookbook/undated-guide-to-using-the-responses-api-s-mcp-tool.txt) · OpenAI Cookbook
 - undated · B · [How to count tokens with Tiktoken](../sources/openai-cookbook/undated-how-to-count-tokens-with-tiktoken.txt) · OpenAI Cookbook
 - undated · A · [How to parse PDF docs for RAG](../sources/openai-cookbook/undated-how-to-parse-pdf-docs-for-rag.txt) · OpenAI Cookbook
 - undated · B · [Introduction to deep research in the OpenAI API](../sources/openai-cookbook/undated-introduction-to-deep-research-in-the-openai-api.txt) · OpenAI Cookbook

@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-172 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+173 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -168,9 +168,10 @@
 - undated · B · [GPT Actions library - Snowflake Middleware](../sources/openai-cookbook/undated-gpt-actions-library-snowflake-middleware.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - SQL Database](../sources/openai-cookbook/undated-gpt-actions-library-sql-database.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Workday](../sources/openai-cookbook/undated-gpt-actions-library-workday.txt) · OpenAI Cookbook
-- undated · A · [Guide to Using the Responses API's MCP Tool](../sources/openai-cookbook/undated-guide-to-using-the-responses-api-s-mcp-tool.txt) · OpenAI Cookbook
+- undated · B · [Guide to Using the Responses API's MCP Tool](../sources/openai-cookbook/undated-guide-to-using-the-responses-api-s-mcp-tool.txt) · OpenAI Cookbook
 - undated · B · [How to combine GPT4o mini with RAG to create a clothing matchmaker app](../sources/openai-cookbook/undated-how-to-combine-gpt4o-mini-with-rag-to-create-a-clothing-matchmaker-app.txt) · OpenAI Cookbook
 - undated · A · [How to implement LLM guardrails](../sources/openai-cookbook/undated-how-to-implement-llm-guardrails.txt) · OpenAI Cookbook
 - undated · B · [How to use the moderation API](../sources/openai-cookbook/undated-how-to-use-the-moderation-api.txt) · OpenAI Cookbook
 - undated · B · [Use Codex CLI to automatically fix CI failures](../sources/openai-cookbook/undated-use-codex-cli-to-automatically-fix-ci-failures.txt) · OpenAI Cookbook
+- undated · B · [Using GPT4 Vision with Function Calling](../sources/openai-cookbook/undated-using-gpt4-vision-with-function-calling.txt) · OpenAI Cookbook
 - undated · A · [Using logprobs](../sources/openai-cookbook/undated-using-logprobs.txt) · OpenAI Cookbook

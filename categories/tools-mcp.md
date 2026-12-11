@@ -179,7 +179,7 @@
 - undated · B · [GPT Actions library - SQL Database](../sources/openai-cookbook/undated-gpt-actions-library-sql-database.txt) · OpenAI Cookbook
 - undated · C · [GPT Actions library - Tray.ai APIM](../sources/openai-cookbook/undated-gpt-actions-library-tray-ai-apim.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Workday](../sources/openai-cookbook/undated-gpt-actions-library-workday.txt) · OpenAI Cookbook
-- undated · A · [Guide to Using the Responses API's MCP Tool](../sources/openai-cookbook/undated-guide-to-using-the-responses-api-s-mcp-tool.txt) · OpenAI Cookbook
+- undated · B · [Guide to Using the Responses API's MCP Tool](../sources/openai-cookbook/undated-guide-to-using-the-responses-api-s-mcp-tool.txt) · OpenAI Cookbook
 - undated · A · [Handling Function Calls with Reasoning Models](../sources/openai-cookbook/undated-handling-function-calls-with-reasoning-models.txt) · OpenAI Cookbook
 - undated · C · [How to automate AWS tasks with function calling](../sources/openai-cookbook/undated-how-to-automate-aws-tasks-with-function-calling.txt) · OpenAI Cookbook
 - undated · C · [How to build an agent with the OpenAI Node.js SDK](../sources/openai-cookbook/undated-how-to-build-an-agent-with-the-openai-node-js-sdk.txt) · OpenAI Cookbook

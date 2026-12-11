@@ -1,6 +1,6 @@
 # Other（其他）
 
-426 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+427 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -414,6 +414,7 @@
 - undated · C · [GPT Actions library - Retool Workflow](../sources/openai-cookbook/undated-gpt-actions-library-retool-workflow.txt) · OpenAI Cookbook
 - undated · C · [GPT Actions library - Zapier](../sources/openai-cookbook/undated-gpt-actions-library-zapier.txt) · OpenAI Cookbook
 - undated · C · [How to create dynamic masks with DALL·E and Segment Anything](../sources/openai-cookbook/undated-how-to-create-dynamic-masks-with-dall-e-and-segment-anything.txt) · OpenAI Cookbook
+- undated · C · [How to fine-tune chat models](../sources/openai-cookbook/undated-how-to-fine-tune-chat-models.txt) · OpenAI Cookbook
 - undated · C · [How to run gpt-oss-20b on Google Colab](../sources/openai-cookbook/undated-how-to-run-gpt-oss-20b-on-google-colab.txt) · OpenAI Cookbook
 - undated · C · [How to run gpt-oss locally with LM Studio](../sources/openai-cookbook/undated-how-to-run-gpt-oss-locally-with-lm-studio.txt) · OpenAI Cookbook
 - undated · C · [How to use the DALL·E API](../sources/openai-cookbook/undated-how-to-use-the-dall-e-api.txt) · OpenAI Cookbook

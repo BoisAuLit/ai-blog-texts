@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-97 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+98 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -93,6 +93,7 @@
 - 2020-02-27 · C · [My Journey from Psych Grad to Leading Data Science at Lazada](../sources/eugeneyan/2020-02-27-my-journey-from-psych-grad-to-leading-data-science-at-lazada.txt) · Eugene Yan
 - 2019-02-02 · C · [Data Science and Agile (Frameworks for Effectiveness)](../sources/eugeneyan/2019-02-02-data-science-and-agile-frameworks-for-effectiveness.txt) · Eugene Yan
 - undated · B · [Automate Jira ↔ GitHub with Codex](../sources/openai-cookbook/undated-automate-jira-github-with-codex.txt) · OpenAI Cookbook
+- undated · B · [Building a Supply-Chain Copilot with OpenAI Agent SDK and Databricks MCP Servers](../sources/openai-cookbook/undated-building-a-supply-chain-copilot-with-openai-agent-sdk-and-databricks-m.txt) · OpenAI Cookbook
 - undated · S · [Eval Driven System Design - From Prototype to Production](../sources/openai-cookbook/undated-eval-driven-system-design-from-prototype-to-production.txt) · OpenAI Cookbook
 - undated · B · [GCP BigQuery Vector Search with GCP Functions and GPT Actions in ChatGPT](../sources/openai-cookbook/undated-gcp-bigquery-vector-search-with-gcp-functions-and-gpt-actions-in-chatg.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Snowflake Middleware](../sources/openai-cookbook/undated-gpt-actions-library-snowflake-middleware.txt) · OpenAI Cookbook
