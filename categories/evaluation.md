@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-467 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+466 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -328,18 +328,17 @@
 - 2024-07-29 · A · [An Open Course on LLMs, Led by Practitioners](../sources/hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
 - 2024-07-24 · A · [Few-shot prompting to improve tool-calling performance](../sources/langchain/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.txt) · LangChain
 - 2024-07-12 · C · [\[Week of 7/8\] LangChain Release Notes](../sources/langchain/2024-07-12-week-of-7-8-langchain-release-notes.txt) · LangChain
-- 2024-07-09 · C · [LangSmith for the full product lifecycle: How Wordsmith quickly builds, debugs, and evaluates LLM performance in production](../sources/langchain/2024-07-09-langsmith-for-the-full-product-lifecycle-how-wordsmith-quickly-builds.txt) · LangChain
+- 2024-07-09 · B · [LangSmith for the full product lifecycle: How Wordsmith quickly builds, debugs, and evaluates LLM performance in production](../sources/langchain/2024-07-09-langsmith-for-the-full-product-lifecycle-how-wordsmith-quickly-builds.txt) · LangChain
 - 2024-07-07 · A · [How to Interview and Hire ML/AI Engineers](../sources/eugeneyan/2024-07-07-how-to-interview-and-hire-ml-ai-engineers.txt) · Eugene Yan
 - 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
-- 2024-07-02 · C · [Improving Memory Retrieval: How New Computer achieved 50% higher recall with LangSmith](../sources/langchain/2024-07-02-improving-memory-retrieval-how-new-computer-achieved-50-higher-recall.txt) · LangChain
+- 2024-07-02 · B · [Improving Memory Retrieval: How New Computer achieved 50% higher recall with LangSmith](../sources/langchain/2024-07-02-improving-memory-retrieval-how-new-computer-achieved-50-higher-recall.txt) · LangChain
 - 2024-06-29 · A · [Art of Looking at RAG Data](../sources/jxnl/2024-06-29-art-of-looking-at-rag-data.txt) · Jason Liu
 - 2024-06-02 · B · [10 Ways to Be Data Illiterate (and How to Avoid Them)](../sources/jxnl/2024-06-02-10-ways-to-be-data-illiterate-and-how-to-avoid-them.txt) · Jason Liu
 - 2024-05-26 · A · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
 - 2024-05-22 · A · [Systematically Improving Your RAG](../sources/jxnl/2024-05-22-systematically-improving-your-rag.txt) · Jason Liu
 - 2024-05-22 · B · [What is prompt optimization?](../sources/jxnl/2024-05-22-what-is-prompt-optimization.txt) · Jason Liu
-- 2024-05-15 · A · [Pairwise Evaluations with LangSmith](../sources/langchain/2024-05-15-pairwise-evaluations-with-langsmith.txt) · LangChain
+- 2024-05-15 · B · [Pairwise Evaluations with LangSmith](../sources/langchain/2024-05-15-pairwise-evaluations-with-langsmith.txt) · LangChain
 - 2024-05-11 · A · [Low-Hanging Fruit for RAG Search](../sources/jxnl/2024-05-11-low-hanging-fruit-for-rag-search.txt) · Jason Liu
-- 2024-05-02 · A · [How Dosu Used LangSmith to Achieve a 30% Accuracy Improvement with No Prompt Engineering](../sources/langchain/2024-05-02-how-dosu-used-langsmith-to-achieve-a-30-accuracy-improvement-with-no-p.txt) · LangChain
 - 2024-05-01 · C · [Regression Testing with LangSmith](../sources/langchain/2024-05-01-regression-testing-with-langsmith.txt) · LangChain
 - 2024-04-12 · A · [Debugging AI With Adversarial Validation](../sources/hamel/2024-04-12-debugging-ai-with-adversarial-validation.txt) · Hamel Husain
 - 2024-04-02 · C · [LangSmith: Production Monitoring & Automations](../sources/langchain/2024-04-02-langsmith-production-monitoring-automations.txt) · LangChain

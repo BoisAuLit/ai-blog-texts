@@ -113,7 +113,7 @@
 - 2024-09-04 · C · [How Paradigm runs and monitors thousands of agents in parallel with LangChain and LangSmith](../sources/langchain/2024-09-04-how-paradigm-runs-and-monitors-thousands-of-agents-in-parallel-with-la.txt) · LangChain
 - 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../sources/eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan
 - 2024-07-24 · A · [Few-shot prompting to improve tool-calling performance](../sources/langchain/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.txt) · LangChain
-- 2024-07-09 · C · [LangSmith for the full product lifecycle: How Wordsmith quickly builds, debugs, and evaluates LLM performance in production](../sources/langchain/2024-07-09-langsmith-for-the-full-product-lifecycle-how-wordsmith-quickly-builds.txt) · LangChain
+- 2024-07-09 · B · [LangSmith for the full product lifecycle: How Wordsmith quickly builds, debugs, and evaluates LLM performance in production](../sources/langchain/2024-07-09-langsmith-for-the-full-product-lifecycle-how-wordsmith-quickly-builds.txt) · LangChain
 - 2024-05-26 · A · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
 - 2024-05-22 · A · [Systematically Improving Your RAG](../sources/jxnl/2024-05-22-systematically-improving-your-rag.txt) · Jason Liu
 - 2024-03-15 · A · [Benchmarking Query Analysis in High Cardinality Situations](../sources/langchain/2024-03-15-benchmarking-query-analysis-in-high-cardinality-situations.txt) · LangChain

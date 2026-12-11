@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-176 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+174 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -130,8 +130,6 @@
 - 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../sources/eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan
 - 2024-07-18 · B · [Improving core tool interfaces and docs in LangChain](../sources/langchain/2024-07-18-improving-core-tool-interfaces-and-docs-in-langchain.txt) · LangChain
 - 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
-- 2024-05-16 · C · [Integrating LangChain with Azure Container Apps dynamic sessions](../sources/langchain/2024-05-16-integrating-langchain-with-azure-container-apps-dynamic-sessions.txt) · LangChain
-- 2024-04-22 · C · [Empowering Development with FlowTestAI: Bridging APIs and LLMs for Enhanced Testing and Privacy](../sources/langchain/2024-04-22-empowering-development-with-flowtestai-bridging-apis-and-llms-for-enha.txt) · LangChain
 - 2024-03-31 · S · [Task-Specific LLM Evals that Do & Don't Work](../sources/eugeneyan/2024-03-31-task-specific-llm-evals-that-do-don-t-work.txt) · Eugene Yan
 - 2024-02-12 · C · [BCG X Releases AgentKit, a Full-Stack Starter Kit for Building Constrained Agents](../sources/langchain/2024-02-12-bcg-x-releases-agentkit-a-full-stack-starter-kit-for-building-constrai.txt) · LangChain
 - 2024-02-08 · B · [Human-in-the-loop with OpenGPTs and LangGraph](../sources/langchain/2024-02-08-human-in-the-loop-with-opengpts-and-langgraph.txt) · LangChain

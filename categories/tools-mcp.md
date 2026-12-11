@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-227 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+226 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -121,7 +121,6 @@
 - 2024-07-24 · A · [Few-shot prompting to improve tool-calling performance](../sources/langchain/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.txt) · LangChain
 - 2024-07-18 · B · [Improving core tool interfaces and docs in LangChain](../sources/langchain/2024-07-18-improving-core-tool-interfaces-and-docs-in-langchain.txt) · LangChain
 - 2024-05-16 · C · [Integrating LangChain with Azure Container Apps dynamic sessions](../sources/langchain/2024-05-16-integrating-langchain-with-azure-container-apps-dynamic-sessions.txt) · LangChain
-- 2024-05-10 · C · [LangChain v0.2: A Leap Towards Stability](../sources/langchain/2024-05-10-langchain-v0-2-a-leap-towards-stability.txt) · LangChain
 - 2024-04-25 · B · [Graph-based metadata filtering for improving vector search in RAG applications](../sources/langchain/2024-04-25-graph-based-metadata-filtering-for-improving-vector-search-in-rag-appl.txt) · LangChain
 - 2024-04-22 · C · [Empowering Development with FlowTestAI: Bridging APIs and LLMs for Enhanced Testing and Privacy](../sources/langchain/2024-04-22-empowering-development-with-flowtestai-bridging-apis-and-llms-for-enha.txt) · LangChain
 - 2024-04-11 · C · [Tool Calling with LangChain](../sources/langchain/2024-04-11-tool-calling-with-langchain.txt) · LangChain

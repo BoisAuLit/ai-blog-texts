@@ -1,6 +1,6 @@
 # Other（其他）
 
-379 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+380 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -218,6 +218,7 @@
 - 2024-05-27 · C · [Losing my Hands, Advice and Tips for RSI](../sources/jxnl/2024-05-27-losing-my-hands-advice-and-tips-for-rsi.txt) · Jason Liu
 - 2024-05-20 · C · [Documentation Refresh for LangChain v0.2](../sources/langchain/2024-05-20-documentation-refresh-for-langchain-v0-2.txt) · LangChain
 - 2024-05-12 · – · [Redirecting…](../sources/eugeneyan/2024-05-12-redirecting.txt) · Eugene Yan
+- 2024-05-10 · C · [LangChain v0.2: A Leap Towards Stability](../sources/langchain/2024-05-10-langchain-v0-2-a-leap-towards-stability.txt) · LangChain
 - 2024-05-08 · C · [Role Based Access Control (RBAC) for LangSmith](../sources/langchain/2024-05-08-role-based-access-control-rbac-for-langsmith.txt) · LangChain
 - 2024-04-29 · C · [Losing My Hands](../sources/jxnl/2024-04-29-losing-my-hands.txt) · Jason Liu
 - 2024-04-24 · C · [Announcing LangSmith is now a transactable offering in the Azure Marketplace](../sources/langchain/2024-04-24-announcing-langsmith-is-now-a-transactable-offering-in-the-azure-marke.txt) · LangChain
