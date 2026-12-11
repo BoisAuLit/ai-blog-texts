@@ -69,8 +69,8 @@
 - 2026-08-26 · B · [AI Agent Latency 101: How do I speed up my AI agent?](../sources/langchain/2026-08-26-ai-agent-latency-101-how-do-i-speed-up-my-ai-agent.txt) · LangChain
 - 2026-08-26 · C · [LangGraph Platform is now Generally Available: Deploy & manage long-running, stateful Agents](../sources/langchain/2026-08-26-langgraph-platform-is-now-generally-available-deploy-manage-long-runni.txt) · LangChain
 - 2026-08-26 · A · [Agent observability needs feedback to power learning](../sources/langchain/2026-08-26-agent-observability-needs-feedback-to-power-learning.txt) · LangChain
-- 2026-08-26 · C · [Building a company due diligence Agent with Deep Agents](../sources/langchain/2026-08-26-building-a-company-due-diligence-agent-with-deep-agents.txt) · LangChain
-- 2026-08-26 · C · [EU Macroeconomic Analysis with Deep Agents and You.com](../sources/langchain/2026-08-26-eu-macroeconomic-analysis-with-deep-agents-and-you-com.txt) · LangChain
+- 2026-08-26 · B · [Building a company due diligence Agent with Deep Agents](../sources/langchain/2026-08-26-building-a-company-due-diligence-agent-with-deep-agents.txt) · LangChain
+- 2026-08-26 · B · [EU Macroeconomic Analysis with Deep Agents and You.com](../sources/langchain/2026-08-26-eu-macroeconomic-analysis-with-deep-agents-and-you-com.txt) · LangChain
 - 2026-08-26 · A · [How Candidly Built State-Aware Agent Harnesses in LangSmith](../sources/langchain/2026-08-26-how-candidly-built-state-aware-agent-harnesses-in-langsmith.txt) · LangChain
 - 2026-08-26 · B · [How Harmonic Rebuilt Scout on Deep Agents and 4x'd Retention](../sources/langchain/2026-08-26-how-harmonic-rebuilt-scout-on-deep-agents-and-4x-d-retention.txt) · LangChain
 - 2026-08-26 · A · [LangSmith Engine: How We Built an Agent for Improving Agents](../sources/langchain/2026-08-26-langsmith-engine-how-we-built-an-agent-for-improving-agents.txt) · LangChain

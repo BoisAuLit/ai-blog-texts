@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-189 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+188 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -33,7 +33,6 @@
 - 2026-08-26 · A · [Evaluating OpenWiki with WikiBench](../sources/langchain/2026-08-26-evaluating-openwiki-with-wikibench.txt) · LangChain
 - 2026-08-26 · C · [LangChain and NVIDIA Launch NemoClaw Deep Agents Blueprint](../sources/langchain/2026-08-26-langchain-and-nvidia-launch-nemoclaw-deep-agents-blueprint.txt) · LangChain
 - 2026-08-26 · C · [Proving Agentic AI ROI in Financial Services](../sources/langchain/2026-08-26-proving-agentic-ai-roi-in-financial-services.txt) · LangChain
-- 2026-08-26 · C · [Qdrant x LangChain: Endgame Performance](../sources/langchain/2026-08-26-qdrant-x-langchain-endgame-performance.txt) · LangChain
 - 2026-08-26 · B · [Plan-and-Execute Agents](../sources/langchain/2026-08-26-plan-and-execute-agents.txt) · LangChain
 - 2026-08-18 · C · [Introducing LangSmith Tuned Evaluators](../sources/langchain/2026-08-18-introducing-langsmith-tuned-evaluators.txt) · LangChain
 - 2026-08-17 · A · [Build a per-run spending controller with the Responses API](../sources/openai-cookbook/2026-08-17-build-a-per-run-spending-controller-with-the-responses-api.txt) · OpenAI Cookbook

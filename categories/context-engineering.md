@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-277 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+275 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -43,13 +43,11 @@
 - 2026-08-26 · B · [Reflections on Three Years of Building LangChain](../sources/langchain/2026-08-26-reflections-on-three-years-of-building-langchain.txt) · LangChain
 - 2026-08-26 · A · [Why We Rebuilt LangChain’s Chatbot and What We Learned](../sources/langchain/2026-08-26-why-we-rebuilt-langchain-s-chatbot-and-what-we-learned.txt) · LangChain
 - 2026-08-26 · A · [Evaluating OpenWiki with WikiBench](../sources/langchain/2026-08-26-evaluating-openwiki-with-wikibench.txt) · LangChain
-- 2026-08-26 · C · [Building a company due diligence Agent with Deep Agents](../sources/langchain/2026-08-26-building-a-company-due-diligence-agent-with-deep-agents.txt) · LangChain
 - 2026-08-26 · B · [Data-Driven Characters](../sources/langchain/2026-08-26-data-driven-characters.txt) · LangChain
-- 2026-08-26 · C · [EU Macroeconomic Analysis with Deep Agents and You.com](../sources/langchain/2026-08-26-eu-macroeconomic-analysis-with-deep-agents-and-you-com.txt) · LangChain
+- 2026-08-26 · B · [EU Macroeconomic Analysis with Deep Agents and You.com](../sources/langchain/2026-08-26-eu-macroeconomic-analysis-with-deep-agents-and-you-com.txt) · LangChain
 - 2026-08-26 · B · [How Harmonic Rebuilt Scout on Deep Agents and 4x'd Retention](../sources/langchain/2026-08-26-how-harmonic-rebuilt-scout-on-deep-agents-and-4x-d-retention.txt) · LangChain
-- 2026-08-26 · C · [Kay x Cybersyn x LangChain: Embedding SEC Filings for RAG](../sources/langchain/2026-08-26-kay-x-cybersyn-x-langchain-embedding-sec-filings-for-rag.txt) · LangChain
 - 2026-08-26 · A · [LangSmith Engine: How We Built an Agent for Improving Agents](../sources/langchain/2026-08-26-langsmith-engine-how-we-built-an-agent-for-improving-agents.txt) · LangChain
-- 2026-08-26 · A · [OpenAI's Bet on a Cognitive Architecture](../sources/langchain/2026-08-26-openai-s-bet-on-a-cognitive-architecture.txt) · LangChain
+- 2026-08-26 · B · [OpenAI's Bet on a Cognitive Architecture](../sources/langchain/2026-08-26-openai-s-bet-on-a-cognitive-architecture.txt) · LangChain
 - 2026-08-26 · B · [Wiki Memory: File-Based Memory for AI Agents](../sources/langchain/2026-08-26-wiki-memory-file-based-memory-for-ai-agents.txt) · LangChain
 - 2026-08-26 · C · [Autonomous Agents & Agent Simulations](../sources/langchain/2026-08-26-autonomous-agents-agent-simulations.txt) · LangChain
 - 2026-08-26 · A · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain

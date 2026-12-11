@@ -1,6 +1,6 @@
 # Other（其他）
 
-346 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+348 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -25,6 +25,8 @@
 - 2026-08-26 · C · [LangChain Announces Enterprise Agentic AI Platform Built with NVIDIA](../sources/langchain/2026-08-26-langchain-announces-enterprise-agentic-ai-platform-built-with-nvidia.txt) · LangChain
 - 2026-08-26 · C · [LangChain raises $125M to build the platform for agent engineering](../sources/langchain/2026-08-26-langchain-raises-125m-to-build-the-platform-for-agent-engineering.txt) · LangChain
 - 2026-08-26 · C · [Eden AI x LangChain: Harnessing LLMs, Embeddings, and AI](../sources/langchain/2026-08-26-eden-ai-x-langchain-harnessing-llms-embeddings-and-ai.txt) · LangChain
+- 2026-08-26 · C · [Qdrant x LangChain: Endgame Performance](../sources/langchain/2026-08-26-qdrant-x-langchain-endgame-performance.txt) · LangChain
+- 2026-08-26 · C · [Xata x LangChain: new vector store and memory store integrations](../sources/langchain/2026-08-26-xata-x-langchain-new-vector-store-and-memory-store-integrations.txt) · LangChain
 - 2026-08-26 · C · [Announcing our $10M seed round led by Benchmark](../sources/langchain/2026-08-26-announcing-our-10m-seed-round-led-by-benchmark.txt) · LangChain
 - 2026-08-20 · C · [Generate Transparent Image Assets for Campaigns and Presentations](../sources/openai-cookbook/2026-08-20-generate-transparent-image-assets-for-campaigns-and-presentations.txt) · OpenAI Cookbook
 - 2026-08-11 · C · [A Note to Our Users](../sources/manus/2026-08-11-a-note-to-our-users.txt) · Manus

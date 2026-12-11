@@ -90,9 +90,9 @@
 - 2026-08-26 · B · [How Podium optimized agent behavior and reduced engineering intervention by 90% with LangSmith](../sources/langchain/2026-08-26-how-podium-optimized-agent-behavior-and-reduced-engineering-interventi.txt) · LangChain
 - 2026-08-26 · A · [Evaluating OpenWiki with WikiBench](../sources/langchain/2026-08-26-evaluating-openwiki-with-wikibench.txt) · LangChain
 - 2026-08-26 · A · [Agent observability needs feedback to power learning](../sources/langchain/2026-08-26-agent-observability-needs-feedback-to-power-learning.txt) · LangChain
-- 2026-08-26 · A · [Auto-Evaluator Opportunities](../sources/langchain/2026-08-26-auto-evaluator-opportunities.txt) · LangChain
+- 2026-08-26 · B · [Auto-Evaluator Opportunities](../sources/langchain/2026-08-26-auto-evaluator-opportunities.txt) · LangChain
 - 2026-08-26 · B · [Build an Auditable VC Research Agent with Perplexity](../sources/langchain/2026-08-26-build-an-auditable-vc-research-agent-with-perplexity.txt) · LangChain
-- 2026-08-26 · C · [EU Macroeconomic Analysis with Deep Agents and You.com](../sources/langchain/2026-08-26-eu-macroeconomic-analysis-with-deep-agents-and-you-com.txt) · LangChain
+- 2026-08-26 · B · [EU Macroeconomic Analysis with Deep Agents and You.com](../sources/langchain/2026-08-26-eu-macroeconomic-analysis-with-deep-agents-and-you-com.txt) · LangChain
 - 2026-08-26 · A · [How Candidly Built State-Aware Agent Harnesses in LangSmith](../sources/langchain/2026-08-26-how-candidly-built-state-aware-agent-harnesses-in-langsmith.txt) · LangChain
 - 2026-08-26 · C · [LangChain State of AI 2023](../sources/langchain/2026-08-26-langchain-state-of-ai-2023.txt) · LangChain
 - 2026-08-26 · A · [LangSmith Engine: How We Built an Agent for Improving Agents](../sources/langchain/2026-08-26-langsmith-engine-how-we-built-an-agent-for-improving-agents.txt) · LangChain

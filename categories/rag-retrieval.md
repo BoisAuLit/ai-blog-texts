@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-304 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+301 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -18,15 +18,12 @@
 - 2026-08-26 · A · [Why We Rebuilt LangChain’s Chatbot and What We Learned](../sources/langchain/2026-08-26-why-we-rebuilt-langchain-s-chatbot-and-what-we-learned.txt) · LangChain
 - 2026-08-26 · A · [Evaluating OpenWiki with WikiBench](../sources/langchain/2026-08-26-evaluating-openwiki-with-wikibench.txt) · LangChain
 - 2026-08-26 · B · [Applying OpenAI's RAG Strategies](../sources/langchain/2026-08-26-applying-openai-s-rag-strategies.txt) · LangChain
-- 2026-08-26 · A · [Auto-Evaluator Opportunities](../sources/langchain/2026-08-26-auto-evaluator-opportunities.txt) · LangChain
+- 2026-08-26 · B · [Auto-Evaluator Opportunities](../sources/langchain/2026-08-26-auto-evaluator-opportunities.txt) · LangChain
 - 2026-08-26 · B · [Build an Auditable VC Research Agent with Perplexity](../sources/langchain/2026-08-26-build-an-auditable-vc-research-agent-with-perplexity.txt) · LangChain
 - 2026-08-26 · B · [Data-Driven Characters](../sources/langchain/2026-08-26-data-driven-characters.txt) · LangChain
 - 2026-08-26 · C · [Introducing Airbyte sources within LangChain](../sources/langchain/2026-08-26-introducing-airbyte-sources-within-langchain.txt) · LangChain
 - 2026-08-26 · C · [Kay x Cybersyn x LangChain: Embedding SEC Filings for RAG](../sources/langchain/2026-08-26-kay-x-cybersyn-x-langchain-embedding-sec-filings-for-rag.txt) · LangChain
-- 2026-08-26 · C · [LangChain State of AI 2023](../sources/langchain/2026-08-26-langchain-state-of-ai-2023.txt) · LangChain
-- 2026-08-26 · C · [Qdrant x LangChain: Endgame Performance](../sources/langchain/2026-08-26-qdrant-x-langchain-endgame-performance.txt) · LangChain
 - 2026-08-26 · B · [Wiki Memory: File-Based Memory for AI Agents](../sources/langchain/2026-08-26-wiki-memory-file-based-memory-for-ai-agents.txt) · LangChain
-- 2026-08-26 · C · [Xata x LangChain: new vector store and memory store integrations](../sources/langchain/2026-08-26-xata-x-langchain-new-vector-store-and-memory-store-integrations.txt) · LangChain
 - 2026-08-26 · C · [Automating Web Research](../sources/langchain/2026-08-26-automating-web-research.txt) · LangChain
 - 2026-08-26 · A · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain
 - 2026-08-26 · C · [Making Data Ingestion Production Ready: a LangChain-Powered Airbyte Destination](../sources/langchain/2026-08-26-making-data-ingestion-production-ready-a-langchain-powered-airbyte-des.txt) · LangChain
