@@ -132,7 +132,7 @@
 - 2026-07-23 · A · [AML Analysis with the Agents SDK on Amazon Bedrock](../sources/openai-cookbook/2026-07-23-aml-analysis-with-the-agents-sdk-on-amazon-bedrock.txt) · OpenAI Cookbook
 - 2026-07-22 · A · [Eval Engineering Skill: Build Evals From Repo Context and Traces](../sources/langchain/2026-07-22-eval-engineering-skill-build-evals-from-repo-context-and-traces.txt) · LangChain
 - 2026-07-21 · A · [How Apollo Uses Deep Agents and LangSmith for GTM AI](../sources/langchain/2026-07-21-how-apollo-uses-deep-agents-and-langsmith-for-gtm-ai.txt) · LangChain
-- 2026-07-21 · A · [Curating LLM data](../sources/hamel/2026-07-21-curating-llm-data.txt) · Hamel Husain
+- 2026-07-21 · B · [Curating LLM data](../sources/hamel/2026-07-21-curating-llm-data.txt) · Hamel Husain
 - 2026-07-21 · A · [Tame Complexity By Scoping LLM Evals](../sources/hamel/2026-07-21-tame-complexity-by-scoping-llm-evals.txt) · Hamel Husain
 - 2026-07-20 · A · [IssueBench - How We Evaluate Engine](../sources/langchain/2026-07-20-issuebench-how-we-evaluate-engine.txt) · LangChain
 - 2026-07-14 · C · [How to Debug Coding Agents with LangSmith Traces](../sources/langchain/2026-07-14-how-to-debug-coding-agents-with-langsmith-traces.txt) · LangChain
@@ -144,7 +144,7 @@
 - 2026-07-01 · A · [How to Use RLMs in Deep Agents](../sources/langchain/2026-07-01-how-to-use-rlms-in-deep-agents.txt) · LangChain
 - 2026-07-01 · B · [How Pendo uses LangSmith to trace Novus from user behavior to code fixes](../sources/langchain/2026-07-01-how-pendo-uses-langsmith-to-trace-novus-from-user-behavior-to-code-fix.txt) · LangChain
 - 2026-06-30 · C · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../sources/langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
-- 2026-06-29 · A · [“It’s Hard to Eval” Is a Product Smell](../sources/hamel/2026-06-29-it-s-hard-to-eval-is-a-product-smell.txt) · Hamel Husain
+- 2026-06-29 · S · [“It’s Hard to Eval” Is a Product Smell](../sources/hamel/2026-06-29-it-s-hard-to-eval-is-a-product-smell.txt) · Hamel Husain
 - 2026-06-24 · B · [How to Build Memory into AI Agents](../sources/langchain/2026-06-24-how-to-build-memory-into-ai-agents.txt) · LangChain
 - 2026-06-21 · A · [Patterns for Building Cybersecurity Evals](../sources/eugeneyan/2026-06-21-patterns-for-building-cybersecurity-evals.txt) · Eugene Yan
 - 2026-06-18 · A · [Build a Speaker-Aware Meeting Intelligence Pipeline with Audio Diarization](../sources/openai-cookbook/2026-06-18-build-a-speaker-aware-meeting-intelligence-pipeline-with-audio-diariza.txt) · OpenAI Cookbook
@@ -171,7 +171,7 @@
 - 2026-05-03 · A · [How to Work and Compound with AI](../sources/eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan
 - 2026-04-29 · B · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
 - 2026-04-29 · B · [How Madrigal Built a Flexible and Scalable Multi-Agent Research and Intelligence Platform for Pharma with LangChain and LangSmith](../sources/langchain/2026-04-29-how-madrigal-built-a-flexible-and-scalable-multi-agent-research-and-in.txt) · LangChain
-- 2026-04-27 · A · [Stop Saying RAG Is Dead](../sources/hamel/2026-04-27-stop-saying-rag-is-dead.txt) · Hamel Husain
+- 2026-04-27 · B · [Stop Saying RAG Is Dead](../sources/hamel/2026-04-27-stop-saying-rag-is-dead.txt) · Hamel Husain
 - 2026-04-23 · A · [An update on recent Claude Code quality reports](../sources/anthropic/2026-04-23-an-update-on-recent-claude-code-quality-reports.txt) · Anthropic Engineering
 - 2026-04-16 · B · [Reusable Evaluators and Evaluator Templates in LangSmith](../sources/langchain/2026-04-16-reusable-evaluators-and-evaluator-templates-in-langsmith.txt) · LangChain
 - 2026-04-09 · A · [Human judgment in the agent improvement loop](../sources/langchain/2026-04-09-human-judgment-in-the-agent-improvement-loop.txt) · LangChain
@@ -181,13 +181,13 @@
 - 2026-03-27 · S · [Agent Evaluation Readiness Checklist](../sources/langchain/2026-03-27-agent-evaluation-readiness-checklist.txt) · LangChain
 - 2026-03-26 · B · [How Kensho built a multi-agent framework with LangGraph to solve trusted financial data retrieval](../sources/langchain/2026-03-26-how-kensho-built-a-multi-agent-framework-with-langgraph-to-solve-trust.txt) · LangChain
 - 2026-03-26 · A · [How we build evals for Deep Agents](../sources/langchain/2026-03-26-how-we-build-evals-for-deep-agents.txt) · LangChain
-- 2026-03-26 · A · [The Revenge of the Data Scientist](../sources/hamel/2026-03-26-the-revenge-of-the-data-scientist.txt) · Hamel Husain
+- 2026-03-26 · S · [The Revenge of the Data Scientist](../sources/hamel/2026-03-26-the-revenge-of-the-data-scientist.txt) · Hamel Husain
 - 2026-03-25 · S · [How we built Claude Code auto mode: a safer way to skip permissions](../sources/anthropic/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.txt) · Anthropic Engineering
 - 2026-03-24 · S · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
 - 2026-03-06 · A · [Eval awareness in Claude Opus 4.6’s BrowseComp performance](../sources/anthropic/2026-03-06-eval-awareness-in-claude-opus-4-6-s-browsecomp-performance.txt) · Anthropic Engineering
 - 2026-03-05 · A · [Evaluating Skills](../sources/langchain/2026-03-05-evaluating-skills.txt) · LangChain
 - 2026-03-04 · B · [LangSmith CLI & Skills](../sources/langchain/2026-03-04-langsmith-cli-skills.txt) · LangChain
-- 2026-03-02 · A · [Evals Skills for Coding Agents](../sources/hamel/2026-03-02-evals-skills-for-coding-agents.txt) · Hamel Husain
+- 2026-03-02 · B · [Evals Skills for Coding Agents](../sources/hamel/2026-03-02-evals-skills-for-coding-agents.txt) · Hamel Husain
 - 2026-02-26 · A · [How to Monitor AI Agents in Production](../sources/langchain/2026-02-26-how-to-monitor-ai-agents-in-production.txt) · LangChain
 - 2026-02-18 · A · [monday Service + LangSmith: Building a Code-First Evaluation Strategy from Day 1](../sources/langchain/2026-02-18-monday-service-langsmith-building-a-code-first-evaluation-strategy-fro.txt) · LangChain
 - 2026-02-05 · S · [Building a C compiler with a team of parallel Claudes](../sources/anthropic/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.txt) · Anthropic Engineering
@@ -211,7 +211,7 @@
 - 2025-11-17 · C · [How ServiceNow uses LangSmith to get visibility into its customer success agents](../sources/langchain/2025-11-17-how-servicenow-uses-langsmith-to-get-visibility-into-its-customer-succ.txt) · LangChain
 - 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook
 - 2025-10-23 · B · [Improve agent quality with Insights Agent and Multi-turn Evals, now in LangSmith](../sources/langchain/2025-10-23-improve-agent-quality-with-insights-agent-and-multi-turn-evals-now-in.txt) · LangChain
-- 2025-10-01 · A · [Selecting The Right AI Evals Tool](../sources/hamel/2025-10-01-selecting-the-right-ai-evals-tool.txt) · Hamel Husain
+- 2025-10-01 · B · [Selecting The Right AI Evals Tool](../sources/hamel/2025-10-01-selecting-the-right-ai-evals-tool.txt) · Hamel Husain
 - 2025-09-17 · A · [A postmortem of three recent issues](../sources/anthropic/2025-09-17-a-postmortem-of-three-recent-issues.txt) · Anthropic Engineering
 - 2025-09-11 · A · [How to turn Claude Code into a domain specific coding agent](../sources/langchain/2025-09-11-how-to-turn-claude-code-into-a-domain-specific-coding-agent.txt) · LangChain
 - 2025-09-11 · S · [Writing effective tools for agents — with agents](../sources/anthropic/2025-09-11-writing-effective-tools-for-agents-with-agents.txt) · Anthropic Engineering

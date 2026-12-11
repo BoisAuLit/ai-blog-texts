@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-280 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+281 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -37,16 +37,16 @@
 - 2026-08-14 · B · [How to Optimize Retrieval Embeddings](../sources/hamel/2026-08-14-how-to-optimize-retrieval-embeddings.txt) · Hamel Husain
 - 2026-08-10 · A · [Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-08-10-build-a-prior-authorization-review-assistant-with-the-openai-agents-sd.txt) · OpenAI Cookbook
 - 2026-07-28 · A · [How LangChain Built an Agent-First Data Stack](../sources/langchain/2026-07-28-how-langchain-built-an-agent-first-data-stack.txt) · LangChain
-- 2026-07-20 · B · [LangChain DocumentLoaders](../sources/hamel/2026-07-20-langchain-documentloaders.txt) · Hamel Husain
+- 2026-07-20 · C · [LangChain DocumentLoaders](../sources/hamel/2026-07-20-langchain-documentloaders.txt) · Hamel Husain
 - 2026-07-16 · B · [OpenWiki 0.2 brings OKF to codebase documentation](../sources/langchain/2026-07-16-openwiki-0-2-brings-okf-to-codebase-documentation.txt) · LangChain
 - 2026-07-10 · B · [OpenWiki Brains: Proactive Memory for AI Agents](../sources/langchain/2026-07-10-openwiki-brains-proactive-memory-for-ai-agents.txt) · LangChain
+- 2026-06-29 · S · [“It’s Hard to Eval” Is a Product Smell](../sources/hamel/2026-06-29-it-s-hard-to-eval-is-a-product-smell.txt) · Hamel Husain
 - 2026-06-12 · B · [How Box AI built enterprise content agents with Deep Agents](../sources/langchain/2026-06-12-how-box-ai-built-enterprise-content-agents-with-deep-agents.txt) · LangChain
 - 2026-05-05 · B · [LLMs on the command line](../sources/applied-llms/2026-05-05-llms-on-the-command-line.txt) · Applied LLMs
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-04-29 · B · [How Madrigal Built a Flexible and Scalable Multi-Agent Research and Intelligence Platform for Pharma with LangChain and LangSmith](../sources/langchain/2026-04-29-how-madrigal-built-a-flexible-and-scalable-multi-agent-research-and-in.txt) · LangChain
-- 2026-04-27 · A · [Stop Saying RAG Is Dead](../sources/hamel/2026-04-27-stop-saying-rag-is-dead.txt) · Hamel Husain
+- 2026-04-27 · B · [Stop Saying RAG Is Dead](../sources/hamel/2026-04-27-stop-saying-rag-is-dead.txt) · Hamel Husain
 - 2026-03-26 · B · [How Kensho built a multi-agent framework with LangGraph to solve trusted financial data retrieval](../sources/langchain/2026-03-26-how-kensho-built-a-multi-agent-framework-with-langgraph-to-solve-trust.txt) · LangChain
-- 2026-03-02 · A · [Evals Skills for Coding Agents](../sources/hamel/2026-03-02-evals-skills-for-coding-agents.txt) · Hamel Husain
 - 2026-02-02 · B · [Sunsetting 567 Labs and Open Sourcing the Course Content](../sources/jxnl/2026-02-02-sunsetting-567-labs-and-open-sourcing-the-course-content.txt) · Jason Liu
 - 2026-01-13 · B · [Build your own content fact checker with gpt-oss-120B, Cerebras, and Parallel](../sources/openai-cookbook/2026-01-13-build-your-own-content-fact-checker-with-gpt-oss-120b-cerebras-and-par.txt) · OpenAI Cookbook
 - 2025-12-16 · B · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../sources/langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
@@ -71,6 +71,7 @@
 - 2025-09-11 · A · [Why Most Document Parsing Sucks (Adit, Reducto)](../sources/jxnl/2025-09-11-why-most-document-parsing-sucks-adit-reducto.txt) · Jason Liu
 - 2025-08-28 · A · [Context Engineering Series: Building Better Agentic RAG Systems](../sources/jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
 - 2025-08-27 · A · [Beyond Chunks: Why Context Engineering is the Future of RAG](../sources/jxnl/2025-08-27-beyond-chunks-why-context-engineering-is-the-future-of-rag.txt) · Jason Liu
+- 2025-08-17 · A · [Q: How do we evaluate a model’s ability to express uncertainty or “know what it doesn’t know”?](../sources/hamel/2025-08-17-q-how-do-we-evaluate-a-model-s-ability-to-express-uncertainty-or-know.txt) · Hamel Husain
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-08-07 · B · [GPT-5 Prompt Migration and Improvement Using the New Optimizer](../sources/openai-cookbook/2025-08-07-gpt-5-prompt-migration-and-improvement-using-the-new-optimizer.txt) · OpenAI Cookbook
 - 2025-07-29 · C · [How Bertelsmann Built a Multi-Agent System to Empower Creatives](../sources/langchain/2025-07-29-how-bertelsmann-built-a-multi-agent-system-to-empower-creatives.txt) · LangChain

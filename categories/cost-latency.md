@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-156 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+155 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -48,7 +48,6 @@
 - 2026-07-21 · B · [Trace voice agents in LangSmith](../sources/langchain/2026-07-21-trace-voice-agents-in-langsmith.txt) · LangChain
 - 2026-07-21 · C · [vLLM & large models](../sources/hamel/2026-07-21-vllm-large-models.txt) · Hamel Husain
 - 2026-07-21 · C · [Optimizing latency](../sources/hamel/2026-07-21-optimizing-latency.txt) · Hamel Husain
-- 2026-07-20 · C · [Estimating vRAM](../sources/hamel/2026-07-20-estimating-vram.txt) · Hamel Husain
 - 2026-07-20 · B · [Building Governed Agents: A Framework for Cost, Control, and Compliance](../sources/langchain/2026-07-20-building-governed-agents-a-framework-for-cost-control-and-compliance.txt) · LangChain
 - 2026-07-08 · A · [Tuning the harness, not the model: a Nemotron 3 Ultra playbook](../sources/langchain/2026-07-08-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook.txt) · LangChain
 - 2026-07-07 · B · [Improving Agents is a Data Mining Problem](../sources/langchain/2026-07-07-improving-agents-is-a-data-mining-problem.txt) · LangChain

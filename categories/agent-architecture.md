@@ -112,7 +112,7 @@
 - 2026-07-01 · A · [How to Use RLMs in Deep Agents](../sources/langchain/2026-07-01-how-to-use-rlms-in-deep-agents.txt) · LangChain
 - 2026-06-30 · A · [How Deep Agents Run Untrusted Code Without a Sandbox](../sources/langchain/2026-06-30-how-deep-agents-run-untrusted-code-without-a-sandbox.txt) · LangChain
 - 2026-06-29 · A · [Introducing Dynamic Subagents in Deep Agents](../sources/langchain/2026-06-29-introducing-dynamic-subagents-in-deep-agents.txt) · LangChain
-- 2026-06-29 · A · [“It’s Hard to Eval” Is a Product Smell](../sources/hamel/2026-06-29-it-s-hard-to-eval-is-a-product-smell.txt) · Hamel Husain
+- 2026-06-29 · S · [“It’s Hard to Eval” Is a Product Smell](../sources/hamel/2026-06-29-it-s-hard-to-eval-is-a-product-smell.txt) · Hamel Husain
 - 2026-06-28 · C · [Two kinds of scheduled work in Codex](../sources/jxnl/2026-06-28-two-kinds-of-scheduled-work-in-codex.txt) · Jason Liu
 - 2026-06-25 · B · [Why the Best AI Agents Are Simple: Sierra’s Zack Reneau-Wedeen on the Max Agency Podcast](../sources/langchain/2026-06-25-why-the-best-ai-agents-are-simple-sierra-s-zack-reneau-wedeen-on-the-m.txt) · LangChain
 - 2026-06-24 · B · [How to Build Memory into AI Agents](../sources/langchain/2026-06-24-how-to-build-memory-into-ai-agents.txt) · LangChain
