@@ -203,7 +203,7 @@
 - undated · C · [Code search using embeddings](../sources/openai-cookbook/undated-code-search-using-embeddings.txt) · OpenAI Cookbook
 - undated · B · [Customizing embeddings](../sources/openai-cookbook/undated-customizing-embeddings.txt) · OpenAI Cookbook
 - undated · B · [Developing Hallucination Guardrails](../sources/openai-cookbook/undated-developing-hallucination-guardrails.txt) · OpenAI Cookbook
-- undated · A · [Doing RAG on PDFs using File Search in the Responses API](../sources/openai-cookbook/undated-doing-rag-on-pdfs-using-file-search-in-the-responses-api.txt) · OpenAI Cookbook
+- undated · B · [Doing RAG on PDFs using File Search in the Responses API](../sources/openai-cookbook/undated-doing-rag-on-pdfs-using-file-search-in-the-responses-api.txt) · OpenAI Cookbook
 - undated · C · [Elasticsearch](../sources/openai-cookbook/undated-elasticsearch.txt) · OpenAI Cookbook
 - undated · B · [Embedding texts that are longer than the model's maximum context length](../sources/openai-cookbook/undated-embedding-texts-that-are-longer-than-the-model-s-maximum-context-lengt.txt) · OpenAI Cookbook
 - undated · B · [Embedding Wikipedia articles for search](../sources/openai-cookbook/undated-embedding-wikipedia-articles-for-search.txt) · OpenAI Cookbook
@@ -211,10 +211,10 @@
 - undated · B · [Filtered search with Milvus and OpenAI](../sources/openai-cookbook/undated-filtered-search-with-milvus-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Filtered Search with Zilliz and OpenAI](../sources/openai-cookbook/undated-filtered-search-with-zilliz-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Financial document analysis with LlamaIndex](../sources/openai-cookbook/undated-financial-document-analysis-with-llamaindex.txt) · OpenAI Cookbook
-- undated · B · [Fine-Tuned Q&A - collect data](../sources/openai-cookbook/undated-fine-tuned-q-a-collect-data.txt) · OpenAI Cookbook
+- undated · C · [Fine-Tuned Q&A - collect data](../sources/openai-cookbook/undated-fine-tuned-q-a-collect-data.txt) · OpenAI Cookbook
 - undated · B · [Fine-Tuned Q&A - create Q&A](../sources/openai-cookbook/undated-fine-tuned-q-a-create-q-a.txt) · OpenAI Cookbook
 - undated · B · [Fine-Tuned Q&A - train](../sources/openai-cookbook/undated-fine-tuned-q-a-train.txt) · OpenAI Cookbook
-- undated · A · [Fine-Tuning for retrieval augmented generation (RAG) with Qdrant](../sources/openai-cookbook/undated-fine-tuning-for-retrieval-augmented-generation-rag-with-qdrant.txt) · OpenAI Cookbook
+- undated · B · [Fine-Tuning for retrieval augmented generation (RAG) with Qdrant](../sources/openai-cookbook/undated-fine-tuning-for-retrieval-augmented-generation-rag-with-qdrant.txt) · OpenAI Cookbook
 - undated · B · [GCP BigQuery Vector Search with GCP Functions and GPT Actions in ChatGPT](../sources/openai-cookbook/undated-gcp-bigquery-vector-search-with-gcp-functions-and-gpt-actions-in-chatg.txt) · OpenAI Cookbook
 - undated · C · [Get embeddings from dataset](../sources/openai-cookbook/undated-get-embeddings-from-dataset.txt) · OpenAI Cookbook
 - undated · B · [Getting started with Milvus and OpenAI](../sources/openai-cookbook/undated-getting-started-with-milvus-and-openai.txt) · OpenAI Cookbook

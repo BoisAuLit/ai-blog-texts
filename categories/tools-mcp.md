@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-205 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+204 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -144,10 +144,9 @@
 - undated · B · [Building Consistent Workflows with Codex CLI & Agents SDK](../sources/openai-cookbook/undated-building-consistent-workflows-with-codex-cli-agents-sdk.txt) · OpenAI Cookbook
 - undated · B · [Building with Realtime Mini](../sources/openai-cookbook/undated-building-with-realtime-mini.txt) · OpenAI Cookbook
 - undated · B · [Deep Research API with the Agents SDK](../sources/openai-cookbook/undated-deep-research-api-with-the-agents-sdk.txt) · OpenAI Cookbook
-- undated · A · [Doing RAG on PDFs using File Search in the Responses API](../sources/openai-cookbook/undated-doing-rag-on-pdfs-using-file-search-in-the-responses-api.txt) · OpenAI Cookbook
 - undated · B · [Evals API Use-case - MCP Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-mcp-evaluation.txt) · OpenAI Cookbook
 - undated · B · [Evals API Use-case - Tools Evaluation](../sources/openai-cookbook/undated-evals-api-use-case-tools-evaluation.txt) · OpenAI Cookbook
-- undated · A · [Fine tuning for function calling](../sources/openai-cookbook/undated-fine-tuning-for-function-calling.txt) · OpenAI Cookbook
+- undated · B · [Fine tuning for function calling](../sources/openai-cookbook/undated-fine-tuning-for-function-calling.txt) · OpenAI Cookbook
 - undated · C · [Function calling for nearby places: Leveraging the Google Places API and customer profiles](../sources/openai-cookbook/undated-function-calling-for-nearby-places-leveraging-the-google-places-api-an.txt) · OpenAI Cookbook
 - undated · B · [Function calling with an OpenAPI specification](../sources/openai-cookbook/undated-function-calling-with-an-openapi-specification.txt) · OpenAI Cookbook
 - undated · B · [GCP BigQuery Vector Search with GCP Functions and GPT Actions in ChatGPT](../sources/openai-cookbook/undated-gcp-bigquery-vector-search-with-gcp-functions-and-gpt-actions-in-chatg.txt) · OpenAI Cookbook
