@@ -1,8 +1,9 @@
 # Cost & Latency（成本与延迟）
 
-195 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+196 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
-- 2026-11-18 · A · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
+- 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
+- 2026-11-12 · B · [How our GTM Agent builds consistent, high-quality sales artifacts](../sources/langchain/2026-11-12-how-our-gtm-agent-builds-consistent-high-quality-sales-artifacts.txt) · LangChain
 - 2026-10-29 · A · [How We Built LangChain’s Paid Media Agent](../sources/langchain/2026-10-29-how-we-built-langchain-s-paid-media-agent.txt) · LangChain
 - 2026-10-29 · A · [How We Built Our Design Agent](../sources/langchain/2026-10-29-how-we-built-our-design-agent.txt) · LangChain
 - 2026-10-28 · A · [Context Engineering with Deep Agents: How To Remember Without Keeping Everything In Context](../sources/langchain/2026-10-28-context-engineering-with-deep-agents-how-to-remember-without-keeping-e.txt) · LangChain
