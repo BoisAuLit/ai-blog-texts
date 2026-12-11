@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-154 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+153 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -145,7 +145,6 @@
 - undated · C · [How to work with large language models](../sources/openai-cookbook/undated-how-to-work-with-large-language-models.txt) · OpenAI Cookbook
 - undated · C · [Introduction to GPT-4o and GPT-4o mini](../sources/openai-cookbook/undated-introduction-to-gpt-4o-and-gpt-4o-mini.txt) · OpenAI Cookbook
 - undated · B · [Introduction to Structured Outputs](../sources/openai-cookbook/undated-introduction-to-structured-outputs.txt) · OpenAI Cookbook
-- undated · C · [Multi-Language One-Way Translation with the Realtime API](../sources/openai-cookbook/undated-multi-language-one-way-translation-with-the-realtime-api.txt) · OpenAI Cookbook
 - undated · B · [Multiclass Classification for Transactions](../sources/openai-cookbook/undated-multiclass-classification-for-transactions.txt) · OpenAI Cookbook
 - undated · B · [Prompt Migration Guide](../sources/openai-cookbook/undated-prompt-migration-guide.txt) · OpenAI Cookbook
 - undated · C · [Regression using the embeddings](../sources/openai-cookbook/undated-regression-using-the-embeddings.txt) · OpenAI Cookbook
