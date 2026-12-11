@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-316 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+315 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -158,10 +158,9 @@
 - 2026-03-16 · C · [Introducing deploy cli](../sources/langchain/2026-03-16-introducing-deploy-cli.txt) · LangChain
 - 2026-03-06 · A · [Eval awareness in Claude Opus 4.6’s BrowseComp performance](../sources/anthropic/2026-03-06-eval-awareness-in-claude-opus-4-6-s-browsecomp-performance.txt) · Anthropic Engineering
 - 2026-03-05 · A · [Evaluating Skills](../sources/langchain/2026-03-05-evaluating-skills.txt) · LangChain
-- 2026-03-04 · C · [LangSmith CLI & Skills](../sources/langchain/2026-03-04-langsmith-cli-skills.txt) · LangChain
-- 2026-03-04 · C · [February 2026: LangChain Newsletter](../sources/langchain/2026-03-04-february-2026-langchain-newsletter.txt) · LangChain
+- 2026-03-04 · B · [LangSmith CLI & Skills](../sources/langchain/2026-03-04-langsmith-cli-skills.txt) · LangChain
 - 2026-03-02 · A · [Evals Skills for Coding Agents](../sources/hamel/2026-03-02-evals-skills-for-coding-agents.txt) · Hamel Husain
-- 2026-02-26 · C · [How to Monitor AI Agents in Production](../sources/langchain/2026-02-26-how-to-monitor-ai-agents-in-production.txt) · LangChain
+- 2026-02-26 · A · [How to Monitor AI Agents in Production](../sources/langchain/2026-02-26-how-to-monitor-ai-agents-in-production.txt) · LangChain
 - 2026-02-18 · A · [monday Service + LangSmith: Building a Code-First Evaluation Strategy from Day 1](../sources/langchain/2026-02-18-monday-service-langsmith-building-a-code-first-evaluation-strategy-fro.txt) · LangChain
 - 2026-02-13 · C · [On Agent Frameworks and Agent Observability](../sources/langchain/2026-02-13-on-agent-frameworks-and-agent-observability.txt) · LangChain
 - 2026-02-05 · A · [Quantifying infrastructure noise in agentic coding evals](../sources/anthropic/2026-02-05-quantifying-infrastructure-noise-in-agentic-coding-evals.txt) · Anthropic Engineering

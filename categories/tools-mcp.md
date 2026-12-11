@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-239 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+237 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -69,9 +69,7 @@
 - 2026-03-17 · C · [Manus Now Unlocks Precise Actions Across Google Workspace](../sources/manus/2026-03-17-manus-now-unlocks-precise-actions-across-google-workspace.txt) · Manus
 - 2026-03-11 · A · [The Anatomy of an Agent Harness](../sources/langchain/2026-03-11-the-anatomy-of-an-agent-harness.txt) · LangChain
 - 2026-03-06 · B · [Getting the Most out of GPT-5.4 for Vision and Document Understanding](../sources/openai-cookbook/2026-03-06-getting-the-most-out-of-gpt-5-4-for-vision-and-document-understanding.txt) · OpenAI Cookbook
-- 2026-03-04 · C · [LangSmith CLI & Skills](../sources/langchain/2026-03-04-langsmith-cli-skills.txt) · LangChain
 - 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide.txt) · OpenAI Cookbook
-- 2026-02-18 · C · [New in Agent Builder: all new agent chat, file uploads + tool registry](../sources/langchain/2026-02-18-new-in-agent-builder-all-new-agent-chat-file-uploads-tool-registry.txt) · LangChain
 - 2026-02-10 · A · [The two patterns by which agents connect sandboxes](../sources/langchain/2026-02-10-the-two-patterns-by-which-agents-connect-sandboxes.txt) · LangChain
 - 2026-02-10 · A · [Skills in OpenAI API](../sources/openai-cookbook/2026-02-10-skills-in-openai-api.txt) · OpenAI Cookbook
 - 2026-01-27 · C · [Manus AI Embraces Open Standards: Integrating Agent Skills to Usher in a New Chapter for Agents](../sources/manus/2026-01-27-manus-ai-embraces-open-standards-integrating-agent-skills-to-usher-in.txt) · Manus

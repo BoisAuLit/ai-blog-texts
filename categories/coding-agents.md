@@ -59,14 +59,14 @@
 - 2026-03-27 · S · [Agent Evaluation Readiness Checklist](../sources/langchain/2026-03-27-agent-evaluation-readiness-checklist.txt) · LangChain
 - 2026-03-25 · B · [Skills in LangSmith Fleet](../sources/langchain/2026-03-25-skills-in-langsmith-fleet.txt) · LangChain
 - 2026-03-24 · S · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
-- 2026-03-17 · C · [Introducing LangSmith Sandboxes: Secure Code Execution for Agents](../sources/langchain/2026-03-17-introducing-langsmith-sandboxes-secure-code-execution-for-agents.txt) · LangChain
+- 2026-03-17 · B · [Introducing LangSmith Sandboxes: Secure Code Execution for Agents](../sources/langchain/2026-03-17-introducing-langsmith-sandboxes-secure-code-execution-for-agents.txt) · LangChain
 - 2026-03-16 · C · [Introducing My Computer: When Manus Meets Your Desktop](../sources/manus/2026-03-16-introducing-my-computer-when-manus-meets-your-desktop.txt) · Manus
-- 2026-03-11 · A · [Autonomous context compression](../sources/langchain/2026-03-11-autonomous-context-compression.txt) · LangChain
+- 2026-03-11 · B · [Autonomous context compression](../sources/langchain/2026-03-11-autonomous-context-compression.txt) · LangChain
 - 2026-03-11 · A · [The Anatomy of an Agent Harness](../sources/langchain/2026-03-11-the-anatomy-of-an-agent-harness.txt) · LangChain
 - 2026-03-10 · B · [How Coding Agents Are Reshaping Engineering, Product and Design](../sources/langchain/2026-03-10-how-coding-agents-are-reshaping-engineering-product-and-design.txt) · LangChain
 - 2026-03-05 · A · [Evaluating Skills](../sources/langchain/2026-03-05-evaluating-skills.txt) · LangChain
-- 2026-03-04 · C · [LangSmith CLI & Skills](../sources/langchain/2026-03-04-langsmith-cli-skills.txt) · LangChain
-- 2026-03-04 · C · [LangChain Skills](../sources/langchain/2026-03-04-langchain-skills.txt) · LangChain
+- 2026-03-04 · B · [LangSmith CLI & Skills](../sources/langchain/2026-03-04-langsmith-cli-skills.txt) · LangChain
+- 2026-03-04 · B · [LangChain Skills](../sources/langchain/2026-03-04-langchain-skills.txt) · LangChain
 - 2026-03-02 · A · [Evals Skills for Coding Agents](../sources/hamel/2026-03-02-evals-skills-for-coding-agents.txt) · Hamel Husain
 - 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide.txt) · OpenAI Cookbook
 - 2026-02-13 · C · [Best AI Code Review Tools in 2026](../sources/manus/2026-02-13-best-ai-code-review-tools-in-2026.txt) · Manus

@@ -1,6 +1,6 @@
 # Other（其他）
 
-355 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+357 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -91,7 +91,9 @@
 - 2026-03-06 · C · [We Tested 8 Tools to Find the Best Free AI Portfolio Makers in 2026](../sources/manus/2026-03-06-we-tested-8-tools-to-find-the-best-free-ai-portfolio-makers-in-2026.txt) · Manus
 - 2026-03-06 · C · [The 12 Best Text-to-Video AI Tools in 2026 (Ranked and Tested)](../sources/manus/2026-03-06-the-12-best-text-to-video-ai-tools-in-2026-ranked-and-tested.txt) · Manus
 - 2026-03-06 · C · [I Tested Google Veo 3 and Here's My Honest Review](../sources/manus/2026-03-06-i-tested-google-veo-3-and-here-s-my-honest-review.txt) · Manus
+- 2026-03-04 · C · [February 2026: LangChain Newsletter](../sources/langchain/2026-03-04-february-2026-langchain-newsletter.txt) · LangChain
 - 2026-02-23 · C · [Build Your Own AI Email Support Agent in 30 Minutes](../sources/manus/2026-02-23-build-your-own-ai-email-support-agent-in-30-minutes.txt) · Manus
+- 2026-02-18 · C · [New in Agent Builder: all new agent chat, file uploads + tool registry](../sources/langchain/2026-02-18-new-in-agent-builder-all-new-agent-chat-file-uploads-tool-registry.txt) · LangChain
 - 2026-02-16 · C · [Introducing Manus in Your Chat : Your Personal Agent, Everywhere You Are](../sources/manus/2026-02-16-introducing-manus-in-your-chat-your-personal-agent-everywhere-you-are.txt) · Manus
 - 2026-02-13 · C · [Top 8 Free PDF to PPT Converters 2026 (Tested & Compared)](../sources/manus/2026-02-13-top-8-free-pdf-to-ppt-converters-2026-tested-compared.txt) · Manus
 - 2026-02-13 · C · [Manus vs Synthesia: Which Video Generator Is Right For You?](../sources/manus/2026-02-13-manus-vs-synthesia-which-video-generator-is-right-for-you.txt) · Manus
