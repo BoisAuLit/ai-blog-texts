@@ -29,5 +29,5 @@ An article can be in several categories. Articles still waiting for analysis are
 - [Observability & Production（可观测性与上线）](categories/observability-production.md) · 299 articles
 - [Cost & Latency（成本与延迟）](categories/cost-latency.md) · 158 articles
 - [LLM Fundamentals（LLM 基础）](categories/llm-fundamentals.md) · 129 articles
-- [Customer Delivery / FDE（客户交付）](categories/customer-delivery-fde.md) · 105 articles
-- [Other（其他）](categories/other.md) · 441 articles
+- [Customer Delivery / FDE（客户交付）](categories/customer-delivery-fde.md) · 106 articles
+- [Other（其他）](categories/other.md) · 440 articles

@@ -1,6 +1,6 @@
 # Other（其他）
 
-441 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+440 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -389,12 +389,11 @@
 - 2017-09-25 · C · [My first 100 days as Data Science Lead](../sources/eugeneyan/2017-09-25-my-first-100-days-as-data-science-lead.txt) · Eugene Yan
 - 2017-08-13 · C · [OMSCS CS6300 (Software Development Process) Review and Tips](../sources/eugeneyan/2017-08-13-omscs-cs6300-software-development-process-review-and-tips.txt) · Eugene Yan
 - 2017-07-22 · C · [Predict Stock Prices Using RNN: Part 2](../sources/lilianweng/2017-07-22-predict-stock-prices-using-rnn-part-2.txt) · Lilian Weng
-- 2017-06-25 · C · [How to get started in Data Science](../sources/eugeneyan/2017-06-25-how-to-get-started-in-data-science.txt) · Eugene Yan
 - 2017-05-15 · C · [OMSCS CS6476 (Computer Vision) Review and Tips](../sources/eugeneyan/2017-05-15-omscs-cs6476-computer-vision-review-and-tips.txt) · Eugene Yan
 - 2017-02-19 · C · [One way to help a data science team innovate successfully](../sources/eugeneyan/2017-02-19-one-way-to-help-a-data-science-team-innovate-successfully.txt) · Eugene Yan
 - 2017-02-13 · C · [Product Categorization API Part 3: Creating an API](../sources/eugeneyan/2017-02-13-product-categorization-api-part-3-creating-an-api.txt) · Eugene Yan
 - 2017-01-14 · C · [Image search is now live!](../sources/eugeneyan/2017-01-14-image-search-is-now-live.txt) · Eugene Yan
-- 2016-12-11 · B · [Product Classification API Part 2: Data Preparation](../sources/eugeneyan/2016-12-11-product-classification-api-part-2-data-preparation.txt) · Eugene Yan
+- 2016-12-11 · C · [Product Classification API Part 2: Data Preparation](../sources/eugeneyan/2016-12-11-product-classification-api-part-2-data-preparation.txt) · Eugene Yan
 - 2016-11-27 · C · [Image classification API is now live!](../sources/eugeneyan/2016-11-27-image-classification-api-is-now-live.txt) · Eugene Yan
 - 2016-11-02 · C · [I'm going back to school](../sources/eugeneyan/2016-11-02-i-m-going-back-to-school.txt) · Eugene Yan
 - 2016-10-23 · C · [SortMySkills is now live!](../sources/eugeneyan/2016-10-23-sortmyskills-is-now-live.txt) · Eugene Yan
