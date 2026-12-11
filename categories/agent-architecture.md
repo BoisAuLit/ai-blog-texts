@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-369 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+368 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -101,12 +101,11 @@
 - 2026-07-25 · B · [Own Your Intelligence: The Key to Lasting AI Advantage](../sources/langchain/2026-07-25-own-your-intelligence-the-key-to-lasting-ai-advantage.txt) · LangChain
 - 2026-07-23 · A · [How We Benchmark Deep Agents](../sources/langchain/2026-07-23-how-we-benchmark-deep-agents.txt) · LangChain
 - 2026-07-23 · A · [AML Analysis with the Agents SDK on Amazon Bedrock](../sources/openai-cookbook/2026-07-23-aml-analysis-with-the-agents-sdk-on-amazon-bedrock.txt) · OpenAI Cookbook
-- 2026-07-22 · C · [Introducing Plan Mode: A New Way to Work with Manus](../sources/manus/2026-07-22-introducing-plan-mode-a-new-way-to-work-with-manus.txt) · Manus
+- 2026-07-22 · B · [Introducing Plan Mode: A New Way to Work with Manus](../sources/manus/2026-07-22-introducing-plan-mode-a-new-way-to-work-with-manus.txt) · Manus
 - 2026-07-22 · B · [3 Years of Graph Engineering with LangGraph](../sources/langchain/2026-07-22-3-years-of-graph-engineering-with-langgraph.txt) · LangChain
 - 2026-07-21 · A · [How Apollo Uses Deep Agents and LangSmith for GTM AI](../sources/langchain/2026-07-21-how-apollo-uses-deep-agents-and-langsmith-for-gtm-ai.txt) · LangChain
 - 2026-07-21 · B · [Trace voice agents in LangSmith](../sources/langchain/2026-07-21-trace-voice-agents-in-langsmith.txt) · LangChain
 - 2026-07-20 · A · [IssueBench - How We Evaluate Engine](../sources/langchain/2026-07-20-issuebench-how-we-evaluate-engine.txt) · LangChain
-- 2026-07-17 · C · [How Manus became “James,” the AI chief of staff behind Ascendea’s 90× output shift](../sources/manus/2026-07-17-how-manus-became-james-the-ai-chief-of-staff-behind-ascendea-s-90-outp.txt) · Manus
 - 2026-07-16 · B · [Enabling Long-Term Agent Memory with Oracle AI Agent Memory](../sources/openai-cookbook/2026-07-16-enabling-long-term-agent-memory-with-oracle-ai-agent-memory.txt) · OpenAI Cookbook
 - 2026-07-08 · A · [Tuning the harness, not the model: a Nemotron 3 Ultra playbook](../sources/langchain/2026-07-08-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook.txt) · LangChain
 - 2026-07-07 · B · [Improving Agents is a Data Mining Problem](../sources/langchain/2026-07-07-improving-agents-is-a-data-mining-problem.txt) · LangChain

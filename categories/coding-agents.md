@@ -1,6 +1,6 @@
 # Coding Agents（编码 Agent）
 
-124 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+125 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
@@ -29,6 +29,7 @@
 - 2026-07-31 · S · [Evaluating code review agents with ReviewBench](../sources/langchain/2026-07-31-evaluating-code-review-agents-with-reviewbench.txt) · LangChain
 - 2026-07-23 · A · [How We Benchmark Deep Agents](../sources/langchain/2026-07-23-how-we-benchmark-deep-agents.txt) · LangChain
 - 2026-07-22 · A · [Eval Engineering Skill: Build Evals From Repo Context and Traces](../sources/langchain/2026-07-22-eval-engineering-skill-build-evals-from-repo-context-and-traces.txt) · LangChain
+- 2026-07-22 · B · [Introducing Plan Mode: A New Way to Work with Manus](../sources/manus/2026-07-22-introducing-plan-mode-a-new-way-to-work-with-manus.txt) · Manus
 - 2026-07-22 · B · [3 Years of Graph Engineering with LangGraph](../sources/langchain/2026-07-22-3-years-of-graph-engineering-with-langgraph.txt) · LangChain
 - 2026-07-16 · B · [OpenWiki 0.2 brings OKF to codebase documentation](../sources/langchain/2026-07-16-openwiki-0-2-brings-okf-to-codebase-documentation.txt) · LangChain
 - 2026-07-15 · C · [Agents need their own computer. Here's how to give them one safely.](../sources/langchain/2026-07-15-agents-need-their-own-computer-here-s-how-to-give-them-one-safely.txt) · LangChain

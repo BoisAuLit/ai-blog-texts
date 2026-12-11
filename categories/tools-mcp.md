@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-224 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+223 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -38,7 +38,6 @@
 - 2026-08-11 · A · [Building monday.com Sidekick: why capable agents need more than just tools](../sources/langchain/2026-08-11-building-monday-com-sidekick-why-capable-agents-need-more-than-just-to.txt) · LangChain
 - 2026-08-05 · A · [Combining security scanners with the Agents SDK](../sources/openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook
 - 2026-08-03 · B · [How Stripe Built Kai on Deep Agents in 1 Week](../sources/langchain/2026-08-03-how-stripe-built-kai-on-deep-agents-in-1-week.txt) · LangChain
-- 2026-07-24 · C · [Build, Migrate, and Operate Your Supabase Database with Manus](../sources/manus/2026-07-24-build-migrate-and-operate-your-supabase-database-with-manus.txt) · Manus
 - 2026-07-23 · A · [AML Analysis with the Agents SDK on Amazon Bedrock](../sources/openai-cookbook/2026-07-23-aml-analysis-with-the-agents-sdk-on-amazon-bedrock.txt) · OpenAI Cookbook
 - 2026-07-21 · A · [How Apollo Uses Deep Agents and LangSmith for GTM AI](../sources/langchain/2026-07-21-how-apollo-uses-deep-agents-and-langsmith-for-gtm-ai.txt) · LangChain
 - 2026-07-16 · B · [Enabling Long-Term Agent Memory with Oracle AI Agent Memory](../sources/openai-cookbook/2026-07-16-enabling-long-term-agent-memory-with-oracle-ai-agent-memory.txt) · OpenAI Cookbook
