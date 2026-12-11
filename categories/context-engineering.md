@@ -244,14 +244,14 @@
 - undated · B · [Data Extraction and Transformation in ELT Workflows using GPT-4o as an OCR Alternative](../sources/openai-cookbook/undated-data-extraction-and-transformation-in-elt-workflows-using-gpt-4o-as-an.txt) · OpenAI Cookbook
 - undated · B · [Deep Research API with the Agents SDK](../sources/openai-cookbook/undated-deep-research-api-with-the-agents-sdk.txt) · OpenAI Cookbook
 - undated · B · [Embedding Wikipedia articles for search](../sources/openai-cookbook/undated-embedding-wikipedia-articles-for-search.txt) · OpenAI Cookbook
-- undated · A · [GPT-4.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook
-- undated · A · [GPT-5.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-5-1-prompting-guide.txt) · OpenAI Cookbook
+- undated · B · [GPT-4.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook
+- undated · B · [GPT-5.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-5-1-prompting-guide.txt) · OpenAI Cookbook
 - undated · B · [GPT-5.2 Prompting Guide](../sources/openai-cookbook/undated-gpt-5-2-prompting-guide.txt) · OpenAI Cookbook
 - undated · A · [GPT-5 prompting guide](../sources/openai-cookbook/undated-gpt-5-prompting-guide.txt) · OpenAI Cookbook
-- undated · A · [GPT-5 Troubleshooting Guide](../sources/openai-cookbook/undated-gpt-5-troubleshooting-guide.txt) · OpenAI Cookbook
+- undated · B · [GPT-5 Troubleshooting Guide](../sources/openai-cookbook/undated-gpt-5-troubleshooting-guide.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Sharepoint (Return Text)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-text.txt) · OpenAI Cookbook
 - undated · A · [Guide to Using the Responses API's MCP Tool](../sources/openai-cookbook/undated-guide-to-using-the-responses-api-s-mcp-tool.txt) · OpenAI Cookbook
-- undated · C · [How to count tokens with Tiktoken](../sources/openai-cookbook/undated-how-to-count-tokens-with-tiktoken.txt) · OpenAI Cookbook
+- undated · B · [How to count tokens with Tiktoken](../sources/openai-cookbook/undated-how-to-count-tokens-with-tiktoken.txt) · OpenAI Cookbook
 - undated · A · [How to parse PDF docs for RAG](../sources/openai-cookbook/undated-how-to-parse-pdf-docs-for-rag.txt) · OpenAI Cookbook
 - undated · B · [Introduction to deep research in the OpenAI API](../sources/openai-cookbook/undated-introduction-to-deep-research-in-the-openai-api.txt) · OpenAI Cookbook
 - undated · C · [Long document content extraction](../sources/openai-cookbook/undated-long-document-content-extraction.txt) · OpenAI Cookbook

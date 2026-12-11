@@ -338,8 +338,8 @@
 - undated · B · [Deep Research API with the Agents SDK](../sources/openai-cookbook/undated-deep-research-api-with-the-agents-sdk.txt) · OpenAI Cookbook
 - undated · S · [Eval Driven System Design - From Prototype to Production](../sources/openai-cookbook/undated-eval-driven-system-design-from-prototype-to-production.txt) · OpenAI Cookbook
 - undated · B · [Function calling with an OpenAPI specification](../sources/openai-cookbook/undated-function-calling-with-an-openapi-specification.txt) · OpenAI Cookbook
-- undated · A · [GPT-4.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook
-- undated · A · [GPT-5.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-5-1-prompting-guide.txt) · OpenAI Cookbook
+- undated · B · [GPT-4.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook
+- undated · B · [GPT-5.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-5-1-prompting-guide.txt) · OpenAI Cookbook
 - undated · A · [GPT-5 prompting guide](../sources/openai-cookbook/undated-gpt-5-prompting-guide.txt) · OpenAI Cookbook
 - undated · A · [Handling Function Calls with Reasoning Models](../sources/openai-cookbook/undated-handling-function-calls-with-reasoning-models.txt) · OpenAI Cookbook
 - undated · C · [How to build a tool-using agent with LangChain](../sources/openai-cookbook/undated-how-to-build-a-tool-using-agent-with-langchain.txt) · OpenAI Cookbook

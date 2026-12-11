@@ -294,7 +294,7 @@
 - undated · S · [Eval Driven System Design - From Prototype to Production](../sources/openai-cookbook/undated-eval-driven-system-design-from-prototype-to-production.txt) · OpenAI Cookbook
 - undated · B · [Evals API Use-case - Monitoring stored completions](../sources/openai-cookbook/undated-evals-api-use-case-monitoring-stored-completions.txt) · OpenAI Cookbook
 - undated · B · [Evaluating Agents with Langfuse](../sources/openai-cookbook/undated-evaluating-agents-with-langfuse.txt) · OpenAI Cookbook
-- undated · A · [GPT-5 Troubleshooting Guide](../sources/openai-cookbook/undated-gpt-5-troubleshooting-guide.txt) · OpenAI Cookbook
+- undated · B · [GPT-5 Troubleshooting Guide](../sources/openai-cookbook/undated-gpt-5-troubleshooting-guide.txt) · OpenAI Cookbook
 - undated · A · [How to handle rate limits](../sources/openai-cookbook/undated-how-to-handle-rate-limits.txt) · OpenAI Cookbook
 - undated · B · [How to run gpt-oss with vLLM](../sources/openai-cookbook/undated-how-to-run-gpt-oss-with-vllm.txt) · OpenAI Cookbook
 - undated · B · [Multi-Agent Portfolio Collaboration with OpenAI Agents SDK](../sources/openai-cookbook/undated-multi-agent-portfolio-collaboration-with-openai-agents-sdk.txt) · OpenAI Cookbook

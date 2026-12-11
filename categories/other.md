@@ -1,6 +1,6 @@
 # Other（其他）
 
-425 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+426 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -406,6 +406,7 @@
 - undated · C · [Enhancing Whisper transcriptions: pre- & post-processing techniques](../sources/openai-cookbook/undated-enhancing-whisper-transcriptions-pre-post-processing-techniques.txt) · OpenAI Cookbook
 - undated · C · [Fine-tune gpt-oss for better Korean language performance](../sources/openai-cookbook/undated-fine-tune-gpt-oss-for-better-korean-language-performance.txt) · OpenAI Cookbook
 - undated · C · [Fine tuning classification example](../sources/openai-cookbook/undated-fine-tuning-classification-example.txt) · OpenAI Cookbook
+- undated · C · [Frontend coding with GPT-5](../sources/openai-cookbook/undated-frontend-coding-with-gpt-5.txt) · OpenAI Cookbook
 - undated · C · [Generate images with GPT Image](../sources/openai-cookbook/undated-generate-images-with-gpt-image.txt) · OpenAI Cookbook
 - undated · C · [Generate images with high input fidelity](../sources/openai-cookbook/undated-generate-images-with-high-input-fidelity.txt) · OpenAI Cookbook
 - undated · C · [GPT Actions library - getting started](../sources/openai-cookbook/undated-gpt-actions-library-getting-started.txt) · OpenAI Cookbook
