@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-469 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+468 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -308,9 +308,8 @@
 - 2024-12-03 · C · [How Cleric’s AI SRE leveled up with continuous learning through LangSmith](../sources/langchain/2024-12-03-how-cleric-s-ai-sre-leveled-up-with-continuous-learning-through-langsm.txt) · LangChain
 - 2024-12-01 · A · [Systematically Improving RAG Applications Speaker Series](../sources/jxnl/2024-12-01-systematically-improving-rag-applications-speaker-series.txt) · Jason Liu
 - 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
-- 2024-11-18 · C · [How Dun & Bradstreet’s ChatD&B™ uses LangChain and LangSmith to deliver trusted, data-driven AI insights](../sources/langchain/2024-11-18-how-dun-bradstreet-s-chatd-btm-uses-langchain-and-langsmith-to-deliver.txt) · LangChain
 - 2024-11-18 · A · [Decomposing RAG Systems to Identify Bottlenecks](../sources/jxnl/2024-11-18-decomposing-rag-systems-to-identify-bottlenecks.txt) · Jason Liu
-- 2024-11-13 · A · [Promptim: an experimental library for prompt optimization](../sources/langchain/2024-11-13-promptim-an-experimental-library-for-prompt-optimization.txt) · LangChain
+- 2024-11-13 · B · [Promptim: an experimental library for prompt optimization](../sources/langchain/2024-11-13-promptim-an-experimental-library-for-prompt-optimization.txt) · LangChain
 - 2024-11-07 · A · [SCIPE - Systematic Chain Improvement and Problem Evaluation](../sources/langchain/2024-11-07-scipe-systematic-chain-improvement-and-problem-evaluation.txt) · LangChain
 - 2024-11-07 · B · [What is Retrieval Augmented Generation?](../sources/jxnl/2024-11-07-what-is-retrieval-augmented-generation.txt) · Jason Liu
 - 2024-11-04 · A · [How to Improve RAG Applications; 6 Proven Strategies](../sources/jxnl/2024-11-04-how-to-improve-rag-applications-6-proven-strategies.txt) · Jason Liu

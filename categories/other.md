@@ -1,6 +1,6 @@
 # Other（其他）
 
-373 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+375 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -181,6 +181,7 @@
 - 2025-01-20 · C · [How Captide is redefining equity research with agentic workflows running on LangGraph Platform](../sources/langchain/2025-01-20-how-captide-is-redefining-equity-research-with-agentic-workflows-runni.txt) · LangChain
 - 2025-01-07 · C · [Making Money is Negative Margin](../sources/jxnl/2025-01-07-making-money-is-negative-margin.txt) · Jason Liu
 - 2025-01-06 · C · [Structured Report Generation Blueprint with NVIDIA AI](../sources/langchain/2025-01-06-structured-report-generation-blueprint-with-nvidia-ai.txt) · LangChain
+- 2024-12-31 · C · [Top 5 LangGraph Agents in Production 2024](../sources/langchain/2024-12-31-top-5-langgraph-agents-in-production-2024.txt) · LangChain
 - 2024-12-27 · C · [No One Has Potential But Yourself](../sources/jxnl/2024-12-27-no-one-has-potential-but-yourself.txt) · Jason Liu
 - 2024-12-22 · C · [2024 Year in Review](../sources/eugeneyan/2024-12-22-2024-year-in-review.txt) · Eugene Yan
 - 2024-12-19 · C · [Legal Office Hours for AI Consultants](../sources/jxnl/2024-12-19-legal-office-hours-for-ai-consultants.txt) · Jason Liu
@@ -188,6 +189,7 @@
 - 2024-12-01 · C · [Seemingly Paradoxical Rules of Writing](../sources/eugeneyan/2024-12-01-seemingly-paradoxical-rules-of-writing.txt) · Eugene Yan
 - 2024-11-30 · C · [Building an Audience Through Technical Writing: Strategies and Mistakes](../sources/hamel/2024-11-30-building-an-audience-through-technical-writing-strategies-and-mistakes.txt) · Hamel Husain
 - 2024-11-24 · C · [How to Run a Weekly Paper Club (and Build a Learning Community)](../sources/eugeneyan/2024-11-24-how-to-run-a-weekly-paper-club-and-build-a-learning-community.txt) · Eugene Yan
+- 2024-11-18 · C · [How Dun & Bradstreet’s ChatD&B™ uses LangChain and LangSmith to deliver trusted, data-driven AI insights](../sources/langchain/2024-11-18-how-dun-bradstreet-s-chatd-btm-uses-langchain-and-langsmith-to-deliver.txt) · LangChain
 - 2024-11-17 · C · [My Minimal MacBook Pro Setup Guide](../sources/eugeneyan/2024-11-17-my-minimal-macbook-pro-setup-guide.txt) · Eugene Yan
 - 2024-11-12 · C · [Introducing Prompt Canvas: a Novel UX for Developing Prompts](../sources/langchain/2024-11-12-introducing-prompt-canvas-a-novel-ux-for-developing-prompts.txt) · LangChain
 - 2024-11-11 · C · [Those Who Can Do, Must Teach: Why Teaching Makes You Better](../sources/jxnl/2024-11-11-those-who-can-do-must-teach-why-teaching-makes-you-better.txt) · Jason Liu

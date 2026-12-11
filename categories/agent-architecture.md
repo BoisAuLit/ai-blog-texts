@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-389 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+385 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -271,14 +271,10 @@
 - 2025-01-20 · C · [How Minimal built a multi-agent customer support system with LangGraph & LangSmith](../sources/langchain/2025-01-20-how-minimal-built-a-multi-agent-customer-support-system-with-langgraph.txt) · LangChain
 - 2025-01-14 · B · [Introducing ambient agents](../sources/langchain/2025-01-14-introducing-ambient-agents.txt) · LangChain
 - 2025-01-06 · A · [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](../sources/anthropic/2025-01-06-raising-the-bar-on-swe-bench-verified-with-claude-3-5-sonnet.txt) · Anthropic Engineering
-- 2024-12-31 · C · [Top 5 LangGraph Agents in Production 2024](../sources/langchain/2024-12-31-top-5-langgraph-agents-in-production-2024.txt) · LangChain
 - 2024-12-19 · S · [Building effective agents](../sources/anthropic/2024-12-19-building-effective-agents.txt) · Anthropic Engineering
-- 2024-12-16 · C · [How AppFolio transformed property management workflows with Realm-X, built using LangGraph and LangSmith](../sources/langchain/2024-12-16-how-appfolio-transformed-property-management-workflows-with-realm-x-bu.txt) · LangChain
 - 2024-12-14 · B · [Making it easier to build human-in-the-loop agents with interrupt](../sources/langchain/2024-12-14-making-it-easier-to-build-human-in-the-loop-agents-with-interrupt.txt) · LangChain
-- 2024-12-10 · C · [Command: A new tool for building multi-agent architectures in LangGraph](../sources/langchain/2024-12-10-command-a-new-tool-for-building-multi-agent-architectures-in-langgraph.txt) · LangChain
-- 2024-12-03 · C · [How Cleric’s AI SRE leveled up with continuous learning through LangSmith](../sources/langchain/2024-12-03-how-cleric-s-ai-sre-leveled-up-with-continuous-learning-through-langsm.txt) · LangChain
+- 2024-12-10 · B · [Command: A new tool for building multi-agent architectures in LangGraph](../sources/langchain/2024-12-10-command-a-new-tool-for-building-multi-agent-architectures-in-langgraph.txt) · LangChain
 - 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
-- 2024-11-26 · C · [How Airtop built web-automation for AI agents powered by the LangChain ecosystem](../sources/langchain/2024-11-26-how-airtop-built-web-automation-for-ai-agents-powered-by-the-langchain.txt) · LangChain
 - 2024-11-19 · C · [Agent Protocol: Interoperability for LLM agents](../sources/langchain/2024-11-19-agent-protocol-interoperability-for-llm-agents.txt) · LangChain
 - 2024-11-11 · C · [Composio’s SWE agent advances open-source on SweBench with a 48.6% score using LangGraph and LangSmith](../sources/langchain/2024-11-11-composio-s-swe-agent-advances-open-source-on-swebench-with-a-48-6-scor.txt) · LangChain
 - 2024-11-07 · A · [SCIPE - Systematic Chain Improvement and Problem Evaluation](../sources/langchain/2024-11-07-scipe-systematic-chain-improvement-and-problem-evaluation.txt) · LangChain

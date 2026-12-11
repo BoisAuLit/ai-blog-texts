@@ -1,6 +1,6 @@
 # Coding Agents（编码 Agent）
 
-125 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+124 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
@@ -105,7 +105,6 @@
 - 2025-03-18 · B · [Version Control for the Vibe Coder (Part 1)](../sources/jxnl/2025-03-18-version-control-for-the-vibe-coder-part-1.txt) · Jason Liu
 - 2025-03-18 · B · [Version Control for the Vibe Coder (Part 2)](../sources/jxnl/2025-03-18-version-control-for-the-vibe-coder-part-2.txt) · Jason Liu
 - 2025-01-06 · A · [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](../sources/anthropic/2025-01-06-raising-the-bar-on-swe-bench-verified-with-claude-3-5-sonnet.txt) · Anthropic Engineering
-- 2024-12-31 · C · [Top 5 LangGraph Agents in Production 2024](../sources/langchain/2024-12-31-top-5-langgraph-agents-in-production-2024.txt) · LangChain
 - 2024-12-19 · S · [Building effective agents](../sources/anthropic/2024-12-19-building-effective-agents.txt) · Anthropic Engineering
 - 2024-12-01 · A · [Systematically Improving RAG Applications Speaker Series](../sources/jxnl/2024-12-01-systematically-improving-rag-applications-speaker-series.txt) · Jason Liu
 - 2024-11-11 · C · [Composio’s SWE agent advances open-source on SweBench with a 48.6% score using LangGraph and LangSmith](../sources/langchain/2024-11-11-composio-s-swe-agent-advances-open-source-on-swebench-with-a-48-6-scor.txt) · LangChain
