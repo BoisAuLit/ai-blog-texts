@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-176 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+177 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -15,10 +15,11 @@
 - 2026-10-30 · B · [Managed Deep Agents v0.10: Browser Use and Async Subagents](../sources/langchain/2026-10-30-managed-deep-agents-v0-10-browser-use-and-async-subagents.txt) · LangChain
 - 2026-10-27 · B · [Route customer-support messages with the Decisions API](../sources/openai-cookbook/2026-10-27-route-customer-support-messages-with-the-decisions-api.txt) · OpenAI Cookbook
 - 2026-10-26 · A · [Context Engineering (Agent Memory) for AI Agents Starts with Retrieval](../sources/langchain/2026-10-26-context-engineering-agent-memory-for-ai-agents-starts-with-retrieval.txt) · LangChain
-- 2026-10-26 · A · [The five components of building a "company harness"](../sources/langchain/2026-10-26-the-five-components-of-building-a-company-harness.txt) · LangChain
+- 2026-10-26 · B · [The five components of building a "company harness"](../sources/langchain/2026-10-26-the-five-components-of-building-a-company-harness.txt) · LangChain
 - 2026-10-23 · B · [Run OpenAI agents on a Databricks Sandbox](../sources/openai-cookbook/2026-10-23-run-openai-agents-on-a-databricks-sandbox.txt) · OpenAI Cookbook
-- 2026-10-22 · C · [LangSmith LLM Gateway: Runtime Controls for Agents](../sources/langchain/2026-10-22-langsmith-llm-gateway-runtime-controls-for-agents.txt) · LangChain
+- 2026-10-22 · B · [LangSmith LLM Gateway: Runtime Controls for Agents](../sources/langchain/2026-10-22-langsmith-llm-gateway-runtime-controls-for-agents.txt) · LangChain
 - 2026-10-19 · A · [How Numan Built an Eval-First AI Health Coach with LangGraph and LangSmith](../sources/langchain/2026-10-19-how-numan-built-an-eval-first-ai-health-coach-with-langgraph-and-langs.txt) · LangChain
+- 2026-10-13 · B · [MCP in LangChain: Stateless Protocol, Elicitation, and More!](../sources/langchain/2026-10-13-mcp-in-langchain-stateless-protocol-elicitation-and-more.txt) · LangChain
 - 2026-10-13 · A · [Open SWE: An Open-Source Framework for Internal Coding Agents](../sources/langchain/2026-10-13-open-swe-an-open-source-framework-for-internal-coding-agents.txt) · LangChain
 - 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../sources/langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
 - 2026-10-08 · A · [Agents that can pay: building Restock with Stripe's Link and Managed Deep Agents](../sources/langchain/2026-10-08-agents-that-can-pay-building-restock-with-stripe-s-link-and-managed-de.txt) · LangChain

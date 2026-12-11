@@ -18,7 +18,7 @@
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
 - 2026-10-26 · A · [Context Engineering (Agent Memory) for AI Agents Starts with Retrieval](../sources/langchain/2026-10-26-context-engineering-agent-memory-for-ai-agents-starts-with-retrieval.txt) · LangChain
 - 2026-10-13 · A · [Context Management for Deep Agents](../sources/langchain/2026-10-13-context-management-for-deep-agents.txt) · LangChain
-- 2026-10-13 · C · [Deep Agents Deploy: an open alternative to Claude Managed Agents](../sources/langchain/2026-10-13-deep-agents-deploy-an-open-alternative-to-claude-managed-agents.txt) · LangChain
+- 2026-10-13 · B · [Deep Agents Deploy: an open alternative to Claude Managed Agents](../sources/langchain/2026-10-13-deep-agents-deploy-an-open-alternative-to-claude-managed-agents.txt) · LangChain
 - 2026-10-13 · B · [How We Made Our Docs Test Themselves](../sources/langchain/2026-10-13-how-we-made-our-docs-test-themselves.txt) · LangChain
 - 2026-10-13 · A · [Improving Deep Agents with harness engineering](../sources/langchain/2026-10-13-improving-deep-agents-with-harness-engineering.txt) · LangChain
 - 2026-10-13 · A · [Open SWE: An Open-Source Framework for Internal Coding Agents](../sources/langchain/2026-10-13-open-swe-an-open-source-framework-for-internal-coding-agents.txt) · LangChain

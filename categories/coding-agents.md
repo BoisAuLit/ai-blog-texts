@@ -6,8 +6,8 @@
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
-- 2026-10-26 · A · [The five components of building a "company harness"](../sources/langchain/2026-10-26-the-five-components-of-building-a-company-harness.txt) · LangChain
 - 2026-10-23 · B · [Run OpenAI agents on a Databricks Sandbox](../sources/openai-cookbook/2026-10-23-run-openai-agents-on-a-databricks-sandbox.txt) · OpenAI Cookbook
+- 2026-10-15 · A · [The Most Common Questions About Agent Evals, Answered](../sources/langchain/2026-10-15-the-most-common-questions-about-agent-evals-answered.txt) · LangChain
 - 2026-10-13 · A · [Context Management for Deep Agents](../sources/langchain/2026-10-13-context-management-for-deep-agents.txt) · LangChain
 - 2026-10-13 · B · [How We Made Our Docs Test Themselves](../sources/langchain/2026-10-13-how-we-made-our-docs-test-themselves.txt) · LangChain
 - 2026-10-13 · A · [Improving Deep Agents with harness engineering](../sources/langchain/2026-10-13-improving-deep-agents-with-harness-engineering.txt) · LangChain

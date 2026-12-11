@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-259 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+255 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -10,13 +10,9 @@
 - 2026-11-03 · A · [How We Optimized Browser Use for Deep Agents](../sources/langchain/2026-11-03-how-we-optimized-browser-use-for-deep-agents.txt) · LangChain
 - 2026-10-29 · B · [Browser Use in Managed Deep Agents](../sources/langchain/2026-10-29-browser-use-in-managed-deep-agents.txt) · LangChain
 - 2026-10-29 · A · [How We Built LangChain’s Paid Media Agent](../sources/langchain/2026-10-29-how-we-built-langchain-s-paid-media-agent.txt) · LangChain
-- 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
-- 2026-10-28 · C · [How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Deep Agents](../sources/langchain/2026-10-28-how-to-build-proactive-always-on-agents-with-the-schedules-sdk-in-mana.txt) · LangChain
-- 2026-10-26 · A · [Context Engineering (Agent Memory) for AI Agents Starts with Retrieval](../sources/langchain/2026-10-26-context-engineering-agent-memory-for-ai-agents-starts-with-retrieval.txt) · LangChain
+- 2026-10-28 · B · [How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Deep Agents](../sources/langchain/2026-10-28-how-to-build-proactive-always-on-agents-with-the-schedules-sdk-in-mana.txt) · LangChain
 - 2026-10-23 · B · [Run OpenAI agents on a Databricks Sandbox](../sources/openai-cookbook/2026-10-23-run-openai-agents-on-a-databricks-sandbox.txt) · OpenAI Cookbook
-- 2026-10-13 · C · [Deep Agents Deploy: an open alternative to Claude Managed Agents](../sources/langchain/2026-10-13-deep-agents-deploy-an-open-alternative-to-claude-managed-agents.txt) · LangChain
-- 2026-10-13 · C · [How Orange Business Built Live Intelligence with LangChain and LangSmith](../sources/langchain/2026-10-13-how-orange-business-built-live-intelligence-with-langchain-and-langsmi.txt) · LangChain
-- 2026-10-13 · A · [MCP in LangChain: Stateless Protocol, Elicitation, and More!](../sources/langchain/2026-10-13-mcp-in-langchain-stateless-protocol-elicitation-and-more.txt) · LangChain
+- 2026-10-13 · B · [MCP in LangChain: Stateless Protocol, Elicitation, and More!](../sources/langchain/2026-10-13-mcp-in-langchain-stateless-protocol-elicitation-and-more.txt) · LangChain
 - 2026-10-13 · B · [Open Models have crossed a threshold](../sources/langchain/2026-10-13-open-models-have-crossed-a-threshold.txt) · LangChain
 - 2026-10-13 · A · [Open SWE: An Open-Source Framework for Internal Coding Agents](../sources/langchain/2026-10-13-open-swe-an-open-source-framework-for-internal-coding-agents.txt) · LangChain
 - 2026-10-13 · C · [Building Long-Running Agents with ScaleDown and Deep Agents](../sources/langchain/2026-10-13-building-long-running-agents-with-scaledown-and-deep-agents.txt) · LangChain

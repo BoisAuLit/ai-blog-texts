@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-78 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+79 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -10,6 +10,7 @@
 - 2026-11-14 · B · [Goal Engineering](../sources/langchain/2026-11-14-goal-engineering.txt) · LangChain
 - 2026-11-12 · B · [How our GTM Agent builds consistent, high-quality sales artifacts](../sources/langchain/2026-11-12-how-our-gtm-agent-builds-consistent-high-quality-sales-artifacts.txt) · LangChain
 - 2026-10-29 · A · [How We Built Our Design Agent](../sources/langchain/2026-10-29-how-we-built-our-design-agent.txt) · LangChain
+- 2026-10-26 · B · [The five components of building a "company harness"](../sources/langchain/2026-10-26-the-five-components-of-building-a-company-harness.txt) · LangChain
 - 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../sources/langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
 - 2026-09-22 · A · [The Reliability Layer for Healthcare AI: Common LangSmith Use Cases](../sources/langchain/2026-09-22-the-reliability-layer-for-healthcare-ai-common-langsmith-use-cases.txt) · LangChain
 - 2026-09-17 · A · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain

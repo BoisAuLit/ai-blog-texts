@@ -1,10 +1,11 @@
 # RAG & Retrieval（检索增强）
 
-303 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+304 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
 - 2026-10-26 · A · [Context Engineering (Agent Memory) for AI Agents Starts with Retrieval](../sources/langchain/2026-10-26-context-engineering-agent-memory-for-ai-agents-starts-with-retrieval.txt) · LangChain
+- 2026-10-13 · B · [How Orange Business Built Live Intelligence with LangChain and LangSmith](../sources/langchain/2026-10-13-how-orange-business-built-live-intelligence-with-langchain-and-langsmi.txt) · LangChain
 - 2026-09-18 · S · [AI Evals: Everything You Need to Know](../sources/hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
 - 2026-08-31 · A · [P4: Late Interaction Models For RAG](../sources/hamel/2026-08-31-p4-late-interaction-models-for-rag.txt) · Hamel Husain
 - 2026-08-31 · A · [P5: RAG with Multiple Representations](../sources/hamel/2026-08-31-p5-rag-with-multiple-representations.txt) · Hamel Husain
