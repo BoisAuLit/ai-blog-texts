@@ -132,7 +132,7 @@
 - 2023-11-09 · C · [Parallel Function Calling for Structured Data Extraction](../sources/langchain/2023-11-09-parallel-function-calling-for-structured-data-extraction.txt) · LangChain
 - 2023-10-04 · B · [Using a Knowledge Graph to implement a DevOps RAG application](../sources/langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
 - 2023-09-17 · A · [RAG is more than just embedding search](../sources/jxnl/2023-09-17-rag-is-more-than-just-embedding-search.txt) · Jason Liu
-- 2023-09-05 · A · [Incorporating domain specific knowledge in SQL-LLM solutions](../sources/langchain/2023-09-05-incorporating-domain-specific-knowledge-in-sql-llm-solutions.txt) · LangChain
+- 2023-09-05 · B · [Incorporating domain specific knowledge in SQL-LLM solutions](../sources/langchain/2023-09-05-incorporating-domain-specific-knowledge-in-sql-llm-solutions.txt) · LangChain
 - 2023-08-03 · B · [Conversational Retrieval Agents](../sources/langchain/2023-08-03-conversational-retrieval-agents.txt) · LangChain
 - 2023-07-16 · C · [Code Interpreter API](../sources/langchain/2023-07-16-code-interpreter-api.txt) · LangChain
 - 2023-06-23 · A · [LLM Powered Autonomous Agents](../sources/lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng

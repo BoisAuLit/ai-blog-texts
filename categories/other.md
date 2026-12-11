@@ -1,6 +1,6 @@
 # Other（其他）
 
-388 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+390 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -254,10 +254,12 @@
 - 2023-10-18 · C · [The Prompt Landscape](../sources/langchain/2023-10-18-the-prompt-landscape.txt) · LangChain
 - 2023-10-12 · C · [Introducing LangServe, the best way to deploy your LangChains](../sources/langchain/2023-10-12-introducing-langserve-the-best-way-to-deploy-your-langchains.txt) · LangChain
 - 2023-10-02 · C · [Bringing Free OSS Models to the Playground with Fireworks AI](../sources/langchain/2023-10-02-bringing-free-oss-models-to-the-playground-with-fireworks-ai.txt) · LangChain
+- 2023-09-26 · C · [Fine-tune your LLMs with LangSmith and Lilac](../sources/langchain/2023-09-26-fine-tune-your-llms-with-langsmith-and-lilac.txt) · LangChain
 - 2023-09-21 · C · [LangChain and Scrimba Partner to help Web Devs become AI Engineers](../sources/langchain/2023-09-21-langchain-and-scrimba-partner-to-help-web-devs-become-ai-engineers.txt) · LangChain
 - 2023-09-19 · C · [TED AI Hackathon Kickoff (and projects we’d love to see)](../sources/langchain/2023-09-19-ted-ai-hackathon-kickoff-and-projects-we-d-love-to-see.txt) · LangChain
 - 2023-09-06 · C · [Announcing our Student Hacker in Residence Program, Fall '23 Semester](../sources/langchain/2023-09-06-announcing-our-student-hacker-in-residence-program-fall-23-semester.txt) · LangChain
 - 2023-09-05 · C · [Streamlit LLM Hackathon Kickoff (and projects we’d love to see)](../sources/langchain/2023-09-05-streamlit-llm-hackathon-kickoff-and-projects-we-d-love-to-see.txt) · LangChain
+- 2023-09-05 · C · [Announcing LangChain Hub](../sources/langchain/2023-09-05-announcing-langchain-hub.txt) · LangChain
 - 2023-08-30 · C · [TitanTakeoff x LangChain: Supercharged Local Inference for LLMs](../sources/langchain/2023-08-30-titantakeoff-x-langchain-supercharged-local-inference-for-llms.txt) · LangChain
 - 2023-08-17 · C · [Langchain x Predibase: The easiest way to fine-tune and productionize OSS LLMs](../sources/langchain/2023-08-17-langchain-x-predibase-the-easiest-way-to-fine-tune-and-productionize-o.txt) · LangChain
 - 2023-08-15 · C · [MultiOn x LangChain: Powering Next-Gen Web Automation & Navigation with AI](../sources/langchain/2023-08-15-multion-x-langchain-powering-next-gen-web-automation-navigation-with-a.txt) · LangChain

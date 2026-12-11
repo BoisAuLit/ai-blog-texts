@@ -263,10 +263,10 @@
 - 2023-11-08 · A · [♠️ SPADE: Automatically Digging up Evals based on Prompt Refinements](../sources/langchain/2023-11-08-spade-automatically-digging-up-evals-based-on-prompt-refinements.txt) · LangChain
 - 2023-10-26 · B · [Announcing Data Annotation Queues](../sources/langchain/2023-10-26-announcing-data-annotation-queues.txt) · LangChain
 - 2023-10-03 · B · [Handling PII data in LangChain](../sources/langchain/2023-10-03-handling-pii-data-in-langchain.txt) · LangChain
-- 2023-09-27 · A · [Building Chat LangChain](../sources/langchain/2023-09-27-building-chat-langchain.txt) · LangChain
-- 2023-09-26 · C · [Fine-tune your LLMs with LangSmith and Lilac](../sources/langchain/2023-09-26-fine-tune-your-llms-with-langsmith-and-lilac.txt) · LangChain
-- 2023-09-20 · C · [Peering Into the Soul of AI Decision-Making with LangSmith](../sources/langchain/2023-09-20-peering-into-the-soul-of-ai-decision-making-with-langsmith.txt) · LangChain
+- 2023-09-27 · B · [Building Chat LangChain](../sources/langchain/2023-09-27-building-chat-langchain.txt) · LangChain
+- 2023-09-20 · B · [Peering Into the Soul of AI Decision-Making with LangSmith](../sources/langchain/2023-09-20-peering-into-the-soul-of-ai-decision-making-with-langsmith.txt) · LangChain
 - 2023-09-20 · C · [LangChain + Docugami Webinar: Lessons from Deploying LLMs with LangSmith](../sources/langchain/2023-09-20-langchain-docugami-webinar-lessons-from-deploying-llms-with-langsmith.txt) · LangChain
+- 2023-09-06 · B · [Syncing data sources to vector stores](../sources/langchain/2023-09-06-syncing-data-sources-to-vector-stores.txt) · LangChain
 - 2023-08-24 · A · [Evaluating RAG pipelines with Ragas + LangSmith](../sources/langchain/2023-08-24-evaluating-rag-pipelines-with-ragas-langsmith.txt) · LangChain
 - 2023-08-17 · B · [Zep x LangSmith: Foundations of LLM app development with LangChain.js and Zep](../sources/langchain/2023-08-17-zep-x-langsmith-foundations-of-llm-app-development-with-langchain-js-a.txt) · LangChain
 - 2023-08-13 · C · [GPT Researcher x LangChain](../sources/langchain/2023-08-13-gpt-researcher-x-langchain.txt) · LangChain

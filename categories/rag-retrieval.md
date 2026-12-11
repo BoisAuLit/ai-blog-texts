@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-294 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+293 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -151,12 +151,11 @@
 - 2023-10-13 · B · [Building LLM-Powered Web Apps with Client-Side Technology](../sources/langchain/2023-10-13-building-llm-powered-web-apps-with-client-side-technology.txt) · LangChain
 - 2023-10-04 · B · [Using a Knowledge Graph to implement a DevOps RAG application](../sources/langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
 - 2023-10-04 · B · [Building (and Breaking) WebLangChain](../sources/langchain/2023-10-04-building-and-breaking-weblangchain.txt) · LangChain
-- 2023-09-27 · A · [Building Chat LangChain](../sources/langchain/2023-09-27-building-chat-langchain.txt) · LangChain
-- 2023-09-20 · C · [LangChain + Docugami Webinar: Lessons from Deploying LLMs with LangSmith](../sources/langchain/2023-09-20-langchain-docugami-webinar-lessons-from-deploying-llms-with-langsmith.txt) · LangChain
+- 2023-09-27 · B · [Building Chat LangChain](../sources/langchain/2023-09-27-building-chat-langchain.txt) · LangChain
 - 2023-09-17 · A · [RAG is more than just embedding search](../sources/jxnl/2023-09-17-rag-is-more-than-just-embedding-search.txt) · Jason Liu
 - 2023-09-07 · C · [Neo4j x LangChain: Deep dive into the new Vector index implementation](../sources/langchain/2023-09-07-neo4j-x-langchain-deep-dive-into-the-new-vector-index-implementation.txt) · LangChain
-- 2023-09-06 · A · [Syncing data sources to vector stores](../sources/langchain/2023-09-06-syncing-data-sources-to-vector-stores.txt) · LangChain
-- 2023-09-05 · A · [Incorporating domain specific knowledge in SQL-LLM solutions](../sources/langchain/2023-09-05-incorporating-domain-specific-knowledge-in-sql-llm-solutions.txt) · LangChain
+- 2023-09-06 · B · [Syncing data sources to vector stores](../sources/langchain/2023-09-06-syncing-data-sources-to-vector-stores.txt) · LangChain
+- 2023-09-05 · B · [Incorporating domain specific knowledge in SQL-LLM solutions](../sources/langchain/2023-09-05-incorporating-domain-specific-knowledge-in-sql-llm-solutions.txt) · LangChain
 - 2023-08-24 · C · [Summarizing and Querying Data from Excel Spreadsheets Using eparse and a Large Language Model](../sources/langchain/2023-08-24-summarizing-and-querying-data-from-excel-spreadsheets-using-eparse-and.txt) · LangChain
 - 2023-08-24 · A · [Evaluating RAG pipelines with Ragas + LangSmith](../sources/langchain/2023-08-24-evaluating-rag-pipelines-with-ragas-langsmith.txt) · LangChain
 - 2023-08-23 · C · [Cube x LangChain: Building AI experiences with LLMs and the semantic layer](../sources/langchain/2023-08-23-cube-x-langchain-building-ai-experiences-with-llms-and-the-semantic-la.txt) · LangChain

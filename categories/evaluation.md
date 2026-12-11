@@ -379,9 +379,9 @@
 - 2023-10-16 · C · [Testing Fine Tuned Open Source Models in LangSmith](../sources/langchain/2023-10-16-testing-fine-tuned-open-source-models-in-langsmith.txt) · LangChain
 - 2023-10-15 · A · [Reflections on AI Engineer Summit 2023](../sources/eugeneyan/2023-10-15-reflections-on-ai-engineer-summit-2023.txt) · Eugene Yan
 - 2023-10-10 · B · [Fine-tuning ChatGPT: Surpassing GPT-4 Summarization Performance–A 63% Cost Reduction and 11x Speed Enhancement using Synthetic Data and LangSmith](../sources/langchain/2023-10-10-fine-tuning-chatgpt-surpassing-gpt-4-summarization-performance-a-63-co.txt) · LangChain
-- 2023-09-28 · A · [How "Correct" are LLM Evaluators?](../sources/langchain/2023-09-28-how-correct-are-llm-evaluators.txt) · LangChain
-- 2023-09-27 · A · [Building Chat LangChain](../sources/langchain/2023-09-27-building-chat-langchain.txt) · LangChain
-- 2023-09-20 · C · [Peering Into the Soul of AI Decision-Making with LangSmith](../sources/langchain/2023-09-20-peering-into-the-soul-of-ai-decision-making-with-langsmith.txt) · LangChain
+- 2023-09-28 · B · [How "Correct" are LLM Evaluators?](../sources/langchain/2023-09-28-how-correct-are-llm-evaluators.txt) · LangChain
+- 2023-09-27 · B · [Building Chat LangChain](../sources/langchain/2023-09-27-building-chat-langchain.txt) · LangChain
+- 2023-09-20 · B · [Peering Into the Soul of AI Decision-Making with LangSmith](../sources/langchain/2023-09-20-peering-into-the-soul-of-ai-decision-making-with-langsmith.txt) · LangChain
 - 2023-09-03 · A · [Evaluation & Hallucination Detection for Abstractive Summaries](../sources/eugeneyan/2023-09-03-evaluation-hallucination-detection-for-abstractive-summaries.txt) · Eugene Yan
 - 2023-08-29 · C · [Boost Your Bottom Line and Performance: OpenAI’s 3.5T Fine-Tuning with LangSmith](../sources/langchain/2023-08-29-boost-your-bottom-line-and-performance-openai-s-3-5t-fine-tuning-with.txt) · LangChain
 - 2023-08-24 · A · [Evaluating RAG pipelines with Ragas + LangSmith](../sources/langchain/2023-08-24-evaluating-rag-pipelines-with-ragas-langsmith.txt) · LangChain

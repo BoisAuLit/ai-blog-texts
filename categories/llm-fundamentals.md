@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-237 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+234 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -91,9 +91,6 @@
 - 2023-11-05 · A · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../sources/eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan
 - 2023-10-25 · A · [Adversarial Attacks on LLMs](../sources/lilianweng/2023-10-25-adversarial-attacks-on-llms.txt) · Lilian Weng
 - 2023-10-19 · B · [Constructing knowledge graphs from text using OpenAI functions: Leveraging knowledge graphs to power LangChain Applications](../sources/langchain/2023-10-19-constructing-knowledge-graphs-from-text-using-openai-functions-leverag.txt) · LangChain
-- 2023-09-28 · A · [How "Correct" are LLM Evaluators?](../sources/langchain/2023-09-28-how-correct-are-llm-evaluators.txt) · LangChain
-- 2023-09-26 · C · [Fine-tune your LLMs with LangSmith and Lilac](../sources/langchain/2023-09-26-fine-tune-your-llms-with-langsmith-and-lilac.txt) · LangChain
-- 2023-09-05 · C · [Announcing LangChain Hub](../sources/langchain/2023-09-05-announcing-langchain-hub.txt) · LangChain
 - 2023-09-03 · A · [Evaluation & Hallucination Detection for Abstractive Summaries](../sources/eugeneyan/2023-09-03-evaluation-hallucination-detection-for-abstractive-summaries.txt) · Eugene Yan
 - 2023-08-25 · C · [Chat Loaders: Fine-tune a ChatModel in your Voice](../sources/langchain/2023-08-25-chat-loaders-fine-tune-a-chatmodel-in-your-voice.txt) · LangChain
 - 2023-07-30 · A · [Patterns for Building LLM-based Systems & Products](../sources/eugeneyan/2023-07-30-patterns-for-building-llm-based-systems-products.txt) · Eugene Yan
