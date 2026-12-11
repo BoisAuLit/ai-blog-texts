@@ -32,9 +32,9 @@
 - 2026-08-25 · A · [Building Self-Correcting Memory in OpenWiki](../sources/langchain/2026-08-25-building-self-correcting-memory-in-openwiki.txt) · LangChain
 - 2026-08-24 · C · [Toyota Scales Enterprise AI with Deep Agents and LangSmith](../sources/langchain/2026-08-24-toyota-scales-enterprise-ai-with-deep-agents-and-langsmith.txt) · LangChain
 - 2026-08-14 · A · [How to Improve Search Agents](../sources/hamel/2026-08-14-how-to-improve-search-agents.txt) · Hamel Husain
-- 2026-08-14 · A · [An Intro to Multivector Retrieval](../sources/hamel/2026-08-14-an-intro-to-multivector-retrieval.txt) · Hamel Husain
-- 2026-08-14 · A · [How to Choose an OCR Model](../sources/hamel/2026-08-14-how-to-choose-an-ocr-model.txt) · Hamel Husain
-- 2026-08-14 · A · [How to Optimize Retrieval Embeddings](../sources/hamel/2026-08-14-how-to-optimize-retrieval-embeddings.txt) · Hamel Husain
+- 2026-08-14 · B · [An Intro to Multivector Retrieval](../sources/hamel/2026-08-14-an-intro-to-multivector-retrieval.txt) · Hamel Husain
+- 2026-08-14 · B · [How to Choose an OCR Model](../sources/hamel/2026-08-14-how-to-choose-an-ocr-model.txt) · Hamel Husain
+- 2026-08-14 · B · [How to Optimize Retrieval Embeddings](../sources/hamel/2026-08-14-how-to-optimize-retrieval-embeddings.txt) · Hamel Husain
 - 2026-08-10 · A · [Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-08-10-build-a-prior-authorization-review-assistant-with-the-openai-agents-sd.txt) · OpenAI Cookbook
 - 2026-07-28 · A · [How LangChain Built an Agent-First Data Stack](../sources/langchain/2026-07-28-how-langchain-built-an-agent-first-data-stack.txt) · LangChain
 - 2026-07-20 · B · [LangChain DocumentLoaders](../sources/hamel/2026-07-20-langchain-documentloaders.txt) · Hamel Husain

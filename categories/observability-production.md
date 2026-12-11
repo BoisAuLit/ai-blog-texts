@@ -79,7 +79,7 @@
 - 2026-08-18 · B · [Introducing LangSmith Tuned Evaluators](../sources/langchain/2026-08-18-introducing-langsmith-tuned-evaluators.txt) · LangChain
 - 2026-08-17 · B · [AgentCore Payments middleware for LangChain agents](../sources/langchain/2026-08-17-agentcore-payments-middleware-for-langchain-agents.txt) · LangChain
 - 2026-08-17 · A · [Build a per-run spending controller with the Responses API](../sources/openai-cookbook/2026-08-17-build-a-per-run-spending-controller-with-the-responses-api.txt) · OpenAI Cookbook
-- 2026-08-16 · A · [Automating Error Analysis](../sources/hamel/2026-08-16-automating-error-analysis.txt) · Hamel Husain
+- 2026-08-14 · B · [The Case for Agent Sandboxes](../sources/hamel/2026-08-14-the-case-for-agent-sandboxes.txt) · Hamel Husain
 - 2026-08-14 · A · [How to Improve Search Agents](../sources/hamel/2026-08-14-how-to-improve-search-agents.txt) · Hamel Husain
 - 2026-08-12 · A · [Case Study: Putting Evals Into Production](../sources/hamel/2026-08-12-case-study-putting-evals-into-production.txt) · Hamel Husain
 - 2026-08-12 · B · [Why managed agents are the next big thing in agent building](../sources/langchain/2026-08-12-why-managed-agents-are-the-next-big-thing-in-agent-building.txt) · LangChain

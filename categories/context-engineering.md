@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-269 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+268 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -52,8 +52,7 @@
 - 2026-08-25 · A · [Building Self-Correcting Memory in OpenWiki](../sources/langchain/2026-08-25-building-self-correcting-memory-in-openwiki.txt) · LangChain
 - 2026-08-16 · B · [AI Product Engineering Notes](../sources/hamel/2026-08-16-ai-product-engineering-notes.txt) · Hamel Husain
 - 2026-08-14 · A · [Turn Eval Results Into a Better Model](../sources/hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain
-- 2026-08-14 · C · [Steer AI Writing With Footnotes for Agents](../sources/hamel/2026-08-14-steer-ai-writing-with-footnotes-for-agents.txt) · Hamel Husain
-- 2026-08-14 · A · [How to Choose an OCR Model](../sources/hamel/2026-08-14-how-to-choose-an-ocr-model.txt) · Hamel Husain
+- 2026-08-14 · B · [Steer AI Writing With Footnotes for Agents](../sources/hamel/2026-08-14-steer-ai-writing-with-footnotes-for-agents.txt) · Hamel Husain
 - 2026-08-12 · B · [Why managed agents are the next big thing in agent building](../sources/langchain/2026-08-12-why-managed-agents-are-the-next-big-thing-in-agent-building.txt) · LangChain
 - 2026-08-11 · A · [Building monday.com Sidekick: why capable agents need more than just tools](../sources/langchain/2026-08-11-building-monday-com-sidekick-why-capable-agents-need-more-than-just-to.txt) · LangChain
 - 2026-08-06 · C · [Deep Agents vs LangChain vs LangGraph](../sources/langchain/2026-08-06-deep-agents-vs-langchain-vs-langgraph.txt) · LangChain

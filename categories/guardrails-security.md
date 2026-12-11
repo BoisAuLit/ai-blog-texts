@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-170 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+171 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -41,7 +41,8 @@
 - 2026-08-20 · B · [Test Agent Changes with LangSmith Preview Builds](../sources/langchain/2026-08-20-test-agent-changes-with-langsmith-preview-builds.txt) · LangChain
 - 2026-08-17 · B · [AgentCore Payments middleware for LangChain agents](../sources/langchain/2026-08-17-agentcore-payments-middleware-for-langchain-agents.txt) · LangChain
 - 2026-08-17 · A · [Build a per-run spending controller with the Responses API](../sources/openai-cookbook/2026-08-17-build-a-per-run-spending-controller-with-the-responses-api.txt) · OpenAI Cookbook
-- 2026-08-14 · A · [The Case for Agent Sandboxes](../sources/hamel/2026-08-14-the-case-for-agent-sandboxes.txt) · Hamel Husain
+- 2026-08-14 · B · [Open Weight Model Economics](../sources/hamel/2026-08-14-open-weight-model-economics.txt) · Hamel Husain
+- 2026-08-14 · B · [The Case for Agent Sandboxes](../sources/hamel/2026-08-14-the-case-for-agent-sandboxes.txt) · Hamel Husain
 - 2026-08-13 · B · [Controlled Agentic Commerce with AgentCore Payments](../sources/openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments.txt) · OpenAI Cookbook
 - 2026-08-10 · A · [Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-08-10-build-a-prior-authorization-review-assistant-with-the-openai-agents-sd.txt) · OpenAI Cookbook
 - 2026-08-07 · B · [Managed Deep Agents is now in public beta](../sources/langchain/2026-08-07-managed-deep-agents-is-now-in-public-beta.txt) · LangChain

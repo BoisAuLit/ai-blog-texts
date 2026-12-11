@@ -106,13 +106,13 @@
 - 2026-08-18 · B · [Introducing LangSmith Tuned Evaluators](../sources/langchain/2026-08-18-introducing-langsmith-tuned-evaluators.txt) · LangChain
 - 2026-08-17 · B · [AgentCore Payments middleware for LangChain agents](../sources/langchain/2026-08-17-agentcore-payments-middleware-for-langchain-agents.txt) · LangChain
 - 2026-08-16 · B · [AI Product Engineering Notes](../sources/hamel/2026-08-16-ai-product-engineering-notes.txt) · Hamel Husain
-- 2026-08-16 · A · [Automating Error Analysis](../sources/hamel/2026-08-16-automating-error-analysis.txt) · Hamel Husain
+- 2026-08-16 · B · [Automating Error Analysis](../sources/hamel/2026-08-16-automating-error-analysis.txt) · Hamel Husain
 - 2026-08-14 · A · [Turn Eval Results Into a Better Model](../sources/hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain
-- 2026-08-14 · A · [Cut Classification Costs With a Model Cascade](../sources/hamel/2026-08-14-cut-classification-costs-with-a-model-cascade.txt) · Hamel Husain
+- 2026-08-14 · B · [Cut Classification Costs With a Model Cascade](../sources/hamel/2026-08-14-cut-classification-costs-with-a-model-cascade.txt) · Hamel Husain
 - 2026-08-14 · B · [Evals for Data Agents](../sources/hamel/2026-08-14-evals-for-data-agents.txt) · Hamel Husain
 - 2026-08-14 · A · [How to Improve Search Agents](../sources/hamel/2026-08-14-how-to-improve-search-agents.txt) · Hamel Husain
-- 2026-08-14 · A · [How to Choose an OCR Model](../sources/hamel/2026-08-14-how-to-choose-an-ocr-model.txt) · Hamel Husain
-- 2026-08-14 · A · [How to Optimize Retrieval Embeddings](../sources/hamel/2026-08-14-how-to-optimize-retrieval-embeddings.txt) · Hamel Husain
+- 2026-08-14 · B · [How to Choose an OCR Model](../sources/hamel/2026-08-14-how-to-choose-an-ocr-model.txt) · Hamel Husain
+- 2026-08-14 · B · [How to Optimize Retrieval Embeddings](../sources/hamel/2026-08-14-how-to-optimize-retrieval-embeddings.txt) · Hamel Husain
 - 2026-08-12 · A · [Case Study: Putting Evals Into Production](../sources/hamel/2026-08-12-case-study-putting-evals-into-production.txt) · Hamel Husain
 - 2026-08-11 · A · [How many of your agent's calls actually need a frontier model?](../sources/langchain/2026-08-11-how-many-of-your-agent-s-calls-actually-need-a-frontier-model.txt) · LangChain
 - 2026-08-10 · A · [Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-08-10-build-a-prior-authorization-review-assistant-with-the-openai-agents-sd.txt) · OpenAI Cookbook

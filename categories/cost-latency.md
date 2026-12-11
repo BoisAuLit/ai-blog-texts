@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-157 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+156 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -36,12 +36,11 @@
 - 2026-08-26 · B · [Plan-and-Execute Agents](../sources/langchain/2026-08-26-plan-and-execute-agents.txt) · LangChain
 - 2026-08-18 · B · [Introducing LangSmith Tuned Evaluators](../sources/langchain/2026-08-18-introducing-langsmith-tuned-evaluators.txt) · LangChain
 - 2026-08-17 · A · [Build a per-run spending controller with the Responses API](../sources/openai-cookbook/2026-08-17-build-a-per-run-spending-controller-with-the-responses-api.txt) · OpenAI Cookbook
-- 2026-08-14 · A · [Cut Classification Costs With a Model Cascade](../sources/hamel/2026-08-14-cut-classification-costs-with-a-model-cascade.txt) · Hamel Husain
-- 2026-08-14 · A · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
-- 2026-08-14 · C · [Open Weight Model Economics](../sources/hamel/2026-08-14-open-weight-model-economics.txt) · Hamel Husain
-- 2026-08-14 · A · [The Case for Agent Sandboxes](../sources/hamel/2026-08-14-the-case-for-agent-sandboxes.txt) · Hamel Husain
-- 2026-08-14 · A · [An Intro to Multivector Retrieval](../sources/hamel/2026-08-14-an-intro-to-multivector-retrieval.txt) · Hamel Husain
-- 2026-08-14 · A · [How to Optimize Retrieval Embeddings](../sources/hamel/2026-08-14-how-to-optimize-retrieval-embeddings.txt) · Hamel Husain
+- 2026-08-14 · B · [Cut Classification Costs With a Model Cascade](../sources/hamel/2026-08-14-cut-classification-costs-with-a-model-cascade.txt) · Hamel Husain
+- 2026-08-14 · B · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
+- 2026-08-14 · B · [Open Weight Model Economics](../sources/hamel/2026-08-14-open-weight-model-economics.txt) · Hamel Husain
+- 2026-08-14 · B · [An Intro to Multivector Retrieval](../sources/hamel/2026-08-14-an-intro-to-multivector-retrieval.txt) · Hamel Husain
+- 2026-08-14 · B · [How to Optimize Retrieval Embeddings](../sources/hamel/2026-08-14-how-to-optimize-retrieval-embeddings.txt) · Hamel Husain
 - 2026-08-11 · A · [How many of your agent's calls actually need a frontier model?](../sources/langchain/2026-08-11-how-many-of-your-agent-s-calls-actually-need-a-frontier-model.txt) · LangChain
 - 2026-08-05 · A · [How we built an autonomous SRE agent for Kubernetes](../sources/langchain/2026-08-05-how-we-built-an-autonomous-sre-agent-for-kubernetes.txt) · LangChain
 - 2026-07-29 · B · [Deep Agents v0.7](../sources/langchain/2026-07-29-deep-agents-v0-7.txt) · LangChain
