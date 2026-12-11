@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-146 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+141 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -49,31 +49,26 @@
 - 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
 - 2024-11-13 · B · [Promptim: an experimental library for prompt optimization](../sources/langchain/2024-11-13-promptim-an-experimental-library-for-prompt-optimization.txt) · LangChain
 - 2024-10-29 · S · [Using LLM-as-a-Judge For Evaluation: A Complete Guide](../sources/hamel/2024-10-29-using-llm-as-a-judge-for-evaluation-a-complete-guide.txt) · Hamel Husain
-- 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../sources/eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan
 - 2024-07-29 · A · [An Open Course on LLMs, Led by Practitioners](../sources/hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
-- 2024-07-07 · A · [How to Interview and Hire ML/AI Engineers](../sources/eugeneyan/2024-07-07-how-to-interview-and-hire-ml-ai-engineers.txt) · Eugene Yan
 - 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
 - 2024-06-02 · B · [10 Ways to Be Data Illiterate (and How to Avoid Them)](../sources/jxnl/2024-06-02-10-ways-to-be-data-illiterate-and-how-to-avoid-them.txt) · Jason Liu
-- 2024-05-26 · A · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
+- 2024-05-26 · B · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
 - 2024-05-22 · B · [What is prompt optimization?](../sources/jxnl/2024-05-22-what-is-prompt-optimization.txt) · Jason Liu
 - 2024-04-12 · C · [Diffusion Models for Video Generation](../sources/lilianweng/2024-04-12-diffusion-models-for-video-generation.txt) · Lilian Weng
-- 2024-03-31 · S · [Task-Specific LLM Evals that Do & Don't Work](../sources/eugeneyan/2024-03-31-task-specific-llm-evals-that-do-don-t-work.txt) · Eugene Yan
 - 2024-03-29 · S · [Your AI Product Needs Evals](../sources/hamel/2024-03-29-your-ai-product-needs-evals.txt) · Hamel Husain
 - 2024-03-27 · A · [Is Fine-Tuning Still Valuable?](../sources/hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
 - 2024-03-06 · B · [Use Case Accelerant: Extraction Service](../sources/langchain/2024-03-06-use-case-accelerant-extraction-service.txt) · LangChain
-- 2024-02-25 · C · [Don't Mock Machine Learning Models In Unit Tests](../sources/eugeneyan/2024-02-25-don-t-mock-machine-learning-models-in-unit-tests.txt) · Eugene Yan
 - 2024-02-20 · C · [Format your own prompts](../sources/jxnl/2024-02-20-format-your-own-prompts.txt) · Jason Liu
 - 2024-02-14 · A · [Fuck You, Show Me The Prompt.](../sources/hamel/2024-02-14-fuck-you-show-me-the-prompt.txt) · Hamel Husain
-- 2024-02-11 · A · [How to Generate and Use Synthetic Data for Finetuning](../sources/eugeneyan/2024-02-11-how-to-generate-and-use-synthetic-data-for-finetuning.txt) · Eugene Yan
+- 2024-02-11 · B · [How to Generate and Use Synthetic Data for Finetuning](../sources/eugeneyan/2024-02-11-how-to-generate-and-use-synthetic-data-for-finetuning.txt) · Eugene Yan
 - 2024-02-05 · A · [Thinking about High-Quality Human Data](../sources/lilianweng/2024-02-05-thinking-about-high-quality-human-data.txt) · Lilian Weng
 - 2024-01-19 · A · [Tips for probabilistic software](../sources/jxnl/2024-01-19-tips-for-probabilistic-software.txt) · Jason Liu
 - 2024-01-11 · C · [How To Debug Axolotl](../sources/hamel/2024-01-11-how-to-debug-axolotl.txt) · Hamel Husain
-- 2024-01-07 · B · [Language Modeling Reading List (to Start Your Paper Club)](../sources/eugeneyan/2024-01-07-language-modeling-reading-list-to-start-your-paper-club.txt) · Eugene Yan
+- 2024-01-07 · C · [Language Modeling Reading List (to Start Your Paper Club)](../sources/eugeneyan/2024-01-07-language-modeling-reading-list-to-start-your-paper-club.txt) · Eugene Yan
 - 2023-12-05 · B · [Extraction Benchmarking](../sources/langchain/2023-12-05-extraction-benchmarking.txt) · LangChain
-- 2023-11-05 · A · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../sources/eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan
+- 2023-11-05 · B · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../sources/eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan
 - 2023-10-25 · A · [Adversarial Attacks on LLMs](../sources/lilianweng/2023-10-25-adversarial-attacks-on-llms.txt) · Lilian Weng
 - 2023-10-19 · B · [Constructing knowledge graphs from text using OpenAI functions: Leveraging knowledge graphs to power LangChain Applications](../sources/langchain/2023-10-19-constructing-knowledge-graphs-from-text-using-openai-functions-leverag.txt) · LangChain
-- 2023-09-03 · A · [Evaluation & Hallucination Detection for Abstractive Summaries](../sources/eugeneyan/2023-09-03-evaluation-hallucination-detection-for-abstractive-summaries.txt) · Eugene Yan
 - 2023-07-30 · A · [Patterns for Building LLM-based Systems & Products](../sources/eugeneyan/2023-07-30-patterns-for-building-llm-based-systems-products.txt) · Eugene Yan
 - 2023-06-23 · A · [LLM Powered Autonomous Agents](../sources/lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
 - 2023-05-22 · B · [Going Beyond Chatbots: How to Make GPT-4 Output Structured Data Using LangChain](../sources/langchain/2023-05-22-going-beyond-chatbots-how-to-make-gpt-4-output-structured-data-using-l.txt) · LangChain

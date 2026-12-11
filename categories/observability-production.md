@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-299 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+301 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -258,12 +258,14 @@
 - 2024-03-20 · B · [Using Feedback to Improve Your Application: Self Learning GPTs](../sources/langchain/2024-03-20-using-feedback-to-improve-your-application-self-learning-gpts.txt) · LangChain
 - 2024-03-11 · B · [Iterating Towards LLM Reliability with Evaluation Driven Development](../sources/langchain/2024-03-11-iterating-towards-llm-reliability-with-evaluation-driven-development.txt) · LangChain
 - 2024-02-28 · A · [Levels of Complexity: RAG Applications](../sources/jxnl/2024-02-28-levels-of-complexity-rag-applications.txt) · Jason Liu
+- 2024-02-25 · B · [Don't Mock Machine Learning Models In Unit Tests](../sources/eugeneyan/2024-02-25-don-t-mock-machine-learning-models-in-unit-tests.txt) · Eugene Yan
 - 2024-02-18 · A · [A feat of strength MVP for AI Apps](../sources/jxnl/2024-02-18-a-feat-of-strength-mvp-for-ai-apps.txt) · Jason Liu
 - 2024-02-15 · B · [Announcing the General Availability of LangSmith and Our Series A Led By Sequoia Capital](../sources/langchain/2024-02-15-announcing-the-general-availability-of-langsmith-and-our-series-a-led.txt) · LangChain
 - 2024-02-14 · A · [Fuck You, Show Me The Prompt.](../sources/hamel/2024-02-14-fuck-you-show-me-the-prompt.txt) · Hamel Husain
 - 2024-02-08 · C · [LangChain Partners with CommandBar on their Copilot User Assistant](../sources/langchain/2024-02-08-langchain-partners-with-commandbar-on-their-copilot-user-assistant.txt) · LangChain
 - 2024-01-30 · B · [LangSmith's Latest Feature: Grouped Monitoring Charts](../sources/langchain/2024-01-30-langsmith-s-latest-feature-grouped-monitoring-charts.txt) · LangChain
 - 2024-01-25 · C · [How Mendable leverages LangSmith to debug Tools & Actions](../sources/langchain/2024-01-25-how-mendable-leverages-langsmith-to-debug-tools-actions.txt) · LangChain
+- 2023-12-24 · B · [Push Notifications: What to Push, What Not to Push, and How Often](../sources/eugeneyan/2023-12-24-push-notifications-what-to-push-what-not-to-push-and-how-often.txt) · Eugene Yan
 - 2023-11-08 · A · [♠️ SPADE: Automatically Digging up Evals based on Prompt Refinements](../sources/langchain/2023-11-08-spade-automatically-digging-up-evals-based-on-prompt-refinements.txt) · LangChain
 - 2023-10-26 · B · [Announcing Data Annotation Queues](../sources/langchain/2023-10-26-announcing-data-annotation-queues.txt) · LangChain
 - 2023-10-03 · B · [Handling PII data in LangChain](../sources/langchain/2023-10-03-handling-pii-data-in-langchain.txt) · LangChain

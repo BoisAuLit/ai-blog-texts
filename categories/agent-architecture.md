@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-359 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+360 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -295,6 +295,7 @@
 - 2024-07-13 · B · [Why you should outsource your agentic infrastructure, but own your cognitive architecture](../sources/langchain/2024-07-13-why-you-should-outsource-your-agentic-infrastructure-but-own-your-cogn.txt) · LangChain
 - 2024-07-06 · B · [What is a "cognitive architecture"?](../sources/langchain/2024-07-06-what-is-a-cognitive-architecture.txt) · LangChain
 - 2024-07-03 · C · [Jockey: A Conversational Video Agent Powered by Twelve Labs APIs and LangGraph](../sources/langchain/2024-07-03-jockey-a-conversational-video-agent-powered-by-twelve-labs-apis-and-la.txt) · LangChain
+- 2024-05-26 · B · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
 - 2024-05-09 · B · [How to Build the Ultimate AI Automation with Multi-Agent Collaboration](../sources/langchain/2024-05-09-how-to-build-the-ultimate-ai-automation-with-multi-agent-collaboration.txt) · LangChain
 - 2024-02-27 · B · [LangGraph for Code Generation](../sources/langchain/2024-02-27-langgraph-for-code-generation.txt) · LangChain
 - 2024-02-21 · B · [Reflection Agents](../sources/langchain/2024-02-21-reflection-agents.txt) · LangChain

@@ -338,7 +338,7 @@
 - 2024-07-02 · B · [Improving Memory Retrieval: How New Computer achieved 50% higher recall with LangSmith](../sources/langchain/2024-07-02-improving-memory-retrieval-how-new-computer-achieved-50-higher-recall.txt) · LangChain
 - 2024-06-29 · A · [Art of Looking at RAG Data](../sources/jxnl/2024-06-29-art-of-looking-at-rag-data.txt) · Jason Liu
 - 2024-06-02 · B · [10 Ways to Be Data Illiterate (and How to Avoid Them)](../sources/jxnl/2024-06-02-10-ways-to-be-data-illiterate-and-how-to-avoid-them.txt) · Jason Liu
-- 2024-05-26 · A · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
+- 2024-05-26 · B · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
 - 2024-05-22 · A · [Systematically Improving Your RAG](../sources/jxnl/2024-05-22-systematically-improving-your-rag.txt) · Jason Liu
 - 2024-05-22 · B · [What is prompt optimization?](../sources/jxnl/2024-05-22-what-is-prompt-optimization.txt) · Jason Liu
 - 2024-05-15 · B · [Pairwise Evaluations with LangSmith](../sources/langchain/2024-05-15-pairwise-evaluations-with-langsmith.txt) · LangChain
@@ -346,7 +346,7 @@
 - 2024-05-01 · C · [Regression Testing with LangSmith](../sources/langchain/2024-05-01-regression-testing-with-langsmith.txt) · LangChain
 - 2024-04-12 · A · [Debugging AI With Adversarial Validation](../sources/hamel/2024-04-12-debugging-ai-with-adversarial-validation.txt) · Hamel Husain
 - 2024-04-02 · B · [LangSmith: Production Monitoring & Automations](../sources/langchain/2024-04-02-langsmith-production-monitoring-automations.txt) · LangChain
-- 2024-03-31 · S · [Task-Specific LLM Evals that Do & Don't Work](../sources/eugeneyan/2024-03-31-task-specific-llm-evals-that-do-don-t-work.txt) · Eugene Yan
+- 2024-03-31 · A · [Task-Specific LLM Evals that Do & Don't Work](../sources/eugeneyan/2024-03-31-task-specific-llm-evals-that-do-don-t-work.txt) · Eugene Yan
 - 2024-03-29 · S · [Your AI Product Needs Evals](../sources/hamel/2024-03-29-your-ai-product-needs-evals.txt) · Hamel Husain
 - 2024-03-28 · B · [Data Flywheel Go Brrr: Using Your Users to Build Better Products](../sources/jxnl/2024-03-28-data-flywheel-go-brrr-using-your-users-to-build-better-products.txt) · Jason Liu
 - 2024-03-27 · A · [Is Fine-Tuning Still Valuable?](../sources/hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
@@ -356,10 +356,10 @@
 - 2024-03-11 · B · [Iterating Towards LLM Reliability with Evaluation Driven Development](../sources/langchain/2024-03-11-iterating-towards-llm-reliability-with-evaluation-driven-development.txt) · LangChain
 - 2024-02-28 · A · [Levels of Complexity: RAG Applications](../sources/jxnl/2024-02-28-levels-of-complexity-rag-applications.txt) · Jason Liu
 - 2024-02-27 · B · [LangGraph for Code Generation](../sources/langchain/2024-02-27-langgraph-for-code-generation.txt) · LangChain
-- 2024-02-25 · C · [Don't Mock Machine Learning Models In Unit Tests](../sources/eugeneyan/2024-02-25-don-t-mock-machine-learning-models-in-unit-tests.txt) · Eugene Yan
+- 2024-02-25 · B · [Don't Mock Machine Learning Models In Unit Tests](../sources/eugeneyan/2024-02-25-don-t-mock-machine-learning-models-in-unit-tests.txt) · Eugene Yan
 - 2024-02-18 · A · [A feat of strength MVP for AI Apps](../sources/jxnl/2024-02-18-a-feat-of-strength-mvp-for-ai-apps.txt) · Jason Liu
 - 2024-02-15 · B · [Announcing the General Availability of LangSmith and Our Series A Led By Sequoia Capital](../sources/langchain/2024-02-15-announcing-the-general-availability-of-langsmith-and-our-series-a-led.txt) · LangChain
-- 2024-02-11 · A · [How to Generate and Use Synthetic Data for Finetuning](../sources/eugeneyan/2024-02-11-how-to-generate-and-use-synthetic-data-for-finetuning.txt) · Eugene Yan
+- 2024-02-11 · B · [How to Generate and Use Synthetic Data for Finetuning](../sources/eugeneyan/2024-02-11-how-to-generate-and-use-synthetic-data-for-finetuning.txt) · Eugene Yan
 - 2024-02-07 · B · [Self-Reflective RAG with LangGraph](../sources/langchain/2024-02-07-self-reflective-rag-with-langgraph.txt) · LangChain
 - 2024-02-05 · B · [Generating Usable Text with AI](../sources/langchain/2024-02-05-generating-usable-text-with-ai.txt) · LangChain
 - 2024-02-05 · A · [Stop using LGTM@Few as a metric (Better RAG)](../sources/jxnl/2024-02-05-stop-using-lgtm-few-as-a-metric-better-rag.txt) · Jason Liu
@@ -373,7 +373,7 @@
 - 2023-12-05 · B · [Extraction Benchmarking](../sources/langchain/2023-12-05-extraction-benchmarking.txt) · LangChain
 - 2023-11-22 · B · [Sharing LangSmith Benchmarks](../sources/langchain/2023-11-22-sharing-langsmith-benchmarks.txt) · LangChain
 - 2023-11-08 · A · [♠️ SPADE: Automatically Digging up Evals based on Prompt Refinements](../sources/langchain/2023-11-08-spade-automatically-digging-up-evals-based-on-prompt-refinements.txt) · LangChain
-- 2023-11-05 · A · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../sources/eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan
+- 2023-11-05 · B · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../sources/eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan
 - 2023-11-02 · C · [Embeddings Drive the Quality of RAG: Voyage AI in Chat LangChain](../sources/langchain/2023-11-02-embeddings-drive-the-quality-of-rag-voyage-ai-in-chat-langchain.txt) · LangChain
 - 2023-10-26 · B · [Announcing Data Annotation Queues](../sources/langchain/2023-10-26-announcing-data-annotation-queues.txt) · LangChain
 - 2023-10-25 · A · [Adversarial Attacks on LLMs](../sources/lilianweng/2023-10-25-adversarial-attacks-on-llms.txt) · Lilian Weng
@@ -381,7 +381,7 @@
 - 2023-10-18 · C · [You.com x LangChain](../sources/langchain/2023-10-18-you-com-x-langchain.txt) · LangChain
 - 2023-10-17 · B · [Test Run Comparisons](../sources/langchain/2023-10-17-test-run-comparisons.txt) · LangChain
 - 2023-10-16 · C · [Testing Fine Tuned Open Source Models in LangSmith](../sources/langchain/2023-10-16-testing-fine-tuned-open-source-models-in-langsmith.txt) · LangChain
-- 2023-10-15 · A · [Reflections on AI Engineer Summit 2023](../sources/eugeneyan/2023-10-15-reflections-on-ai-engineer-summit-2023.txt) · Eugene Yan
+- 2023-10-15 · B · [Reflections on AI Engineer Summit 2023](../sources/eugeneyan/2023-10-15-reflections-on-ai-engineer-summit-2023.txt) · Eugene Yan
 - 2023-10-10 · B · [Fine-tuning ChatGPT: Surpassing GPT-4 Summarization Performance–A 63% Cost Reduction and 11x Speed Enhancement using Synthetic Data and LangSmith](../sources/langchain/2023-10-10-fine-tuning-chatgpt-surpassing-gpt-4-summarization-performance-a-63-co.txt) · LangChain
 - 2023-09-28 · B · [How "Correct" are LLM Evaluators?](../sources/langchain/2023-09-28-how-correct-are-llm-evaluators.txt) · LangChain
 - 2023-09-27 · B · [Building Chat LangChain](../sources/langchain/2023-09-27-building-chat-langchain.txt) · LangChain

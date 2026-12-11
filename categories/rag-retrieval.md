@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-285 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+284 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -147,7 +147,6 @@
 - 2023-10-19 · B · [Constructing knowledge graphs from text using OpenAI functions: Leveraging knowledge graphs to power LangChain Applications](../sources/langchain/2023-10-19-constructing-knowledge-graphs-from-text-using-openai-functions-leverag.txt) · LangChain
 - 2023-10-18 · B · [A Chunk by Any Other Name: Structured Text Splitting and Metadata-enhanced RAG](../sources/langchain/2023-10-18-a-chunk-by-any-other-name-structured-text-splitting-and-metadata-enhan.txt) · LangChain
 - 2023-10-18 · C · [You.com x LangChain](../sources/langchain/2023-10-18-you-com-x-langchain.txt) · LangChain
-- 2023-10-15 · A · [Reflections on AI Engineer Summit 2023](../sources/eugeneyan/2023-10-15-reflections-on-ai-engineer-summit-2023.txt) · Eugene Yan
 - 2023-10-13 · B · [Building LLM-Powered Web Apps with Client-Side Technology](../sources/langchain/2023-10-13-building-llm-powered-web-apps-with-client-side-technology.txt) · LangChain
 - 2023-10-04 · B · [Using a Knowledge Graph to implement a DevOps RAG application](../sources/langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
 - 2023-10-04 · B · [Building (and Breaking) WebLangChain](../sources/langchain/2023-10-04-building-and-breaking-weblangchain.txt) · LangChain
@@ -156,6 +155,7 @@
 - 2023-09-07 · C · [Neo4j x LangChain: Deep dive into the new Vector index implementation](../sources/langchain/2023-09-07-neo4j-x-langchain-deep-dive-into-the-new-vector-index-implementation.txt) · LangChain
 - 2023-09-06 · B · [Syncing data sources to vector stores](../sources/langchain/2023-09-06-syncing-data-sources-to-vector-stores.txt) · LangChain
 - 2023-09-05 · B · [Incorporating domain specific knowledge in SQL-LLM solutions](../sources/langchain/2023-09-05-incorporating-domain-specific-knowledge-in-sql-llm-solutions.txt) · LangChain
+- 2023-09-03 · A · [Evaluation & Hallucination Detection for Abstractive Summaries](../sources/eugeneyan/2023-09-03-evaluation-hallucination-detection-for-abstractive-summaries.txt) · Eugene Yan
 - 2023-08-24 · B · [Summarizing and Querying Data from Excel Spreadsheets Using eparse and a Large Language Model](../sources/langchain/2023-08-24-summarizing-and-querying-data-from-excel-spreadsheets-using-eparse-and.txt) · LangChain
 - 2023-08-24 · B · [Evaluating RAG pipelines with Ragas + LangSmith](../sources/langchain/2023-08-24-evaluating-rag-pipelines-with-ragas-langsmith.txt) · LangChain
 - 2023-08-23 · C · [Cube x LangChain: Building AI experiences with LLMs and the semantic layer](../sources/langchain/2023-08-23-cube-x-langchain-building-ai-experiences-with-llms-and-the-semantic-la.txt) · LangChain
@@ -163,7 +163,6 @@
 - 2023-08-23 · C · [Tavrn x LangChain: Integrating Noah: ChatGPT with Google Drive and Notion data](../sources/langchain/2023-08-23-tavrn-x-langchain-integrating-noah-chatgpt-with-google-drive-and-notio.txt) · LangChain
 - 2023-08-17 · C · [Zep x LangSmith: Foundations of LLM app development with LangChain.js and Zep](../sources/langchain/2023-08-17-zep-x-langsmith-foundations-of-llm-app-development-with-langchain-js-a.txt) · LangChain
 - 2023-08-14 · B · [Label Studio x LangChain: From Foundation Models to Fine-Tuned Applications Using Label Studio](../sources/langchain/2023-08-14-label-studio-x-langchain-from-foundation-models-to-fine-tuned-applicat.txt) · LangChain
-- 2023-08-13 · B · [How to Match LLM Patterns to Problems](../sources/eugeneyan/2023-08-13-how-to-match-llm-patterns-to-problems.txt) · Eugene Yan
 - 2023-08-09 · C · [NeumAI x LangChain: Efficiently maintaining context in sync for AI applications](../sources/langchain/2023-08-09-neumai-x-langchain-efficiently-maintaining-context-in-sync-for-ai-appl.txt) · LangChain
 - 2023-08-08 · B · [Chat with your data using OpenAI, Pinecone, Airbyte and Langchain](../sources/langchain/2023-08-08-chat-with-your-data-using-openai-pinecone-airbyte-and-langchain.txt) · LangChain
 - 2023-08-03 · B · [Conversational Retrieval Agents](../sources/langchain/2023-08-03-conversational-retrieval-agents.txt) · LangChain
