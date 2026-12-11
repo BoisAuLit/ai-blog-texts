@@ -165,7 +165,7 @@
 - 2026-05-11 · A · [Evaluating Grounded Spatial Reasoning with GPT-5.5](../sources/openai-cookbook/2026-05-11-evaluating-grounded-spatial-reasoning-with-gpt-5-5.txt) · OpenAI Cookbook
 - 2026-05-09 · B · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../sources/langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
 - 2026-05-09 · A · [Using Goals in Codex](../sources/openai-cookbook/2026-05-09-using-goals-in-codex.txt) · OpenAI Cookbook
-- 2026-05-07 · C · [Build Live Translation Apps with gpt-realtime-translate](../sources/openai-cookbook/2026-05-07-build-live-translation-apps-with-gpt-realtime-translate.txt) · OpenAI Cookbook
+- 2026-05-07 · B · [Build Live Translation Apps with gpt-realtime-translate](../sources/openai-cookbook/2026-05-07-build-live-translation-apps-with-gpt-realtime-translate.txt) · OpenAI Cookbook
 - 2026-05-05 · A · [LLMs on the command line](../sources/applied-llms/2026-05-05-llms-on-the-command-line.txt) · Applied LLMs
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-05-03 · A · [How to Work and Compound with AI](../sources/eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan

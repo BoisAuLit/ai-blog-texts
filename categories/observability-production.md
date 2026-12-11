@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-297 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+299 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -122,6 +122,7 @@
 - 2026-06-05 · B · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../sources/openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook
 - 2026-06-04 · B · [Fault Tolerance in LangGraph: Retries, Timeouts and Error Handlers](../sources/langchain/2026-06-04-fault-tolerance-in-langgraph-retries-timeouts-and-error-handlers.txt) · LangChain
 - 2026-06-01 · A · [How Rippling built production AI in 6 months with Deep Agents and LangSmith](../sources/langchain/2026-06-01-how-rippling-built-production-ai-in-6-months-with-deep-agents-and-lang.txt) · LangChain
+- 2026-05-31 · B · [Getting Started with OpenAI Models on Amazon Bedrock](../sources/openai-cookbook/2026-05-31-getting-started-with-openai-models-on-amazon-bedrock.txt) · OpenAI Cookbook
 - 2026-05-27 · C · [Fixing agent failures in production: Interrupt 2026 recap | LangChain Newsletter](../sources/langchain/2026-05-27-fixing-agent-failures-in-production-interrupt-2026-recap-langchain-new.txt) · LangChain
 - 2026-05-27 · A · [How Lyft Built a Self-Serve AI Agent Platform with LangGraph and LangSmith](../sources/langchain/2026-05-27-how-lyft-built-a-self-serve-ai-agent-platform-with-langgraph-and-langs.txt) · LangChain
 - 2026-05-21 · B · [From Token Streams to Agent Streams](../sources/langchain/2026-05-21-from-token-streams-to-agent-streams.txt) · LangChain
@@ -135,6 +136,7 @@
 - 2026-05-13 · B · [LangSmith LLM Gateway: runtime governance built into the agent lifecycle](../sources/langchain/2026-05-13-langsmith-llm-gateway-runtime-governance-built-into-the-agent-lifecycl.txt) · LangChain
 - 2026-05-12 · B · [Delta Channels: How We’re Evolving our Runtime for Long-Running Agents](../sources/langchain/2026-05-12-delta-channels-how-we-re-evolving-our-runtime-for-long-running-agents.txt) · LangChain
 - 2026-05-12 · A · [Build an Agent Improvement Loop with Traces, Evals, and Codex](../sources/openai-cookbook/2026-05-12-build-an-agent-improvement-loop-with-traces-evals-and-codex.txt) · OpenAI Cookbook
+- 2026-05-11 · A · [Build iterative repair loops with Codex](../sources/openai-cookbook/2026-05-11-build-iterative-repair-loops-with-codex.txt) · OpenAI Cookbook
 - 2026-05-09 · B · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../sources/langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-05-05 · B · [Agents SDK Deployment Manager](../sources/openai-cookbook/2026-05-05-agents-sdk-deployment-manager.txt) · OpenAI Cookbook

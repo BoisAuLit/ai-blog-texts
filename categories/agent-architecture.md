@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-371 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+369 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -149,15 +149,13 @@
 - 2026-05-10 · B · [Codex-maxxing](../sources/jxnl/2026-05-10-codex-maxxing.txt) · Jason Liu
 - 2026-05-09 · B · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../sources/langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
 - 2026-05-09 · A · [Using Goals in Codex](../sources/openai-cookbook/2026-05-09-using-goals-in-codex.txt) · OpenAI Cookbook
-- 2026-05-07 · A · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
+- 2026-05-07 · B · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
-- 2026-05-05 · B · [Agents SDK Deployment Manager](../sources/openai-cookbook/2026-05-05-agents-sdk-deployment-manager.txt) · OpenAI Cookbook
 - 2026-05-03 · A · [How to Work and Compound with AI](../sources/eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan
-- 2026-05-01 · A · [Building Reliable Agents with Memory and Compaction](../sources/openai-cookbook/2026-05-01-building-reliable-agents-with-memory-and-compaction.txt) · OpenAI Cookbook
+- 2026-05-01 · B · [Building Reliable Agents with Memory and Compaction](../sources/openai-cookbook/2026-05-01-building-reliable-agents-with-memory-and-compaction.txt) · OpenAI Cookbook
 - 2026-04-29 · B · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
 - 2026-04-29 · B · [How Madrigal Built a Flexible and Scalable Multi-Agent Research and Intelligence Platform for Pharma with LangChain and LangSmith](../sources/langchain/2026-04-29-how-madrigal-built-a-flexible-and-scalable-multi-agent-research-and-in.txt) · LangChain
 - 2026-04-20 · A · [The Runtime Behind Production Deep Agents](../sources/langchain/2026-04-20-the-runtime-behind-production-deep-agents.txt) · LangChain
-- 2026-04-19 · A · [Computer Use Agents in Daytona Sandboxes](../sources/openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes.txt) · OpenAI Cookbook
 - 2026-04-17 · B · [Agentic Engineering: How Swarms of AI Agents Are Redefining Software Engineering](../sources/langchain/2026-04-17-agentic-engineering-how-swarms-of-ai-agents-are-redefining-software-en.txt) · LangChain
 - 2026-04-16 · B · [Running Subagents in the Background](../sources/langchain/2026-04-16-running-subagents-in-the-background.txt) · LangChain
 - 2026-04-16 · C · [A Developer’s First 10 Minutes: Secure LangChain Agents with Cisco AI Defense](../sources/langchain/2026-04-16-a-developer-s-first-10-minutes-secure-langchain-agents-with-cisco-ai-d.txt) · LangChain

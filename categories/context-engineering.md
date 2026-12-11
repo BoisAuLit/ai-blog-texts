@@ -83,7 +83,6 @@
 - 2026-06-12 · B · [How Box AI built enterprise content agents with Deep Agents](../sources/langchain/2026-06-12-how-box-ai-built-enterprise-content-agents-with-deep-agents.txt) · LangChain
 - 2026-06-03 · B · [How to Build a Custom Agent Harness](../sources/langchain/2026-06-03-how-to-build-a-custom-agent-harness.txt) · LangChain
 - 2026-06-01 · A · [How Rippling built production AI in 6 months with Deep Agents and LangSmith](../sources/langchain/2026-06-01-how-rippling-built-production-ai-in-6-months-with-deep-agents-and-lang.txt) · LangChain
-- 2026-05-31 · B · [Getting Started with OpenAI Models on Amazon Bedrock](../sources/openai-cookbook/2026-05-31-getting-started-with-openai-models-on-amazon-bedrock.txt) · OpenAI Cookbook
 - 2026-05-29 · A · [Interpreter Skills: Building Workflows for Agents](../sources/langchain/2026-05-29-interpreter-skills-building-workflows-for-agents.txt) · LangChain
 - 2026-05-20 · A · [Interpreters in Deep Agents: Code Between Tool Calls and Sandboxes](../sources/langchain/2026-05-20-interpreters-in-deep-agents-code-between-tool-calls-and-sandboxes.txt) · LangChain
 - 2026-05-18 · B · [Introducing Scheduled Tasks 2.0](../sources/manus/2026-05-18-introducing-scheduled-tasks-2-0.txt) · Manus
@@ -96,9 +95,10 @@
 - 2026-05-06 · B · [New: Projects That Learn From Every Task](../sources/manus/2026-05-06-new-projects-that-learn-from-every-task.txt) · Manus
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-05-03 · A · [How to Work and Compound with AI](../sources/eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan
-- 2026-05-01 · A · [Building Reliable Agents with Memory and Compaction](../sources/openai-cookbook/2026-05-01-building-reliable-agents-with-memory-and-compaction.txt) · OpenAI Cookbook
+- 2026-05-01 · B · [Building Reliable Agents with Memory and Compaction](../sources/openai-cookbook/2026-05-01-building-reliable-agents-with-memory-and-compaction.txt) · OpenAI Cookbook
 - 2026-04-29 · B · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
 - 2026-04-27 · A · [Stop Saying RAG Is Dead](../sources/hamel/2026-04-27-stop-saying-rag-is-dead.txt) · Hamel Husain
+- 2026-04-27 · B · [ChatGPT Enterprise Prompting Guide](../sources/openai-cookbook/2026-04-27-chatgpt-enterprise-prompting-guide.txt) · OpenAI Cookbook
 - 2026-04-23 · A · [An update on recent Claude Code quality reports](../sources/anthropic/2026-04-23-an-update-on-recent-claude-code-quality-reports.txt) · Anthropic Engineering
 - 2026-04-16 · B · [Running Subagents in the Background](../sources/langchain/2026-04-16-running-subagents-in-the-background.txt) · LangChain
 - 2026-04-11 · B · [Your harness, your memory](../sources/langchain/2026-04-11-your-harness-your-memory.txt) · LangChain

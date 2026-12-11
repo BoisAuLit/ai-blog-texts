@@ -11,7 +11,7 @@
 - 2026-06-16 · B · [Three Ways Codex Can Use a Computer](../sources/jxnl/2026-06-16-three-ways-codex-can-use-a-computer.txt) · Jason Liu
 - 2026-05-12 · C · [Introducing Preferred Browser: Add a Custom Browser to Your Manus Automation Process](../sources/manus/2026-05-12-introducing-preferred-browser-add-a-custom-browser-to-your-manus-autom.txt) · Manus
 - 2026-05-05 · C · [Most People Skip the Browser Operator. Here is How to Go Beyond Surface-Level Research.](../sources/manus/2026-05-05-most-people-skip-the-browser-operator-here-is-how-to-go-beyond-surface.txt) · Manus
-- 2026-04-19 · A · [Computer Use Agents in Daytona Sandboxes](../sources/openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes.txt) · OpenAI Cookbook
+- 2026-04-19 · B · [Computer Use Agents in Daytona Sandboxes](../sources/openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes.txt) · OpenAI Cookbook
 - 2026-03-24 · S · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
 - 2026-01-09 · S · [Demystifying evals for AI agents](../sources/anthropic/2026-01-09-demystifying-evals-for-ai-agents.txt) · Anthropic Engineering
 - 2025-11-26 · S · [Effective harnesses for long-running agents](../sources/anthropic/2025-11-26-effective-harnesses-for-long-running-agents.txt) · Anthropic Engineering

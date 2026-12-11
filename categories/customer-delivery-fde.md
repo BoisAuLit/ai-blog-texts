@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-94 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+95 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -31,6 +31,7 @@
 - 2026-06-25 · B · [Why the Best AI Agents Are Simple: Sierra’s Zack Reneau-Wedeen on the Max Agency Podcast](../sources/langchain/2026-06-25-why-the-best-ai-agents-are-simple-sierra-s-zack-reneau-wedeen-on-the-m.txt) · LangChain
 - 2026-06-18 · B · [Trigger a Workspace Agent from the API](../sources/openai-cookbook/2026-06-18-trigger-a-workspace-agent-from-the-api.txt) · OpenAI Cookbook
 - 2026-05-27 · A · [How Lyft Built a Self-Serve AI Agent Platform with LangGraph and LangSmith](../sources/langchain/2026-05-27-how-lyft-built-a-self-serve-ai-agent-platform-with-langgraph-and-langs.txt) · LangChain
+- 2026-04-22 · B · [Building workspace agents in ChatGPT to complete repeatable, end-to-end work](../sources/openai-cookbook/2026-04-22-building-workspace-agents-in-chatgpt-to-complete-repeatable-end-to-end.txt) · OpenAI Cookbook
 - 2026-04-20 · B · [How Credit Genie used Insights Agent to improve their AI financial assistant](../sources/langchain/2026-04-20-how-credit-genie-used-insights-agent-to-improve-their-ai-financial-ass.txt) · LangChain
 - 2026-04-20 · A · [The Runtime Behind Production Deep Agents](../sources/langchain/2026-04-20-the-runtime-behind-production-deep-agents.txt) · LangChain
 - 2026-04-09 · A · [Human judgment in the agent improvement loop](../sources/langchain/2026-04-09-human-judgment-in-the-agent-improvement-loop.txt) · LangChain

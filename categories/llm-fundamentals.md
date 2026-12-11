@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-230 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+228 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -18,11 +18,9 @@
 - 2026-07-21 · C · [Optimizing latency](../sources/hamel/2026-07-21-optimizing-latency.txt) · Hamel Husain
 - 2026-07-20 · C · [Estimating vRAM](../sources/hamel/2026-07-20-estimating-vram.txt) · Hamel Husain
 - 2026-06-24 · A · [Scaling Laws, Carefully](../sources/lilianweng/2026-06-24-scaling-laws-carefully.txt) · Lilian Weng
-- 2026-05-31 · B · [Getting Started with OpenAI Models on Amazon Bedrock](../sources/openai-cookbook/2026-05-31-getting-started-with-openai-models-on-amazon-bedrock.txt) · OpenAI Cookbook
-- 2026-05-07 · C · [Build Live Translation Apps with gpt-realtime-translate](../sources/openai-cookbook/2026-05-07-build-live-translation-apps-with-gpt-realtime-translate.txt) · OpenAI Cookbook
 - 2026-05-05 · A · [LLMs on the command line](../sources/applied-llms/2026-05-05-llms-on-the-command-line.txt) · Applied LLMs
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
-- 2026-04-27 · C · [ChatGPT Enterprise Prompting Guide](../sources/openai-cookbook/2026-04-27-chatgpt-enterprise-prompting-guide.txt) · OpenAI Cookbook
+- 2026-04-27 · B · [ChatGPT Enterprise Prompting Guide](../sources/openai-cookbook/2026-04-27-chatgpt-enterprise-prompting-guide.txt) · OpenAI Cookbook
 - 2026-03-26 · A · [The Revenge of the Data Scientist](../sources/hamel/2026-03-26-the-revenge-of-the-data-scientist.txt) · Hamel Husain
 - 2026-03-06 · B · [Getting the Most out of GPT-5.4 for Vision and Document Understanding](../sources/openai-cookbook/2026-03-06-getting-the-most-out-of-gpt-5-4-for-vision-and-document-understanding.txt) · OpenAI Cookbook
 - 2026-01-29 · A · [Image Evals for Image Generation and Editing Use Cases](../sources/openai-cookbook/2026-01-29-image-evals-for-image-generation-and-editing-use-cases.txt) · OpenAI Cookbook
