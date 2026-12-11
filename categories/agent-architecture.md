@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-369 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+370 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -21,6 +21,7 @@
 - 2026-10-29 · B · [The Art of Loop Engineering](../sources/langchain/2026-10-29-the-art-of-loop-engineering.txt) · LangChain
 - 2026-10-28 · A · [Context Engineering with Deep Agents: How To Remember Without Keeping Everything In Context](../sources/langchain/2026-10-28-context-engineering-with-deep-agents-how-to-remember-without-keeping-e.txt) · LangChain
 - 2026-10-28 · B · [How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Deep Agents](../sources/langchain/2026-10-28-how-to-build-proactive-always-on-agents-with-the-schedules-sdk-in-mana.txt) · LangChain
+- 2026-10-27 · B · [Route customer-support messages with the Decisions API](../sources/openai-cookbook/2026-10-27-route-customer-support-messages-with-the-decisions-api.txt) · OpenAI Cookbook
 - 2026-10-26 · A · [Context Engineering (Agent Memory) for AI Agents Starts with Retrieval](../sources/langchain/2026-10-26-context-engineering-agent-memory-for-ai-agents-starts-with-retrieval.txt) · LangChain
 - 2026-10-26 · B · [The five components of building a "company harness"](../sources/langchain/2026-10-26-the-five-components-of-building-a-company-harness.txt) · LangChain
 - 2026-10-19 · A · [How Numan Built an Eval-First AI Health Coach with LangGraph and LangSmith](../sources/langchain/2026-10-19-how-numan-built-an-eval-first-ai-health-coach-with-langgraph-and-langs.txt) · LangChain

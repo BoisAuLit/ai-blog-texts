@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-221 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+220 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -73,7 +73,6 @@
 - 2025-12-10 · C · [Introducing LangSmith Fetch: Debug agents from your terminal](../sources/langchain/2025-12-10-introducing-langsmith-fetch-debug-agents-from-your-terminal.txt) · LangChain
 - 2025-11-25 · B · [Using skills with Deep Agents](../sources/langchain/2025-11-25-using-skills-with-deep-agents.txt) · LangChain
 - 2025-11-24 · A · [Introducing advanced tool use on the Claude Developer Platform](../sources/anthropic/2025-11-24-introducing-advanced-tool-use-on-the-claude-developer-platform.txt) · Anthropic Engineering
-- 2025-11-11 · C · [Manus with Notion MCP: 5 Ways Users Are Transforming Work](../sources/manus/2025-11-11-manus-with-notion-mcp-5-ways-users-are-transforming-work.txt) · Manus
 - 2025-11-04 · A · [Code execution with MCP: Building more efficient agents](../sources/anthropic/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.txt) · Anthropic Engineering
 - 2025-10-20 · A · [Beyond permission prompts: making Claude Code more secure and autonomous](../sources/anthropic/2025-10-20-beyond-permission-prompts-making-claude-code-more-secure-and-autonomou.txt) · Anthropic Engineering
 - 2025-10-16 · A · [Equipping agents for the real world with Agent Skills](../sources/anthropic/2025-10-16-equipping-agents-for-the-real-world-with-agent-skills.txt) · Anthropic Engineering

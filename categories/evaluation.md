@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-464 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+465 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -24,6 +24,7 @@
 - 2026-11-03 · A · [Why human insight is a strategic advantage for building better agents](../sources/langchain/2026-11-03-why-human-insight-is-a-strategic-advantage-for-building-better-agents.txt) · LangChain
 - 2026-10-29 · B · [The Art of Loop Engineering](../sources/langchain/2026-10-29-the-art-of-loop-engineering.txt) · LangChain
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
+- 2026-10-27 · B · [Route customer-support messages with the Decisions API](../sources/openai-cookbook/2026-10-27-route-customer-support-messages-with-the-decisions-api.txt) · OpenAI Cookbook
 - 2026-10-26 · B · [Evals: Can I trust my scores?](../sources/hamel/2026-10-26-evals-can-i-trust-my-scores.txt) · Hamel Husain
 - 2026-10-25 · B · [Q: What does a good eval dashboard look like for sharing with stakeholders?](../sources/hamel/2026-10-25-q-what-does-a-good-eval-dashboard-look-like-for-sharing-with-stakehold.txt) · Hamel Husain
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain

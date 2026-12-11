@@ -1,6 +1,6 @@
 # Other（其他）
 
-408 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+409 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -150,6 +150,7 @@
 - 2025-11-14 · C · [AI Presentation Tools for Education: Top 5 Tools Every Teacher Should Try](../sources/manus/2025-11-14-ai-presentation-tools-for-education-top-5-tools-every-teacher-should-t.txt) · Manus
 - 2025-11-13 · C · [Manus AI vs. Gamma AI: 2025 Comparison of AI Presentation Tools](../sources/manus/2025-11-13-manus-ai-vs-gamma-ai-2025-comparison-of-ai-presentation-tools.txt) · Manus
 - 2025-11-13 · C · [Manus vs Canva: AI Agent for Slides vs. Visual Design Tool](../sources/manus/2025-11-13-manus-vs-canva-ai-agent-for-slides-vs-visual-design-tool.txt) · Manus
+- 2025-11-11 · C · [Manus with Notion MCP: 5 Ways Users Are Transforming Work](../sources/manus/2025-11-11-manus-with-notion-mcp-5-ways-users-are-transforming-work.txt) · Manus
 - 2025-11-11 · C · [Manus with Stripe: Set Up Payments and Go Live](../sources/manus/2025-11-11-manus-with-stripe-set-up-payments-and-go-live.txt) · Manus
 - 2025-11-11 · C · [Join LangChain at AWS re:Invent 2025](../sources/langchain/2025-11-11-join-langchain-at-aws-re-invent-2025.txt) · LangChain
 - 2025-10-31 · C · [Manus for Slack : Collaborate smarter](../sources/manus/2025-10-31-manus-for-slack-collaborate-smarter.txt) · Manus
