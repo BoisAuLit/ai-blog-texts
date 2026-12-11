@@ -1,6 +1,6 @@
 # Other（其他）
 
-404 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+405 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -50,20 +50,21 @@
 - 2026-06-11 · C · [How Heicoders Academy Built a 12,000-Student Operation with Fewer Than 20 People](../sources/manus/2026-06-11-how-heicoders-academy-built-a-12-000-student-operation-with-fewer-than.txt) · Manus
 - 2026-06-09 · C · [Introducing Zoom Connector: Turn Every Zoom Meeting Into Your Next Workflow](../sources/manus/2026-06-09-introducing-zoom-connector-turn-every-zoom-meeting-into-your-next-work.txt) · Manus
 - 2026-06-08 · C · [Connect Multiple Gmail and Google Calendar Accounts on Manus](../sources/manus/2026-06-08-connect-multiple-gmail-and-google-calendar-accounts-on-manus.txt) · Manus
+- 2026-06-05 · C · [One Prompt to Search, Update, and Report Across Your Entire Airtable Base](../sources/manus/2026-06-05-one-prompt-to-search-update-and-report-across-your-entire-airtable-bas.txt) · Manus
 - 2026-06-04 · C · [This Pharmacist Created A Fitness Tracker that Adapts As Your Body Changes](../sources/manus/2026-06-04-this-pharmacist-created-a-fitness-tracker-that-adapts-as-your-body-cha.txt) · Manus
 - 2026-06-03 · C · [A HubSpot-powered CRM inside Gmail changed how one sales team follows up](../sources/manus/2026-06-03-a-hubspot-powered-crm-inside-gmail-changed-how-one-sales-team-follows.txt) · Manus
+- 2026-05-29 · C · [k-ID Builds its Compliance Engine with Manus](../sources/manus/2026-05-29-k-id-builds-its-compliance-engine-with-manus.txt) · Manus
 - 2026-05-29 · C · [This Father Raised Over $50 Million to Make the Internet a Safer Place for Children](../sources/manus/2026-05-29-this-father-raised-over-50-million-to-make-the-internet-a-safer-place.txt) · Manus
+- 2026-05-28 · C · [The Connector That Turns Notion Into a Workflow Engine](../sources/manus/2026-05-28-the-connector-that-turns-notion-into-a-workflow-engine.txt) · Manus
 - 2026-05-27 · – · [Redirecting…](../sources/eugeneyan/2026-05-27-redirecting.txt) · Eugene Yan
 - 2026-05-26 · C · [Mission Control for Self-Hosted LangSmith on Kubernetes](../sources/langchain/2026-05-26-mission-control-for-self-hosted-langsmith-on-kubernetes.txt) · LangChain
 - 2026-05-25 · C · [Introducing Shopify on Manus: Build, Run, and Grow Your Store From One Chat](../sources/manus/2026-05-25-introducing-shopify-on-manus-build-run-and-grow-your-store-from-one-ch.txt) · Manus
 - 2026-05-19 · C · [Introducing Higgsfield MCP Connector: More Creative Choices for Professional Creators](../sources/manus/2026-05-19-introducing-higgsfield-mcp-connector-more-creative-choices-for-profess.txt) · Manus
-- 2026-05-18 · C · [Introducing Scheduled Tasks 2.0](../sources/manus/2026-05-18-introducing-scheduled-tasks-2-0.txt) · Manus
 - 2026-05-15 · C · [The Quietest Power Move in Competitive Research: Plugging Similarweb into Manus](../sources/manus/2026-05-15-the-quietest-power-move-in-competitive-research-plugging-similarweb-in.txt) · Manus
 - 2026-05-15 · C · [Google Drive Holds the Context. Manus Executes All the Steps That Come After.](../sources/manus/2026-05-15-google-drive-holds-the-context-manus-executes-all-the-steps-that-come.txt) · Manus
 - 2026-05-14 · C · [Introducing LangChain Labs](../sources/langchain/2026-05-14-introducing-langchain-labs.txt) · LangChain
 - 2026-05-14 · C · [Manus Goes Deeper With Similarweb: Analyze the Keywords, Referrals, and Pages Behind Competitor Growth](../sources/manus/2026-05-14-manus-goes-deeper-with-similarweb-analyze-the-keywords-referrals-and-p.txt) · Manus
 - 2026-05-13 · C · [The App that Teaches Social Skills–How 2 Parents Are Changing Autism Care](../sources/manus/2026-05-13-the-app-that-teaches-social-skills-how-2-parents-are-changing-autism-c.txt) · Manus
-- 2026-05-12 · C · [Introducing Preferred Browser: Add a Custom Browser to Your Manus Automation Process](../sources/manus/2026-05-12-introducing-preferred-browser-add-a-custom-browser-to-your-manus-autom.txt) · Manus
 - 2026-05-11 · C · [Running a BBQ Smokehouse Out of His Home with AI](../sources/manus/2026-05-11-running-a-bbq-smokehouse-out-of-his-home-with-ai.txt) · Manus
 - 2026-05-11 · C · [Make A Copy of your Manus Built Websites](../sources/manus/2026-05-11-make-a-copy-of-your-manus-built-websites.txt) · Manus
 - 2026-05-05 · C · [Building Applications](../sources/applied-llms/2026-05-05-building-applications.txt) · Applied LLMs

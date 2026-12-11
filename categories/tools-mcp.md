@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-223 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+221 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -46,9 +46,7 @@
 - 2026-06-16 · B · [Three Ways Codex Can Use a Computer](../sources/jxnl/2026-06-16-three-ways-codex-can-use-a-computer.txt) · Jason Liu
 - 2026-06-10 · B · [The Missing Link Between Agents and Applications](../sources/langchain/2026-06-10-the-missing-link-between-agents-and-applications.txt) · LangChain
 - 2026-05-31 · B · [Getting Started with OpenAI Models on Amazon Bedrock](../sources/openai-cookbook/2026-05-31-getting-started-with-openai-models-on-amazon-bedrock.txt) · OpenAI Cookbook
-- 2026-05-29 · C · [k-ID Builds its Compliance Engine with Manus](../sources/manus/2026-05-29-k-id-builds-its-compliance-engine-with-manus.txt) · Manus
 - 2026-05-29 · A · [Interpreter Skills: Building Workflows for Agents](../sources/langchain/2026-05-29-interpreter-skills-building-workflows-for-agents.txt) · LangChain
-- 2026-05-28 · C · [The Connector That Turns Notion Into a Workflow Engine](../sources/manus/2026-05-28-the-connector-that-turns-notion-into-a-workflow-engine.txt) · Manus
 - 2026-05-20 · A · [Interpreters in Deep Agents: Code Between Tool Calls and Sandboxes](../sources/langchain/2026-05-20-interpreters-in-deep-agents-code-between-tool-calls-and-sandboxes.txt) · LangChain
 - 2026-05-13 · B · [New in Deep Agents v0.6](../sources/langchain/2026-05-13-new-in-deep-agents-v0-6.txt) · LangChain
 - 2026-05-07 · A · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook

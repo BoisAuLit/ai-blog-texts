@@ -1,6 +1,6 @@
 # Browser Agents & Testing（浏览器 Agent）
 
-14 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+15 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-03 · A · [How We Optimized Browser Use for Deep Agents](../sources/langchain/2026-11-03-how-we-optimized-browser-use-for-deep-agents.txt) · LangChain
@@ -9,6 +9,7 @@
 - 2026-10-29 · B · [Browser Use in Managed Deep Agents](../sources/langchain/2026-10-29-browser-use-in-managed-deep-agents.txt) · LangChain
 - 2026-09-28 · C · [Building Production Agents with Jev and LangGraph](../sources/langchain/2026-09-28-building-production-agents-with-jev-and-langgraph.txt) · LangChain
 - 2026-06-16 · B · [Three Ways Codex Can Use a Computer](../sources/jxnl/2026-06-16-three-ways-codex-can-use-a-computer.txt) · Jason Liu
+- 2026-05-12 · C · [Introducing Preferred Browser: Add a Custom Browser to Your Manus Automation Process](../sources/manus/2026-05-12-introducing-preferred-browser-add-a-custom-browser-to-your-manus-autom.txt) · Manus
 - 2026-05-05 · C · [Most People Skip the Browser Operator. Here is How to Go Beyond Surface-Level Research.](../sources/manus/2026-05-05-most-people-skip-the-browser-operator-here-is-how-to-go-beyond-surface.txt) · Manus
 - 2026-04-19 · A · [Computer Use Agents in Daytona Sandboxes](../sources/openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes.txt) · OpenAI Cookbook
 - 2026-03-24 · S · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering

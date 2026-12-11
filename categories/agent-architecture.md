@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-368 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+369 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -135,6 +135,7 @@
 - 2026-05-21 · B · [How Auth Proxy secures LangSmith agent sandboxes](../sources/langchain/2026-05-21-how-auth-proxy-secures-langsmith-agent-sandboxes.txt) · LangChain
 - 2026-05-20 · A · [Interpreters in Deep Agents: Code Between Tool Calls and Sandboxes](../sources/langchain/2026-05-20-interpreters-in-deep-agents-code-between-tool-calls-and-sandboxes.txt) · LangChain
 - 2026-05-19 · A · [Macro Evals for Agentic Systems](../sources/openai-cookbook/2026-05-19-macro-evals-for-agentic-systems.txt) · OpenAI Cookbook
+- 2026-05-18 · B · [Introducing Scheduled Tasks 2.0](../sources/manus/2026-05-18-introducing-scheduled-tasks-2-0.txt) · Manus
 - 2026-05-18 · B · [Six levels of complexity in a Codex morning brief](../sources/jxnl/2026-05-18-six-levels-of-complexity-in-a-codex-morning-brief.txt) · Jason Liu
 - 2026-05-13 · B · [Introducing LangSmith Context Hub](../sources/langchain/2026-05-13-introducing-langsmith-context-hub.txt) · LangChain
 - 2026-05-13 · B · [Managed Deep Agents: the fastest way to ship a production deep agent](../sources/langchain/2026-05-13-managed-deep-agents-the-fastest-way-to-ship-a-production-deep-agent.txt) · LangChain
