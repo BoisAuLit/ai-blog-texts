@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-239 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+237 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -90,9 +90,7 @@
 - 2023-12-05 · B · [Extraction Benchmarking](../sources/langchain/2023-12-05-extraction-benchmarking.txt) · LangChain
 - 2023-11-05 · A · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../sources/eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan
 - 2023-10-25 · A · [Adversarial Attacks on LLMs](../sources/lilianweng/2023-10-25-adversarial-attacks-on-llms.txt) · Lilian Weng
-- 2023-10-18 · C · [The Prompt Landscape](../sources/langchain/2023-10-18-the-prompt-landscape.txt) · LangChain
-- 2023-10-16 · C · [Testing Fine Tuned Open Source Models in LangSmith](../sources/langchain/2023-10-16-testing-fine-tuned-open-source-models-in-langsmith.txt) · LangChain
-- 2023-10-10 · A · [Fine-tuning ChatGPT: Surpassing GPT-4 Summarization Performance–A 63% Cost Reduction and 11x Speed Enhancement using Synthetic Data and LangSmith](../sources/langchain/2023-10-10-fine-tuning-chatgpt-surpassing-gpt-4-summarization-performance-a-63-co.txt) · LangChain
+- 2023-10-19 · B · [Constructing knowledge graphs from text using OpenAI functions: Leveraging knowledge graphs to power LangChain Applications](../sources/langchain/2023-10-19-constructing-knowledge-graphs-from-text-using-openai-functions-leverag.txt) · LangChain
 - 2023-09-28 · A · [How "Correct" are LLM Evaluators?](../sources/langchain/2023-09-28-how-correct-are-llm-evaluators.txt) · LangChain
 - 2023-09-26 · C · [Fine-tune your LLMs with LangSmith and Lilac](../sources/langchain/2023-09-26-fine-tune-your-llms-with-langsmith-and-lilac.txt) · LangChain
 - 2023-09-05 · C · [Announcing LangChain Hub](../sources/langchain/2023-09-05-announcing-langchain-hub.txt) · LangChain

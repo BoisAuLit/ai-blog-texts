@@ -143,14 +143,14 @@
 - 2023-11-07 · B · [Implementing advanced RAG strategies with Neo4j](../sources/langchain/2023-11-07-implementing-advanced-rag-strategies-with-neo4j.txt) · LangChain
 - 2023-11-02 · C · [Embeddings Drive the Quality of RAG: Voyage AI in Chat LangChain](../sources/langchain/2023-11-02-embeddings-drive-the-quality-of-rag-voyage-ai-in-chat-langchain.txt) · LangChain
 - 2023-10-24 · B · [Query Transformations](../sources/langchain/2023-10-24-query-transformations.txt) · LangChain
-- 2023-10-20 · A · [Multi-Vector Retriever for RAG on tables, text, and images](../sources/langchain/2023-10-20-multi-vector-retriever-for-rag-on-tables-text-and-images.txt) · LangChain
+- 2023-10-20 · B · [Multi-Vector Retriever for RAG on tables, text, and images](../sources/langchain/2023-10-20-multi-vector-retriever-for-rag-on-tables-text-and-images.txt) · LangChain
 - 2023-10-19 · B · [Constructing knowledge graphs from text using OpenAI functions: Leveraging knowledge graphs to power LangChain Applications](../sources/langchain/2023-10-19-constructing-knowledge-graphs-from-text-using-openai-functions-leverag.txt) · LangChain
-- 2023-10-18 · A · [A Chunk by Any Other Name: Structured Text Splitting and Metadata-enhanced RAG](../sources/langchain/2023-10-18-a-chunk-by-any-other-name-structured-text-splitting-and-metadata-enhan.txt) · LangChain
+- 2023-10-18 · B · [A Chunk by Any Other Name: Structured Text Splitting and Metadata-enhanced RAG](../sources/langchain/2023-10-18-a-chunk-by-any-other-name-structured-text-splitting-and-metadata-enhan.txt) · LangChain
 - 2023-10-18 · C · [You.com x LangChain](../sources/langchain/2023-10-18-you-com-x-langchain.txt) · LangChain
 - 2023-10-15 · A · [Reflections on AI Engineer Summit 2023](../sources/eugeneyan/2023-10-15-reflections-on-ai-engineer-summit-2023.txt) · Eugene Yan
 - 2023-10-13 · B · [Building LLM-Powered Web Apps with Client-Side Technology](../sources/langchain/2023-10-13-building-llm-powered-web-apps-with-client-side-technology.txt) · LangChain
-- 2023-10-04 · A · [Using a Knowledge Graph to implement a DevOps RAG application](../sources/langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
-- 2023-10-04 · A · [Building (and Breaking) WebLangChain](../sources/langchain/2023-10-04-building-and-breaking-weblangchain.txt) · LangChain
+- 2023-10-04 · B · [Using a Knowledge Graph to implement a DevOps RAG application](../sources/langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
+- 2023-10-04 · B · [Building (and Breaking) WebLangChain](../sources/langchain/2023-10-04-building-and-breaking-weblangchain.txt) · LangChain
 - 2023-09-27 · A · [Building Chat LangChain](../sources/langchain/2023-09-27-building-chat-langchain.txt) · LangChain
 - 2023-09-20 · C · [LangChain + Docugami Webinar: Lessons from Deploying LLMs with LangSmith](../sources/langchain/2023-09-20-langchain-docugami-webinar-lessons-from-deploying-llms-with-langsmith.txt) · LangChain
 - 2023-09-17 · A · [RAG is more than just embedding search](../sources/jxnl/2023-09-17-rag-is-more-than-just-embedding-search.txt) · Jason Liu
