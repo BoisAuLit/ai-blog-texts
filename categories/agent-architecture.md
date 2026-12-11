@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-414 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+413 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -123,17 +123,16 @@
 - 2026-06-16 · C · [Why Fleet Has General Purpose Chat and Specialized Agents](../sources/langchain/2026-06-16-why-fleet-has-general-purpose-chat-and-specialized-agents.txt) · LangChain
 - 2026-06-12 · B · [How Box AI built enterprise content agents with Deep Agents](../sources/langchain/2026-06-12-how-box-ai-built-enterprise-content-agents-with-deep-agents.txt) · LangChain
 - 2026-06-12 · A · [How to Choose the Right Sandbox for AI Agents](../sources/langchain/2026-06-12-how-to-choose-the-right-sandbox-for-ai-agents.txt) · LangChain
-- 2026-06-10 · C · [The Missing Link Between Agents and Applications](../sources/langchain/2026-06-10-the-missing-link-between-agents-and-applications.txt) · LangChain
-- 2026-06-05 · C · [Give your agent its own computer](../sources/langchain/2026-06-05-give-your-agent-its-own-computer.txt) · LangChain
+- 2026-06-10 · B · [The Missing Link Between Agents and Applications](../sources/langchain/2026-06-10-the-missing-link-between-agents-and-applications.txt) · LangChain
 - 2026-06-05 · A · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../sources/openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook
-- 2026-06-04 · C · [Model Neutrality: Why Avoiding AI Vendor Lock-In Matters](../sources/langchain/2026-06-04-model-neutrality-why-avoiding-ai-vendor-lock-in-matters.txt) · LangChain
-- 2026-06-04 · A · [Fault Tolerance in LangGraph: Retries, Timeouts and Error Handlers](../sources/langchain/2026-06-04-fault-tolerance-in-langgraph-retries-timeouts-and-error-handlers.txt) · LangChain
-- 2026-06-03 · A · [How to Build a Custom Agent Harness](../sources/langchain/2026-06-03-how-to-build-a-custom-agent-harness.txt) · LangChain
-- 2026-06-02 · A · [Introducing Rubrics: Build Agents that Evaluate and Correct Their Work](../sources/langchain/2026-06-02-introducing-rubrics-build-agents-that-evaluate-and-correct-their-work.txt) · LangChain
+- 2026-06-04 · B · [Model Neutrality: Why Avoiding AI Vendor Lock-In Matters](../sources/langchain/2026-06-04-model-neutrality-why-avoiding-ai-vendor-lock-in-matters.txt) · LangChain
+- 2026-06-04 · B · [Fault Tolerance in LangGraph: Retries, Timeouts and Error Handlers](../sources/langchain/2026-06-04-fault-tolerance-in-langgraph-retries-timeouts-and-error-handlers.txt) · LangChain
+- 2026-06-03 · B · [How to Build a Custom Agent Harness](../sources/langchain/2026-06-03-how-to-build-a-custom-agent-harness.txt) · LangChain
+- 2026-06-02 · B · [Introducing Rubrics: Build Agents that Evaluate and Correct Their Work](../sources/langchain/2026-06-02-introducing-rubrics-build-agents-that-evaluate-and-correct-their-work.txt) · LangChain
 - 2026-06-01 · A · [How Rippling built production AI in 6 months with Deep Agents and LangSmith](../sources/langchain/2026-06-01-how-rippling-built-production-ai-in-6-months-with-deep-agents-and-lang.txt) · LangChain
 - 2026-05-29 · A · [Interpreter Skills: Building Workflows for Agents](../sources/langchain/2026-05-29-interpreter-skills-building-workflows-for-agents.txt) · LangChain
 - 2026-05-27 · A · [How Lyft Built a Self-Serve AI Agent Platform with LangGraph and LangSmith](../sources/langchain/2026-05-27-how-lyft-built-a-self-serve-ai-agent-platform-with-langgraph-and-langs.txt) · LangChain
-- 2026-05-21 · C · [From Token Streams to Agent Streams](../sources/langchain/2026-05-21-from-token-streams-to-agent-streams.txt) · LangChain
+- 2026-05-21 · B · [From Token Streams to Agent Streams](../sources/langchain/2026-05-21-from-token-streams-to-agent-streams.txt) · LangChain
 - 2026-05-21 · A · [How Auth Proxy secures LangSmith agent sandboxes](../sources/langchain/2026-05-21-how-auth-proxy-secures-langsmith-agent-sandboxes.txt) · LangChain
 - 2026-05-20 · A · [Interpreters in Deep Agents: Code Between Tool Calls and Sandboxes](../sources/langchain/2026-05-20-interpreters-in-deep-agents-code-between-tool-calls-and-sandboxes.txt) · LangChain
 - 2026-05-19 · A · [Macro Evals for Agentic Systems](../sources/openai-cookbook/2026-05-19-macro-evals-for-agentic-systems.txt) · OpenAI Cookbook
