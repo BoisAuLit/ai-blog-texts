@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-465 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+466 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -121,11 +121,12 @@
 - 2026-08-05 · A · [Combining security scanners with the Agents SDK](../sources/openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook
 - 2026-08-04 · A · [How to Evaluate Voice Agents with LangSmith](../sources/langchain/2026-08-04-how-to-evaluate-voice-agents-with-langsmith.txt) · LangChain
 - 2026-08-04 · A · [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](../sources/langchain/2026-08-04-customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone.txt) · LangChain
+- 2026-08-03 · A · [Iterating Development Workflows with Codex](../sources/openai-cookbook/2026-08-03-iterating-development-workflows-with-codex.txt) · OpenAI Cookbook
 - 2026-08-01 · B · [What is an AI agent?](../sources/langchain/2026-08-01-what-is-an-ai-agent.txt) · LangChain
 - 2026-07-31 · S · [Evaluating code review agents with ReviewBench](../sources/langchain/2026-07-31-evaluating-code-review-agents-with-reviewbench.txt) · LangChain
 - 2026-07-29 · B · [Deep Agents v0.7](../sources/langchain/2026-07-29-deep-agents-v0-7.txt) · LangChain
 - 2026-07-29 · A · [How Similarweb Evaluates Agent Reports with LangSmith](../sources/langchain/2026-07-29-how-similarweb-evaluates-agent-reports-with-langsmith.txt) · LangChain
-- 2026-07-28 · C · [Migrate from Whisper to GPT-Transcribe and GPT-Live-Transcribe](../sources/openai-cookbook/2026-07-28-migrate-from-whisper-to-gpt-transcribe-and-gpt-live-transcribe.txt) · OpenAI Cookbook
+- 2026-07-28 · B · [Migrate from Whisper to GPT-Transcribe and GPT-Live-Transcribe](../sources/openai-cookbook/2026-07-28-migrate-from-whisper-to-gpt-transcribe-and-gpt-live-transcribe.txt) · OpenAI Cookbook
 - 2026-07-25 · B · [Own Your Intelligence: The Key to Lasting AI Advantage](../sources/langchain/2026-07-25-own-your-intelligence-the-key-to-lasting-ai-advantage.txt) · LangChain
 - 2026-07-23 · A · [How We Benchmark Deep Agents](../sources/langchain/2026-07-23-how-we-benchmark-deep-agents.txt) · LangChain
 - 2026-07-23 · A · [AML Analysis with the Agents SDK on Amazon Bedrock](../sources/openai-cookbook/2026-07-23-aml-analysis-with-the-agents-sdk-on-amazon-bedrock.txt) · OpenAI Cookbook
@@ -149,7 +150,7 @@
 - 2026-06-18 · A · [Build a Speaker-Aware Meeting Intelligence Pipeline with Audio Diarization](../sources/openai-cookbook/2026-06-18-build-a-speaker-aware-meeting-intelligence-pipeline-with-audio-diariza.txt) · OpenAI Cookbook
 - 2026-06-15 · A · [Building a 100x Cheaper Trace Judge with Fireworks](../sources/langchain/2026-06-15-building-a-100x-cheaper-trace-judge-with-fireworks.txt) · LangChain
 - 2026-06-11 · B · [How Benchling builds agents when the smartest AI isn't smart enough](../sources/langchain/2026-06-11-how-benchling-builds-agents-when-the-smartest-ai-isn-t-smart-enough.txt) · LangChain
-- 2026-06-05 · A · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../sources/openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook
+- 2026-06-05 · B · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../sources/openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook
 - 2026-06-03 · B · [Moving from OpenAI Evals to Promptfoo](../sources/openai-cookbook/2026-06-03-moving-from-openai-evals-to-promptfoo.txt) · OpenAI Cookbook
 - 2026-06-02 · A · [Designing Efficient Verifiers for Legal Agents](../sources/langchain/2026-06-02-designing-efficient-verifiers-for-legal-agents.txt) · LangChain
 - 2026-06-02 · B · [Introducing Rubrics: Build Agents that Evaluate and Correct Their Work](../sources/langchain/2026-06-02-introducing-rubrics-build-agents-that-evaluate-and-correct-their-work.txt) · LangChain

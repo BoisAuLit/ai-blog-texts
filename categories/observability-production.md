@@ -113,13 +113,13 @@
 - 2026-06-26 · B · [Prompt Caching with Deep Agents](../sources/langchain/2026-06-26-prompt-caching-with-deep-agents.txt) · LangChain
 - 2026-06-24 · B · [How to Build Memory into AI Agents](../sources/langchain/2026-06-24-how-to-build-memory-into-ai-agents.txt) · LangChain
 - 2026-06-18 · A · [Build a Speaker-Aware Meeting Intelligence Pipeline with Audio Diarization](../sources/openai-cookbook/2026-06-18-build-a-speaker-aware-meeting-intelligence-pipeline-with-audio-diariza.txt) · OpenAI Cookbook
-- 2026-06-18 · C · [Trigger a Workspace Agent from the API](../sources/openai-cookbook/2026-06-18-trigger-a-workspace-agent-from-the-api.txt) · OpenAI Cookbook
+- 2026-06-18 · B · [Trigger a Workspace Agent from the API](../sources/openai-cookbook/2026-06-18-trigger-a-workspace-agent-from-the-api.txt) · OpenAI Cookbook
 - 2026-06-15 · A · [Building a 100x Cheaper Trace Judge with Fireworks](../sources/langchain/2026-06-15-building-a-100x-cheaper-trace-judge-with-fireworks.txt) · LangChain
 - 2026-06-15 · B · [How LangChain Made Coding Agent Spend Predictable](../sources/langchain/2026-06-15-how-langchain-made-coding-agent-spend-predictable.txt) · LangChain
 - 2026-06-11 · B · [How Benchling builds agents when the smartest AI isn't smart enough](../sources/langchain/2026-06-11-how-benchling-builds-agents-when-the-smartest-ai-isn-t-smart-enough.txt) · LangChain
 - 2026-06-10 · B · [Full Text Search in SmithDB: Designing an Inverted Index for Object Storage](../sources/langchain/2026-06-10-full-text-search-in-smithdb-designing-an-inverted-index-for-object-sto.txt) · LangChain
 - 2026-06-05 · C · [Give your agent its own computer](../sources/langchain/2026-06-05-give-your-agent-its-own-computer.txt) · LangChain
-- 2026-06-05 · A · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../sources/openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook
+- 2026-06-05 · B · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../sources/openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook
 - 2026-06-04 · B · [Fault Tolerance in LangGraph: Retries, Timeouts and Error Handlers](../sources/langchain/2026-06-04-fault-tolerance-in-langgraph-retries-timeouts-and-error-handlers.txt) · LangChain
 - 2026-06-01 · A · [How Rippling built production AI in 6 months with Deep Agents and LangSmith](../sources/langchain/2026-06-01-how-rippling-built-production-ai-in-6-months-with-deep-agents-and-lang.txt) · LangChain
 - 2026-05-27 · C · [Fixing agent failures in production: Interrupt 2026 recap | LangChain Newsletter](../sources/langchain/2026-05-27-fixing-agent-failures-in-production-interrupt-2026-recap-langchain-new.txt) · LangChain

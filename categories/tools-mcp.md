@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-216 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+214 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -30,15 +30,13 @@
 - 2026-08-26 · C · [Meet Connery: An Open-Source Plugin Infrastructure for OpenGPTs and LLM apps](../sources/langchain/2026-08-26-meet-connery-an-open-source-plugin-infrastructure-for-opengpts-and-llm.txt) · LangChain
 - 2026-08-26 · B · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain
 - 2026-08-17 · B · [AgentCore Payments middleware for LangChain agents](../sources/langchain/2026-08-17-agentcore-payments-middleware-for-langchain-agents.txt) · LangChain
-- 2026-08-13 · A · [Controlled Agentic Commerce with AgentCore Payments](../sources/openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments.txt) · OpenAI Cookbook
+- 2026-08-13 · B · [Controlled Agentic Commerce with AgentCore Payments](../sources/openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments.txt) · OpenAI Cookbook
 - 2026-08-11 · A · [Building monday.com Sidekick: why capable agents need more than just tools](../sources/langchain/2026-08-11-building-monday-com-sidekick-why-capable-agents-need-more-than-just-to.txt) · LangChain
-- 2026-08-05 · A · [Combining security scanners with the Agents SDK](../sources/openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook
 - 2026-08-03 · B · [How Stripe Built Kai on Deep Agents in 1 Week](../sources/langchain/2026-08-03-how-stripe-built-kai-on-deep-agents-in-1-week.txt) · LangChain
 - 2026-07-23 · A · [AML Analysis with the Agents SDK on Amazon Bedrock](../sources/openai-cookbook/2026-07-23-aml-analysis-with-the-agents-sdk-on-amazon-bedrock.txt) · OpenAI Cookbook
 - 2026-07-21 · A · [How Apollo Uses Deep Agents and LangSmith for GTM AI](../sources/langchain/2026-07-21-how-apollo-uses-deep-agents-and-langsmith-for-gtm-ai.txt) · LangChain
 - 2026-07-16 · B · [Enabling Long-Term Agent Memory with Oracle AI Agent Memory](../sources/openai-cookbook/2026-07-16-enabling-long-term-agent-memory-with-oracle-ai-agent-memory.txt) · OpenAI Cookbook
 - 2026-06-30 · A · [How Deep Agents Run Untrusted Code Without a Sandbox](../sources/langchain/2026-06-30-how-deep-agents-run-untrusted-code-without-a-sandbox.txt) · LangChain
-- 2026-06-18 · C · [Trigger a Workspace Agent from the API](../sources/openai-cookbook/2026-06-18-trigger-a-workspace-agent-from-the-api.txt) · OpenAI Cookbook
 - 2026-06-16 · B · [Three Ways Codex Can Use a Computer](../sources/jxnl/2026-06-16-three-ways-codex-can-use-a-computer.txt) · Jason Liu
 - 2026-06-10 · B · [The Missing Link Between Agents and Applications](../sources/langchain/2026-06-10-the-missing-link-between-agents-and-applications.txt) · LangChain
 - 2026-05-31 · B · [Getting Started with OpenAI Models on Amazon Bedrock](../sources/openai-cookbook/2026-05-31-getting-started-with-openai-models-on-amazon-bedrock.txt) · OpenAI Cookbook

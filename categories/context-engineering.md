@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-263 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+264 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -78,6 +78,7 @@
 - 2026-06-25 · B · [Why the Best AI Agents Are Simple: Sierra’s Zack Reneau-Wedeen on the Max Agency Podcast](../sources/langchain/2026-06-25-why-the-best-ai-agents-are-simple-sierra-s-zack-reneau-wedeen-on-the-m.txt) · LangChain
 - 2026-06-24 · B · [How to Build Memory into AI Agents](../sources/langchain/2026-06-24-how-to-build-memory-into-ai-agents.txt) · LangChain
 - 2026-06-21 · A · [Patterns for Building Cybersecurity Evals](../sources/eugeneyan/2026-06-21-patterns-for-building-cybersecurity-evals.txt) · Eugene Yan
+- 2026-06-18 · A · [Build a Speaker-Aware Meeting Intelligence Pipeline with Audio Diarization](../sources/openai-cookbook/2026-06-18-build-a-speaker-aware-meeting-intelligence-pipeline-with-audio-diariza.txt) · OpenAI Cookbook
 - 2026-06-16 · C · [Why Fleet Has General Purpose Chat and Specialized Agents](../sources/langchain/2026-06-16-why-fleet-has-general-purpose-chat-and-specialized-agents.txt) · LangChain
 - 2026-06-12 · B · [How Box AI built enterprise content agents with Deep Agents](../sources/langchain/2026-06-12-how-box-ai-built-enterprise-content-agents-with-deep-agents.txt) · LangChain
 - 2026-06-03 · B · [How to Build a Custom Agent Harness](../sources/langchain/2026-06-03-how-to-build-a-custom-agent-harness.txt) · LangChain
