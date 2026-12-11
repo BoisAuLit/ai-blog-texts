@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-162 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+161 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -152,7 +152,6 @@
 - undated · B · [How to use the moderation API](../sources/openai-cookbook/undated-how-to-use-the-moderation-api.txt) · OpenAI Cookbook
 - undated · B · [Leveraging model distillation to fine-tune a model](../sources/openai-cookbook/undated-leveraging-model-distillation-to-fine-tune-a-model.txt) · OpenAI Cookbook
 - undated · B · [MCP-Powered Agentic Voice Framework](../sources/openai-cookbook/undated-mcp-powered-agentic-voice-framework.txt) · OpenAI Cookbook
-- undated · C · [OpenAI API Monitoring with Weights & Biases Weave](../sources/openai-cookbook/undated-openai-api-monitoring-with-weights-biases-weave.txt) · OpenAI Cookbook
 - undated · B · [Optimizing Retrieval-Augmented Generation using GPT-4o Vision Modality](../sources/openai-cookbook/undated-optimizing-retrieval-augmented-generation-using-gpt-4o-vision-modality.txt) · OpenAI Cookbook
 - undated · B · [Parallel Agents with the OpenAI Agents SDK](../sources/openai-cookbook/undated-parallel-agents-with-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - undated · B · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook

@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-359 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+358 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -356,8 +356,7 @@
 - undated · B · [Realtime Prompting Guide](../sources/openai-cookbook/undated-realtime-prompting-guide.txt) · OpenAI Cookbook
 - undated · B · [Structured Outputs for Multi-Agent Systems](../sources/openai-cookbook/undated-structured-outputs-for-multi-agent-systems.txt) · OpenAI Cookbook
 - undated · B · [Techniques to improve reliability](../sources/openai-cookbook/undated-techniques-to-improve-reliability.txt) · OpenAI Cookbook
-- undated · C · [Unit test writing using a multi-step prompt with legacy Completions](../sources/openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt-with-legacy-completions.txt) · OpenAI Cookbook
 - undated · B · [Unit test writing using a multi-step prompt](../sources/openai-cookbook/undated-unit-test-writing-using-a-multi-step-prompt.txt) · OpenAI Cookbook
 - undated · A · [Using PLANS.md for multi-hour problem solving](../sources/openai-cookbook/undated-using-plans-md-for-multi-hour-problem-solving.txt) · OpenAI Cookbook
 - undated · B · [Using reasoning for routine generation](../sources/openai-cookbook/undated-using-reasoning-for-routine-generation.txt) · OpenAI Cookbook
-- undated · A · [Using tool required for customer service](../sources/openai-cookbook/undated-using-tool-required-for-customer-service.txt) · OpenAI Cookbook
+- undated · B · [Using tool required for customer service](../sources/openai-cookbook/undated-using-tool-required-for-customer-service.txt) · OpenAI Cookbook
