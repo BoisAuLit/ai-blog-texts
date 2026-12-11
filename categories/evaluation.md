@@ -463,7 +463,7 @@
 - undated · B · [Prompt Migration Guide](../sources/openai-cookbook/undated-prompt-migration-guide.txt) · OpenAI Cookbook
 - undated · B · [Question answering using embeddings-based search](../sources/openai-cookbook/undated-question-answering-using-embeddings-based-search.txt) · OpenAI Cookbook
 - undated · B · [Reinforcement Fine-Tuning for Conversational Reasoning with the OpenAI API](../sources/openai-cookbook/undated-reinforcement-fine-tuning-for-conversational-reasoning-with-the-openai.txt) · OpenAI Cookbook
-- undated · A · [Robust question answering with Chroma and OpenAI](../sources/openai-cookbook/undated-robust-question-answering-with-chroma-and-openai.txt) · OpenAI Cookbook
+- undated · B · [Robust question answering with Chroma and OpenAI](../sources/openai-cookbook/undated-robust-question-answering-with-chroma-and-openai.txt) · OpenAI Cookbook
 - undated · A · [Selecting a Model Based on Stripe Conversion – A Practical Eval for Startups](../sources/openai-cookbook/undated-selecting-a-model-based-on-stripe-conversion-a-practical-eval-for-star.txt) · OpenAI Cookbook
 - undated · A · [Self-Evolving Agents - A Cookbook for Autonomous Agent Retraining](../sources/openai-cookbook/undated-self-evolving-agents-a-cookbook-for-autonomous-agent-retraining.txt) · OpenAI Cookbook
 - undated · B · [Synthetic data generation (Part 1)](../sources/openai-cookbook/undated-synthetic-data-generation-part-1.txt) · OpenAI Cookbook

@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-285 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+284 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -208,7 +208,7 @@
 - undated · B · [Embedding texts that are longer than the model's maximum context length](../sources/openai-cookbook/undated-embedding-texts-that-are-longer-than-the-model-s-maximum-context-lengt.txt) · OpenAI Cookbook
 - undated · B · [Embedding Wikipedia articles for search](../sources/openai-cookbook/undated-embedding-wikipedia-articles-for-search.txt) · OpenAI Cookbook
 - undated · B · [Evaluate RAG with LlamaIndex](../sources/openai-cookbook/undated-evaluate-rag-with-llamaindex.txt) · OpenAI Cookbook
-- undated · B · [Filtered search with Milvus and OpenAI](../sources/openai-cookbook/undated-filtered-search-with-milvus-and-openai.txt) · OpenAI Cookbook
+- undated · C · [Filtered search with Milvus and OpenAI](../sources/openai-cookbook/undated-filtered-search-with-milvus-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Filtered Search with Zilliz and OpenAI](../sources/openai-cookbook/undated-filtered-search-with-zilliz-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Financial document analysis with LlamaIndex](../sources/openai-cookbook/undated-financial-document-analysis-with-llamaindex.txt) · OpenAI Cookbook
 - undated · C · [Fine-Tuned Q&A - collect data](../sources/openai-cookbook/undated-fine-tuned-q-a-collect-data.txt) · OpenAI Cookbook
@@ -217,7 +217,7 @@
 - undated · B · [Fine-Tuning for retrieval augmented generation (RAG) with Qdrant](../sources/openai-cookbook/undated-fine-tuning-for-retrieval-augmented-generation-rag-with-qdrant.txt) · OpenAI Cookbook
 - undated · B · [GCP BigQuery Vector Search with GCP Functions and GPT Actions in ChatGPT](../sources/openai-cookbook/undated-gcp-bigquery-vector-search-with-gcp-functions-and-gpt-actions-in-chatg.txt) · OpenAI Cookbook
 - undated · C · [Get embeddings from dataset](../sources/openai-cookbook/undated-get-embeddings-from-dataset.txt) · OpenAI Cookbook
-- undated · B · [Getting started with Milvus and OpenAI](../sources/openai-cookbook/undated-getting-started-with-milvus-and-openai.txt) · OpenAI Cookbook
+- undated · C · [Getting started with Milvus and OpenAI](../sources/openai-cookbook/undated-getting-started-with-milvus-and-openai.txt) · OpenAI Cookbook
 - undated · C · [Getting Started with Zilliz and OpenAI](../sources/openai-cookbook/undated-getting-started-with-zilliz-and-openai.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Sharepoint (Return Docs)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-docs.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Sharepoint (Return Text)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-text.txt) · OpenAI Cookbook
@@ -227,13 +227,12 @@
 - undated · B · [How to use functions with a knowledge base](../sources/openai-cookbook/undated-how-to-use-functions-with-a-knowledge-base.txt) · OpenAI Cookbook
 - undated · B · [Image Understanding with RAG](../sources/openai-cookbook/undated-image-understanding-with-rag.txt) · OpenAI Cookbook
 - undated · C · [Kusto as a vector database for embeddings](../sources/openai-cookbook/undated-kusto-as-a-vector-database-for-embeddings.txt) · OpenAI Cookbook
-- undated · C · [Kusto as a vector database](../sources/openai-cookbook/undated-kusto-as-a-vector-database.txt) · OpenAI Cookbook
 - undated · C · [Long document content extraction](../sources/openai-cookbook/undated-long-document-content-extraction.txt) · OpenAI Cookbook
 - undated · B · [MCP-Powered Agentic Voice Framework](../sources/openai-cookbook/undated-mcp-powered-agentic-voice-framework.txt) · OpenAI Cookbook
 - undated · C · [Multi-Tool Orchestration with RAG approach using OpenAI's Responses API](../sources/openai-cookbook/undated-multi-tool-orchestration-with-rag-approach-using-openai-s-responses-ap.txt) · OpenAI Cookbook
 - undated · C · [Neon as a vector database](../sources/openai-cookbook/undated-neon-as-a-vector-database.txt) · OpenAI Cookbook
 - undated · B · [Optimizing Retrieval-Augmented Generation using GPT-4o Vision Modality](../sources/openai-cookbook/undated-optimizing-retrieval-augmented-generation-using-gpt-4o-vision-modality.txt) · OpenAI Cookbook
-- undated · B · [Philosophy with vector embeddings, OpenAI and Cassandra / Astra DB](../sources/openai-cookbook/undated-philosophy-with-vector-embeddings-openai-and-cassandra-astra-db-1468.txt) · OpenAI Cookbook
+- undated · C · [Philosophy with vector embeddings, OpenAI and Cassandra / Astra DB](../sources/openai-cookbook/undated-philosophy-with-vector-embeddings-openai-and-cassandra-astra-db-1468.txt) · OpenAI Cookbook
 - undated · C · [Philosophy with vector embeddings, OpenAI and Cassandra / Astra DB](../sources/openai-cookbook/undated-philosophy-with-vector-embeddings-openai-and-cassandra-astra-db.txt) · OpenAI Cookbook
 - undated · C · [Pinecone Vector Database and Retool Workflow with GPT Actions](../sources/openai-cookbook/undated-pinecone-vector-database-and-retool-workflow-with-gpt-actions.txt) · OpenAI Cookbook
 - undated · B · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
@@ -250,13 +249,13 @@
 - undated · C · [Redis vectors as JSON with OpenAI](../sources/openai-cookbook/undated-redis-vectors-as-json-with-openai.txt) · OpenAI Cookbook
 - undated · B · [Redis](../sources/openai-cookbook/undated-redis.txt) · OpenAI Cookbook
 - undated · B · [Retrieval augmentation for GPT-4 using Pinecone](../sources/openai-cookbook/undated-retrieval-augmentation-for-gpt-4-using-pinecone.txt) · OpenAI Cookbook
-- undated · B · [Retrieval augmented generation using Elasticsearch and OpenAI](../sources/openai-cookbook/undated-retrieval-augmented-generation-using-elasticsearch-and-openai.txt) · OpenAI Cookbook
+- undated · C · [Retrieval augmented generation using Elasticsearch and OpenAI](../sources/openai-cookbook/undated-retrieval-augmented-generation-using-elasticsearch-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Retrieval augmented generative question answering with Pinecone](../sources/openai-cookbook/undated-retrieval-augmented-generative-question-answering-with-pinecone.txt) · OpenAI Cookbook
-- undated · A · [Robust question answering with Chroma and OpenAI](../sources/openai-cookbook/undated-robust-question-answering-with-chroma-and-openai.txt) · OpenAI Cookbook
+- undated · B · [Robust question answering with Chroma and OpenAI](../sources/openai-cookbook/undated-robust-question-answering-with-chroma-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Running hybrid VSS queries with Redis and OpenAI](../sources/openai-cookbook/undated-running-hybrid-vss-queries-with-redis-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Search reranking with cross-encoders](../sources/openai-cookbook/undated-search-reranking-with-cross-encoders.txt) · OpenAI Cookbook
-- undated · B · [Semantic search using Elasticsearch and OpenAI](../sources/openai-cookbook/undated-semantic-search-using-elasticsearch-and-openai.txt) · OpenAI Cookbook
-- undated · B · [Semantic search using MongoDB Atlas Vector Search and OpenAI](../sources/openai-cookbook/undated-semantic-search-using-mongodb-atlas-vector-search-and-openai.txt) · OpenAI Cookbook
+- undated · C · [Semantic search using Elasticsearch and OpenAI](../sources/openai-cookbook/undated-semantic-search-using-elasticsearch-and-openai.txt) · OpenAI Cookbook
+- undated · C · [Semantic search using MongoDB Atlas Vector Search and OpenAI](../sources/openai-cookbook/undated-semantic-search-using-mongodb-atlas-vector-search-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Semantic search using Supabase Vector](../sources/openai-cookbook/undated-semantic-search-using-supabase-vector.txt) · OpenAI Cookbook
 - undated · B · [Semantic search with Pinecone and OpenAI](../sources/openai-cookbook/undated-semantic-search-with-pinecone-and-openai.txt) · OpenAI Cookbook
 - undated · B · [Semantic search with SingleStoreDB](../sources/openai-cookbook/undated-semantic-search-with-singlestoredb.txt) · OpenAI Cookbook
@@ -265,7 +264,7 @@
 - undated · C · [Typesense](../sources/openai-cookbook/undated-typesense.txt) · OpenAI Cookbook
 - undated · C · [Use cases for embeddings](../sources/openai-cookbook/undated-use-cases-for-embeddings.txt) · OpenAI Cookbook
 - undated · C · [Using AnalyticDB as a vector database for OpenAI embeddings](../sources/openai-cookbook/undated-using-analyticdb-as-a-vector-database-for-openai-embeddings.txt) · OpenAI Cookbook
-- undated · B · [Using Chroma for embeddings search](../sources/openai-cookbook/undated-using-chroma-for-embeddings-search.txt) · OpenAI Cookbook
+- undated · C · [Using Chroma for embeddings search](../sources/openai-cookbook/undated-using-chroma-for-embeddings-search.txt) · OpenAI Cookbook
 - undated · C · [Using GPT4o mini to tag and caption images](../sources/openai-cookbook/undated-using-gpt4o-mini-to-tag-and-caption-images.txt) · OpenAI Cookbook
 - undated · C · [Using Hologres as a vector database for OpenAI embeddings](../sources/openai-cookbook/undated-using-hologres-as-a-vector-database-for-openai-embeddings.txt) · OpenAI Cookbook
 - undated · C · [Using MyScale as a vector database for OpenAI embeddings](../sources/openai-cookbook/undated-using-myscale-as-a-vector-database-for-openai-embeddings.txt) · OpenAI Cookbook
@@ -282,7 +281,7 @@
 - undated · C · [Using Weaviate with generative OpenAI module for generative search](../sources/openai-cookbook/undated-using-weaviate-with-generative-openai-module-for-generative-search.txt) · OpenAI Cookbook
 - undated · B · [Using Weaviate with OpenAI vectorize module for embeddings search](../sources/openai-cookbook/undated-using-weaviate-with-openai-vectorize-module-for-embeddings-search.txt) · OpenAI Cookbook
 - undated · B · [Using Weaviate with OpenAI vectorize module for hybrid search](../sources/openai-cookbook/undated-using-weaviate-with-openai-vectorize-module-for-hybrid-search.txt) · OpenAI Cookbook
-- undated · B · [Vector similarity search using Neon Postgres](../sources/openai-cookbook/undated-vector-similarity-search-using-neon-postgres.txt) · OpenAI Cookbook
+- undated · C · [Vector similarity search using Neon Postgres](../sources/openai-cookbook/undated-vector-similarity-search-using-neon-postgres.txt) · OpenAI Cookbook
 - undated · C · [Visualizing embeddings in 3D](../sources/openai-cookbook/undated-visualizing-embeddings-in-3d.txt) · OpenAI Cookbook
 - undated · C · [Visualizing the embeddings in 2D](../sources/openai-cookbook/undated-visualizing-the-embeddings-in-2d.txt) · OpenAI Cookbook
 - undated · C · [Weaviate <> OpenAI](../sources/openai-cookbook/undated-weaviate-openai.txt) · OpenAI Cookbook
