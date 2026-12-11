@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-273 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+271 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -223,9 +223,7 @@
 - 2024-01-23 · B · [LangGraph: Multi-Agent Workflows](../sources/langchain/2024-01-23-langgraph-multi-agent-workflows.txt) · LangChain
 - 2023-11-30 · B · [Deconstructing RAG](../sources/langchain/2023-11-30-deconstructing-rag.txt) · LangChain
 - 2023-11-29 · B · [Adding Long Term Memory to OpenGPTs](../sources/langchain/2023-11-29-adding-long-term-memory-to-opengpts.txt) · LangChain
-- 2023-11-21 · C · [Introducing Dream – an AI no-code tool to build fully functional web apps and components with natural language](../sources/langchain/2023-11-21-introducing-dream-an-ai-no-code-tool-to-build-fully-functional-web-app.txt) · LangChain
-- 2023-11-14 · B · [Query Construction](../sources/langchain/2023-11-14-query-construction.txt) · LangChain
-- 2023-11-08 · A · [♠️ SPADE: Automatically Digging up Evals based on Prompt Refinements](../sources/langchain/2023-11-08-spade-automatically-digging-up-evals-based-on-prompt-refinements.txt) · LangChain
+- 2023-11-21 · B · [Introducing Dream – an AI no-code tool to build fully functional web apps and components with natural language](../sources/langchain/2023-11-21-introducing-dream-an-ai-no-code-tool-to-build-fully-functional-web-app.txt) · LangChain
 - 2023-10-24 · B · [Query Transformations](../sources/langchain/2023-10-24-query-transformations.txt) · LangChain
 - 2023-10-20 · A · [Multi-Vector Retriever for RAG on tables, text, and images](../sources/langchain/2023-10-20-multi-vector-retriever-for-rag-on-tables-text-and-images.txt) · LangChain
 - 2023-10-19 · B · [Constructing knowledge graphs from text using OpenAI functions: Leveraging knowledge graphs to power LangChain Applications](../sources/langchain/2023-10-19-constructing-knowledge-graphs-from-text-using-openai-functions-leverag.txt) · LangChain

@@ -367,11 +367,11 @@
 - 2023-12-13 · B · [Benchmarking RAG on tables](../sources/langchain/2023-12-13-benchmarking-rag-on-tables.txt) · LangChain
 - 2023-12-06 · B · [Multi-modal RAG on slide decks](../sources/langchain/2023-12-06-multi-modal-rag-on-slide-decks.txt) · LangChain
 - 2023-12-05 · B · [Extraction Benchmarking](../sources/langchain/2023-12-05-extraction-benchmarking.txt) · LangChain
-- 2023-11-22 · A · [Sharing LangSmith Benchmarks](../sources/langchain/2023-11-22-sharing-langsmith-benchmarks.txt) · LangChain
+- 2023-11-22 · B · [Sharing LangSmith Benchmarks](../sources/langchain/2023-11-22-sharing-langsmith-benchmarks.txt) · LangChain
 - 2023-11-08 · A · [♠️ SPADE: Automatically Digging up Evals based on Prompt Refinements](../sources/langchain/2023-11-08-spade-automatically-digging-up-evals-based-on-prompt-refinements.txt) · LangChain
 - 2023-11-05 · A · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../sources/eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan
 - 2023-11-02 · C · [Embeddings Drive the Quality of RAG: Voyage AI in Chat LangChain](../sources/langchain/2023-11-02-embeddings-drive-the-quality-of-rag-voyage-ai-in-chat-langchain.txt) · LangChain
-- 2023-10-26 · C · [Announcing Data Annotation Queues](../sources/langchain/2023-10-26-announcing-data-annotation-queues.txt) · LangChain
+- 2023-10-26 · B · [Announcing Data Annotation Queues](../sources/langchain/2023-10-26-announcing-data-annotation-queues.txt) · LangChain
 - 2023-10-25 · A · [Adversarial Attacks on LLMs](../sources/lilianweng/2023-10-25-adversarial-attacks-on-llms.txt) · Lilian Weng
 - 2023-10-18 · C · [You.com x LangChain](../sources/langchain/2023-10-18-you-com-x-langchain.txt) · LangChain
 - 2023-10-17 · C · [Test Run Comparisons](../sources/langchain/2023-10-17-test-run-comparisons.txt) · LangChain

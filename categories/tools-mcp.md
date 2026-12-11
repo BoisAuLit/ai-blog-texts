@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-223 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+224 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -128,6 +128,7 @@
 - 2024-02-19 · B · [Supercharging If-Statements With Prompt Classification Using Ollama and LangChain](../sources/langchain/2024-02-19-supercharging-if-statements-with-prompt-classification-using-ollama-an.txt) · LangChain
 - 2024-01-25 · C · [How Mendable leverages LangSmith to debug Tools & Actions](../sources/langchain/2024-01-25-how-mendable-leverages-langsmith-to-debug-tools-actions.txt) · LangChain
 - 2023-12-20 · B · [Benchmarking Agent Tool Use](../sources/langchain/2023-12-20-benchmarking-agent-tool-use.txt) · LangChain
+- 2023-11-14 · B · [Query Construction](../sources/langchain/2023-11-14-query-construction.txt) · LangChain
 - 2023-11-09 · C · [Parallel Function Calling for Structured Data Extraction](../sources/langchain/2023-11-09-parallel-function-calling-for-structured-data-extraction.txt) · LangChain
 - 2023-10-04 · A · [Using a Knowledge Graph to implement a DevOps RAG application](../sources/langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
 - 2023-09-17 · A · [RAG is more than just embedding search](../sources/jxnl/2023-09-17-rag-is-more-than-just-embedding-search.txt) · Jason Liu

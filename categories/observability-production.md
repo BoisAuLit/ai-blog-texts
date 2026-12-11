@@ -260,8 +260,8 @@
 - 2024-02-08 · C · [LangChain Partners with CommandBar on their Copilot User Assistant](../sources/langchain/2024-02-08-langchain-partners-with-commandbar-on-their-copilot-user-assistant.txt) · LangChain
 - 2024-01-30 · B · [LangSmith's Latest Feature: Grouped Monitoring Charts](../sources/langchain/2024-01-30-langsmith-s-latest-feature-grouped-monitoring-charts.txt) · LangChain
 - 2024-01-25 · C · [How Mendable leverages LangSmith to debug Tools & Actions](../sources/langchain/2024-01-25-how-mendable-leverages-langsmith-to-debug-tools-actions.txt) · LangChain
-- 2023-11-22 · A · [Sharing LangSmith Benchmarks](../sources/langchain/2023-11-22-sharing-langsmith-benchmarks.txt) · LangChain
-- 2023-10-26 · C · [Announcing Data Annotation Queues](../sources/langchain/2023-10-26-announcing-data-annotation-queues.txt) · LangChain
+- 2023-11-08 · A · [♠️ SPADE: Automatically Digging up Evals based on Prompt Refinements](../sources/langchain/2023-11-08-spade-automatically-digging-up-evals-based-on-prompt-refinements.txt) · LangChain
+- 2023-10-26 · B · [Announcing Data Annotation Queues](../sources/langchain/2023-10-26-announcing-data-annotation-queues.txt) · LangChain
 - 2023-10-12 · C · [Introducing LangServe, the best way to deploy your LangChains](../sources/langchain/2023-10-12-introducing-langserve-the-best-way-to-deploy-your-langchains.txt) · LangChain
 - 2023-10-03 · B · [Handling PII data in LangChain](../sources/langchain/2023-10-03-handling-pii-data-in-langchain.txt) · LangChain
 - 2023-09-27 · A · [Building Chat LangChain](../sources/langchain/2023-09-27-building-chat-langchain.txt) · LangChain

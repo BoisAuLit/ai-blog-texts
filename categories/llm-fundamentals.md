@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-241 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+239 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -88,8 +88,6 @@
 - 2024-01-11 · C · [How To Debug Axolotl](../sources/hamel/2024-01-11-how-to-debug-axolotl.txt) · Hamel Husain
 - 2024-01-07 · B · [Language Modeling Reading List (to Start Your Paper Club)](../sources/eugeneyan/2024-01-07-language-modeling-reading-list-to-start-your-paper-club.txt) · Eugene Yan
 - 2023-12-05 · B · [Extraction Benchmarking](../sources/langchain/2023-12-05-extraction-benchmarking.txt) · LangChain
-- 2023-11-21 · B · [Introducing Tuna - A Tool for Rapidly Generating Synthetic Fine-Tuning Datasets](../sources/langchain/2023-11-21-introducing-tuna-a-tool-for-rapidly-generating-synthetic-fine-tuning-d.txt) · LangChain
-- 2023-11-09 · C · [Parallel Function Calling for Structured Data Extraction](../sources/langchain/2023-11-09-parallel-function-calling-for-structured-data-extraction.txt) · LangChain
 - 2023-11-05 · A · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../sources/eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan
 - 2023-10-25 · A · [Adversarial Attacks on LLMs](../sources/lilianweng/2023-10-25-adversarial-attacks-on-llms.txt) · Lilian Weng
 - 2023-10-18 · C · [The Prompt Landscape](../sources/langchain/2023-10-18-the-prompt-landscape.txt) · LangChain

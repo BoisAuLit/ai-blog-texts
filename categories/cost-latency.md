@@ -122,7 +122,7 @@
 - 2024-02-13 · B · [Plan-and-Execute Agents](../sources/langchain/2024-02-13-plan-and-execute-agents.txt) · LangChain
 - 2024-01-30 · B · [LangSmith's Latest Feature: Grouped Monitoring Charts](../sources/langchain/2024-01-30-langsmith-s-latest-feature-grouped-monitoring-charts.txt) · LangChain
 - 2023-12-19 · B · [How Rubric Labs and Graphite leveraged LLMs to create personalized videos at scale](../sources/langchain/2023-12-19-how-rubric-labs-and-graphite-leveraged-llms-to-create-personalized-vid.txt) · LangChain
-- 2023-11-22 · A · [Sharing LangSmith Benchmarks](../sources/langchain/2023-11-22-sharing-langsmith-benchmarks.txt) · LangChain
+- 2023-11-16 · B · ["Research Assistant": Exploring UXs Besides Chat](../sources/langchain/2023-11-16-research-assistant-exploring-uxs-besides-chat.txt) · LangChain
 - 2023-10-15 · A · [Reflections on AI Engineer Summit 2023](../sources/eugeneyan/2023-10-15-reflections-on-ai-engineer-summit-2023.txt) · Eugene Yan
 - 2023-10-12 · C · [Introducing LangServe, the best way to deploy your LangChains](../sources/langchain/2023-10-12-introducing-langserve-the-best-way-to-deploy-your-langchains.txt) · LangChain
 - 2023-10-10 · A · [Fine-tuning ChatGPT: Surpassing GPT-4 Summarization Performance–A 63% Cost Reduction and 11x Speed Enhancement using Synthetic Data and LangSmith](../sources/langchain/2023-10-10-fine-tuning-chatgpt-surpassing-gpt-4-summarization-performance-a-63-co.txt) · LangChain

@@ -1,6 +1,6 @@
 # Other（其他）
 
-384 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+386 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -242,6 +242,8 @@
 - 2024-01-08 · C · [Learning to Learn](../sources/jxnl/2024-01-08-learning-to-learn.txt) · Jason Liu
 - 2023-12-31 · C · [2023 Year in Review](../sources/eugeneyan/2023-12-31-2023-year-in-review.txt) · Eugene Yan
 - 2023-12-12 · C · [Towards LangChain 0.1: LangChain-Core and LangChain-Community](../sources/langchain/2023-12-12-towards-langchain-0-1-langchain-core-and-langchain-community.txt) · LangChain
+- 2023-11-28 · C · [LLMs accelerate Adyen's support team through smart-ticket routing and support agent copilot](../sources/langchain/2023-11-28-llms-accelerate-adyen-s-support-team-through-smart-ticket-routing-and.txt) · LangChain
+- 2023-11-21 · C · [Introducing Tuna - A Tool for Rapidly Generating Synthetic Fine-Tuning Datasets](../sources/langchain/2023-11-21-introducing-tuna-a-tool-for-rapidly-generating-synthetic-fine-tuning-d.txt) · LangChain
 - 2023-11-15 · C · [LangChain Expands Collaboration with Microsoft](../sources/langchain/2023-11-15-langchain-expands-collaboration-with-microsoft.txt) · LangChain
 - 2023-11-14 · C · [Morningstar Intelligence Engine puts personalized investment insights at analysts' fingertips](../sources/langchain/2023-11-14-morningstar-intelligence-engine-puts-personalized-investment-insights.txt) · LangChain
 - 2023-11-02 · C · [AI Engineer Keynote: Pydantic is all you need](../sources/jxnl/2023-11-02-ai-engineer-keynote-pydantic-is-all-you-need.txt) · Jason Liu

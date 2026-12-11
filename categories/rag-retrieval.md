@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-297 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+294 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -137,11 +137,8 @@
 - 2023-12-05 · C · [Transforming Mortgage Ops with LangChain & LangSmith](../sources/langchain/2023-12-05-transforming-mortgage-ops-with-langchain-langsmith.txt) · LangChain
 - 2023-11-30 · B · [Deconstructing RAG](../sources/langchain/2023-11-30-deconstructing-rag.txt) · LangChain
 - 2023-11-29 · B · [Adding Long Term Memory to OpenGPTs](../sources/langchain/2023-11-29-adding-long-term-memory-to-opengpts.txt) · LangChain
-- 2023-11-28 · C · [LLMs accelerate Adyen's support team through smart-ticket routing and support agent copilot](../sources/langchain/2023-11-28-llms-accelerate-adyen-s-support-team-through-smart-ticket-routing-and.txt) · LangChain
-- 2023-11-22 · A · [Sharing LangSmith Benchmarks](../sources/langchain/2023-11-22-sharing-langsmith-benchmarks.txt) · LangChain
-- 2023-11-21 · C · [Introducing Dream – an AI no-code tool to build fully functional web apps and components with natural language](../sources/langchain/2023-11-21-introducing-dream-an-ai-no-code-tool-to-build-fully-functional-web-app.txt) · LangChain
-- 2023-11-21 · B · [Introducing Tuna - A Tool for Rapidly Generating Synthetic Fine-Tuning Datasets](../sources/langchain/2023-11-21-introducing-tuna-a-tool-for-rapidly-generating-synthetic-fine-tuning-d.txt) · LangChain
-- 2023-11-16 · C · ["Research Assistant": Exploring UXs Besides Chat](../sources/langchain/2023-11-16-research-assistant-exploring-uxs-besides-chat.txt) · LangChain
+- 2023-11-22 · B · [Sharing LangSmith Benchmarks](../sources/langchain/2023-11-22-sharing-langsmith-benchmarks.txt) · LangChain
+- 2023-11-21 · B · [Introducing Dream – an AI no-code tool to build fully functional web apps and components with natural language](../sources/langchain/2023-11-21-introducing-dream-an-ai-no-code-tool-to-build-fully-functional-web-app.txt) · LangChain
 - 2023-11-14 · B · [Query Construction](../sources/langchain/2023-11-14-query-construction.txt) · LangChain
 - 2023-11-07 · B · [Implementing advanced RAG strategies with Neo4j](../sources/langchain/2023-11-07-implementing-advanced-rag-strategies-with-neo4j.txt) · LangChain
 - 2023-11-02 · C · [Embeddings Drive the Quality of RAG: Voyage AI in Chat LangChain](../sources/langchain/2023-11-02-embeddings-drive-the-quality-of-rag-voyage-ai-in-chat-langchain.txt) · LangChain

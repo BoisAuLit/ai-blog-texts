@@ -314,7 +314,7 @@
 - 2023-12-20 · B · [Benchmarking Agent Tool Use](../sources/langchain/2023-12-20-benchmarking-agent-tool-use.txt) · LangChain
 - 2023-12-19 · B · [How Rubric Labs and Graphite leveraged LLMs to create personalized videos at scale](../sources/langchain/2023-12-19-how-rubric-labs-and-graphite-leveraged-llms-to-create-personalized-vid.txt) · LangChain
 - 2023-11-29 · B · [Adding Long Term Memory to OpenGPTs](../sources/langchain/2023-11-29-adding-long-term-memory-to-opengpts.txt) · LangChain
-- 2023-11-16 · C · ["Research Assistant": Exploring UXs Besides Chat](../sources/langchain/2023-11-16-research-assistant-exploring-uxs-besides-chat.txt) · LangChain
+- 2023-11-16 · B · ["Research Assistant": Exploring UXs Besides Chat](../sources/langchain/2023-11-16-research-assistant-exploring-uxs-besides-chat.txt) · LangChain
 - 2023-10-04 · A · [Using a Knowledge Graph to implement a DevOps RAG application](../sources/langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
 - 2023-10-04 · A · [Building (and Breaking) WebLangChain](../sources/langchain/2023-10-04-building-and-breaking-weblangchain.txt) · LangChain
 - 2023-09-17 · A · [RAG is more than just embedding search](../sources/jxnl/2023-09-17-rag-is-more-than-just-embedding-search.txt) · Jason Liu
