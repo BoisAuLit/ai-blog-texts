@@ -108,7 +108,7 @@
 - 2025-01-06 · B · [I Used AI Agents to Add 50+ Cross-Links to My Blog (And You Can Too)](../sources/jxnl/2025-01-06-i-used-ai-agents-to-add-50-cross-links-to-my-blog-and-you-can-too.txt) · Jason Liu
 - 2025-01-01 · C · [Prompt Template Resource System Specification](../sources/jxnl/2025-01-01-prompt-template-resource-system-specification.txt) · Jason Liu
 - 2024-10-15 · A · [Effective Communication in AI Engineering: Moving Beyond Vague Updates](../sources/jxnl/2024-10-15-effective-communication-in-ai-engineering-moving-beyond-vague-updates.txt) · Jason Liu
-- 2024-10-08 · A · [Unify Launches Agents for Account Qualification using LangGraph and LangSmith](../sources/langchain/2024-10-08-unify-launches-agents-for-account-qualification-using-langgraph-and-la.txt) · LangChain
+- 2024-10-08 · B · [Unify Launches Agents for Account Qualification using LangGraph and LangSmith](../sources/langchain/2024-10-08-unify-launches-agents-for-account-qualification-using-langgraph-and-la.txt) · LangChain
 - 2024-09-19 · A · [Introducing Contextual Retrieval](../sources/anthropic/2024-09-19-introducing-contextual-retrieval.txt) · Anthropic Engineering
 - 2024-09-04 · C · [How Paradigm runs and monitors thousands of agents in parallel with LangChain and LangSmith](../sources/langchain/2024-09-04-how-paradigm-runs-and-monitors-thousands-of-agents-in-parallel-with-la.txt) · LangChain
 - 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../sources/eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan

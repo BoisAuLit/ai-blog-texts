@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-228 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+227 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -117,7 +117,6 @@
 - 2025-01-06 · A · [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](../sources/anthropic/2025-01-06-raising-the-bar-on-swe-bench-verified-with-claude-3-5-sonnet.txt) · Anthropic Engineering
 - 2025-01-01 · C · [Prompt Template Resource System Specification](../sources/jxnl/2025-01-01-prompt-template-resource-system-specification.txt) · Jason Liu
 - 2024-12-19 · S · [Building effective agents](../sources/anthropic/2024-12-19-building-effective-agents.txt) · Anthropic Engineering
-- 2024-11-11 · C · [Composio’s SWE agent advances open-source on SweBench with a 48.6% score using LangGraph and LangSmith](../sources/langchain/2024-11-11-composio-s-swe-agent-advances-open-source-on-swebench-with-a-48-6-scor.txt) · LangChain
 - 2024-08-21 · A · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu
 - 2024-07-24 · A · [Few-shot prompting to improve tool-calling performance](../sources/langchain/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.txt) · LangChain
 - 2024-07-18 · B · [Improving core tool interfaces and docs in LangChain](../sources/langchain/2024-07-18-improving-core-tool-interfaces-and-docs-in-langchain.txt) · LangChain

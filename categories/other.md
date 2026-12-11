@@ -1,6 +1,6 @@
 # Other（其他）
 
-375 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+378 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -197,10 +197,13 @@
 - 2024-10-31 · C · [Who am I?](../sources/jxnl/2024-10-31-who-am-i.txt) · Jason Liu
 - 2024-10-29 · C · [How to Lead AI Engineering Teams](../sources/jxnl/2024-10-29-how-to-lead-ai-engineering-teams.txt) · Jason Liu
 - 2024-10-04 · C · [Dear Future AI Consultant](../sources/jxnl/2024-10-04-dear-future-ai-consultant.txt) · Jason Liu
+- 2024-10-03 · C · [OpenRecovery: Transforming addiction recovery with LangGraph Platform](../sources/langchain/2024-10-03-openrecovery-transforming-addiction-recovery-with-langgraph-platform.txt) · LangChain
 - 2024-10-01 · C · [Content Creation Mastery: From Tweets to Long-Form](../sources/jxnl/2024-10-01-content-creation-mastery-from-tweets-to-long-form.txt) · Jason Liu
 - 2024-09-25 · C · [Introducing Assistant Editor for configuring agents in LangGraph Studio](../sources/langchain/2024-09-25-introducing-assistant-editor-for-configuring-agents-in-langgraph-studi.txt) · LangChain
 - 2024-09-21 · C · [Chasing Chase: Why I'll Never Trust Chase Bank Again, A Yuppie Nightmare](../sources/jxnl/2024-09-21-chasing-chase-why-i-ll-never-trust-chase-bank-again-a-yuppie-nightmare.txt) · Jason Liu
+- 2024-09-16 · C · [Announcing LangChain v0.3](../sources/langchain/2024-09-16-announcing-langchain-v0-3.txt) · LangChain
 - 2024-09-13 · C · [Affective Consulting: Referrals](../sources/jxnl/2024-09-13-affective-consulting-referrals.txt) · Jason Liu
+- 2024-09-11 · C · [Build stateful conversational AI agents with LangGraph and assistant-ui](../sources/langchain/2024-09-11-build-stateful-conversational-ai-agents-with-langgraph-and-assistant-u.txt) · LangChain
 - 2024-09-07 · C · [Content Creation Mastery: 9 Strategies to 10x Your Impact](../sources/jxnl/2024-09-07-content-creation-mastery-9-strategies-to-10x-your-impact.txt) · Jason Liu
 - 2024-08-23 · C · [Best Tools for Indie Consultants](../sources/jxnl/2024-08-23-best-tools-for-indie-consultants.txt) · Jason Liu
 - 2024-08-14 · C · [LangChain Integration Docs: Find information faster with revamped pages & API references](../sources/langchain/2024-08-14-langchain-integration-docs-find-information-faster-with-revamped-pages.txt) · LangChain

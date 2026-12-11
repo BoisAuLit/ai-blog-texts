@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-468 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+467 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -318,8 +318,7 @@
 - 2024-10-27 · A · [AlignEval: Building an App to Make Evals Easy, Fun, and Automated](../sources/eugeneyan/2024-10-27-aligneval-building-an-app-to-make-evals-easy-fun-and-automated.txt) · Eugene Yan
 - 2024-10-26 · B · [FAQ on Improving RAG Applications](../sources/jxnl/2024-10-26-faq-on-improving-rag-applications.txt) · Jason Liu
 - 2024-10-15 · A · [Effective Communication in AI Engineering: Moving Beyond Vague Updates](../sources/jxnl/2024-10-15-effective-communication-in-ai-engineering-moving-beyond-vague-updates.txt) · Jason Liu
-- 2024-10-09 · A · [How Rexera’s AI agents drive quality control with LangGraph](../sources/langchain/2024-10-09-how-rexera-s-ai-agents-drive-quality-control-with-langgraph.txt) · LangChain
-- 2024-10-08 · A · [Unify Launches Agents for Account Qualification using LangGraph and LangSmith](../sources/langchain/2024-10-08-unify-launches-agents-for-account-qualification-using-langgraph-and-la.txt) · LangChain
+- 2024-10-09 · C · [How Rexera’s AI agents drive quality control with LangGraph](../sources/langchain/2024-10-09-how-rexera-s-ai-agents-drive-quality-control-with-langgraph.txt) · LangChain
 - 2024-09-25 · C · [How Tradestack launched their MVP in 6 weeks using LangGraph Cloud](../sources/langchain/2024-09-25-how-tradestack-launched-their-mvp-in-6-weeks-using-langgraph-cloud.txt) · LangChain
 - 2024-09-19 · A · [Introducing Contextual Retrieval](../sources/anthropic/2024-09-19-introducing-contextual-retrieval.txt) · Anthropic Engineering
 - 2024-08-21 · A · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu

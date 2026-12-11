@@ -236,8 +236,8 @@
 - 2024-11-03 · A · [39 Lessons on Building ML Systems, Scaling, Execution, and More](../sources/eugeneyan/2024-11-03-39-lessons-on-building-ml-systems-scaling-execution-and-more.txt) · Eugene Yan
 - 2024-10-31 · C · [LangGraph Platform in beta: New deployment options for scalable agent infrastructure](../sources/langchain/2024-10-31-langgraph-platform-in-beta-new-deployment-options-for-scalable-agent-i.txt) · LangChain
 - 2024-10-29 · S · [Using LLM-as-a-Judge For Evaluation: A Complete Guide](../sources/hamel/2024-10-29-using-llm-as-a-judge-for-evaluation-a-complete-guide.txt) · Hamel Husain
-- 2024-10-08 · A · [Unify Launches Agents for Account Qualification using LangGraph and LangSmith](../sources/langchain/2024-10-08-unify-launches-agents-for-account-qualification-using-langgraph-and-la.txt) · LangChain
-- 2024-10-03 · C · [OpenRecovery: Transforming addiction recovery with LangGraph Platform](../sources/langchain/2024-10-03-openrecovery-transforming-addiction-recovery-with-langgraph-platform.txt) · LangChain
+- 2024-10-26 · B · [Communication is all you need](../sources/langchain/2024-10-26-communication-is-all-you-need.txt) · LangChain
+- 2024-10-08 · B · [Unify Launches Agents for Account Qualification using LangGraph and LangSmith](../sources/langchain/2024-10-08-unify-launches-agents-for-account-qualification-using-langgraph-and-la.txt) · LangChain
 - 2024-09-04 · C · [How Paradigm runs and monitors thousands of agents in parallel with LangChain and LangSmith](../sources/langchain/2024-09-04-how-paradigm-runs-and-monitors-thousands-of-agents-in-parallel-with-la.txt) · LangChain
 - 2024-09-03 · C · [Build reliable agents in JavaScript with LangGraph.js v0.2: Now supporting Cloud and Studio](../sources/langchain/2024-09-03-build-reliable-agents-in-javascript-with-langgraph-js-v0-2-now-support.txt) · LangChain
 - 2024-08-19 · A · [The RAG Playbook](../sources/jxnl/2024-08-19-the-rag-playbook.txt) · Jason Liu

@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-385 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+381 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -276,21 +276,17 @@
 - 2024-12-10 · B · [Command: A new tool for building multi-agent architectures in LangGraph](../sources/langchain/2024-12-10-command-a-new-tool-for-building-multi-agent-architectures-in-langgraph.txt) · LangChain
 - 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
 - 2024-11-19 · C · [Agent Protocol: Interoperability for LLM agents](../sources/langchain/2024-11-19-agent-protocol-interoperability-for-llm-agents.txt) · LangChain
-- 2024-11-11 · C · [Composio’s SWE agent advances open-source on SweBench with a 48.6% score using LangGraph and LangSmith](../sources/langchain/2024-11-11-composio-s-swe-agent-advances-open-source-on-swebench-with-a-48-6-scor.txt) · LangChain
+- 2024-11-11 · B · [Composio’s SWE agent advances open-source on SweBench with a 48.6% score using LangGraph and LangSmith](../sources/langchain/2024-11-11-composio-s-swe-agent-advances-open-source-on-swebench-with-a-48-6-scor.txt) · LangChain
 - 2024-11-07 · A · [SCIPE - Systematic Chain Improvement and Problem Evaluation](../sources/langchain/2024-11-07-scipe-systematic-chain-improvement-and-problem-evaluation.txt) · LangChain
 - 2024-11-06 · C · [How Chaos Labs built a multi-agent system for resolution in prediction markets](../sources/langchain/2024-11-06-how-chaos-labs-built-a-multi-agent-system-for-resolution-in-prediction.txt) · LangChain
-- 2024-10-31 · C · [LangGraph Platform in beta: New deployment options for scalable agent infrastructure](../sources/langchain/2024-10-31-langgraph-platform-in-beta-new-deployment-options-for-scalable-agent-i.txt) · LangChain
-- 2024-10-26 · C · [Communication is all you need](../sources/langchain/2024-10-26-communication-is-all-you-need.txt) · LangChain
+- 2024-10-26 · B · [Communication is all you need](../sources/langchain/2024-10-26-communication-is-all-you-need.txt) · LangChain
 - 2024-10-19 · A · [Memory for agents](../sources/langchain/2024-10-19-memory-for-agents.txt) · LangChain
-- 2024-10-09 · A · [How Rexera’s AI agents drive quality control with LangGraph](../sources/langchain/2024-10-09-how-rexera-s-ai-agents-drive-quality-control-with-langgraph.txt) · LangChain
-- 2024-10-08 · A · [Unify Launches Agents for Account Qualification using LangGraph and LangSmith](../sources/langchain/2024-10-08-unify-launches-agents-for-account-qualification-using-langgraph-and-la.txt) · LangChain
+- 2024-10-09 · C · [How Rexera’s AI agents drive quality control with LangGraph](../sources/langchain/2024-10-09-how-rexera-s-ai-agents-drive-quality-control-with-langgraph.txt) · LangChain
+- 2024-10-08 · B · [Unify Launches Agents for Account Qualification using LangGraph and LangSmith](../sources/langchain/2024-10-08-unify-launches-agents-for-account-qualification-using-langgraph-and-la.txt) · LangChain
 - 2024-10-08 · B · [Launching Long-Term Memory Support in LangGraph](../sources/langchain/2024-10-08-launching-long-term-memory-support-in-langgraph.txt) · LangChain
-- 2024-10-03 · C · [OpenRecovery: Transforming addiction recovery with LangGraph Platform](../sources/langchain/2024-10-03-openrecovery-transforming-addiction-recovery-with-langgraph-platform.txt) · LangChain
 - 2024-09-25 · C · [How Tradestack launched their MVP in 6 weeks using LangGraph Cloud](../sources/langchain/2024-09-25-how-tradestack-launched-their-mvp-in-6-weeks-using-langgraph-cloud.txt) · LangChain
 - 2024-09-19 · C · [Launching LangGraph Templates](../sources/langchain/2024-09-19-launching-langgraph-templates.txt) · LangChain
-- 2024-09-16 · C · [Announcing LangChain v0.3](../sources/langchain/2024-09-16-announcing-langchain-v0-3.txt) · LangChain
 - 2024-09-12 · B · [Building a Data Visualization Agent with LangGraph Cloud](../sources/langchain/2024-09-12-building-a-data-visualization-agent-with-langgraph-cloud.txt) · LangChain
-- 2024-09-11 · C · [Build stateful conversational AI agents with LangGraph and assistant-ui](../sources/langchain/2024-09-11-build-stateful-conversational-ai-agents-with-langgraph-and-assistant-u.txt) · LangChain
 - 2024-09-03 · C · [Build reliable agents in JavaScript with LangGraph.js v0.2: Now supporting Cloud and Studio](../sources/langchain/2024-09-03-build-reliable-agents-in-javascript-with-langgraph-js-v0-2-now-support.txt) · LangChain
 - 2024-08-10 · C · [UX for Agents, Part 3: Spreadsheet, Generative, and Collaborative UI/UX](../sources/langchain/2024-08-10-ux-for-agents-part-3-spreadsheet-generative-and-collaborative-ui-ux.txt) · LangChain
 - 2024-08-07 · C · [LangGraph v0.2: Increased customization with new checkpointer libraries](../sources/langchain/2024-08-07-langgraph-v0-2-increased-customization-with-new-checkpointer-libraries.txt) · LangChain

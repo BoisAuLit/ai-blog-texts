@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-272 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+273 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -195,10 +195,11 @@
 - 2024-12-16 · C · [How AppFolio transformed property management workflows with Realm-X, built using LangGraph and LangSmith](../sources/langchain/2024-12-16-how-appfolio-transformed-property-management-workflows-with-realm-x-bu.txt) · LangChain
 - 2024-12-03 · C · [How Cleric’s AI SRE leveled up with continuous learning through LangSmith](../sources/langchain/2024-12-03-how-cleric-s-ai-sre-leveled-up-with-continuous-learning-through-langsm.txt) · LangChain
 - 2024-12-01 · A · [Systematically Improving RAG Applications Speaker Series](../sources/jxnl/2024-12-01-systematically-improving-rag-applications-speaker-series.txt) · Jason Liu
-- 2024-10-26 · C · [Communication is all you need](../sources/langchain/2024-10-26-communication-is-all-you-need.txt) · LangChain
+- 2024-10-26 · B · [Communication is all you need](../sources/langchain/2024-10-26-communication-is-all-you-need.txt) · LangChain
 - 2024-10-19 · A · [Memory for agents](../sources/langchain/2024-10-19-memory-for-agents.txt) · LangChain
 - 2024-10-08 · B · [Launching Long-Term Memory Support in LangGraph](../sources/langchain/2024-10-08-launching-long-term-memory-support-in-langgraph.txt) · LangChain
 - 2024-09-19 · A · [Introducing Contextual Retrieval](../sources/anthropic/2024-09-19-introducing-contextual-retrieval.txt) · Anthropic Engineering
+- 2024-09-12 · B · [Building a Data Visualization Agent with LangGraph Cloud](../sources/langchain/2024-09-12-building-a-data-visualization-agent-with-langgraph-cloud.txt) · LangChain
 - 2024-09-08 · C · [Building the Same App Using Various Web Frameworks](../sources/eugeneyan/2024-09-08-building-the-same-app-using-various-web-frameworks.txt) · Eugene Yan
 - 2024-08-30 · C · [Implementing Naturalistic Dialogue in AI Companions](../sources/jxnl/2024-08-30-implementing-naturalistic-dialogue-in-ai-companions.txt) · Jason Liu
 - 2024-08-21 · A · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu
