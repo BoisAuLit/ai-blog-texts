@@ -122,7 +122,7 @@
 - 2025-04-29 · C · [How DocentPro Built a Multi-Agent Travel Companion with LangGraph](../sources/langchain/2025-04-29-how-docentpro-built-a-multi-agent-travel-companion-with-langgraph.txt) · LangChain
 - 2025-04-18 · A · [Claude Code: Best practices for agentic coding](../sources/anthropic/2025-04-18-claude-code-best-practices-for-agentic-coding.txt) · Anthropic Engineering
 - 2025-01-29 · A · [Two-Stage Triage System](../sources/jxnl/2025-01-29-two-stage-triage-system.txt) · Jason Liu
-- 2025-01-14 · C · [Introducing ambient agents](../sources/langchain/2025-01-14-introducing-ambient-agents.txt) · LangChain
+- 2025-01-14 · B · [Introducing ambient agents](../sources/langchain/2025-01-14-introducing-ambient-agents.txt) · LangChain
 - 2024-12-19 · C · [Custom Authentication and Access Control for LangGraph Platform](../sources/langchain/2024-12-19-custom-authentication-and-access-control-for-langgraph-platform.txt) · LangChain
 - 2024-12-14 · B · [Making it easier to build human-in-the-loop agents with interrupt](../sources/langchain/2024-12-14-making-it-easier-to-build-human-in-the-loop-agents-with-interrupt.txt) · LangChain
 - 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng

@@ -1,6 +1,6 @@
 # Other（其他）
 
-368 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+373 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -174,6 +174,11 @@
 - 2025-03-24 · C · [Vodafone transforms data operations with AI using LangChain and LangGraph](../sources/langchain/2025-03-24-vodafone-transforms-data-operations-with-ai-using-langchain-and-langgr.txt) · LangChain
 - 2025-03-19 · C · [How Inconvo is improving customer-facing analytics with conversational AI built on LangGraph](../sources/langchain/2025-03-19-how-inconvo-is-improving-customer-facing-analytics-with-conversational.txt) · LangChain
 - 2025-03-10 · C · [How C.H. Robinson is transforming the logistics industry with LangChain](../sources/langchain/2025-03-10-how-c-h-robinson-is-transforming-the-logistics-industry-with-langchain.txt) · LangChain
+- 2025-02-12 · C · [How Klarna's AI assistant redefined customer support at scale for 85 million active users](../sources/langchain/2025-02-12-how-klarna-s-ai-assistant-redefined-customer-support-at-scale-for-85-m.txt) · LangChain
+- 2025-02-10 · C · [How Vizient empowers healthcare providers with reliable GenAI insights using LangGraph and LangSmith](../sources/langchain/2025-02-10-how-vizient-empowers-healthcare-providers-with-reliable-genai-insights.txt) · LangChain
+- 2025-02-06 · C · [How Infor is Transforming Enterprise AI using LangGraph and LangSmith](../sources/langchain/2025-02-06-how-infor-is-transforming-enterprise-ai-using-langgraph-and-langsmith.txt) · LangChain
+- 2025-02-05 · C · [Is LangGraph Used In Production?](../sources/langchain/2025-02-05-is-langgraph-used-in-production.txt) · LangChain
+- 2025-01-20 · C · [How Captide is redefining equity research with agentic workflows running on LangGraph Platform](../sources/langchain/2025-01-20-how-captide-is-redefining-equity-research-with-agentic-workflows-runni.txt) · LangChain
 - 2025-01-07 · C · [Making Money is Negative Margin](../sources/jxnl/2025-01-07-making-money-is-negative-margin.txt) · Jason Liu
 - 2025-01-06 · C · [Structured Report Generation Blueprint with NVIDIA AI](../sources/langchain/2025-01-06-structured-report-generation-blueprint-with-nvidia-ai.txt) · LangChain
 - 2024-12-27 · C · [No One Has Potential But Yourself](../sources/jxnl/2024-12-27-no-one-has-potential-but-yourself.txt) · Jason Liu

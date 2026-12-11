@@ -294,12 +294,12 @@
 - 2025-03-06 · A · [Authority in RAG Systems: The Missing Piece in Your Retrieval Strategy](../sources/jxnl/2025-03-06-authority-in-rag-systems-the-missing-piece-in-your-retrieval-strategy.txt) · Jason Liu
 - 2025-03-06 · A · [Fine-Tuning Embedding Models for Enterprise RAG: Lessons from Glean](../sources/jxnl/2025-03-06-fine-tuning-embedding-models-for-enterprise-rag-lessons-from-glean.txt) · Jason Liu
 - 2025-03-05 · A · [Hard Truths From the AI Trenches](../sources/jxnl/2025-03-05-hard-truths-from-the-ai-trenches.txt) · Jason Liu
-- 2025-02-26 · A · [Evaluating Large Language Models With OpenEvals](../sources/langchain/2025-02-26-evaluating-large-language-models-with-openevals.txt) · LangChain
+- 2025-02-26 · B · [Evaluating Large Language Models With OpenEvals](../sources/langchain/2025-02-26-evaluating-large-language-models-with-openevals.txt) · LangChain
 - 2025-02-10 · A · [Benchmarking Single Agent Performance](../sources/langchain/2025-02-10-benchmarking-single-agent-performance.txt) · LangChain
 - 2025-01-29 · A · [Two-Stage Triage System](../sources/jxnl/2025-01-29-two-stage-triage-system.txt) · Jason Liu
 - 2025-01-28 · A · [Exploring Prompt Optimization](../sources/langchain/2025-01-28-exploring-prompt-optimization.txt) · LangChain
 - 2025-01-24 · A · [Systematically Improving RAG Applications](../sources/jxnl/2025-01-24-systematically-improving-rag-applications.txt) · Jason Liu
-- 2025-01-22 · C · [Introducing Pytest and Vitest integrations for LangSmith Evaluations](../sources/langchain/2025-01-22-introducing-pytest-and-vitest-integrations-for-langsmith-evaluations.txt) · LangChain
+- 2025-01-22 · B · [Introducing Pytest and Vitest integrations for LangSmith Evaluations](../sources/langchain/2025-01-22-introducing-pytest-and-vitest-integrations-for-langsmith-evaluations.txt) · LangChain
 - 2025-01-22 · A · [10 Foot Guns in Fine-Tuning and Few-Shots](../sources/jxnl/2025-01-22-10-foot-guns-in-fine-tuning-and-few-shots.txt) · Jason Liu
 - 2025-01-06 · A · [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](../sources/anthropic/2025-01-06-raising-the-bar-on-swe-bench-verified-with-claude-3-5-sonnet.txt) · Anthropic Engineering
 - 2024-12-19 · S · [Building effective agents](../sources/anthropic/2024-12-19-building-effective-agents.txt) · Anthropic Engineering

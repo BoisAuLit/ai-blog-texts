@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-308 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+304 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -221,13 +221,9 @@
 - 2025-03-27 · B · [Introducing End-to-End OpenTelemetry Support in LangSmith](../sources/langchain/2025-03-27-introducing-end-to-end-opentelemetry-support-in-langsmith.txt) · LangChain
 - 2025-03-25 · C · [How Lovable uses LangSmith to debug & monitor agents in production](../sources/langchain/2025-03-25-how-lovable-uses-langsmith-to-debug-monitor-agents-in-production.txt) · LangChain
 - 2025-03-24 · S · [A Field Guide to Rapidly Improving AI Products](../sources/hamel/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.txt) · Hamel Husain
-- 2025-02-12 · C · [How Klarna's AI assistant redefined customer support at scale for 85 million active users](../sources/langchain/2025-02-12-how-klarna-s-ai-assistant-redefined-customer-support-at-scale-for-85-m.txt) · LangChain
-- 2025-02-10 · C · [How Vizient empowers healthcare providers with reliable GenAI insights using LangGraph and LangSmith](../sources/langchain/2025-02-10-how-vizient-empowers-healthcare-providers-with-reliable-genai-insights.txt) · LangChain
-- 2025-02-06 · C · [How Infor is Transforming Enterprise AI using LangGraph and LangSmith](../sources/langchain/2025-02-06-how-infor-is-transforming-enterprise-ai-using-langgraph-and-langsmith.txt) · LangChain
 - 2025-01-29 · B · [Introducing the LangGraph Functional API](../sources/langchain/2025-01-29-introducing-the-langgraph-functional-api.txt) · LangChain
 - 2025-01-24 · A · [Systematically Improving RAG Applications](../sources/jxnl/2025-01-24-systematically-improving-rag-applications.txt) · Jason Liu
-- 2025-01-22 · C · [Introducing Pytest and Vitest integrations for LangSmith Evaluations](../sources/langchain/2025-01-22-introducing-pytest-and-vitest-integrations-for-langsmith-evaluations.txt) · LangChain
-- 2025-01-20 · C · [How Captide is redefining equity research with agentic workflows running on LangGraph Platform](../sources/langchain/2025-01-20-how-captide-is-redefining-equity-research-with-agentic-workflows-runni.txt) · LangChain
+- 2025-01-22 · B · [Introducing Pytest and Vitest integrations for LangSmith Evaluations](../sources/langchain/2025-01-22-introducing-pytest-and-vitest-integrations-for-langsmith-evaluations.txt) · LangChain
 - 2025-01-14 · C · [How to use the Usage API and Cost API to monitor your OpenAI usage](../sources/openai-cookbook/2025-01-14-how-to-use-the-usage-api-and-cost-api-to-monitor-your-openai-usage.txt) · OpenAI Cookbook
 - 2025-01-13 · C · [Acxiom's use of LangSmith for enhanced audience segmentation](../sources/langchain/2025-01-13-acxiom-s-use-of-langsmith-for-enhanced-audience-segmentation.txt) · LangChain
 - 2024-12-16 · C · [How AppFolio transformed property management workflows with Realm-X, built using LangGraph and LangSmith](../sources/langchain/2024-12-16-how-appfolio-transformed-property-management-workflows-with-realm-x-bu.txt) · LangChain

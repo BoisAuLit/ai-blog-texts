@@ -186,7 +186,7 @@
 - 2025-04-18 · A · [Claude Code: Best practices for agentic coding](../sources/anthropic/2025-04-18-claude-code-best-practices-for-agentic-coding.txt) · Anthropic Engineering
 - 2025-03-20 · B · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../sources/anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
 - 2025-03-05 · B · [How Build.inc used LangGraph to launch a Multi-Agent Architecture for automating critical CRE workflows for Data Center Development.](../sources/langchain/2025-03-05-how-build-inc-used-langgraph-to-launch-a-multi-agent-architecture-for.txt) · LangChain
-- 2025-02-18 · C · [LangMem SDK for agent long-term memory](../sources/langchain/2025-02-18-langmem-sdk-for-agent-long-term-memory.txt) · LangChain
+- 2025-02-18 · B · [LangMem SDK for agent long-term memory](../sources/langchain/2025-02-18-langmem-sdk-for-agent-long-term-memory.txt) · LangChain
 - 2025-02-10 · A · [Benchmarking Single Agent Performance](../sources/langchain/2025-02-10-benchmarking-single-agent-performance.txt) · LangChain
 - 2025-01-28 · A · [Exploring Prompt Optimization](../sources/langchain/2025-01-28-exploring-prompt-optimization.txt) · LangChain
 - 2025-01-12 · C · [Building AI Reading Club: Features & Behind the Scenes](../sources/eugeneyan/2025-01-12-building-ai-reading-club-features-behind-the-scenes.txt) · Eugene Yan

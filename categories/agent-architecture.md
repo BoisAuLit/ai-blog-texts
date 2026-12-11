@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-395 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+389 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -263,19 +263,13 @@
 - 2025-03-08 · B · [MCP: Flash in the Pan or Future Standard?](../sources/langchain/2025-03-08-mcp-flash-in-the-pan-or-future-standard.txt) · LangChain
 - 2025-03-05 · B · [How Build.inc used LangGraph to launch a Multi-Agent Architecture for automating critical CRE workflows for Data Center Development.](../sources/langchain/2025-03-05-how-build-inc-used-langgraph-to-launch-a-multi-agent-architecture-for.txt) · LangChain
 - 2025-02-27 · C · [LangGraph 0.3 Release: Prebuilt Agents](../sources/langchain/2025-02-27-langgraph-0-3-release-prebuilt-agents.txt) · LangChain
-- 2025-02-26 · A · [Evaluating Large Language Models With OpenEvals](../sources/langchain/2025-02-26-evaluating-large-language-models-with-openevals.txt) · LangChain
-- 2025-02-22 · A · [Beyond RAG: Implementing Agent Search with LangGraph for Smarter Knowledge Retrieval](../sources/langchain/2025-02-22-beyond-rag-implementing-agent-search-with-langgraph-for-smarter-knowle.txt) · LangChain
-- 2025-02-18 · C · [LangMem SDK for agent long-term memory](../sources/langchain/2025-02-18-langmem-sdk-for-agent-long-term-memory.txt) · LangChain
-- 2025-02-12 · C · [How Klarna's AI assistant redefined customer support at scale for 85 million active users](../sources/langchain/2025-02-12-how-klarna-s-ai-assistant-redefined-customer-support-at-scale-for-85-m.txt) · LangChain
+- 2025-02-22 · B · [Beyond RAG: Implementing Agent Search with LangGraph for Smarter Knowledge Retrieval](../sources/langchain/2025-02-22-beyond-rag-implementing-agent-search-with-langgraph-for-smarter-knowle.txt) · LangChain
+- 2025-02-18 · B · [LangMem SDK for agent long-term memory](../sources/langchain/2025-02-18-langmem-sdk-for-agent-long-term-memory.txt) · LangChain
 - 2025-02-10 · A · [Benchmarking Single Agent Performance](../sources/langchain/2025-02-10-benchmarking-single-agent-performance.txt) · LangChain
-- 2025-02-10 · C · [How Vizient empowers healthcare providers with reliable GenAI insights using LangGraph and LangSmith](../sources/langchain/2025-02-10-how-vizient-empowers-healthcare-providers-with-reliable-genai-insights.txt) · LangChain
-- 2025-02-06 · C · [How Infor is Transforming Enterprise AI using LangGraph and LangSmith](../sources/langchain/2025-02-06-how-infor-is-transforming-enterprise-ai-using-langgraph-and-langsmith.txt) · LangChain
-- 2025-02-05 · C · [Is LangGraph Used In Production?](../sources/langchain/2025-02-05-is-langgraph-used-in-production.txt) · LangChain
 - 2025-01-29 · B · [Introducing the LangGraph Functional API](../sources/langchain/2025-01-29-introducing-the-langgraph-functional-api.txt) · LangChain
 - 2025-01-29 · A · [Two-Stage Triage System](../sources/jxnl/2025-01-29-two-stage-triage-system.txt) · Jason Liu
-- 2025-01-20 · C · [How Captide is redefining equity research with agentic workflows running on LangGraph Platform](../sources/langchain/2025-01-20-how-captide-is-redefining-equity-research-with-agentic-workflows-runni.txt) · LangChain
 - 2025-01-20 · C · [How Minimal built a multi-agent customer support system with LangGraph & LangSmith](../sources/langchain/2025-01-20-how-minimal-built-a-multi-agent-customer-support-system-with-langgraph.txt) · LangChain
-- 2025-01-14 · C · [Introducing ambient agents](../sources/langchain/2025-01-14-introducing-ambient-agents.txt) · LangChain
+- 2025-01-14 · B · [Introducing ambient agents](../sources/langchain/2025-01-14-introducing-ambient-agents.txt) · LangChain
 - 2025-01-06 · A · [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](../sources/anthropic/2025-01-06-raising-the-bar-on-swe-bench-verified-with-claude-3-5-sonnet.txt) · Anthropic Engineering
 - 2024-12-31 · C · [Top 5 LangGraph Agents in Production 2024](../sources/langchain/2024-12-31-top-5-langgraph-agents-in-production-2024.txt) · LangChain
 - 2024-12-19 · S · [Building effective agents](../sources/anthropic/2024-12-19-building-effective-agents.txt) · Anthropic Engineering
