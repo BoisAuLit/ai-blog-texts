@@ -156,12 +156,12 @@
 - 2023-09-07 · C · [Neo4j x LangChain: Deep dive into the new Vector index implementation](../sources/langchain/2023-09-07-neo4j-x-langchain-deep-dive-into-the-new-vector-index-implementation.txt) · LangChain
 - 2023-09-06 · B · [Syncing data sources to vector stores](../sources/langchain/2023-09-06-syncing-data-sources-to-vector-stores.txt) · LangChain
 - 2023-09-05 · B · [Incorporating domain specific knowledge in SQL-LLM solutions](../sources/langchain/2023-09-05-incorporating-domain-specific-knowledge-in-sql-llm-solutions.txt) · LangChain
-- 2023-08-24 · C · [Summarizing and Querying Data from Excel Spreadsheets Using eparse and a Large Language Model](../sources/langchain/2023-08-24-summarizing-and-querying-data-from-excel-spreadsheets-using-eparse-and.txt) · LangChain
-- 2023-08-24 · A · [Evaluating RAG pipelines with Ragas + LangSmith](../sources/langchain/2023-08-24-evaluating-rag-pipelines-with-ragas-langsmith.txt) · LangChain
+- 2023-08-24 · B · [Summarizing and Querying Data from Excel Spreadsheets Using eparse and a Large Language Model](../sources/langchain/2023-08-24-summarizing-and-querying-data-from-excel-spreadsheets-using-eparse-and.txt) · LangChain
+- 2023-08-24 · B · [Evaluating RAG pipelines with Ragas + LangSmith](../sources/langchain/2023-08-24-evaluating-rag-pipelines-with-ragas-langsmith.txt) · LangChain
 - 2023-08-23 · C · [Cube x LangChain: Building AI experiences with LLMs and the semantic layer](../sources/langchain/2023-08-23-cube-x-langchain-building-ai-experiences-with-llms-and-the-semantic-la.txt) · LangChain
 - 2023-08-23 · C · [Epsilla x LangChain: Retrieval Augmented Generation (RAG) in LLM-Powered Question-Answering Pipelines](../sources/langchain/2023-08-23-epsilla-x-langchain-retrieval-augmented-generation-rag-in-llm-powered.txt) · LangChain
 - 2023-08-23 · C · [Tavrn x LangChain: Integrating Noah: ChatGPT with Google Drive and Notion data](../sources/langchain/2023-08-23-tavrn-x-langchain-integrating-noah-chatgpt-with-google-drive-and-notio.txt) · LangChain
-- 2023-08-17 · B · [Zep x LangSmith: Foundations of LLM app development with LangChain.js and Zep](../sources/langchain/2023-08-17-zep-x-langsmith-foundations-of-llm-app-development-with-langchain-js-a.txt) · LangChain
+- 2023-08-17 · C · [Zep x LangSmith: Foundations of LLM app development with LangChain.js and Zep](../sources/langchain/2023-08-17-zep-x-langsmith-foundations-of-llm-app-development-with-langchain-js-a.txt) · LangChain
 - 2023-08-14 · B · [Label Studio x LangChain: From Foundation Models to Fine-Tuned Applications Using Label Studio](../sources/langchain/2023-08-14-label-studio-x-langchain-from-foundation-models-to-fine-tuned-applicat.txt) · LangChain
 - 2023-08-13 · B · [How to Match LLM Patterns to Problems](../sources/eugeneyan/2023-08-13-how-to-match-llm-patterns-to-problems.txt) · Eugene Yan
 - 2023-08-09 · C · [NeumAI x LangChain: Efficiently maintaining context in sync for AI applications](../sources/langchain/2023-08-09-neumai-x-langchain-efficiently-maintaining-context-in-sync-for-ai-appl.txt) · LangChain

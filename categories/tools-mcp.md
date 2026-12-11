@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-224 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+223 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -133,7 +133,6 @@
 - 2023-10-04 · B · [Using a Knowledge Graph to implement a DevOps RAG application](../sources/langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
 - 2023-09-17 · A · [RAG is more than just embedding search](../sources/jxnl/2023-09-17-rag-is-more-than-just-embedding-search.txt) · Jason Liu
 - 2023-09-05 · B · [Incorporating domain specific knowledge in SQL-LLM solutions](../sources/langchain/2023-09-05-incorporating-domain-specific-knowledge-in-sql-llm-solutions.txt) · LangChain
-- 2023-08-03 · B · [Conversational Retrieval Agents](../sources/langchain/2023-08-03-conversational-retrieval-agents.txt) · LangChain
 - 2023-07-16 · C · [Code Interpreter API](../sources/langchain/2023-07-16-code-interpreter-api.txt) · LangChain
 - 2023-06-23 · A · [LLM Powered Autonomous Agents](../sources/lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
 - 2023-05-03 · B · [Structured Tools](../sources/langchain/2023-05-03-structured-tools.txt) · LangChain

@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-234 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+233 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -92,7 +92,6 @@
 - 2023-10-25 · A · [Adversarial Attacks on LLMs](../sources/lilianweng/2023-10-25-adversarial-attacks-on-llms.txt) · Lilian Weng
 - 2023-10-19 · B · [Constructing knowledge graphs from text using OpenAI functions: Leveraging knowledge graphs to power LangChain Applications](../sources/langchain/2023-10-19-constructing-knowledge-graphs-from-text-using-openai-functions-leverag.txt) · LangChain
 - 2023-09-03 · A · [Evaluation & Hallucination Detection for Abstractive Summaries](../sources/eugeneyan/2023-09-03-evaluation-hallucination-detection-for-abstractive-summaries.txt) · Eugene Yan
-- 2023-08-25 · C · [Chat Loaders: Fine-tune a ChatModel in your Voice](../sources/langchain/2023-08-25-chat-loaders-fine-tune-a-chatmodel-in-your-voice.txt) · LangChain
 - 2023-07-30 · A · [Patterns for Building LLM-based Systems & Products](../sources/eugeneyan/2023-07-30-patterns-for-building-llm-based-systems-products.txt) · Eugene Yan
 - 2023-06-23 · A · [LLM Powered Autonomous Agents](../sources/lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
 - 2023-05-22 · C · [Going Beyond Chatbots: How to Make GPT-4 Output Structured Data Using LangChain](../sources/langchain/2023-05-22-going-beyond-chatbots-how-to-make-gpt-4-output-structured-data-using-l.txt) · LangChain

@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-466 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+465 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -383,8 +383,7 @@
 - 2023-09-27 · B · [Building Chat LangChain](../sources/langchain/2023-09-27-building-chat-langchain.txt) · LangChain
 - 2023-09-20 · B · [Peering Into the Soul of AI Decision-Making with LangSmith](../sources/langchain/2023-09-20-peering-into-the-soul-of-ai-decision-making-with-langsmith.txt) · LangChain
 - 2023-09-03 · A · [Evaluation & Hallucination Detection for Abstractive Summaries](../sources/eugeneyan/2023-09-03-evaluation-hallucination-detection-for-abstractive-summaries.txt) · Eugene Yan
-- 2023-08-29 · C · [Boost Your Bottom Line and Performance: OpenAI’s 3.5T Fine-Tuning with LangSmith](../sources/langchain/2023-08-29-boost-your-bottom-line-and-performance-openai-s-3-5t-fine-tuning-with.txt) · LangChain
-- 2023-08-24 · A · [Evaluating RAG pipelines with Ragas + LangSmith](../sources/langchain/2023-08-24-evaluating-rag-pipelines-with-ragas-langsmith.txt) · LangChain
+- 2023-08-24 · B · [Evaluating RAG pipelines with Ragas + LangSmith](../sources/langchain/2023-08-24-evaluating-rag-pipelines-with-ragas-langsmith.txt) · LangChain
 - 2023-08-14 · B · [Label Studio x LangChain: From Foundation Models to Fine-Tuned Applications Using Label Studio](../sources/langchain/2023-08-14-label-studio-x-langchain-from-foundation-models-to-fine-tuned-applicat.txt) · LangChain
 - 2023-08-13 · B · [How to Match LLM Patterns to Problems](../sources/eugeneyan/2023-08-13-how-to-match-llm-patterns-to-problems.txt) · Eugene Yan
 - 2023-07-30 · A · [Patterns for Building LLM-based Systems & Products](../sources/eugeneyan/2023-07-30-patterns-for-building-llm-based-systems-products.txt) · Eugene Yan

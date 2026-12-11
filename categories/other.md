@@ -1,6 +1,6 @@
 # Other（其他）
 
-390 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+394 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -261,8 +261,12 @@
 - 2023-09-05 · C · [Streamlit LLM Hackathon Kickoff (and projects we’d love to see)](../sources/langchain/2023-09-05-streamlit-llm-hackathon-kickoff-and-projects-we-d-love-to-see.txt) · LangChain
 - 2023-09-05 · C · [Announcing LangChain Hub](../sources/langchain/2023-09-05-announcing-langchain-hub.txt) · LangChain
 - 2023-08-30 · C · [TitanTakeoff x LangChain: Supercharged Local Inference for LLMs](../sources/langchain/2023-08-30-titantakeoff-x-langchain-supercharged-local-inference-for-llms.txt) · LangChain
+- 2023-08-29 · C · [Boost Your Bottom Line and Performance: OpenAI’s 3.5T Fine-Tuning with LangSmith](../sources/langchain/2023-08-29-boost-your-bottom-line-and-performance-openai-s-3-5t-fine-tuning-with.txt) · LangChain
+- 2023-08-25 · C · [Chat Loaders: Fine-tune a ChatModel in your Voice](../sources/langchain/2023-08-25-chat-loaders-fine-tune-a-chatmodel-in-your-voice.txt) · LangChain
+- 2023-08-21 · C · [LangChain 🤝 DemoGPT: New Era for Gen-AI Applications](../sources/langchain/2023-08-21-langchain-demogpt-new-era-for-gen-ai-applications.txt) · LangChain
 - 2023-08-17 · C · [Langchain x Predibase: The easiest way to fine-tune and productionize OSS LLMs](../sources/langchain/2023-08-17-langchain-x-predibase-the-easiest-way-to-fine-tune-and-productionize-o.txt) · LangChain
 - 2023-08-15 · C · [MultiOn x LangChain: Powering Next-Gen Web Automation & Navigation with AI](../sources/langchain/2023-08-15-multion-x-langchain-powering-next-gen-web-automation-navigation-with-a.txt) · LangChain
+- 2023-08-10 · C · [Villagers x LangSmith: Simulating multi-agent social networks with LangSmith](../sources/langchain/2023-08-10-villagers-x-langsmith-simulating-multi-agent-social-networks-with-lang.txt) · LangChain
 - 2023-07-24 · C · [Lepton x LangChain: Earning Sage, How to Transform AI into a Savvy CFO](../sources/langchain/2023-07-24-lepton-x-langchain-earning-sage-how-to-transform-ai-into-a-savvy-cfo.txt) · LangChain
 - 2023-07-11 · C · [LangChain 🤝 Streamlit](../sources/langchain/2023-07-11-langchain-streamlit.txt) · LangChain
 - 2023-06-26 · C · [🎉 Prem Challenge🎉](../sources/langchain/2023-06-26-prem-challenge.txt) · LangChain

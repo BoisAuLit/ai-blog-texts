@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-181 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+180 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -127,8 +127,7 @@
 - 2023-10-10 · B · [Fine-tuning ChatGPT: Surpassing GPT-4 Summarization Performance–A 63% Cost Reduction and 11x Speed Enhancement using Synthetic Data and LangSmith](../sources/langchain/2023-10-10-fine-tuning-chatgpt-surpassing-gpt-4-summarization-performance-a-63-co.txt) · LangChain
 - 2023-10-04 · B · [Building (and Breaking) WebLangChain](../sources/langchain/2023-10-04-building-and-breaking-weblangchain.txt) · LangChain
 - 2023-09-06 · B · [Syncing data sources to vector stores](../sources/langchain/2023-09-06-syncing-data-sources-to-vector-stores.txt) · LangChain
-- 2023-08-29 · C · [Boost Your Bottom Line and Performance: OpenAI’s 3.5T Fine-Tuning with LangSmith](../sources/langchain/2023-08-29-boost-your-bottom-line-and-performance-openai-s-3-5t-fine-tuning-with.txt) · LangChain
-- 2023-08-09 · C · [NeumAI x LangChain: Efficiently maintaining context in sync for AI applications](../sources/langchain/2023-08-09-neumai-x-langchain-efficiently-maintaining-context-in-sync-for-ai-appl.txt) · LangChain
+- 2023-08-04 · C · [Yeager.ai x LangChain: Exploring GenWorlds a Framework for Coordinating AI Agents](../sources/langchain/2023-08-04-yeager-ai-x-langchain-exploring-genworlds-a-framework-for-coordinating.txt) · LangChain
 - 2023-08-02 · C · [Unifying AI endpoints with Genoss, powered by LangChain](../sources/langchain/2023-08-02-unifying-ai-endpoints-with-genoss-powered-by-langchain.txt) · LangChain
 - 2023-07-30 · A · [Patterns for Building LLM-based Systems & Products](../sources/eugeneyan/2023-07-30-patterns-for-building-llm-based-systems-products.txt) · Eugene Yan
 - 2023-07-26 · C · [Zep x LangChain: Diagnosing and Fixing Slow Chatbots](../sources/langchain/2023-07-26-zep-x-langchain-diagnosing-and-fixing-slow-chatbots.txt) · LangChain

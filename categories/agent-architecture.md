@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-373 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+372 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -318,7 +318,6 @@
 - 2023-10-04 · B · [Using a Knowledge Graph to implement a DevOps RAG application](../sources/langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
 - 2023-10-04 · B · [Building (and Breaking) WebLangChain](../sources/langchain/2023-10-04-building-and-breaking-weblangchain.txt) · LangChain
 - 2023-09-17 · A · [RAG is more than just embedding search](../sources/jxnl/2023-09-17-rag-is-more-than-just-embedding-search.txt) · Jason Liu
-- 2023-08-21 · C · [LangChain 🤝 DemoGPT: New Era for Gen-AI Applications](../sources/langchain/2023-08-21-langchain-demogpt-new-era-for-gen-ai-applications.txt) · LangChain
 - 2023-08-13 · C · [GPT Researcher x LangChain](../sources/langchain/2023-08-13-gpt-researcher-x-langchain.txt) · LangChain
 - 2023-08-04 · C · [Yeager.ai x LangChain: Exploring GenWorlds a Framework for Coordinating AI Agents](../sources/langchain/2023-08-04-yeager-ai-x-langchain-exploring-genworlds-a-framework-for-coordinating.txt) · LangChain
 - 2023-08-03 · B · [Conversational Retrieval Agents](../sources/langchain/2023-08-03-conversational-retrieval-agents.txt) · LangChain

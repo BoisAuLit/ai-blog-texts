@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-267 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+265 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -228,11 +228,9 @@
 - 2023-10-20 · B · [Multi-Vector Retriever for RAG on tables, text, and images](../sources/langchain/2023-10-20-multi-vector-retriever-for-rag-on-tables-text-and-images.txt) · LangChain
 - 2023-10-18 · B · [A Chunk by Any Other Name: Structured Text Splitting and Metadata-enhanced RAG](../sources/langchain/2023-10-18-a-chunk-by-any-other-name-structured-text-splitting-and-metadata-enhan.txt) · LangChain
 - 2023-09-05 · B · [Incorporating domain specific knowledge in SQL-LLM solutions](../sources/langchain/2023-09-05-incorporating-domain-specific-knowledge-in-sql-llm-solutions.txt) · LangChain
-- 2023-08-24 · C · [Summarizing and Querying Data from Excel Spreadsheets Using eparse and a Large Language Model](../sources/langchain/2023-08-24-summarizing-and-querying-data-from-excel-spreadsheets-using-eparse-and.txt) · LangChain
-- 2023-08-23 · C · [Tavrn x LangChain: Integrating Noah: ChatGPT with Google Drive and Notion data](../sources/langchain/2023-08-23-tavrn-x-langchain-integrating-noah-chatgpt-with-google-drive-and-notio.txt) · LangChain
+- 2023-08-24 · B · [Summarizing and Querying Data from Excel Spreadsheets Using eparse and a Large Language Model](../sources/langchain/2023-08-24-summarizing-and-querying-data-from-excel-spreadsheets-using-eparse-and.txt) · LangChain
 - 2023-08-08 · B · [Chat with your data using OpenAI, Pinecone, Airbyte and Langchain](../sources/langchain/2023-08-08-chat-with-your-data-using-openai-pinecone-airbyte-and-langchain.txt) · LangChain
 - 2023-08-04 · C · [Yeager.ai x LangChain: Exploring GenWorlds a Framework for Coordinating AI Agents](../sources/langchain/2023-08-04-yeager-ai-x-langchain-exploring-genworlds-a-framework-for-coordinating.txt) · LangChain
-- 2023-08-03 · B · [Conversational Retrieval Agents](../sources/langchain/2023-08-03-conversational-retrieval-agents.txt) · LangChain
 - 2023-06-11 · A · [Obsidian-Copilot: An Assistant for Writing & Reflecting](../sources/eugeneyan/2023-06-11-obsidian-copilot-an-assistant-for-writing-reflecting.txt) · Eugene Yan
 - 2023-06-05 · C · [GPTeam: A multi-agent simulation](../sources/langchain/2023-06-05-gpteam-a-multi-agent-simulation.txt) · LangChain
 - 2023-05-09 · B · [Feature Stores and LLMs](../sources/langchain/2023-05-09-feature-stores-and-llms.txt) · LangChain

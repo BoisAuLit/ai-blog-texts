@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-298 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+295 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -267,11 +267,8 @@
 - 2023-09-20 · B · [Peering Into the Soul of AI Decision-Making with LangSmith](../sources/langchain/2023-09-20-peering-into-the-soul-of-ai-decision-making-with-langsmith.txt) · LangChain
 - 2023-09-20 · C · [LangChain + Docugami Webinar: Lessons from Deploying LLMs with LangSmith](../sources/langchain/2023-09-20-langchain-docugami-webinar-lessons-from-deploying-llms-with-langsmith.txt) · LangChain
 - 2023-09-06 · B · [Syncing data sources to vector stores](../sources/langchain/2023-09-06-syncing-data-sources-to-vector-stores.txt) · LangChain
-- 2023-08-24 · A · [Evaluating RAG pipelines with Ragas + LangSmith](../sources/langchain/2023-08-24-evaluating-rag-pipelines-with-ragas-langsmith.txt) · LangChain
-- 2023-08-17 · B · [Zep x LangSmith: Foundations of LLM app development with LangChain.js and Zep](../sources/langchain/2023-08-17-zep-x-langsmith-foundations-of-llm-app-development-with-langchain-js-a.txt) · LangChain
-- 2023-08-13 · C · [GPT Researcher x LangChain](../sources/langchain/2023-08-13-gpt-researcher-x-langchain.txt) · LangChain
+- 2023-08-14 · B · [Label Studio x LangChain: From Foundation Models to Fine-Tuned Applications Using Label Studio](../sources/langchain/2023-08-14-label-studio-x-langchain-from-foundation-models-to-fine-tuned-applicat.txt) · LangChain
 - 2023-08-13 · B · [How to Match LLM Patterns to Problems](../sources/eugeneyan/2023-08-13-how-to-match-llm-patterns-to-problems.txt) · Eugene Yan
-- 2023-08-10 · C · [Villagers x LangSmith: Simulating multi-agent social networks with LangSmith](../sources/langchain/2023-08-10-villagers-x-langsmith-simulating-multi-agent-social-networks-with-lang.txt) · LangChain
 - 2023-08-02 · C · [Unifying AI endpoints with Genoss, powered by LangChain](../sources/langchain/2023-08-02-unifying-ai-endpoints-with-genoss-powered-by-langchain.txt) · LangChain
 - 2023-07-26 · C · [Zep x LangChain: Diagnosing and Fixing Slow Chatbots](../sources/langchain/2023-07-26-zep-x-langchain-diagnosing-and-fixing-slow-chatbots.txt) · LangChain
 - 2023-07-24 · C · [RealChar x LangSmith: Using Open Source tools to create an AI companion](../sources/langchain/2023-07-24-realchar-x-langsmith-using-open-source-tools-to-create-an-ai-companion.txt) · LangChain
