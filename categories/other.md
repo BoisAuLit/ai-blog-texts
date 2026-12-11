@@ -1,6 +1,6 @@
 # Other（其他）
 
-382 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+384 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -238,8 +238,10 @@
 - 2024-01-11 · C · [Anatomy of a Tweet](../sources/jxnl/2024-01-11-anatomy-of-a-tweet.txt) · Jason Liu
 - 2024-01-09 · C · [Dokku: my favorite personal serverless platform](../sources/hamel/2024-01-09-dokku-my-favorite-personal-serverless-platform.txt) · Hamel Husain
 - 2024-01-09 · C · [I used to hate rich people.](../sources/jxnl/2024-01-09-i-used-to-hate-rich-people.txt) · Jason Liu
+- 2024-01-08 · C · [LangChain v0.1.0](../sources/langchain/2024-01-08-langchain-v0-1-0.txt) · LangChain
 - 2024-01-08 · C · [Learning to Learn](../sources/jxnl/2024-01-08-learning-to-learn.txt) · Jason Liu
 - 2023-12-31 · C · [2023 Year in Review](../sources/eugeneyan/2023-12-31-2023-year-in-review.txt) · Eugene Yan
+- 2023-12-12 · C · [Towards LangChain 0.1: LangChain-Core and LangChain-Community](../sources/langchain/2023-12-12-towards-langchain-0-1-langchain-core-and-langchain-community.txt) · LangChain
 - 2023-11-15 · C · [LangChain Expands Collaboration with Microsoft](../sources/langchain/2023-11-15-langchain-expands-collaboration-with-microsoft.txt) · LangChain
 - 2023-11-14 · C · [Morningstar Intelligence Engine puts personalized investment insights at analysts' fingertips](../sources/langchain/2023-11-14-morningstar-intelligence-engine-puts-personalized-investment-insights.txt) · LangChain
 - 2023-11-02 · C · [AI Engineer Keynote: Pydantic is all you need](../sources/jxnl/2023-11-02-ai-engineer-keynote-pydantic-is-all-you-need.txt) · Jason Liu

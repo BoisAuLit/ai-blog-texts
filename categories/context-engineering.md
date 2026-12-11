@@ -219,10 +219,10 @@
 - 2024-02-14 · C · [How Dataherald Makes Natural Language to SQL Easy](../sources/langchain/2024-02-14-how-dataherald-makes-natural-language-to-sql-easy.txt) · LangChain
 - 2024-02-14 · A · [Fuck You, Show Me The Prompt.](../sources/hamel/2024-02-14-fuck-you-show-me-the-prompt.txt) · Hamel Husain
 - 2024-01-26 · B · [Mental Health Therapy as an LLM State Machine](../sources/langchain/2024-01-26-mental-health-therapy-as-an-llm-state-machine.txt) · LangChain
+- 2024-01-25 · C · [How Mendable leverages LangSmith to debug Tools & Actions](../sources/langchain/2024-01-25-how-mendable-leverages-langsmith-to-debug-tools-actions.txt) · LangChain
 - 2024-01-23 · B · [LangGraph: Multi-Agent Workflows](../sources/langchain/2024-01-23-langgraph-multi-agent-workflows.txt) · LangChain
-- 2023-12-13 · A · [Benchmarking RAG on tables](../sources/langchain/2023-12-13-benchmarking-rag-on-tables.txt) · LangChain
-- 2023-11-30 · A · [Deconstructing RAG](../sources/langchain/2023-11-30-deconstructing-rag.txt) · LangChain
-- 2023-11-29 · A · [Adding Long Term Memory to OpenGPTs](../sources/langchain/2023-11-29-adding-long-term-memory-to-opengpts.txt) · LangChain
+- 2023-11-30 · B · [Deconstructing RAG](../sources/langchain/2023-11-30-deconstructing-rag.txt) · LangChain
+- 2023-11-29 · B · [Adding Long Term Memory to OpenGPTs](../sources/langchain/2023-11-29-adding-long-term-memory-to-opengpts.txt) · LangChain
 - 2023-11-21 · C · [Introducing Dream – an AI no-code tool to build fully functional web apps and components with natural language](../sources/langchain/2023-11-21-introducing-dream-an-ai-no-code-tool-to-build-fully-functional-web-app.txt) · LangChain
 - 2023-11-14 · B · [Query Construction](../sources/langchain/2023-11-14-query-construction.txt) · LangChain
 - 2023-11-08 · A · [♠️ SPADE: Automatically Digging up Evals based on Prompt Refinements](../sources/langchain/2023-11-08-spade-automatically-digging-up-evals-based-on-prompt-refinements.txt) · LangChain

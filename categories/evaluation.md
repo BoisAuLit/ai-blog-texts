@@ -363,10 +363,10 @@
 - 2024-01-19 · A · [Tips for probabilistic software](../sources/jxnl/2024-01-19-tips-for-probabilistic-software.txt) · Jason Liu
 - 2024-01-07 · A · [How to build a terrible RAG system](../sources/jxnl/2024-01-07-how-to-build-a-terrible-rag-system.txt) · Jason Liu
 - 2023-12-24 · B · [Push Notifications: What to Push, What Not to Push, and How Often](../sources/eugeneyan/2023-12-24-push-notifications-what-to-push-what-not-to-push-and-how-often.txt) · Eugene Yan
-- 2023-12-20 · A · [Benchmarking Agent Tool Use](../sources/langchain/2023-12-20-benchmarking-agent-tool-use.txt) · LangChain
-- 2023-12-13 · A · [Benchmarking RAG on tables](../sources/langchain/2023-12-13-benchmarking-rag-on-tables.txt) · LangChain
-- 2023-12-06 · C · [Multi-modal RAG on slide decks](../sources/langchain/2023-12-06-multi-modal-rag-on-slide-decks.txt) · LangChain
-- 2023-12-05 · A · [Extraction Benchmarking](../sources/langchain/2023-12-05-extraction-benchmarking.txt) · LangChain
+- 2023-12-20 · B · [Benchmarking Agent Tool Use](../sources/langchain/2023-12-20-benchmarking-agent-tool-use.txt) · LangChain
+- 2023-12-13 · B · [Benchmarking RAG on tables](../sources/langchain/2023-12-13-benchmarking-rag-on-tables.txt) · LangChain
+- 2023-12-06 · B · [Multi-modal RAG on slide decks](../sources/langchain/2023-12-06-multi-modal-rag-on-slide-decks.txt) · LangChain
+- 2023-12-05 · B · [Extraction Benchmarking](../sources/langchain/2023-12-05-extraction-benchmarking.txt) · LangChain
 - 2023-11-22 · A · [Sharing LangSmith Benchmarks](../sources/langchain/2023-11-22-sharing-langsmith-benchmarks.txt) · LangChain
 - 2023-11-08 · A · [♠️ SPADE: Automatically Digging up Evals based on Prompt Refinements](../sources/langchain/2023-11-08-spade-automatically-digging-up-evals-based-on-prompt-refinements.txt) · LangChain
 - 2023-11-05 · A · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../sources/eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan

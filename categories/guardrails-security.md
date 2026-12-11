@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-174 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+175 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -138,6 +138,7 @@
 - 2024-02-05 · B · [Generating Usable Text with AI](../sources/langchain/2024-02-05-generating-usable-text-with-ai.txt) · LangChain
 - 2024-01-26 · B · [Mental Health Therapy as an LLM State Machine](../sources/langchain/2024-01-26-mental-health-therapy-as-an-llm-state-machine.txt) · LangChain
 - 2024-01-11 · C · [Ally Financial Collaborates with LangChain to Deliver Critical Coding Module to Mask Personal Identifying Information in a Compliant and Safe Manner](../sources/langchain/2024-01-11-ally-financial-collaborates-with-langchain-to-deliver-critical-coding.txt) · LangChain
+- 2023-12-19 · B · [How Rubric Labs and Graphite leveraged LLMs to create personalized videos at scale](../sources/langchain/2023-12-19-how-rubric-labs-and-graphite-leveraged-llms-to-create-personalized-vid.txt) · LangChain
 - 2023-11-08 · A · [♠️ SPADE: Automatically Digging up Evals based on Prompt Refinements](../sources/langchain/2023-11-08-spade-automatically-digging-up-evals-based-on-prompt-refinements.txt) · LangChain
 - 2023-11-05 · A · [Out-of-Domain Finetuning to Bootstrap Hallucination Detection](../sources/eugeneyan/2023-11-05-out-of-domain-finetuning-to-bootstrap-hallucination-detection.txt) · Eugene Yan
 - 2023-10-25 · A · [Adversarial Attacks on LLMs](../sources/lilianweng/2023-10-25-adversarial-attacks-on-llms.txt) · Lilian Weng

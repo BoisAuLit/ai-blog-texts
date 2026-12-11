@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-300 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+299 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -260,7 +260,6 @@
 - 2024-02-08 · C · [LangChain Partners with CommandBar on their Copilot User Assistant](../sources/langchain/2024-02-08-langchain-partners-with-commandbar-on-their-copilot-user-assistant.txt) · LangChain
 - 2024-01-30 · B · [LangSmith's Latest Feature: Grouped Monitoring Charts](../sources/langchain/2024-01-30-langsmith-s-latest-feature-grouped-monitoring-charts.txt) · LangChain
 - 2024-01-25 · C · [How Mendable leverages LangSmith to debug Tools & Actions](../sources/langchain/2024-01-25-how-mendable-leverages-langsmith-to-debug-tools-actions.txt) · LangChain
-- 2023-12-12 · C · [Towards LangChain 0.1: LangChain-Core and LangChain-Community](../sources/langchain/2023-12-12-towards-langchain-0-1-langchain-core-and-langchain-community.txt) · LangChain
 - 2023-11-22 · A · [Sharing LangSmith Benchmarks](../sources/langchain/2023-11-22-sharing-langsmith-benchmarks.txt) · LangChain
 - 2023-10-26 · C · [Announcing Data Annotation Queues](../sources/langchain/2023-10-26-announcing-data-annotation-queues.txt) · LangChain
 - 2023-10-12 · C · [Introducing LangServe, the best way to deploy your LangChains](../sources/langchain/2023-10-12-introducing-langserve-the-best-way-to-deploy-your-langchains.txt) · LangChain

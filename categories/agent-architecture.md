@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-374 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+373 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -310,11 +310,10 @@
 - 2024-01-31 · B · [OpenGPTs](../sources/langchain/2024-01-31-opengpts.txt) · LangChain
 - 2024-01-26 · B · [Mental Health Therapy as an LLM State Machine](../sources/langchain/2024-01-26-mental-health-therapy-as-an-llm-state-machine.txt) · LangChain
 - 2024-01-23 · B · [LangGraph: Multi-Agent Workflows](../sources/langchain/2024-01-23-langgraph-multi-agent-workflows.txt) · LangChain
-- 2024-01-17 · A · [LangGraph](../sources/langchain/2024-01-17-langgraph.txt) · LangChain
-- 2024-01-08 · C · [LangChain v0.1.0](../sources/langchain/2024-01-08-langchain-v0-1-0.txt) · LangChain
-- 2023-12-20 · A · [Benchmarking Agent Tool Use](../sources/langchain/2023-12-20-benchmarking-agent-tool-use.txt) · LangChain
-- 2023-12-12 · C · [Towards LangChain 0.1: LangChain-Core and LangChain-Community](../sources/langchain/2023-12-12-towards-langchain-0-1-langchain-core-and-langchain-community.txt) · LangChain
-- 2023-11-29 · A · [Adding Long Term Memory to OpenGPTs](../sources/langchain/2023-11-29-adding-long-term-memory-to-opengpts.txt) · LangChain
+- 2024-01-17 · B · [LangGraph](../sources/langchain/2024-01-17-langgraph.txt) · LangChain
+- 2023-12-20 · B · [Benchmarking Agent Tool Use](../sources/langchain/2023-12-20-benchmarking-agent-tool-use.txt) · LangChain
+- 2023-12-19 · B · [How Rubric Labs and Graphite leveraged LLMs to create personalized videos at scale](../sources/langchain/2023-12-19-how-rubric-labs-and-graphite-leveraged-llms-to-create-personalized-vid.txt) · LangChain
+- 2023-11-29 · B · [Adding Long Term Memory to OpenGPTs](../sources/langchain/2023-11-29-adding-long-term-memory-to-opengpts.txt) · LangChain
 - 2023-11-16 · C · ["Research Assistant": Exploring UXs Besides Chat](../sources/langchain/2023-11-16-research-assistant-exploring-uxs-besides-chat.txt) · LangChain
 - 2023-10-04 · A · [Using a Knowledge Graph to implement a DevOps RAG application](../sources/langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
 - 2023-10-04 · A · [Building (and Breaking) WebLangChain](../sources/langchain/2023-10-04-building-and-breaking-weblangchain.txt) · LangChain

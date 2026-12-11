@@ -131,12 +131,12 @@
 - 2024-01-31 · B · [OpenGPTs](../sources/langchain/2024-01-31-opengpts.txt) · LangChain
 - 2024-01-19 · A · [Tips for probabilistic software](../sources/jxnl/2024-01-19-tips-for-probabilistic-software.txt) · Jason Liu
 - 2024-01-16 · C · [Build and deploy a RAG app with Pinecone Serverless](../sources/langchain/2024-01-16-build-and-deploy-a-rag-app-with-pinecone-serverless.txt) · LangChain
-- 2024-01-08 · C · [LangChain v0.1.0](../sources/langchain/2024-01-08-langchain-v0-1-0.txt) · LangChain
 - 2024-01-07 · A · [How to build a terrible RAG system](../sources/jxnl/2024-01-07-how-to-build-a-terrible-rag-system.txt) · Jason Liu
-- 2023-12-13 · A · [Benchmarking RAG on tables](../sources/langchain/2023-12-13-benchmarking-rag-on-tables.txt) · LangChain
-- 2023-12-06 · C · [Multi-modal RAG on slide decks](../sources/langchain/2023-12-06-multi-modal-rag-on-slide-decks.txt) · LangChain
+- 2023-12-13 · B · [Benchmarking RAG on tables](../sources/langchain/2023-12-13-benchmarking-rag-on-tables.txt) · LangChain
+- 2023-12-06 · B · [Multi-modal RAG on slide decks](../sources/langchain/2023-12-06-multi-modal-rag-on-slide-decks.txt) · LangChain
 - 2023-12-05 · C · [Transforming Mortgage Ops with LangChain & LangSmith](../sources/langchain/2023-12-05-transforming-mortgage-ops-with-langchain-langsmith.txt) · LangChain
-- 2023-11-30 · A · [Deconstructing RAG](../sources/langchain/2023-11-30-deconstructing-rag.txt) · LangChain
+- 2023-11-30 · B · [Deconstructing RAG](../sources/langchain/2023-11-30-deconstructing-rag.txt) · LangChain
+- 2023-11-29 · B · [Adding Long Term Memory to OpenGPTs](../sources/langchain/2023-11-29-adding-long-term-memory-to-opengpts.txt) · LangChain
 - 2023-11-28 · C · [LLMs accelerate Adyen's support team through smart-ticket routing and support agent copilot](../sources/langchain/2023-11-28-llms-accelerate-adyen-s-support-team-through-smart-ticket-routing-and.txt) · LangChain
 - 2023-11-22 · A · [Sharing LangSmith Benchmarks](../sources/langchain/2023-11-22-sharing-langsmith-benchmarks.txt) · LangChain
 - 2023-11-21 · C · [Introducing Dream – an AI no-code tool to build fully functional web apps and components with natural language](../sources/langchain/2023-11-21-introducing-dream-an-ai-no-code-tool-to-build-fully-functional-web-app.txt) · LangChain
