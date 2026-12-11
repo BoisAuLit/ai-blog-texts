@@ -1,6 +1,6 @@
 # Other（其他）
 
-396 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+399 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -277,9 +277,12 @@
 - 2023-05-30 · C · [On commercializing nbdev](../sources/hamel/2023-05-30-on-commercializing-nbdev.txt) · Hamel Husain
 - 2023-05-07 · C · [Open-LLMs - A list of LLMs for Commercial Use](../sources/eugeneyan/2023-05-07-open-llms-a-list-of-llms-for-commercial-use.txt) · Eugene Yan
 - 2023-04-22 · C · [RecAlign - The smart content filter for social media feed](../sources/langchain/2023-04-22-recalign-the-smart-content-filter-for-social-media-feed.txt) · LangChain
-- 2023-04-17 · C · [AI-Powered Medical Knowledge: Revolutionizing Care for Rare Conditions](../sources/langchain/2023-04-17-ai-powered-medical-knowledge-revolutionizing-care-for-rare-conditions.txt) · LangChain
 - 2023-04-16 · C · [Raspberry-LLM - Making My Raspberry Pico a Little Smarter](../sources/eugeneyan/2023-04-16-raspberry-llm-making-my-raspberry-pico-a-little-smarter.txt) · Eugene Yan
 - 2023-04-11 · C · [Announcing LangChainJS Support for Multiple JS Environments](../sources/langchain/2023-04-11-announcing-langchainjs-support-for-multiple-js-environments.txt) · LangChain
+- 2023-04-08 · C · [LangChain x Supabase](../sources/langchain/2023-04-08-langchain-x-supabase.txt) · LangChain
+- 2023-03-08 · C · [Origin Web Browser](../sources/langchain/2023-03-08-origin-web-browser.txt) · LangChain
+- 2023-03-08 · C · [Prompt Selectors](../sources/langchain/2023-03-08-prompt-selectors.txt) · LangChain
+- 2023-03-06 · C · [Chat Models](../sources/langchain/2023-03-06-chat-models.txt) · LangChain
 - 2023-02-17 · C · [TypeScript Support](../sources/langchain/2023-02-17-typescript-support.txt) · LangChain
 - 2023-02-13 · C · [LangChain + Chroma](../sources/langchain/2023-02-13-langchain-chroma.txt) · LangChain
 - 2023-02-13 · C · [Chat-Your-Data Submissions](../sources/langchain/2023-02-13-chat-your-data-submissions.txt) · LangChain

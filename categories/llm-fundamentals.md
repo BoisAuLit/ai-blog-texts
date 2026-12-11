@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-233 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+231 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -98,8 +98,6 @@
 - 2023-05-21 · A · [Some Intuition on Attention and the Transformer](../sources/eugeneyan/2023-05-21-some-intuition-on-attention-and-the-transformer.txt) · Eugene Yan
 - 2023-03-19 · C · [LLM-powered Biographies](../sources/eugeneyan/2023-03-19-llm-powered-biographies.txt) · Eugene Yan
 - 2023-03-15 · A · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
-- 2023-03-08 · C · [Prompt Selectors](../sources/langchain/2023-03-08-prompt-selectors.txt) · LangChain
-- 2023-03-06 · C · [Chat Models](../sources/langchain/2023-03-06-chat-models.txt) · LangChain
 - 2023-02-01 · C · [GPTwitter](../sources/langchain/2023-02-01-gptwitter.txt) · LangChain
 - 2023-01-27 · A · [The Transformer Family Version 2.0](../sources/lilianweng/2023-01-27-the-transformer-family-version-2-0.txt) · Lilian Weng
 - 2023-01-10 · A · [Large Transformer Model Inference Optimization](../sources/lilianweng/2023-01-10-large-transformer-model-inference-optimization.txt) · Lilian Weng

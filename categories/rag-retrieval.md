@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-292 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+290 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -174,12 +174,10 @@
 - 2023-06-11 · A · [Obsidian-Copilot: An Assistant for Writing & Reflecting](../sources/eugeneyan/2023-06-11-obsidian-copilot-an-assistant-for-writing-reflecting.txt) · Eugene Yan
 - 2023-05-16 · C · [Auto-Evaluation of Anthropic 100k Context Window](../sources/langchain/2023-05-16-auto-evaluation-of-anthropic-100k-context-window.txt) · LangChain
 - 2023-04-21 · B · [Improving Document Retrieval with Contextual Compression](../sources/langchain/2023-04-21-improving-document-retrieval-with-contextual-compression.txt) · LangChain
+- 2023-04-17 · C · [AI-Powered Medical Knowledge: Revolutionizing Care for Rare Conditions](../sources/langchain/2023-04-17-ai-powered-medical-knowledge-revolutionizing-care-for-rare-conditions.txt) · LangChain
 - 2023-04-16 · B · [Auto-Eval of Question-Answering Tasks](../sources/langchain/2023-04-16-auto-eval-of-question-answering-tasks.txt) · LangChain
 - 2023-04-09 · A · [Experimenting with LLMs to Research, Reflect, and Plan](../sources/eugeneyan/2023-04-09-experimenting-with-llms-to-research-reflect-and-plan.txt) · Eugene Yan
-- 2023-04-08 · C · [LangChain x Supabase](../sources/langchain/2023-04-08-langchain-x-supabase.txt) · LangChain
 - 2023-03-15 · A · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
-- 2023-03-13 · B · [LLMs and SQL](../sources/langchain/2023-03-13-llms-and-sql.txt) · LangChain
-- 2023-03-08 · C · [Origin Web Browser](../sources/langchain/2023-03-08-origin-web-browser.txt) · LangChain
 - 2023-03-02 · C · [Using the ChatGPT API to evaluate the ChatGPT API](../sources/langchain/2023-03-02-using-the-chatgpt-api-to-evaluate-the-chatgpt-api.txt) · LangChain
 - 2023-02-06 · B · [Tutorial: ChatGPT Over Your Data](../sources/langchain/2023-02-06-tutorial-chatgpt-over-your-data.txt) · LangChain
 - 2023-02-06 · C · [LangChain <> Unstructured](../sources/langchain/2023-02-06-langchain-unstructured.txt) · LangChain

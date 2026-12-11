@@ -149,7 +149,7 @@
 - 2023-08-13 · B · [How to Match LLM Patterns to Problems](../sources/eugeneyan/2023-08-13-how-to-match-llm-patterns-to-problems.txt) · Eugene Yan
 - 2023-07-31 · C · [Goodbye CVEs, Hello `langchain_experimental`](../sources/langchain/2023-07-31-goodbye-cves-hello-langchain-experimental.txt) · LangChain
 - 2023-07-30 · A · [Patterns for Building LLM-based Systems & Products](../sources/eugeneyan/2023-07-30-patterns-for-building-llm-based-systems-products.txt) · Eugene Yan
-- 2023-05-15 · A · [Rebuff: Detecting Prompt Injection Attacks](../sources/langchain/2023-05-15-rebuff-detecting-prompt-injection-attacks.txt) · LangChain
+- 2023-05-15 · B · [Rebuff: Detecting Prompt Injection Attacks](../sources/langchain/2023-05-15-rebuff-detecting-prompt-injection-attacks.txt) · LangChain
 - 2023-04-23 · A · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
 - 2023-02-26 · A · [Content Moderation & Fraud Detection - Patterns in Industry](../sources/eugeneyan/2023-02-26-content-moderation-fraud-detection-patterns-in-industry.txt) · Eugene Yan
 - 2023-01-16 · A · [LangChain Chat](../sources/langchain/2023-01-16-langchain-chat.txt) · LangChain
