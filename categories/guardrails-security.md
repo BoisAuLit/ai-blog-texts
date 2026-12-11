@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-173 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+172 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -122,7 +122,6 @@
 - 2024-12-19 · B · [Custom Authentication and Access Control for LangGraph Platform](../sources/langchain/2024-12-19-custom-authentication-and-access-control-for-langgraph-platform.txt) · LangChain
 - 2024-12-14 · B · [Making it easier to build human-in-the-loop agents with interrupt](../sources/langchain/2024-12-14-making-it-easier-to-build-human-in-the-loop-agents-with-interrupt.txt) · LangChain
 - 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
-- 2024-11-03 · A · [39 Lessons on Building ML Systems, Scaling, Execution, and More](../sources/eugeneyan/2024-11-03-39-lessons-on-building-ml-systems-scaling-execution-and-more.txt) · Eugene Yan
 - 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../sources/eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan
 - 2024-07-18 · B · [Improving core tool interfaces and docs in LangChain](../sources/langchain/2024-07-18-improving-core-tool-interfaces-and-docs-in-langchain.txt) · LangChain
 - 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng

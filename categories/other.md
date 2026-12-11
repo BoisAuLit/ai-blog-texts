@@ -1,6 +1,6 @@
 # Other（其他）
 
-436 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+435 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -182,7 +182,6 @@
 - 2025-04-13 · C · [How Harmonic built an investment agent with LangGraph and LangSmith— so VCs can focus on founders](../sources/langchain/2025-04-13-how-harmonic-built-an-investment-agent-with-langgraph-and-langsmith-so.txt) · LangChain
 - 2025-04-07 · C · [Why Definely chose LangGraph for building their multi-agent AI system](../sources/langchain/2025-04-07-why-definely-chose-langgraph-for-building-their-multi-agent-ai-system.txt) · LangChain
 - 2025-04-04 · C · [Creating Content That Converts: My Guide for AI Consultants](../sources/jxnl/2025-04-04-creating-content-that-converts-my-guide-for-ai-consultants.txt) · Jason Liu
-- 2025-03-30 · C · [Frequently Asked Questions about My Writing Process](../sources/eugeneyan/2025-03-30-frequently-asked-questions-about-my-writing-process.txt) · Eugene Yan
 - 2025-03-24 · C · [Vodafone transforms data operations with AI using LangChain and LangGraph](../sources/langchain/2025-03-24-vodafone-transforms-data-operations-with-ai-using-langchain-and-langgr.txt) · LangChain
 - 2025-03-19 · C · [How Inconvo is improving customer-facing analytics with conversational AI built on LangGraph](../sources/langchain/2025-03-19-how-inconvo-is-improving-customer-facing-analytics-with-conversational.txt) · LangChain
 - 2025-03-10 · C · [How C.H. Robinson is transforming the logistics industry with LangChain](../sources/langchain/2025-03-10-how-c-h-robinson-is-transforming-the-logistics-industry-with-langchain.txt) · LangChain

@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-150 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+146 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -20,7 +20,7 @@
 - 2026-06-24 · A · [Scaling Laws, Carefully](../sources/lilianweng/2026-06-24-scaling-laws-carefully.txt) · Lilian Weng
 - 2026-04-27 · B · [ChatGPT Enterprise Prompting Guide](../sources/openai-cookbook/2026-04-27-chatgpt-enterprise-prompting-guide.txt) · OpenAI Cookbook
 - 2026-03-26 · A · [The Revenge of the Data Scientist](../sources/hamel/2026-03-26-the-revenge-of-the-data-scientist.txt) · Hamel Husain
-- 2025-09-14 · C · [Training an LLM-RecSys Hybrid for Steerable Recs with Semantic IDs](../sources/eugeneyan/2025-09-14-training-an-llm-recsys-hybrid-for-steerable-recs-with-semantic-ids.txt) · Eugene Yan
+- 2025-09-14 · B · [Training an LLM-RecSys Hybrid for Steerable Recs with Semantic IDs](../sources/eugeneyan/2025-09-14-training-an-llm-recsys-hybrid-for-steerable-recs-with-semantic-ids.txt) · Eugene Yan
 - 2025-09-11 · A · [Data Organization and Query Routing for RAG Systems](../sources/jxnl/2025-09-11-data-organization-and-query-routing-for-rag-systems.txt) · Jason Liu
 - 2025-09-11 · A · [Encoder Stacking and Multi-Modal Retrieval (Daniel, Superlinked)](../sources/jxnl/2025-09-11-encoder-stacking-and-multi-modal-retrieval-daniel-superlinked.txt) · Jason Liu
 - 2025-09-03 · B · [Standard message content](../sources/langchain/2025-09-03-standard-message-content.txt) · LangChain
@@ -39,20 +39,16 @@
 - 2025-07-14 · C · [Template-free axolotl](../sources/hamel/2025-07-14-template-free-axolotl.txt) · Hamel Husain
 - 2025-07-14 · B · [Dataset Basics](../sources/hamel/2025-07-14-dataset-basics.txt) · Hamel Husain
 - 2025-07-14 · A · [Tokenization Gotchas](../sources/hamel/2025-07-14-tokenization-gotchas.txt) · Hamel Husain
-- 2025-06-22 · S · [Evaluating Long-Context Question & Answer Systems](../sources/eugeneyan/2025-06-22-evaluating-long-context-question-answer-systems.txt) · Eugene Yan
 - 2025-06-06 · A · [Q: How do I choose the right chunk size for my document processing tasks?](../sources/hamel/2025-06-06-q-how-do-i-choose-the-right-chunk-size-for-my-document-processing-task.txt) · Hamel Husain
 - 2025-06-01 · S · [Q: What is the best approach for generating synthetic data?](../sources/hamel/2025-06-01-q-what-is-the-best-approach-for-generating-synthetic-data.txt) · Hamel Husain
 - 2025-05-28 · A · [Q: Can I use the same model for both the main task and evaluation?](../sources/hamel/2025-05-28-q-can-i-use-the-same-model-for-both-the-main-task-and-evaluation.txt) · Hamel Husain
 - 2025-05-01 · A · [Why We Think](../sources/lilianweng/2025-05-01-why-we-think.txt) · Lilian Weng
-- 2025-04-20 · A · [An LLM-as-Judge Won't Save The Product—Fixing Your Process Will](../sources/eugeneyan/2025-04-20-an-llm-as-judge-won-t-save-the-product-fixing-your-process-will.txt) · Eugene Yan
 - 2025-03-24 · S · [A Field Guide to Rapidly Improving AI Products](../sources/hamel/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.txt) · Hamel Husain
-- 2025-03-16 · A · [Improving Recommendation Systems & Search in the Age of LLMs](../sources/eugeneyan/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.txt) · Eugene Yan
 - 2025-03-06 · A · [Fine-Tuning Embedding Models for Enterprise RAG: Lessons from Glean](../sources/jxnl/2025-03-06-fine-tuning-embedding-models-for-enterprise-rag-lessons-from-glean.txt) · Jason Liu
 - 2025-01-22 · A · [10 Foot Guns in Fine-Tuning and Few-Shots](../sources/jxnl/2025-01-22-10-foot-guns-in-fine-tuning-and-few-shots.txt) · Jason Liu
 - 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
 - 2024-11-13 · B · [Promptim: an experimental library for prompt optimization](../sources/langchain/2024-11-13-promptim-an-experimental-library-for-prompt-optimization.txt) · LangChain
 - 2024-10-29 · S · [Using LLM-as-a-Judge For Evaluation: A Complete Guide](../sources/hamel/2024-10-29-using-llm-as-a-judge-for-evaluation-a-complete-guide.txt) · Hamel Husain
-- 2024-10-27 · A · [AlignEval: Building an App to Make Evals Easy, Fun, and Automated](../sources/eugeneyan/2024-10-27-aligneval-building-an-app-to-make-evals-easy-fun-and-automated.txt) · Eugene Yan
 - 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../sources/eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan
 - 2024-07-29 · A · [An Open Course on LLMs, Led by Practitioners](../sources/hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
 - 2024-07-07 · A · [How to Interview and Hire ML/AI Engineers](../sources/eugeneyan/2024-07-07-how-to-interview-and-hire-ml-ai-engineers.txt) · Eugene Yan

@@ -54,7 +54,6 @@
 - 2025-12-16 · B · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../sources/langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
 - 2025-11-21 · A · [How agents can use filesystems for context engineering](../sources/langchain/2025-11-21-how-agents-can-use-filesystems-for-context-engineering.txt) · LangChain
 - 2025-09-29 · S · [Effective context engineering for AI agents](../sources/anthropic/2025-09-29-effective-context-engineering-for-ai-agents.txt) · Anthropic Engineering
-- 2025-09-14 · C · [Training an LLM-RecSys Hybrid for Steerable Recs with Semantic IDs](../sources/eugeneyan/2025-09-14-training-an-llm-recsys-hybrid-for-steerable-recs-with-semantic-ids.txt) · Eugene Yan
 - 2025-09-11 · A · [Coding Agents Speaker Series: Lessons from Industry Leaders](../sources/jxnl/2025-09-11-coding-agents-speaker-series-lessons-from-industry-leaders.txt) · Jason Liu
 - 2025-09-11 · A · [Data Organization and Query Routing for RAG Systems](../sources/jxnl/2025-09-11-data-organization-and-query-routing-for-rag-systems.txt) · Jason Liu
 - 2025-09-11 · A · [Domain Experts: The Lever for Vertical AI](../sources/jxnl/2025-09-11-domain-experts-the-lever-for-vertical-ai.txt) · Jason Liu
@@ -88,7 +87,7 @@
 - 2025-05-29 · A · [Systematically Improving RAG with Raindrop and Oleve](../sources/jxnl/2025-05-29-systematically-improving-rag-with-raindrop-and-oleve.txt) · Jason Liu
 - 2025-05-28 · A · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
 - 2025-05-19 · A · [There Are Only 6 RAG Evals](../sources/jxnl/2025-05-19-there-are-only-6-rag-evals.txt) · Jason Liu
-- 2025-03-16 · A · [Improving Recommendation Systems & Search in the Age of LLMs](../sources/eugeneyan/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.txt) · Eugene Yan
+- 2025-03-16 · B · [Improving Recommendation Systems & Search in the Age of LLMs](../sources/eugeneyan/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.txt) · Eugene Yan
 - 2025-03-06 · A · [Authority in RAG Systems: The Missing Piece in Your Retrieval Strategy](../sources/jxnl/2025-03-06-authority-in-rag-systems-the-missing-piece-in-your-retrieval-strategy.txt) · Jason Liu
 - 2025-03-06 · A · [Fine-Tuning Embedding Models for Enterprise RAG: Lessons from Glean](../sources/jxnl/2025-03-06-fine-tuning-embedding-models-for-enterprise-rag-lessons-from-glean.txt) · Jason Liu
 - 2025-03-05 · A · [Hard Truths From the AI Trenches](../sources/jxnl/2025-03-05-hard-truths-from-the-ai-trenches.txt) · Jason Liu
@@ -97,6 +96,7 @@
 - 2025-02-18 · B · [LangMem SDK for agent long-term memory](../sources/langchain/2025-02-18-langmem-sdk-for-agent-long-term-memory.txt) · LangChain
 - 2025-01-29 · A · [Two-Stage Triage System](../sources/jxnl/2025-01-29-two-stage-triage-system.txt) · Jason Liu
 - 2025-01-24 · A · [Systematically Improving RAG Applications](../sources/jxnl/2025-01-24-systematically-improving-rag-applications.txt) · Jason Liu
+- 2025-01-12 · B · [Building AI Reading Club: Features & Behind the Scenes](../sources/eugeneyan/2025-01-12-building-ai-reading-club-features-behind-the-scenes.txt) · Eugene Yan
 - 2024-12-05 · C · [Semantic Search for LangGraph Memory](../sources/langchain/2024-12-05-semantic-search-for-langgraph-memory.txt) · LangChain
 - 2024-12-01 · A · [Systematically Improving RAG Applications Speaker Series](../sources/jxnl/2024-12-01-systematically-improving-rag-applications-speaker-series.txt) · Jason Liu
 - 2024-11-18 · A · [Decomposing RAG Systems to Identify Bottlenecks](../sources/jxnl/2024-11-18-decomposing-rag-systems-to-identify-bottlenecks.txt) · Jason Liu

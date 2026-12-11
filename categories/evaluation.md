@@ -294,7 +294,7 @@
 - 2025-04-20 · A · [An LLM-as-Judge Won't Save The Product—Fixing Your Process Will](../sources/eugeneyan/2025-04-20-an-llm-as-judge-won-t-save-the-product-fixing-your-process-will.txt) · Eugene Yan
 - 2025-03-24 · S · [A Field Guide to Rapidly Improving AI Products](../sources/hamel/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.txt) · Hamel Husain
 - 2025-03-20 · B · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../sources/anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
-- 2025-03-16 · A · [Improving Recommendation Systems & Search in the Age of LLMs](../sources/eugeneyan/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.txt) · Eugene Yan
+- 2025-03-16 · B · [Improving Recommendation Systems & Search in the Age of LLMs](../sources/eugeneyan/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.txt) · Eugene Yan
 - 2025-03-06 · A · [Authority in RAG Systems: The Missing Piece in Your Retrieval Strategy](../sources/jxnl/2025-03-06-authority-in-rag-systems-the-missing-piece-in-your-retrieval-strategy.txt) · Jason Liu
 - 2025-03-06 · A · [Fine-Tuning Embedding Models for Enterprise RAG: Lessons from Glean](../sources/jxnl/2025-03-06-fine-tuning-embedding-models-for-enterprise-rag-lessons-from-glean.txt) · Jason Liu
 - 2025-03-05 · A · [Hard Truths From the AI Trenches](../sources/jxnl/2025-03-05-hard-truths-from-the-ai-trenches.txt) · Jason Liu
@@ -317,7 +317,7 @@
 - 2024-11-07 · A · [SCIPE - Systematic Chain Improvement and Problem Evaluation](../sources/langchain/2024-11-07-scipe-systematic-chain-improvement-and-problem-evaluation.txt) · LangChain
 - 2024-11-07 · B · [What is Retrieval Augmented Generation?](../sources/jxnl/2024-11-07-what-is-retrieval-augmented-generation.txt) · Jason Liu
 - 2024-11-04 · A · [How to Improve RAG Applications; 6 Proven Strategies](../sources/jxnl/2024-11-04-how-to-improve-rag-applications-6-proven-strategies.txt) · Jason Liu
-- 2024-11-03 · A · [39 Lessons on Building ML Systems, Scaling, Execution, and More](../sources/eugeneyan/2024-11-03-39-lessons-on-building-ml-systems-scaling-execution-and-more.txt) · Eugene Yan
+- 2024-11-03 · B · [39 Lessons on Building ML Systems, Scaling, Execution, and More](../sources/eugeneyan/2024-11-03-39-lessons-on-building-ml-systems-scaling-execution-and-more.txt) · Eugene Yan
 - 2024-10-29 · S · [Using LLM-as-a-Judge For Evaluation: A Complete Guide](../sources/hamel/2024-10-29-using-llm-as-a-judge-for-evaluation-a-complete-guide.txt) · Hamel Husain
 - 2024-10-27 · A · [AlignEval: Building an App to Make Evals Easy, Fun, and Automated](../sources/eugeneyan/2024-10-27-aligneval-building-an-app-to-make-evals-easy-fun-and-automated.txt) · Eugene Yan
 - 2024-10-26 · B · [FAQ on Improving RAG Applications](../sources/jxnl/2024-10-26-faq-on-improving-rag-applications.txt) · Jason Liu

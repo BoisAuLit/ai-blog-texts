@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-358 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+359 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -252,7 +252,7 @@
 - 2025-05-29 · A · [Q: How do I debug multi-turn conversation traces?](../sources/hamel/2025-05-29-q-how-do-i-debug-multi-turn-conversation-traces.txt) · Hamel Husain
 - 2025-05-22 · C · [Why do I need LangGraph Platform for agent deployment?](../sources/langchain/2025-05-22-why-do-i-need-langgraph-platform-for-agent-deployment.txt) · LangChain
 - 2025-05-19 · C · [How Webtoon Entertainment built agentic workflows with LangGraph to scale story understanding](../sources/langchain/2025-05-19-how-webtoon-entertainment-built-agentic-workflows-with-langgraph-to-sc.txt) · LangChain
-- 2025-05-04 · C · [Building News Agents for Daily News Recaps with MCP, Q, and tmux](../sources/eugeneyan/2025-05-04-building-news-agents-for-daily-news-recaps-with-mcp-q-and-tmux.txt) · Eugene Yan
+- 2025-05-04 · B · [Building News Agents for Daily News Recaps with MCP, Q, and tmux](../sources/eugeneyan/2025-05-04-building-news-agents-for-daily-news-recaps-with-mcp-q-and-tmux.txt) · Eugene Yan
 - 2025-04-29 · C · [How DocentPro Built a Multi-Agent Travel Companion with LangGraph](../sources/langchain/2025-04-29-how-docentpro-built-a-multi-agent-travel-companion-with-langgraph.txt) · LangChain
 - 2025-04-20 · A · [How to think about agent frameworks](../sources/langchain/2025-04-20-how-to-think-about-agent-frameworks.txt) · LangChain
 - 2025-04-18 · A · [Claude Code: Best practices for agentic coding](../sources/anthropic/2025-04-18-claude-code-best-practices-for-agentic-coding.txt) · Anthropic Engineering
@@ -276,6 +276,7 @@
 - 2024-11-11 · B · [Composio’s SWE agent advances open-source on SweBench with a 48.6% score using LangGraph and LangSmith](../sources/langchain/2024-11-11-composio-s-swe-agent-advances-open-source-on-swebench-with-a-48-6-scor.txt) · LangChain
 - 2024-11-07 · A · [SCIPE - Systematic Chain Improvement and Problem Evaluation](../sources/langchain/2024-11-07-scipe-systematic-chain-improvement-and-problem-evaluation.txt) · LangChain
 - 2024-11-06 · C · [How Chaos Labs built a multi-agent system for resolution in prediction markets](../sources/langchain/2024-11-06-how-chaos-labs-built-a-multi-agent-system-for-resolution-in-prediction.txt) · LangChain
+- 2024-11-03 · B · [39 Lessons on Building ML Systems, Scaling, Execution, and More](../sources/eugeneyan/2024-11-03-39-lessons-on-building-ml-systems-scaling-execution-and-more.txt) · Eugene Yan
 - 2024-10-26 · B · [Communication is all you need](../sources/langchain/2024-10-26-communication-is-all-you-need.txt) · LangChain
 - 2024-10-19 · A · [Memory for agents](../sources/langchain/2024-10-19-memory-for-agents.txt) · LangChain
 - 2024-10-09 · C · [How Rexera’s AI agents drive quality control with LangGraph](../sources/langchain/2024-10-09-how-rexera-s-ai-agents-drive-quality-control-with-langgraph.txt) · LangChain

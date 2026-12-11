@@ -189,7 +189,7 @@
 - 2025-02-18 · B · [LangMem SDK for agent long-term memory](../sources/langchain/2025-02-18-langmem-sdk-for-agent-long-term-memory.txt) · LangChain
 - 2025-02-10 · A · [Benchmarking Single Agent Performance](../sources/langchain/2025-02-10-benchmarking-single-agent-performance.txt) · LangChain
 - 2025-01-28 · A · [Exploring Prompt Optimization](../sources/langchain/2025-01-28-exploring-prompt-optimization.txt) · LangChain
-- 2025-01-12 · C · [Building AI Reading Club: Features & Behind the Scenes](../sources/eugeneyan/2025-01-12-building-ai-reading-club-features-behind-the-scenes.txt) · Eugene Yan
+- 2025-01-12 · B · [Building AI Reading Club: Features & Behind the Scenes](../sources/eugeneyan/2025-01-12-building-ai-reading-club-features-behind-the-scenes.txt) · Eugene Yan
 - 2025-01-06 · B · [I Used AI Agents to Add 50+ Cross-Links to My Blog (And You Can Too)](../sources/jxnl/2025-01-06-i-used-ai-agents-to-add-50-cross-links-to-my-blog-and-you-can-too.txt) · Jason Liu
 - 2025-01-01 · C · [Prompt Template Resource System Specification](../sources/jxnl/2025-01-01-prompt-template-resource-system-specification.txt) · Jason Liu
 - 2024-12-16 · C · [How AppFolio transformed property management workflows with Realm-X, built using LangGraph and LangSmith](../sources/langchain/2024-12-16-how-appfolio-transformed-property-management-workflows-with-realm-x-bu.txt) · LangChain

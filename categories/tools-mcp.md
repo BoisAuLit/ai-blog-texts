@@ -94,7 +94,7 @@
 - 2025-06-26 · B · [Desktop Extensions: One-click MCP server installation for Claude Desktop](../sources/anthropic/2025-06-26-desktop-extensions-one-click-mcp-server-installation-for-claude-deskto.txt) · Anthropic Engineering
 - 2025-06-23 · A · [The rise of "context engineering"](../sources/langchain/2025-06-23-the-rise-of-context-engineering.txt) · LangChain
 - 2025-06-09 · B · [How to invest in AI w/ MCPS and Data Analytics](../sources/jxnl/2025-06-09-how-to-invest-in-ai-w-mcps-and-data-analytics.txt) · Jason Liu
-- 2025-05-04 · C · [Building News Agents for Daily News Recaps with MCP, Q, and tmux](../sources/eugeneyan/2025-05-04-building-news-agents-for-daily-news-recaps-with-mcp-q-and-tmux.txt) · Eugene Yan
+- 2025-05-04 · B · [Building News Agents for Daily News Recaps with MCP, Q, and tmux](../sources/eugeneyan/2025-05-04-building-news-agents-for-daily-news-recaps-with-mcp-q-and-tmux.txt) · Eugene Yan
 - 2025-03-20 · B · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../sources/anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
 - 2025-03-08 · B · [MCP: Flash in the Pan or Future Standard?](../sources/langchain/2025-03-08-mcp-flash-in-the-pan-or-future-standard.txt) · LangChain
 - 2025-02-10 · A · [Benchmarking Single Agent Performance](../sources/langchain/2025-02-10-benchmarking-single-agent-performance.txt) · LangChain
