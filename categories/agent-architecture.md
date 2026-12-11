@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-424 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+423 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -37,17 +37,16 @@
 - 2026-10-08 · B · [Agents that can pay: building Restock with Stripe's Link and Managed Deep Agents](../sources/langchain/2026-10-08-agents-that-can-pay-building-restock-with-stripe-s-link-and-managed-de.txt) · LangChain
 - 2026-10-08 · B · [Managed Deep Agents delivers a better user experience for agents in production](../sources/langchain/2026-10-08-managed-deep-agents-delivers-a-better-user-experience-for-agents-in-pr.txt) · LangChain
 - 2026-10-08 · B · [Revamping Skills in Deep Agents](../sources/langchain/2026-10-08-revamping-skills-in-deep-agents.txt) · LangChain
-- 2026-10-07 · C · [What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions](../sources/langchain/2026-10-07-what-s-new-in-managed-deep-agents-schedules-per-run-configuration-and.txt) · LangChain
-- 2026-10-01 · C · [What Is Jev? A Guide to TypeSafe AI’s System One Model](../sources/langchain/2026-10-01-what-is-jev-a-guide-to-typesafe-ai-s-system-one-model.txt) · LangChain
+- 2026-10-07 · B · [What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions](../sources/langchain/2026-10-07-what-s-new-in-managed-deep-agents-schedules-per-run-configuration-and.txt) · LangChain
+- 2026-10-01 · B · [What Is Jev? A Guide to TypeSafe AI’s System One Model](../sources/langchain/2026-10-01-what-is-jev-a-guide-to-typesafe-ai-s-system-one-model.txt) · LangChain
 - 2026-09-29 · B · [Run Agents API sandboxes on AWS Lambda MicroVMs](../sources/openai-cookbook/2026-09-29-run-agents-api-sandboxes-on-aws-lambda-microvms.txt) · OpenAI Cookbook
 - 2026-09-28 · C · [Building Production Agents with Jev and LangGraph](../sources/langchain/2026-09-28-building-production-agents-with-jev-and-langgraph.txt) · LangChain
-- 2026-09-28 · C · [New in LangSmith: Engine v2, Managed Deep Agents, Fine-Tuning, and more](../sources/langchain/2026-09-28-new-in-langsmith-engine-v2-managed-deep-agents-fine-tuning-and-more.txt) · LangChain
-- 2026-09-24 · C · [Trajectories now in LangSmith: A readable view of every agent session](../sources/langchain/2026-09-24-trajectories-now-in-langsmith-a-readable-view-of-every-agent-session.txt) · LangChain
 - 2026-09-23 · A · [Harness-aware evaluation of plugins](../sources/openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook
 - 2026-09-18 · S · [AI Evals: Everything You Need to Know](../sources/hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
-- 2026-09-17 · A · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
+- 2026-09-17 · C · [Building an Agent Harness for Life Sciences: Introducing Deep Life Sci](../sources/langchain/2026-09-17-building-an-agent-harness-for-life-sciences-introducing-deep-life-sci.txt) · LangChain
+- 2026-09-17 · B · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
 - 2026-09-16 · A · [Scaling Agents in Healthcare & Life Sciences: Lessons from Madrigal Pharmaceuticals, Abridge, and Vizient](../sources/langchain/2026-09-16-scaling-agents-in-healthcare-life-sciences-lessons-from-madrigal-pharm.txt) · LangChain
-- 2026-09-15 · A · [Scaling Agents in Europe & The Middle East: Lessons from Schneider Electric, Vodafone, and monday.com](../sources/langchain/2026-09-15-scaling-agents-in-europe-the-middle-east-lessons-from-schneider-electr.txt) · LangChain
+- 2026-09-15 · B · [Scaling Agents in Europe & The Middle East: Lessons from Schneider Electric, Vodafone, and monday.com](../sources/langchain/2026-09-15-scaling-agents-in-europe-the-middle-east-lessons-from-schneider-electr.txt) · LangChain
 - 2026-09-14 · A · [How we built LangChain’s GTM Agent](../sources/langchain/2026-09-14-how-we-built-langchain-s-gtm-agent.txt) · LangChain
 - 2026-09-14 · A · [Optimizing Customer Support Agents for Cost and Quality](../sources/openai-cookbook/2026-09-14-optimizing-customer-support-agents-for-cost-and-quality.txt) · OpenAI Cookbook
 - 2026-09-13 · A · [Q: How do you review a trace that is really large?](../sources/hamel/2026-09-13-q-how-do-you-review-a-trace-that-is-really-large.txt) · Hamel Husain

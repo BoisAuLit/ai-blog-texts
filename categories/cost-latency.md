@@ -18,11 +18,11 @@
 - 2026-10-09 · A · [How to Build a Model Router in the Harness](../sources/langchain/2026-10-09-how-to-build-a-model-router-in-the-harness.txt) · LangChain
 - 2026-10-08 · B · [Introducing LangSmith Fine-Tuning](../sources/langchain/2026-10-08-introducing-langsmith-fine-tuning.txt) · LangChain
 - 2026-10-08 · B · [Revamping Skills in Deep Agents](../sources/langchain/2026-10-08-revamping-skills-in-deep-agents.txt) · LangChain
-- 2026-10-01 · C · [What Is Jev? A Guide to TypeSafe AI’s System One Model](../sources/langchain/2026-10-01-what-is-jev-a-guide-to-typesafe-ai-s-system-one-model.txt) · LangChain
-- 2026-09-29 · C · [Jev is now available in LangSmith Evals](../sources/langchain/2026-09-29-jev-is-now-available-in-langsmith-evals.txt) · LangChain
+- 2026-10-01 · B · [What Is Jev? A Guide to TypeSafe AI’s System One Model](../sources/langchain/2026-10-01-what-is-jev-a-guide-to-typesafe-ai-s-system-one-model.txt) · LangChain
+- 2026-09-29 · B · [Jev is now available in LangSmith Evals](../sources/langchain/2026-09-29-jev-is-now-available-in-langsmith-evals.txt) · LangChain
 - 2026-09-28 · C · [Building Production Agents with Jev and LangGraph](../sources/langchain/2026-09-28-building-production-agents-with-jev-and-langgraph.txt) · LangChain
 - 2026-09-27 · A · [Q: How often should I run my evals?](../sources/hamel/2026-09-27-q-how-often-should-i-run-my-evals.txt) · Hamel Husain
-- 2026-09-21 · A · [Can Jev Be a Better Agent Evaluator?](../sources/langchain/2026-09-21-can-jev-be-a-better-agent-evaluator.txt) · LangChain
+- 2026-09-21 · B · [Can Jev Be a Better Agent Evaluator?](../sources/langchain/2026-09-21-can-jev-be-a-better-agent-evaluator.txt) · LangChain
 - 2026-09-19 · A · [Q: What model or LLM should I use to build automated evals?](../sources/hamel/2026-09-19-q-what-model-or-llm-should-i-use-to-build-automated-evals.txt) · Hamel Husain
 - 2026-09-18 · S · [AI Evals: Everything You Need to Know](../sources/hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
 - 2026-09-14 · A · [Optimizing Customer Support Agents for Cost and Quality](../sources/openai-cookbook/2026-09-14-optimizing-customer-support-agents-for-cost-and-quality.txt) · OpenAI Cookbook

@@ -23,13 +23,13 @@
 - 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../sources/langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
 - 2026-10-08 · B · [Agents that can pay: building Restock with Stripe's Link and Managed Deep Agents](../sources/langchain/2026-10-08-agents-that-can-pay-building-restock-with-stripe-s-link-and-managed-de.txt) · LangChain
 - 2026-10-08 · B · [Managed Deep Agents delivers a better user experience for agents in production](../sources/langchain/2026-10-08-managed-deep-agents-delivers-a-better-user-experience-for-agents-in-pr.txt) · LangChain
-- 2026-10-01 · C · [What Is Jev? A Guide to TypeSafe AI’s System One Model](../sources/langchain/2026-10-01-what-is-jev-a-guide-to-typesafe-ai-s-system-one-model.txt) · LangChain
+- 2026-10-07 · B · [What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions](../sources/langchain/2026-10-07-what-s-new-in-managed-deep-agents-schedules-per-run-configuration-and.txt) · LangChain
+- 2026-10-01 · B · [What Is Jev? A Guide to TypeSafe AI’s System One Model](../sources/langchain/2026-10-01-what-is-jev-a-guide-to-typesafe-ai-s-system-one-model.txt) · LangChain
 - 2026-09-29 · B · [Run Agents API sandboxes on AWS Lambda MicroVMs](../sources/openai-cookbook/2026-09-29-run-agents-api-sandboxes-on-aws-lambda-microvms.txt) · OpenAI Cookbook
 - 2026-09-23 · A · [Harness-aware evaluation of plugins](../sources/openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook
 - 2026-09-22 · A · [The Reliability Layer for Healthcare AI: Common LangSmith Use Cases](../sources/langchain/2026-09-22-the-reliability-layer-for-healthcare-ai-common-langsmith-use-cases.txt) · LangChain
 - 2026-09-18 · S · [AI Evals: Everything You Need to Know](../sources/hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
-- 2026-09-17 · A · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
-- 2026-09-16 · A · [Scaling Agents in Healthcare & Life Sciences: Lessons from Madrigal Pharmaceuticals, Abridge, and Vizient](../sources/langchain/2026-09-16-scaling-agents-in-healthcare-life-sciences-lessons-from-madrigal-pharm.txt) · LangChain
+- 2026-09-17 · B · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
 - 2026-09-14 · C · [Connections: managed credentials and per-caller identity for Managed Deep Agents](../sources/langchain/2026-09-14-connections-managed-credentials-and-per-caller-identity-for-managed-de.txt) · LangChain
 - 2026-09-14 · A · [Q: How can I do evals when traces contain sensitive data?](../sources/hamel/2026-09-14-q-how-can-i-do-evals-when-traces-contain-sensitive-data.txt) · Hamel Husain
 - 2026-09-10 · B · [Build a data analyst with the Agents API](../sources/openai-cookbook/2026-09-10-build-a-data-analyst-with-the-agents-api.txt) · OpenAI Cookbook

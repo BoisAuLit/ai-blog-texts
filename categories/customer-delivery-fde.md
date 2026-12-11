@@ -13,8 +13,8 @@
 - 2026-10-26 · B · [The five components of building a "company harness"](../sources/langchain/2026-10-26-the-five-components-of-building-a-company-harness.txt) · LangChain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
 - 2026-09-22 · A · [The Reliability Layer for Healthcare AI: Common LangSmith Use Cases](../sources/langchain/2026-09-22-the-reliability-layer-for-healthcare-ai-common-langsmith-use-cases.txt) · LangChain
-- 2026-09-17 · A · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
 - 2026-09-17 · A · [Q: Can I help with evals if I’m not a domain expert?](../sources/hamel/2026-09-17-q-can-i-help-with-evals-if-i-m-not-a-domain-expert.txt) · Hamel Husain
+- 2026-09-16 · A · [Scaling Agents in Healthcare & Life Sciences: Lessons from Madrigal Pharmaceuticals, Abridge, and Vizient](../sources/langchain/2026-09-16-scaling-agents-in-healthcare-life-sciences-lessons-from-madrigal-pharm.txt) · LangChain
 - 2026-09-14 · A · [Q: How can I do evals when traces contain sensitive data?](../sources/hamel/2026-09-14-q-how-can-i-do-evals-when-traces-contain-sensitive-data.txt) · Hamel Husain
 - 2026-08-26 · C · [How Podium optimized agent behavior and reduced engineering intervention by 90% with LangSmith](../sources/langchain/2026-08-26-how-podium-optimized-agent-behavior-and-reduced-engineering-interventi.txt) · LangChain
 - 2026-08-04 · A · [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](../sources/langchain/2026-08-04-customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone.txt) · LangChain

@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-332 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+330 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -35,24 +35,22 @@
 - 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../sources/langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
 - 2026-10-08 · B · [Introducing LangSmith Fine-Tuning](../sources/langchain/2026-10-08-introducing-langsmith-fine-tuning.txt) · LangChain
 - 2026-09-30 · A · [Claude’s new auto eval tool](../sources/hamel/2026-09-30-claude-s-new-auto-eval-tool.txt) · Hamel Husain
-- 2026-09-29 · C · [Jev is now available in LangSmith Evals](../sources/langchain/2026-09-29-jev-is-now-available-in-langsmith-evals.txt) · LangChain
-- 2026-09-28 · C · [Building Production Agents with Jev and LangGraph](../sources/langchain/2026-09-28-building-production-agents-with-jev-and-langgraph.txt) · LangChain
+- 2026-09-29 · B · [Jev is now available in LangSmith Evals](../sources/langchain/2026-09-29-jev-is-now-available-in-langsmith-evals.txt) · LangChain
 - 2026-09-28 · C · [LangSmith Custom Apps: Build custom interfaces around your agent data](../sources/langchain/2026-09-28-langsmith-custom-apps-build-custom-interfaces-around-your-agent-data.txt) · LangChain
-- 2026-09-28 · C · [New in LangSmith: Engine v2, Managed Deep Agents, Fine-Tuning, and more](../sources/langchain/2026-09-28-new-in-langsmith-engine-v2-managed-deep-agents-fine-tuning-and-more.txt) · LangChain
+- 2026-09-28 · B · [New in LangSmith: Engine v2, Managed Deep Agents, Fine-Tuning, and more](../sources/langchain/2026-09-28-new-in-langsmith-engine-v2-managed-deep-agents-fine-tuning-and-more.txt) · LangChain
 - 2026-09-27 · A · [Q: How often should I run my evals?](../sources/hamel/2026-09-27-q-how-often-should-i-run-my-evals.txt) · Hamel Husain
-- 2026-09-24 · C · [New in LangSmith Engine: red teaming and automated testing](../sources/langchain/2026-09-24-new-in-langsmith-engine-red-teaming-and-automated-testing.txt) · LangChain
-- 2026-09-24 · C · [Trajectories now in LangSmith: A readable view of every agent session](../sources/langchain/2026-09-24-trajectories-now-in-langsmith-a-readable-view-of-every-agent-session.txt) · LangChain
+- 2026-09-24 · B · [New in LangSmith Engine: red teaming and automated testing](../sources/langchain/2026-09-24-new-in-langsmith-engine-red-teaming-and-automated-testing.txt) · LangChain
+- 2026-09-24 · B · [Trajectories now in LangSmith: A readable view of every agent session](../sources/langchain/2026-09-24-trajectories-now-in-langsmith-a-readable-view-of-every-agent-session.txt) · LangChain
 - 2026-09-23 · A · [Harness-aware evaluation of plugins](../sources/openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook
 - 2026-09-22 · A · [The Reliability Layer for Healthcare AI: Common LangSmith Use Cases](../sources/langchain/2026-09-22-the-reliability-layer-for-healthcare-ai-common-langsmith-use-cases.txt) · LangChain
-- 2026-09-21 · A · [Can Jev Be a Better Agent Evaluator?](../sources/langchain/2026-09-21-can-jev-be-a-better-agent-evaluator.txt) · LangChain
+- 2026-09-21 · B · [Can Jev Be a Better Agent Evaluator?](../sources/langchain/2026-09-21-can-jev-be-a-better-agent-evaluator.txt) · LangChain
 - 2026-09-19 · A · [Q: How do I combine my evals into a single metric?](../sources/hamel/2026-09-19-q-how-do-i-combine-my-evals-into-a-single-metric.txt) · Hamel Husain
 - 2026-09-19 · A · [Q: What should an internal eval platform standardize across teams?](../sources/hamel/2026-09-19-q-what-should-an-internal-eval-platform-standardize-across-teams.txt) · Hamel Husain
 - 2026-09-18 · S · [AI Evals: Everything You Need to Know](../sources/hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
 - 2026-09-17 · C · [Building an Agent Harness for Life Sciences: Introducing Deep Life Sci](../sources/langchain/2026-09-17-building-an-agent-harness-for-life-sciences-introducing-deep-life-sci.txt) · LangChain
-- 2026-09-17 · A · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
 - 2026-09-17 · A · [Q: How can I make AI outputs easier for people to evaluate?](../sources/hamel/2026-09-17-q-how-can-i-make-ai-outputs-easier-for-people-to-evaluate.txt) · Hamel Husain
 - 2026-09-16 · A · [Scaling Agents in Healthcare & Life Sciences: Lessons from Madrigal Pharmaceuticals, Abridge, and Vizient](../sources/langchain/2026-09-16-scaling-agents-in-healthcare-life-sciences-lessons-from-madrigal-pharm.txt) · LangChain
-- 2026-09-15 · A · [Scaling Agents in Europe & The Middle East: Lessons from Schneider Electric, Vodafone, and monday.com](../sources/langchain/2026-09-15-scaling-agents-in-europe-the-middle-east-lessons-from-schneider-electr.txt) · LangChain
+- 2026-09-15 · B · [Scaling Agents in Europe & The Middle East: Lessons from Schneider Electric, Vodafone, and monday.com](../sources/langchain/2026-09-15-scaling-agents-in-europe-the-middle-east-lessons-from-schneider-electr.txt) · LangChain
 - 2026-09-14 · A · [How we built LangChain’s GTM Agent](../sources/langchain/2026-09-14-how-we-built-langchain-s-gtm-agent.txt) · LangChain
 - 2026-09-14 · A · [Optimizing Customer Support Agents for Cost and Quality](../sources/openai-cookbook/2026-09-14-optimizing-customer-support-agents-for-cost-and-quality.txt) · OpenAI Cookbook
 - 2026-09-13 · A · [Q: How do you review a trace that is really large?](../sources/hamel/2026-09-13-q-how-do-you-review-a-trace-that-is-really-large.txt) · Hamel Husain
