@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-96 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+95 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -93,8 +93,7 @@
 - 2020-02-27 · C · [My Journey from Psych Grad to Leading Data Science at Lazada](../sources/eugeneyan/2020-02-27-my-journey-from-psych-grad-to-leading-data-science-at-lazada.txt) · Eugene Yan
 - 2019-02-02 · C · [Data Science and Agile (Frameworks for Effectiveness)](../sources/eugeneyan/2019-02-02-data-science-and-agile-frameworks-for-effectiveness.txt) · Eugene Yan
 - undated · S · [Eval Driven System Design - From Prototype to Production](../sources/openai-cookbook/undated-eval-driven-system-design-from-prototype-to-production.txt) · OpenAI Cookbook
-- undated · B · [GPT Actions library - Salesforce & Gong](../sources/openai-cookbook/undated-gpt-actions-library-salesforce-gong.txt) · OpenAI Cookbook
-- undated · B · [GPT Actions library - Salesforce](../sources/openai-cookbook/undated-gpt-actions-library-salesforce.txt) · OpenAI Cookbook
-- undated · B · [GPT Actions library - Sharepoint (Return Docs)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-docs.txt) · OpenAI Cookbook
+- undated · B · [GPT Actions library - Snowflake Middleware](../sources/openai-cookbook/undated-gpt-actions-library-snowflake-middleware.txt) · OpenAI Cookbook
+- undated · B · [GPT Actions library - Workday](../sources/openai-cookbook/undated-gpt-actions-library-workday.txt) · OpenAI Cookbook
 - undated · A · [Selecting a Model Based on Stripe Conversion – A Practical Eval for Startups](../sources/openai-cookbook/undated-selecting-a-model-based-on-stripe-conversion-a-practical-eval-for-star.txt) · OpenAI Cookbook
 - undated · B · [What makes documentation good](../sources/openai-cookbook/undated-what-makes-documentation-good.txt) · OpenAI Cookbook

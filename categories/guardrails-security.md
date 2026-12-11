@@ -160,11 +160,11 @@
 - undated · A · [Building Governed AI Agents - A Practical Guide to Agentic Scaffolding](../sources/openai-cookbook/undated-building-governed-ai-agents-a-practical-guide-to-agentic-scaffolding.txt) · OpenAI Cookbook
 - undated · B · [Building with Realtime Mini](../sources/openai-cookbook/undated-building-with-realtime-mini.txt) · OpenAI Cookbook
 - undated · A · [Developing Hallucination Guardrails](../sources/openai-cookbook/undated-developing-hallucination-guardrails.txt) · OpenAI Cookbook
-- undated · C · [GPT Actions library - AWS Middleware](../sources/openai-cookbook/undated-gpt-actions-library-aws-middleware.txt) · OpenAI Cookbook
-- undated · C · [GPT Actions library - AWS Redshift](../sources/openai-cookbook/undated-gpt-actions-library-aws-redshift.txt) · OpenAI Cookbook
-- undated · C · [GPT Actions library - Snowflake Direct](../sources/openai-cookbook/undated-gpt-actions-library-snowflake-direct.txt) · OpenAI Cookbook
+- undated · B · [GPT Actions library - Sharepoint (Return Docs)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-docs.txt) · OpenAI Cookbook
+- undated · B · [GPT Actions library - Sharepoint (Return Text)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-text.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Snowflake Middleware](../sources/openai-cookbook/undated-gpt-actions-library-snowflake-middleware.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - SQL Database](../sources/openai-cookbook/undated-gpt-actions-library-sql-database.txt) · OpenAI Cookbook
+- undated · B · [GPT Actions library - Workday](../sources/openai-cookbook/undated-gpt-actions-library-workday.txt) · OpenAI Cookbook
 - undated · A · [Guide to Using the Responses API's MCP Tool](../sources/openai-cookbook/undated-guide-to-using-the-responses-api-s-mcp-tool.txt) · OpenAI Cookbook
 - undated · B · [How to combine GPT4o mini with RAG to create a clothing matchmaker app](../sources/openai-cookbook/undated-how-to-combine-gpt4o-mini-with-rag-to-create-a-clothing-matchmaker-app.txt) · OpenAI Cookbook
 - undated · A · [How to implement LLM guardrails](../sources/openai-cookbook/undated-how-to-implement-llm-guardrails.txt) · OpenAI Cookbook

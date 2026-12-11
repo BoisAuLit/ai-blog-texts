@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-207 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+205 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -168,21 +168,19 @@
 - undated · C · [GPT Actions library - Google Ads via Adzviser](../sources/openai-cookbook/undated-gpt-actions-library-google-ads-via-adzviser.txt) · OpenAI Cookbook
 - undated · C · [GPT Actions library - Google Calendar](../sources/openai-cookbook/undated-gpt-actions-library-google-calendar.txt) · OpenAI Cookbook
 - undated · C · [GPT Actions library - Google Drive](../sources/openai-cookbook/undated-gpt-actions-library-google-drive.txt) · OpenAI Cookbook
-- undated · B · [GPT Actions library - Jira](../sources/openai-cookbook/undated-gpt-actions-library-jira.txt) · OpenAI Cookbook
+- undated · C · [GPT Actions library - Jira](../sources/openai-cookbook/undated-gpt-actions-library-jira.txt) · OpenAI Cookbook
 - undated · C · [GPT Actions library (Middleware) - Azure Functions](../sources/openai-cookbook/undated-gpt-actions-library-middleware-azure-functions.txt) · OpenAI Cookbook
 - undated · C · [GPT Actions library (Middleware) - Google Cloud Function](../sources/openai-cookbook/undated-gpt-actions-library-middleware-google-cloud-function.txt) · OpenAI Cookbook
-- undated · B · [GPT Actions library - Notion](../sources/openai-cookbook/undated-gpt-actions-library-notion.txt) · OpenAI Cookbook
-- undated · C · [GPT Actions library - Outlook](../sources/openai-cookbook/undated-gpt-actions-library-outlook.txt) · OpenAI Cookbook
-- undated · C · [GPT Actions library - Retool Workflow](../sources/openai-cookbook/undated-gpt-actions-library-retool-workflow.txt) · OpenAI Cookbook
-- undated · B · [GPT Actions library - Salesforce & Gong](../sources/openai-cookbook/undated-gpt-actions-library-salesforce-gong.txt) · OpenAI Cookbook
-- undated · B · [GPT Actions library - Salesforce](../sources/openai-cookbook/undated-gpt-actions-library-salesforce.txt) · OpenAI Cookbook
+- undated · C · [GPT Actions library - Notion](../sources/openai-cookbook/undated-gpt-actions-library-notion.txt) · OpenAI Cookbook
+- undated · C · [GPT Actions library - Salesforce & Gong](../sources/openai-cookbook/undated-gpt-actions-library-salesforce-gong.txt) · OpenAI Cookbook
+- undated · C · [GPT Actions library - Salesforce](../sources/openai-cookbook/undated-gpt-actions-library-salesforce.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Sharepoint (Return Docs)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-docs.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Sharepoint (Return Text)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-text.txt) · OpenAI Cookbook
 - undated · C · [GPT Actions library - Snowflake Direct](../sources/openai-cookbook/undated-gpt-actions-library-snowflake-direct.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Snowflake Middleware](../sources/openai-cookbook/undated-gpt-actions-library-snowflake-middleware.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - SQL Database](../sources/openai-cookbook/undated-gpt-actions-library-sql-database.txt) · OpenAI Cookbook
+- undated · C · [GPT Actions library - Tray.ai APIM](../sources/openai-cookbook/undated-gpt-actions-library-tray-ai-apim.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Workday](../sources/openai-cookbook/undated-gpt-actions-library-workday.txt) · OpenAI Cookbook
-- undated · C · [GPT Actions library - Zapier](../sources/openai-cookbook/undated-gpt-actions-library-zapier.txt) · OpenAI Cookbook
 - undated · A · [Guide to Using the Responses API's MCP Tool](../sources/openai-cookbook/undated-guide-to-using-the-responses-api-s-mcp-tool.txt) · OpenAI Cookbook
 - undated · A · [Handling Function Calls with Reasoning Models](../sources/openai-cookbook/undated-handling-function-calls-with-reasoning-models.txt) · OpenAI Cookbook
 - undated · C · [How to automate AWS tasks with function calling](../sources/openai-cookbook/undated-how-to-automate-aws-tasks-with-function-calling.txt) · OpenAI Cookbook
