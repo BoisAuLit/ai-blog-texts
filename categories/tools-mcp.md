@@ -87,8 +87,8 @@
 - 2025-08-05 · B · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
 - 2025-08-05 · B · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
 - 2025-07-18 · S · [Context Engineering for AI Agents: Lessons from Building Manus](../sources/manus/2025-07-18-context-engineering-for-ai-agents-lessons-from-building-manus.txt) · Manus
-- 2025-07-14 · C · [Llama-3 Func Calling](../sources/hamel/2025-07-14-llama-3-func-calling.txt) · Hamel Husain
-- 2025-07-14 · A · [Function prompts](../sources/hamel/2025-07-14-function-prompts.txt) · Hamel Husain
+- 2025-07-14 · B · [Llama-3 Func Calling](../sources/hamel/2025-07-14-llama-3-func-calling.txt) · Hamel Husain
+- 2025-07-14 · B · [Function prompts](../sources/hamel/2025-07-14-function-prompts.txt) · Hamel Husain
 - 2025-06-29 · S · [Q: How do I evaluate agentic workflows?](../sources/hamel/2025-06-29-q-how-do-i-evaluate-agentic-workflows.txt) · Hamel Husain
 - 2025-06-26 · B · [Desktop Extensions: One-click MCP server installation for Claude Desktop](../sources/anthropic/2025-06-26-desktop-extensions-one-click-mcp-server-installation-for-claude-deskto.txt) · Anthropic Engineering
 - 2025-06-23 · A · [The rise of "context engineering"](../sources/langchain/2025-06-23-the-rise-of-context-engineering.txt) · LangChain

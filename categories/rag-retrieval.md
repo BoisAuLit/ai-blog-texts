@@ -76,7 +76,7 @@
 - 2025-08-07 · B · [GPT-5 Prompt Migration and Improvement Using the New Optimizer](../sources/openai-cookbook/2025-08-07-gpt-5-prompt-migration-and-improvement-using-the-new-optimizer.txt) · OpenAI Cookbook
 - 2025-07-29 · C · [How Bertelsmann Built a Multi-Agent System to Empower Creatives](../sources/langchain/2025-07-29-how-bertelsmann-built-a-multi-agent-system-to-empower-creatives.txt) · LangChain
 - 2025-07-22 · B · [Temporal Agents with Knowledge Graphs](../sources/openai-cookbook/2025-07-22-temporal-agents-with-knowledge-graphs.txt) · OpenAI Cookbook
-- 2025-07-14 · A · [RAG](../sources/hamel/2025-07-14-rag.txt) · Hamel Husain
+- 2025-07-14 · B · [RAG](../sources/hamel/2025-07-14-rag.txt) · Hamel Husain
 - 2025-07-04 · A · [Q: Are similarity metrics (BERTScore, ROUGE, etc.) useful for evaluating LLM outputs?](../sources/hamel/2025-07-04-q-are-similarity-metrics-bertscore-rouge-etc-useful-for-evaluating-llm.txt) · Hamel Husain
 - 2025-07-02 · A · [Context Engineering](../sources/langchain/2025-07-02-context-engineering.txt) · LangChain
 - 2025-06-22 · S · [Evaluating Long-Context Question & Answer Systems](../sources/eugeneyan/2025-06-22-evaluating-long-context-question-answer-systems.txt) · Eugene Yan

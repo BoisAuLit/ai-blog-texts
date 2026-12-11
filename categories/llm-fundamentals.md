@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-114 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+109 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
 - 2026-08-14 · B · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
@@ -11,17 +11,12 @@
 - 2025-09-11 · A · [Encoder Stacking and Multi-Modal Retrieval (Daniel, Superlinked)](../sources/jxnl/2025-09-11-encoder-stacking-and-multi-modal-retrieval-daniel-superlinked.txt) · Jason Liu
 - 2025-09-03 · B · [Standard message content](../sources/langchain/2025-09-03-standard-message-content.txt) · LangChain
 - 2025-08-05 · B · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
-- 2025-07-14 · C · [Expanding](../sources/hamel/2025-07-14-expanding.txt) · Hamel Husain
 - 2025-07-14 · C · [Inferring](../sources/hamel/2025-07-14-inferring.txt) · Hamel Husain
-- 2025-07-14 · B · [The Chat Format](../sources/hamel/2025-07-14-the-chat-format.txt) · Hamel Husain
+- 2025-07-14 · C · [The Chat Format](../sources/hamel/2025-07-14-the-chat-format.txt) · Hamel Husain
 - 2025-07-14 · C · [Transforming](../sources/hamel/2025-07-14-transforming.txt) · Hamel Husain
 - 2025-07-14 · B · [Guidelines for Prompting](../sources/hamel/2025-07-14-guidelines-for-prompting.txt) · Hamel Husain
 - 2025-07-14 · C · [Iterative Prompt Development](../sources/hamel/2025-07-14-iterative-prompt-development.txt) · Hamel Husain
 - 2025-07-14 · C · [Summarizing](../sources/hamel/2025-07-14-summarizing.txt) · Hamel Husain
-- 2025-07-14 · C · [Llama-3 Func Calling](../sources/hamel/2025-07-14-llama-3-func-calling.txt) · Hamel Husain
-- 2025-07-14 · A · [Function prompts](../sources/hamel/2025-07-14-function-prompts.txt) · Hamel Husain
-- 2025-07-14 · C · [Max Inference Engine](../sources/hamel/2025-07-14-max-inference-engine.txt) · Hamel Husain
-- 2025-07-14 · C · [Template-free axolotl](../sources/hamel/2025-07-14-template-free-axolotl.txt) · Hamel Husain
 - 2025-07-14 · B · [Dataset Basics](../sources/hamel/2025-07-14-dataset-basics.txt) · Hamel Husain
 - 2025-07-14 · A · [Tokenization Gotchas](../sources/hamel/2025-07-14-tokenization-gotchas.txt) · Hamel Husain
 - 2025-06-06 · A · [Q: How do I choose the right chunk size for my document processing tasks?](../sources/hamel/2025-06-06-q-how-do-i-choose-the-right-chunk-size-for-my-document-processing-task.txt) · Hamel Husain

@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-294 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+292 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -195,9 +195,7 @@
 - 2025-07-27 · B · [Q: How often should I re-run error analysis on my production system?](../sources/hamel/2025-07-27-q-how-often-should-i-re-run-error-analysis-on-my-production-system.txt) · Hamel Husain
 - 2025-07-27 · B · [Q: What is a trace?](../sources/hamel/2025-07-27-q-what-is-a-trace.txt) · Hamel Husain
 - 2025-07-16 · B · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
-- 2025-07-14 · A · [Evals: Doing Error Analysis Before Writing Tests](../sources/hamel/2025-07-14-evals-doing-error-analysis-before-writing-tests.txt) · Hamel Husain
-- 2025-07-14 · A · [Multi-Turn Chat Evals](../sources/hamel/2025-07-14-multi-turn-chat-evals.txt) · Hamel Husain
-- 2025-07-14 · A · [Observability in LLM Applications](../sources/hamel/2025-07-14-observability-in-llm-applications.txt) · Hamel Husain
+- 2025-07-14 · B · [Observability in LLM Applications](../sources/hamel/2025-07-14-observability-in-llm-applications.txt) · Hamel Husain
 - 2025-07-06 · A · [Q: How can I efficiently sample production traces for review?](../sources/hamel/2025-07-06-q-how-can-i-efficiently-sample-production-traces-for-review.txt) · Hamel Husain
 - 2025-07-01 · B · [How Exa built a Web Research Multi-Agent System with LangGraph and LangSmith](../sources/langchain/2025-07-01-how-exa-built-a-web-research-multi-agent-system-with-langgraph-and-lan.txt) · LangChain
 - 2025-06-29 · A · [Q: How are evaluations used differently in CI/CD vs. monitoring production?](../sources/hamel/2025-06-29-q-how-are-evaluations-used-differently-in-ci-cd-vs-monitoring-producti.txt) · Hamel Husain

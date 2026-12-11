@@ -253,11 +253,11 @@
 - 2025-07-24 · A · [Q: Should I outsource annotation & labeling to a third party?](../sources/hamel/2025-07-24-q-should-i-outsource-annotation-labeling-to-a-third-party.txt) · Hamel Husain
 - 2025-07-24 · A · [Q: What parts of evals can be automated with LLMs?](../sources/hamel/2025-07-24-q-what-parts-of-evals-can-be-automated-with-llms.txt) · Hamel Husain
 - 2025-07-16 · B · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
-- 2025-07-14 · A · [RAG](../sources/hamel/2025-07-14-rag.txt) · Hamel Husain
+- 2025-07-14 · B · [Llama-3 Func Calling](../sources/hamel/2025-07-14-llama-3-func-calling.txt) · Hamel Husain
+- 2025-07-14 · B · [RAG](../sources/hamel/2025-07-14-rag.txt) · Hamel Husain
 - 2025-07-14 · A · [Evals: Doing Error Analysis Before Writing Tests](../sources/hamel/2025-07-14-evals-doing-error-analysis-before-writing-tests.txt) · Hamel Husain
 - 2025-07-14 · A · [Multi-Turn Chat Evals](../sources/hamel/2025-07-14-multi-turn-chat-evals.txt) · Hamel Husain
-- 2025-07-14 · A · [Observability in LLM Applications](../sources/hamel/2025-07-14-observability-in-llm-applications.txt) · Hamel Husain
-- 2025-07-14 · C · [Open Office Hours](../sources/hamel/2025-07-14-open-office-hours.txt) · Hamel Husain
+- 2025-07-14 · B · [Observability in LLM Applications](../sources/hamel/2025-07-14-observability-in-llm-applications.txt) · Hamel Husain
 - 2025-07-12 · A · [Q: Should I stop writing prompts manually in favor of automated tools?](../sources/hamel/2025-07-12-q-should-i-stop-writing-prompts-manually-in-favor-of-automated-tools.txt) · Hamel Husain
 - 2025-07-10 · B · [How to Build an Agent](../sources/langchain/2025-07-10-how-to-build-an-agent.txt) · LangChain
 - 2025-07-06 · A · [Q: How can I efficiently sample production traces for review?](../sources/hamel/2025-07-06-q-how-can-i-efficiently-sample-production-traces-for-review.txt) · Hamel Husain
