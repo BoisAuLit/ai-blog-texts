@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-175 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+174 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -152,7 +152,6 @@
 - 2023-05-15 · B · [Rebuff: Detecting Prompt Injection Attacks](../sources/langchain/2023-05-15-rebuff-detecting-prompt-injection-attacks.txt) · LangChain
 - 2023-04-23 · A · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
 - 2023-02-26 · A · [Content Moderation & Fraud Detection - Patterns in Industry](../sources/eugeneyan/2023-02-26-content-moderation-fraud-detection-patterns-in-industry.txt) · Eugene Yan
-- 2023-01-16 · A · [LangChain Chat](../sources/langchain/2023-01-16-langchain-chat.txt) · LangChain
 - 2021-03-21 · B · [Reducing Toxicity in Language Models](../sources/lilianweng/2021-03-21-reducing-toxicity-in-language-models.txt) · Lilian Weng
 - 2020-05-25 · A · [A Practical Guide to Maintaining Machine Learning in Production](../sources/eugeneyan/2020-05-25-a-practical-guide-to-maintaining-machine-learning-in-production.txt) · Eugene Yan
 - undated · C · [Azure Chat Completions example (preview)](../sources/openai-cookbook/undated-azure-chat-completions-example-preview.txt) · OpenAI Cookbook

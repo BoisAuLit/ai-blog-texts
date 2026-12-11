@@ -1,6 +1,6 @@
 # Other（其他）
 
-399 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+401 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -286,9 +286,11 @@
 - 2023-02-17 · C · [TypeScript Support](../sources/langchain/2023-02-17-typescript-support.txt) · LangChain
 - 2023-02-13 · C · [LangChain + Chroma](../sources/langchain/2023-02-13-langchain-chroma.txt) · LangChain
 - 2023-02-13 · C · [Chat-Your-Data Submissions](../sources/langchain/2023-02-13-chat-your-data-submissions.txt) · LangChain
+- 2023-02-08 · C · [Async Support in LangChain](../sources/langchain/2023-02-08-async-support-in-langchain.txt) · LangChain
 - 2023-02-06 · C · [Chat-Your-Data Challenge](../sources/langchain/2023-02-06-chat-your-data-challenge.txt) · LangChain
 - 2023-02-05 · C · [Mechanisms for Effective Technical Teams](../sources/eugeneyan/2023-02-05-mechanisms-for-effective-technical-teams.txt) · Eugene Yan
 - 2023-02-05 · C · [Freediving under ice](../sources/jxnl/2023-02-05-freediving-under-ice.txt) · Jason Liu
+- 2023-02-01 · C · [GPTwitter](../sources/langchain/2023-02-01-gptwitter.txt) · LangChain
 - 2023-01-24 · C · [LangChainHub](../sources/langchain/2023-01-24-langchainhub.txt) · LangChain
 - 2023-01-16 · C · [Why Should ML Engineers Learn Kubernetes?](../sources/hamel/2023-01-16-why-should-ml-engineers-learn-kubernetes.txt) · Hamel Husain
 - 2023-01-15 · C · [Goodbye Roam Research, Hello Obsidian](../sources/eugeneyan/2023-01-15-goodbye-roam-research-hello-obsidian.txt) · Eugene Yan

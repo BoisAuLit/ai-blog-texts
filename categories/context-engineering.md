@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-265 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+264 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -238,8 +238,7 @@
 - 2023-04-21 · B · [Improving Document Retrieval with Contextual Compression](../sources/langchain/2023-04-21-improving-document-retrieval-with-contextual-compression.txt) · LangChain
 - 2023-03-15 · A · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
 - 2023-03-13 · B · [LLMs and SQL](../sources/langchain/2023-03-13-llms-and-sql.txt) · LangChain
-- 2023-02-01 · C · [GPTwitter](../sources/langchain/2023-02-01-gptwitter.txt) · LangChain
-- 2023-01-16 · A · [LangChain Chat](../sources/langchain/2023-01-16-langchain-chat.txt) · LangChain
+- 2023-01-16 · B · [LangChain Chat](../sources/langchain/2023-01-16-langchain-chat.txt) · LangChain
 - undated · B · [Context Summarization with Realtime API](../sources/openai-cookbook/undated-context-summarization-with-realtime-api.txt) · OpenAI Cookbook
 - undated · B · [Embedding Wikipedia articles for search](../sources/openai-cookbook/undated-embedding-wikipedia-articles-for-search.txt) · OpenAI Cookbook
 - undated · A · [GPT-4.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook

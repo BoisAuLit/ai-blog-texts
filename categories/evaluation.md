@@ -393,7 +393,7 @@
 - 2023-04-23 · A · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
 - 2023-04-16 · B · [Auto-Eval of Question-Answering Tasks](../sources/langchain/2023-04-16-auto-eval-of-question-answering-tasks.txt) · LangChain
 - 2023-03-12 · A · [How to Write Data Labeling/Annotation Guidelines](../sources/eugeneyan/2023-03-12-how-to-write-data-labeling-annotation-guidelines.txt) · Eugene Yan
-- 2023-03-02 · C · [Using the ChatGPT API to evaluate the ChatGPT API](../sources/langchain/2023-03-02-using-the-chatgpt-api-to-evaluate-the-chatgpt-api.txt) · LangChain
+- 2023-03-02 · B · [Using the ChatGPT API to evaluate the ChatGPT API](../sources/langchain/2023-03-02-using-the-chatgpt-api-to-evaluate-the-chatgpt-api.txt) · LangChain
 - 2023-02-26 · A · [Content Moderation & Fraud Detection - Patterns in Industry](../sources/eugeneyan/2023-02-26-content-moderation-fraud-detection-patterns-in-industry.txt) · Eugene Yan
 - 2023-01-22 · A · [Mechanisms for Effective Machine Learning Projects](../sources/eugeneyan/2023-01-22-mechanisms-for-effective-machine-learning-projects.txt) · Eugene Yan
 - 2022-04-17 · C · [How to Measure and Mitigate Position Bias](../sources/eugeneyan/2022-04-17-how-to-measure-and-mitigate-position-bias.txt) · Eugene Yan
