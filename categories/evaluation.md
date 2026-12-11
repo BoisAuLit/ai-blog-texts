@@ -335,7 +335,7 @@
 - 2024-07-07 · A · [How to Interview and Hire ML/AI Engineers](../sources/eugeneyan/2024-07-07-how-to-interview-and-hire-ml-ai-engineers.txt) · Eugene Yan
 - 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
 - 2024-07-02 · B · [Improving Memory Retrieval: How New Computer achieved 50% higher recall with LangSmith](../sources/langchain/2024-07-02-improving-memory-retrieval-how-new-computer-achieved-50-higher-recall.txt) · LangChain
-- 2024-06-29 · A · [Art of Looking at RAG Data](../sources/jxnl/2024-06-29-art-of-looking-at-rag-data.txt) · Jason Liu
+- 2024-06-29 · B · [Art of Looking at RAG Data](../sources/jxnl/2024-06-29-art-of-looking-at-rag-data.txt) · Jason Liu
 - 2024-06-02 · B · [10 Ways to Be Data Illiterate (and How to Avoid Them)](../sources/jxnl/2024-06-02-10-ways-to-be-data-illiterate-and-how-to-avoid-them.txt) · Jason Liu
 - 2024-05-26 · B · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
 - 2024-05-22 · A · [Systematically Improving Your RAG](../sources/jxnl/2024-05-22-systematically-improving-your-rag.txt) · Jason Liu

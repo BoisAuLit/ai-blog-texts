@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-295 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+296 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -245,6 +245,7 @@
 - 2024-08-01 · C · [LangGraph Studio: The first agent IDE](../sources/langchain/2024-08-01-langgraph-studio-the-first-agent-ide.txt) · LangChain
 - 2024-07-22 · C · [How Athena Intelligence optimized research reports with LangSmith, LangChain, and LangGraph](../sources/langchain/2024-07-22-how-athena-intelligence-optimized-research-reports-with-langsmith-lang.txt) · LangChain
 - 2024-07-09 · B · [LangSmith for the full product lifecycle: How Wordsmith quickly builds, debugs, and evaluates LLM performance in production](../sources/langchain/2024-07-09-langsmith-for-the-full-product-lifecycle-how-wordsmith-quickly-builds.txt) · LangChain
+- 2024-06-02 · B · [10 Ways to Be Data Illiterate (and How to Avoid Them)](../sources/jxnl/2024-06-02-10-ways-to-be-data-illiterate-and-how-to-avoid-them.txt) · Jason Liu
 - 2024-05-22 · A · [Systematically Improving Your RAG](../sources/jxnl/2024-05-22-systematically-improving-your-rag.txt) · Jason Liu
 - 2024-05-11 · A · [Low-Hanging Fruit for RAG Search](../sources/jxnl/2024-05-11-low-hanging-fruit-for-rag-search.txt) · Jason Liu
 - 2024-05-02 · A · [How Dosu Used LangSmith to Achieve a 30% Accuracy Improvement with No Prompt Engineering](../sources/langchain/2024-05-02-how-dosu-used-langsmith-to-achieve-a-30-accuracy-improvement-with-no-p.txt) · LangChain

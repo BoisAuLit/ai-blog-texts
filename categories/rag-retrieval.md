@@ -110,7 +110,7 @@
 - 2024-07-29 · B · [An Open Course on LLMs, Led by Practitioners](../sources/hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
 - 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
 - 2024-07-02 · B · [Improving Memory Retrieval: How New Computer achieved 50% higher recall with LangSmith](../sources/langchain/2024-07-02-improving-memory-retrieval-how-new-computer-achieved-50-higher-recall.txt) · LangChain
-- 2024-06-29 · A · [Art of Looking at RAG Data](../sources/jxnl/2024-06-29-art-of-looking-at-rag-data.txt) · Jason Liu
+- 2024-06-29 · B · [Art of Looking at RAG Data](../sources/jxnl/2024-06-29-art-of-looking-at-rag-data.txt) · Jason Liu
 - 2024-06-05 · B · [Predictions for the Future of RAG](../sources/jxnl/2024-06-05-predictions-for-the-future-of-rag.txt) · Jason Liu
 - 2024-05-22 · A · [Systematically Improving Your RAG](../sources/jxnl/2024-05-22-systematically-improving-your-rag.txt) · Jason Liu
 - 2024-05-11 · A · [Low-Hanging Fruit for RAG Search](../sources/jxnl/2024-05-11-low-hanging-fruit-for-rag-search.txt) · Jason Liu

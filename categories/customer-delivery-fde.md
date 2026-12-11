@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-118 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+119 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -77,8 +77,9 @@
 - 2024-08-26 · B · [Everything I Learned from AI Consulting](../sources/jxnl/2024-08-26-everything-i-learned-from-ai-consulting.txt) · Jason Liu
 - 2024-08-10 · B · [UX for Agents, Part 3: Spreadsheet, Generative, and Collaborative UI/UX](../sources/langchain/2024-08-10-ux-for-agents-part-3-spreadsheet-generative-and-collaborative-ui-ux.txt) · LangChain
 - 2024-07-07 · A · [How to Interview and Hire ML/AI Engineers](../sources/eugeneyan/2024-07-07-how-to-interview-and-hire-ml-ai-engineers.txt) · Eugene Yan
+- 2024-06-30 · B · [How I want you to write](../sources/jxnl/2024-06-30-how-i-want-you-to-write.txt) · Jason Liu
+- 2024-06-29 · B · [Art of Looking at RAG Data](../sources/jxnl/2024-06-29-art-of-looking-at-rag-data.txt) · Jason Liu
 - 2024-06-05 · B · [Predictions for the Future of RAG](../sources/jxnl/2024-06-05-predictions-for-the-future-of-rag.txt) · Jason Liu
-- 2024-05-29 · C · [Thoughts on Marketing, Positioning, and Scaling my Consulting](../sources/jxnl/2024-05-29-thoughts-on-marketing-positioning-and-scaling-my-consulting.txt) · Jason Liu
 - 2024-03-29 · S · [Your AI Product Needs Evals](../sources/hamel/2024-03-29-your-ai-product-needs-evals.txt) · Hamel Husain
 - 2024-02-18 · A · [A feat of strength MVP for AI Apps](../sources/jxnl/2024-02-18-a-feat-of-strength-mvp-for-ai-apps.txt) · Jason Liu
 - 2024-02-12 · B · [BCG X Releases AgentKit, a Full-Stack Starter Kit for Building Constrained Agents](../sources/langchain/2024-02-12-bcg-x-releases-agentkit-a-full-stack-starter-kit-for-building-constrai.txt) · LangChain

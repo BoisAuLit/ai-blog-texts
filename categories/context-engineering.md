@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-261 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+262 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -199,6 +199,7 @@
 - 2024-07-20 · B · [Planning for Agents](../sources/langchain/2024-07-20-planning-for-agents.txt) · LangChain
 - 2024-07-18 · B · [Improving core tool interfaces and docs in LangChain](../sources/langchain/2024-07-18-improving-core-tool-interfaces-and-docs-in-langchain.txt) · LangChain
 - 2024-05-26 · B · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
+- 2024-05-22 · B · [What is prompt optimization?](../sources/jxnl/2024-05-22-what-is-prompt-optimization.txt) · Jason Liu
 - 2024-05-02 · A · [How Dosu Used LangSmith to Achieve a 30% Accuracy Improvement with No Prompt Engineering](../sources/langchain/2024-05-02-how-dosu-used-langsmith-to-achieve-a-30-accuracy-improvement-with-no-p.txt) · LangChain
 - 2024-03-28 · C · [LangFriend: a Journal with Long-Term Memory](../sources/langchain/2024-03-28-langfriend-a-journal-with-long-term-memory.txt) · LangChain
 - 2024-03-26 · B · [Open Source Extraction Service](../sources/langchain/2024-03-26-open-source-extraction-service.txt) · LangChain

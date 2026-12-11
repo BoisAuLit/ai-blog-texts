@@ -227,13 +227,13 @@
 - 2024-08-23 · C · [Best Tools for Indie Consultants](../sources/jxnl/2024-08-23-best-tools-for-indie-consultants.txt) · Jason Liu
 - 2024-08-14 · C · [LangChain Integration Docs: Find information faster with revamped pages & API references](../sources/langchain/2024-08-14-langchain-integration-docs-find-information-faster-with-revamped-pages.txt) · LangChain
 - 2024-07-15 · C · [How We Deployed our Multi-Agent Flow to LangGraph Cloud](../sources/langchain/2024-07-15-how-we-deployed-our-multi-agent-flow-to-langgraph-cloud.txt) · LangChain
-- 2024-06-30 · C · [How I want you to write](../sources/jxnl/2024-06-30-how-i-want-you-to-write.txt) · Jason Liu
 - 2024-06-30 · C · [Living My Best Life: A $20 Million Daydream](../sources/jxnl/2024-06-30-living-my-best-life-a-20-million-daydream.txt) · Jason Liu
 - 2024-06-30 · C · [On Getting Recognized: The Unexpected Price of Online Success](../sources/jxnl/2024-06-30-on-getting-recognized-the-unexpected-price-of-online-success.txt) · Jason Liu
 - 2024-06-15 · C · [My Self-Reflection on Success and Growth](../sources/jxnl/2024-06-15-my-self-reflection-on-success-and-growth.txt) · Jason Liu
 - 2024-06-13 · C · [Workspaces in LangSmith for improved collaboration and organization](../sources/langchain/2024-06-13-workspaces-in-langsmith-for-improved-collaboration-and-organization.txt) · LangChain
 - 2024-06-01 · C · [Advice to Young People, The Lies I Tell Myself](../sources/jxnl/2024-06-01-advice-to-young-people-the-lies-i-tell-myself.txt) · Jason Liu
 - 2024-05-29 · C · [Losing My Hands Pt. 2: The Two Jasons](../sources/jxnl/2024-05-29-losing-my-hands-pt-2-the-two-jasons.txt) · Jason Liu
+- 2024-05-29 · C · [Thoughts on Marketing, Positioning, and Scaling my Consulting](../sources/jxnl/2024-05-29-thoughts-on-marketing-positioning-and-scaling-my-consulting.txt) · Jason Liu
 - 2024-05-27 · C · [Losing my Hands, Advice and Tips for RSI](../sources/jxnl/2024-05-27-losing-my-hands-advice-and-tips-for-rsi.txt) · Jason Liu
 - 2024-05-20 · C · [Documentation Refresh for LangChain v0.2](../sources/langchain/2024-05-20-documentation-refresh-for-langchain-v0-2.txt) · LangChain
 - 2024-05-12 · – · [Redirecting…](../sources/eugeneyan/2024-05-12-redirecting.txt) · Eugene Yan
