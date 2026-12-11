@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-280 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+278 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -122,12 +122,10 @@
 - 2024-03-15 · B · [Benchmarking Query Analysis in High Cardinality Situations](../sources/langchain/2024-03-15-benchmarking-query-analysis-in-high-cardinality-situations.txt) · LangChain
 - 2024-03-13 · B · [Multi Needle in a Haystack](../sources/langchain/2024-03-13-multi-needle-in-a-haystack.txt) · LangChain
 - 2024-02-28 · A · [Levels of Complexity: RAG Applications](../sources/jxnl/2024-02-28-levels-of-complexity-rag-applications.txt) · Jason Liu
-- 2024-02-18 · A · [A feat of strength MVP for AI Apps](../sources/jxnl/2024-02-18-a-feat-of-strength-mvp-for-ai-apps.txt) · Jason Liu
 - 2024-02-14 · C · [How Dataherald Makes Natural Language to SQL Easy](../sources/langchain/2024-02-14-how-dataherald-makes-natural-language-to-sql-easy.txt) · LangChain
 - 2024-02-07 · B · [Self-Reflective RAG with LangGraph](../sources/langchain/2024-02-07-self-reflective-rag-with-langgraph.txt) · LangChain
 - 2024-02-05 · A · [Stop using LGTM@Few as a metric (Better RAG)](../sources/jxnl/2024-02-05-stop-using-lgtm-few-as-a-metric-better-rag.txt) · Jason Liu
 - 2024-01-31 · B · [OpenGPTs](../sources/langchain/2024-01-31-opengpts.txt) · LangChain
-- 2024-01-19 · A · [Tips for probabilistic software](../sources/jxnl/2024-01-19-tips-for-probabilistic-software.txt) · Jason Liu
 - 2024-01-16 · C · [Build and deploy a RAG app with Pinecone Serverless](../sources/langchain/2024-01-16-build-and-deploy-a-rag-app-with-pinecone-serverless.txt) · LangChain
 - 2024-01-07 · A · [How to build a terrible RAG system](../sources/jxnl/2024-01-07-how-to-build-a-terrible-rag-system.txt) · Jason Liu
 - 2023-12-13 · B · [Benchmarking RAG on tables](../sources/langchain/2023-12-13-benchmarking-rag-on-tables.txt) · LangChain
