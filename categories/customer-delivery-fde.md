@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-76 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+78 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -9,6 +9,7 @@
 - 2026-11-17 · B · [Protect sensitive data in your traces: new controls in LangSmith](../sources/langchain/2026-11-17-protect-sensitive-data-in-your-traces-new-controls-in-langsmith.txt) · LangChain
 - 2026-11-14 · B · [Goal Engineering](../sources/langchain/2026-11-14-goal-engineering.txt) · LangChain
 - 2026-11-12 · B · [How our GTM Agent builds consistent, high-quality sales artifacts](../sources/langchain/2026-11-12-how-our-gtm-agent-builds-consistent-high-quality-sales-artifacts.txt) · LangChain
+- 2026-10-29 · A · [How We Built Our Design Agent](../sources/langchain/2026-10-29-how-we-built-our-design-agent.txt) · LangChain
 - 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../sources/langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
 - 2026-09-22 · A · [The Reliability Layer for Healthcare AI: Common LangSmith Use Cases](../sources/langchain/2026-09-22-the-reliability-layer-for-healthcare-ai-common-langsmith-use-cases.txt) · LangChain
 - 2026-09-17 · A · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
@@ -32,6 +33,7 @@
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-07-27 · A · [Q: Should product managers and engineers collaborate on error analysis? How?](../sources/hamel/2025-07-27-q-should-product-managers-and-engineers-collaborate-on-error-analysis.txt) · Hamel Husain
 - 2025-07-24 · A · [Q: Should I outsource annotation & labeling to a third party?](../sources/hamel/2025-07-24-q-should-i-outsource-annotation-labeling-to-a-third-party.txt) · Hamel Husain
+- 2025-06-26 · B · [Desktop Extensions: One-click MCP server installation for Claude Desktop](../sources/anthropic/2025-06-26-desktop-extensions-one-click-mcp-server-installation-for-claude-deskto.txt) · Anthropic Engineering
 - 2025-06-12 · C · [Lovable, Monetization, and the Vibe Coder Economy](../sources/jxnl/2025-06-12-lovable-monetization-and-the-vibe-coder-economy.txt) · Jason Liu
 - 2025-06-09 · B · [How to invest in AI w/ MCPS and Data Analytics](../sources/jxnl/2025-06-09-how-to-invest-in-ai-w-mcps-and-data-analytics.txt) · Jason Liu
 - 2025-05-20 · C · [Pricing AI Agents, Headcount, and the Economic Reality](../sources/jxnl/2025-05-20-pricing-ai-agents-headcount-and-the-economic-reality.txt) · Jason Liu

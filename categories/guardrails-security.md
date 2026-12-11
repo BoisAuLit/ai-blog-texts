@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-177 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+176 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -12,7 +12,7 @@
 - 2026-11-16 · A · [From tasks to goals](../sources/langchain/2026-11-16-from-tasks-to-goals.txt) · LangChain
 - 2026-11-13 · S · [Building strong safety evaluations](../sources/anthropic/2026-11-13-building-strong-safety-evaluations.txt) · Anthropic Engineering
 - 2026-11-02 · B · [New context engineering challenges in late 2026](../sources/langchain/2026-11-02-new-context-engineering-challenges-in-late-2026.txt) · LangChain
-- 2026-10-29 · A · [How We Built LangChain’s Paid Media Agent](../sources/langchain/2026-10-29-how-we-built-langchain-s-paid-media-agent.txt) · LangChain
+- 2026-10-30 · B · [Managed Deep Agents v0.10: Browser Use and Async Subagents](../sources/langchain/2026-10-30-managed-deep-agents-v0-10-browser-use-and-async-subagents.txt) · LangChain
 - 2026-10-27 · B · [Route customer-support messages with the Decisions API](../sources/openai-cookbook/2026-10-27-route-customer-support-messages-with-the-decisions-api.txt) · OpenAI Cookbook
 - 2026-10-26 · A · [Context Engineering (Agent Memory) for AI Agents Starts with Retrieval](../sources/langchain/2026-10-26-context-engineering-agent-memory-for-ai-agents-starts-with-retrieval.txt) · LangChain
 - 2026-10-26 · A · [The five components of building a "company harness"](../sources/langchain/2026-10-26-the-five-components-of-building-a-company-harness.txt) · LangChain
@@ -116,7 +116,7 @@
 - 2025-08-05 · C · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
 - 2025-07-16 · A · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
 - 2025-06-29 · A · [Q: What’s the difference between guardrails & evaluators?](../sources/hamel/2025-06-29-q-what-s-the-difference-between-guardrails-evaluators.txt) · Hamel Husain
-- 2025-06-18 · C · [Confidential Inference via Trusted Virtual Machines](../sources/anthropic/2025-06-18-confidential-inference-via-trusted-virtual-machines.txt) · Anthropic Engineering
+- 2025-06-18 · B · [Confidential Inference via Trusted Virtual Machines](../sources/anthropic/2025-06-18-confidential-inference-via-trusted-virtual-machines.txt) · Anthropic Engineering
 - 2025-06-12 · B · [The Hidden Metric That Determines AI Product Success](../sources/langchain/2025-06-12-the-hidden-metric-that-determines-ai-product-success.txt) · LangChain
 - 2025-06-11 · A · [RAG Anti-Patterns with Skylar Payne](../sources/jxnl/2025-06-11-rag-anti-patterns-with-skylar-payne.txt) · Jason Liu
 - 2025-05-01 · A · [Why We Think](../sources/lilianweng/2025-05-01-why-we-think.txt) · Lilian Weng
@@ -125,7 +125,6 @@
 - 2025-01-29 · A · [Two-Stage Triage System](../sources/jxnl/2025-01-29-two-stage-triage-system.txt) · Jason Liu
 - 2025-01-14 · C · [Introducing ambient agents](../sources/langchain/2025-01-14-introducing-ambient-agents.txt) · LangChain
 - 2024-12-19 · C · [Custom Authentication and Access Control for LangGraph Platform](../sources/langchain/2024-12-19-custom-authentication-and-access-control-for-langgraph-platform.txt) · LangChain
-- 2024-12-19 · S · [Building effective agents](../sources/anthropic/2024-12-19-building-effective-agents.txt) · Anthropic Engineering
 - 2024-12-14 · B · [Making it easier to build human-in-the-loop agents with interrupt](../sources/langchain/2024-12-14-making-it-easier-to-build-human-in-the-loop-agents-with-interrupt.txt) · LangChain
 - 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
 - 2024-11-03 · A · [39 Lessons on Building ML Systems, Scaling, Execution, and More](../sources/eugeneyan/2024-11-03-39-lessons-on-building-ml-systems-scaling-execution-and-more.txt) · Eugene Yan

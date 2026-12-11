@@ -11,7 +11,7 @@
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-11-03 · A · [How We Optimized Browser Use for Deep Agents](../sources/langchain/2026-11-03-how-we-optimized-browser-use-for-deep-agents.txt) · LangChain
 - 2026-11-02 · B · [New context engineering challenges in late 2026](../sources/langchain/2026-11-02-new-context-engineering-challenges-in-late-2026.txt) · LangChain
-- 2026-10-29 · C · [Browser Use in Managed Deep Agents](../sources/langchain/2026-10-29-browser-use-in-managed-deep-agents.txt) · LangChain
+- 2026-10-29 · B · [Browser Use in Managed Deep Agents](../sources/langchain/2026-10-29-browser-use-in-managed-deep-agents.txt) · LangChain
 - 2026-10-29 · A · [How We Built LangChain’s Paid Media Agent](../sources/langchain/2026-10-29-how-we-built-langchain-s-paid-media-agent.txt) · LangChain
 - 2026-10-29 · A · [How We Built Our Design Agent](../sources/langchain/2026-10-29-how-we-built-our-design-agent.txt) · LangChain
 - 2026-10-28 · A · [Context Engineering with Deep Agents: How To Remember Without Keeping Everything In Context](../sources/langchain/2026-10-28-context-engineering-with-deep-agents-how-to-remember-without-keeping-e.txt) · LangChain
@@ -188,7 +188,7 @@
 - 2025-05-28 · A · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
 - 2025-04-20 · A · [How to think about agent frameworks](../sources/langchain/2025-04-20-how-to-think-about-agent-frameworks.txt) · LangChain
 - 2025-04-18 · A · [Claude Code: Best practices for agentic coding](../sources/anthropic/2025-04-18-claude-code-best-practices-for-agentic-coding.txt) · Anthropic Engineering
-- 2025-03-20 · A · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../sources/anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
+- 2025-03-20 · B · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../sources/anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
 - 2025-03-05 · B · [How Build.inc used LangGraph to launch a Multi-Agent Architecture for automating critical CRE workflows for Data Center Development.](../sources/langchain/2025-03-05-how-build-inc-used-langgraph-to-launch-a-multi-agent-architecture-for.txt) · LangChain
 - 2025-02-18 · C · [LangMem SDK for agent long-term memory](../sources/langchain/2025-02-18-langmem-sdk-for-agent-long-term-memory.txt) · LangChain
 - 2025-02-10 · A · [Benchmarking Single Agent Performance](../sources/langchain/2025-02-10-benchmarking-single-agent-performance.txt) · LangChain
@@ -203,7 +203,7 @@
 - 2024-10-26 · C · [Communication is all you need](../sources/langchain/2024-10-26-communication-is-all-you-need.txt) · LangChain
 - 2024-10-19 · A · [Memory for agents](../sources/langchain/2024-10-19-memory-for-agents.txt) · LangChain
 - 2024-10-08 · B · [Launching Long-Term Memory Support in LangGraph](../sources/langchain/2024-10-08-launching-long-term-memory-support-in-langgraph.txt) · LangChain
-- 2024-09-19 · S · [Introducing Contextual Retrieval](../sources/anthropic/2024-09-19-introducing-contextual-retrieval.txt) · Anthropic Engineering
+- 2024-09-19 · A · [Introducing Contextual Retrieval](../sources/anthropic/2024-09-19-introducing-contextual-retrieval.txt) · Anthropic Engineering
 - 2024-09-08 · C · [Building the Same App Using Various Web Frameworks](../sources/eugeneyan/2024-09-08-building-the-same-app-using-various-web-frameworks.txt) · Eugene Yan
 - 2024-08-30 · C · [Implementing Naturalistic Dialogue in AI Companions](../sources/jxnl/2024-08-30-implementing-naturalistic-dialogue-in-ai-companions.txt) · Jason Liu
 - 2024-08-21 · A · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu

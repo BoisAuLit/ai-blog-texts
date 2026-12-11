@@ -1,10 +1,11 @@
 # Cost & Latency（成本与延迟）
 
-193 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+192 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
 - 2026-11-12 · B · [How our GTM Agent builds consistent, high-quality sales artifacts](../sources/langchain/2026-11-12-how-our-gtm-agent-builds-consistent-high-quality-sales-artifacts.txt) · LangChain
+- 2026-10-29 · B · [Browser Use in Managed Deep Agents](../sources/langchain/2026-10-29-browser-use-in-managed-deep-agents.txt) · LangChain
 - 2026-10-29 · A · [How We Built LangChain’s Paid Media Agent](../sources/langchain/2026-10-29-how-we-built-langchain-s-paid-media-agent.txt) · LangChain
 - 2026-10-29 · A · [How We Built Our Design Agent](../sources/langchain/2026-10-29-how-we-built-our-design-agent.txt) · LangChain
 - 2026-10-28 · A · [Context Engineering with Deep Agents: How To Remember Without Keeping Everything In Context](../sources/langchain/2026-10-28-context-engineering-with-deep-agents-how-to-remember-without-keeping-e.txt) · LangChain
@@ -110,19 +111,17 @@
 - 2025-07-16 · A · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
 - 2025-07-02 · A · [Context Engineering](../sources/langchain/2025-07-02-context-engineering.txt) · LangChain
 - 2025-07-01 · C · [How Exa built a Web Research Multi-Agent System with LangGraph and LangSmith](../sources/langchain/2025-07-01-how-exa-built-a-web-research-multi-agent-system-with-langgraph-and-lan.txt) · LangChain
-- 2025-06-13 · S · [How we built our multi-agent research system](../sources/anthropic/2025-06-13-how-we-built-our-multi-agent-research-system.txt) · Anthropic Engineering
 - 2025-06-11 · A · [Benchmarking Multi-Agent Architectures](../sources/langchain/2025-06-11-benchmarking-multi-agent-architectures.txt) · LangChain
 - 2025-05-01 · A · [Why We Think](../sources/lilianweng/2025-05-01-why-we-think.txt) · Lilian Weng
 - 2025-03-16 · A · [Improving Recommendation Systems & Search in the Age of LLMs](../sources/eugeneyan/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.txt) · Eugene Yan
 - 2025-02-22 · A · [Beyond RAG: Implementing Agent Search with LangGraph for Smarter Knowledge Retrieval](../sources/langchain/2025-02-22-beyond-rag-implementing-agent-search-with-langgraph-for-smarter-knowle.txt) · LangChain
 - 2025-01-22 · A · [10 Foot Guns in Fine-Tuning and Few-Shots](../sources/jxnl/2025-01-22-10-foot-guns-in-fine-tuning-and-few-shots.txt) · Jason Liu
 - 2025-01-14 · C · [How to use the Usage API and Cost API to monitor your OpenAI usage](../sources/openai-cookbook/2025-01-14-how-to-use-the-usage-api-and-cost-api-to-monitor-your-openai-usage.txt) · OpenAI Cookbook
-- 2025-01-06 · A · [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](../sources/anthropic/2025-01-06-raising-the-bar-on-swe-bench-verified-with-claude-3-5-sonnet.txt) · Anthropic Engineering
 - 2025-01-06 · B · [I Used AI Agents to Add 50+ Cross-Links to My Blog (And You Can Too)](../sources/jxnl/2025-01-06-i-used-ai-agents-to-add-50-cross-links-to-my-blog-and-you-can-too.txt) · Jason Liu
 - 2025-01-01 · C · [Prompt Template Resource System Specification](../sources/jxnl/2025-01-01-prompt-template-resource-system-specification.txt) · Jason Liu
 - 2024-10-15 · A · [Effective Communication in AI Engineering: Moving Beyond Vague Updates](../sources/jxnl/2024-10-15-effective-communication-in-ai-engineering-moving-beyond-vague-updates.txt) · Jason Liu
 - 2024-10-08 · A · [Unify Launches Agents for Account Qualification using LangGraph and LangSmith](../sources/langchain/2024-10-08-unify-launches-agents-for-account-qualification-using-langgraph-and-la.txt) · LangChain
-- 2024-09-19 · S · [Introducing Contextual Retrieval](../sources/anthropic/2024-09-19-introducing-contextual-retrieval.txt) · Anthropic Engineering
+- 2024-09-19 · A · [Introducing Contextual Retrieval](../sources/anthropic/2024-09-19-introducing-contextual-retrieval.txt) · Anthropic Engineering
 - 2024-09-04 · C · [How Paradigm runs and monitors thousands of agents in parallel with LangChain and LangSmith](../sources/langchain/2024-09-04-how-paradigm-runs-and-monitors-thousands-of-agents-in-parallel-with-la.txt) · LangChain
 - 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../sources/eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan
 - 2024-07-09 · C · [LangSmith for the full product lifecycle: How Wordsmith quickly builds, debugs, and evaluates LLM performance in production](../sources/langchain/2024-07-09-langsmith-for-the-full-product-lifecycle-how-wordsmith-quickly-builds.txt) · LangChain

@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-263 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+259 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -8,10 +8,8 @@
 - 2026-11-09 · A · [What Is Eval-Driven Development? How to Improve AI Agents](../sources/langchain/2026-11-09-what-is-eval-driven-development-how-to-improve-ai-agents.txt) · LangChain
 - 2026-11-05 · B · [Agents Are Going Async](../sources/langchain/2026-11-05-agents-are-going-async.txt) · LangChain
 - 2026-11-03 · A · [How We Optimized Browser Use for Deep Agents](../sources/langchain/2026-11-03-how-we-optimized-browser-use-for-deep-agents.txt) · LangChain
-- 2026-10-30 · C · [Managed Deep Agents v0.10: Browser Use and Async Subagents](../sources/langchain/2026-10-30-managed-deep-agents-v0-10-browser-use-and-async-subagents.txt) · LangChain
-- 2026-10-29 · C · [Browser Use in Managed Deep Agents](../sources/langchain/2026-10-29-browser-use-in-managed-deep-agents.txt) · LangChain
+- 2026-10-29 · B · [Browser Use in Managed Deep Agents](../sources/langchain/2026-10-29-browser-use-in-managed-deep-agents.txt) · LangChain
 - 2026-10-29 · A · [How We Built LangChain’s Paid Media Agent](../sources/langchain/2026-10-29-how-we-built-langchain-s-paid-media-agent.txt) · LangChain
-- 2026-10-29 · A · [How We Built Our Design Agent](../sources/langchain/2026-10-29-how-we-built-our-design-agent.txt) · LangChain
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
 - 2026-10-28 · C · [How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Deep Agents](../sources/langchain/2026-10-28-how-to-build-proactive-always-on-agents-with-the-schedules-sdk-in-mana.txt) · LangChain
 - 2026-10-26 · A · [Context Engineering (Agent Memory) for AI Agents Starts with Retrieval](../sources/langchain/2026-10-26-context-engineering-agent-memory-for-ai-agents-starts-with-retrieval.txt) · LangChain
@@ -139,13 +137,11 @@
 - 2025-07-14 · A · [Function prompts](../sources/hamel/2025-07-14-function-prompts.txt) · Hamel Husain
 - 2025-07-02 · A · [Context Engineering](../sources/langchain/2025-07-02-context-engineering.txt) · LangChain
 - 2025-06-29 · S · [Q: How do I evaluate agentic workflows?](../sources/hamel/2025-06-29-q-how-do-i-evaluate-agentic-workflows.txt) · Hamel Husain
-- 2025-06-26 · C · [Desktop Extensions: One-click MCP server installation for Claude Desktop](../sources/anthropic/2025-06-26-desktop-extensions-one-click-mcp-server-installation-for-claude-deskto.txt) · Anthropic Engineering
+- 2025-06-26 · B · [Desktop Extensions: One-click MCP server installation for Claude Desktop](../sources/anthropic/2025-06-26-desktop-extensions-one-click-mcp-server-installation-for-claude-deskto.txt) · Anthropic Engineering
 - 2025-06-23 · A · [The rise of "context engineering"](../sources/langchain/2025-06-23-the-rise-of-context-engineering.txt) · LangChain
-- 2025-06-13 · S · [How we built our multi-agent research system](../sources/anthropic/2025-06-13-how-we-built-our-multi-agent-research-system.txt) · Anthropic Engineering
 - 2025-06-09 · B · [How to invest in AI w/ MCPS and Data Analytics](../sources/jxnl/2025-06-09-how-to-invest-in-ai-w-mcps-and-data-analytics.txt) · Jason Liu
 - 2025-05-04 · C · [Building News Agents for Daily News Recaps with MCP, Q, and tmux](../sources/eugeneyan/2025-05-04-building-news-agents-for-daily-news-recaps-with-mcp-q-and-tmux.txt) · Eugene Yan
-- 2025-04-18 · A · [Claude Code: Best practices for agentic coding](../sources/anthropic/2025-04-18-claude-code-best-practices-for-agentic-coding.txt) · Anthropic Engineering
-- 2025-03-20 · A · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../sources/anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
+- 2025-03-20 · B · [The "think" tool: Enabling Claude to stop and think in complex tool use situations](../sources/anthropic/2025-03-20-the-think-tool-enabling-claude-to-stop-and-think-in-complex-tool-use-s.txt) · Anthropic Engineering
 - 2025-03-08 · B · [MCP: Flash in the Pan or Future Standard?](../sources/langchain/2025-03-08-mcp-flash-in-the-pan-or-future-standard.txt) · LangChain
 - 2025-02-10 · A · [Benchmarking Single Agent Performance](../sources/langchain/2025-02-10-benchmarking-single-agent-performance.txt) · LangChain
 - 2025-01-24 · A · [Systematically Improving RAG Applications](../sources/jxnl/2025-01-24-systematically-improving-rag-applications.txt) · Jason Liu
