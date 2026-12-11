@@ -85,7 +85,7 @@
 - 2021-03-21 · B · [Choosing Problems in Data Science and Machine Learning](../sources/eugeneyan/2021-03-21-choosing-problems-in-data-science-and-machine-learning.txt) · Eugene Yan
 - 2021-03-07 · A · [How to Write Design Docs for Machine Learning Systems](../sources/eugeneyan/2021-03-07-how-to-write-design-docs-for-machine-learning-systems.txt) · Eugene Yan
 - 2021-02-28 · B · [How to Write Better with The Why, What, How Framework](../sources/eugeneyan/2021-02-28-how-to-write-better-with-the-why-what-how-framework.txt) · Eugene Yan
-- 2020-11-29 · C · [Alexey Grigorev on His Career, Data Science, and Writing](../sources/eugeneyan/2020-11-29-alexey-grigorev-on-his-career-data-science-and-writing.txt) · Eugene Yan
+- 2021-02-14 · C · [How to Win a Data Hackathon (Hacklytics 2021)](../sources/eugeneyan/2021-02-14-how-to-win-a-data-hackathon-hacklytics-2021.txt) · Eugene Yan
 - 2020-10-11 · A · [How Prototyping Can Help You to Get Buy-In](../sources/eugeneyan/2020-10-11-how-prototyping-can-help-you-to-get-buy-in.txt) · Eugene Yan
 - 2020-10-04 · A · [Is Writing as Important as Coding?](../sources/eugeneyan/2020-10-04-is-writing-as-important-as-coding.txt) · Eugene Yan
 - 2020-08-09 · A · [Unpopular Opinion: Data Scientists Should be More End-to-End](../sources/eugeneyan/2020-08-09-unpopular-opinion-data-scientists-should-be-more-end-to-end.txt) · Eugene Yan

@@ -185,7 +185,7 @@
 - 2021-06-27 · B · [System Design for Recommendations and Search](../sources/eugeneyan/2021-06-27-system-design-for-recommendations-and-search.txt) · Eugene Yan
 - 2021-05-31 · A · [Contrastive Representation Learning](../sources/lilianweng/2021-05-31-contrastive-representation-learning.txt) · Lilian Weng
 - 2021-04-25 · B · [Search: Query Matching via Lexical, Graph, and Embedding Methods](../sources/eugeneyan/2021-04-25-search-query-matching-via-lexical-graph-and-embedding-methods.txt) · Eugene Yan
-- 2021-01-10 · C · [Real-time Machine Learning For Recommendations](../sources/eugeneyan/2021-01-10-real-time-machine-learning-for-recommendations.txt) · Eugene Yan
+- 2021-01-10 · B · [Real-time Machine Learning For Recommendations](../sources/eugeneyan/2021-01-10-real-time-machine-learning-for-recommendations.txt) · Eugene Yan
 - 2020-10-29 · A · [How to Build an Open-Domain Question Answering System?](../sources/lilianweng/2020-10-29-how-to-build-an-open-domain-question-answering-system.txt) · Lilian Weng
 - 2020-01-13 · C · [Beating the Baseline Recommender with Graph & NLP in Pytorch](../sources/eugeneyan/2020-01-13-beating-the-baseline-recommender-with-graph-nlp-in-pytorch.txt) · Eugene Yan
 - 2017-10-15 · C · [Learning Word Embedding](../sources/lilianweng/2017-10-15-learning-word-embedding.txt) · Lilian Weng

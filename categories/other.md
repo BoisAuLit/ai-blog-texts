@@ -1,6 +1,6 @@
 # Other（其他）
 
-438 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+439 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -326,7 +326,7 @@
 - 2021-04-11 · C · [How to Live with Chronic Imposter Syndrome](../sources/eugeneyan/2021-04-11-how-to-live-with-chronic-imposter-syndrome.txt) · Eugene Yan
 - 2021-04-04 · C · [Planning Your Career: Values and Superpowers](../sources/eugeneyan/2021-04-04-planning-your-career-values-and-superpowers.txt) · Eugene Yan
 - 2021-03-14 · C · [Seven Habits that Shaped My Last Decade](../sources/eugeneyan/2021-03-14-seven-habits-that-shaped-my-last-decade.txt) · Eugene Yan
-- 2021-02-14 · C · [How to Win a Data Hackathon (Hacklytics 2021)](../sources/eugeneyan/2021-02-14-how-to-win-a-data-hackathon-hacklytics-2021.txt) · Eugene Yan
+- 2021-02-21 · B · [Feature Stores: A Hierarchy of Needs](../sources/eugeneyan/2021-02-21-feature-stores-a-hierarchy-of-needs.txt) · Eugene Yan
 - 2021-01-31 · C · [Growing and Running Your Data Science Team](../sources/eugeneyan/2021-01-31-growing-and-running-your-data-science-team.txt) · Eugene Yan
 - 2021-01-24 · C · [You Don't Really Need Another MOOC](../sources/eugeneyan/2021-01-24-you-don-t-really-need-another-mooc.txt) · Eugene Yan
 - 2021-01-16 · C · [Mailbag: How to Get Experienced DS Resume Noticed by Recruiters?](../sources/eugeneyan/2021-01-16-mailbag-how-to-get-experienced-ds-resume-noticed-by-recruiters.txt) · Eugene Yan
@@ -334,12 +334,13 @@
 - 2020-12-20 · C · [2020 Retrospective: New Country, New Role, New Habit](../sources/eugeneyan/2020-12-20-2020-retrospective-new-country-new-role-new-habit.txt) · Eugene Yan
 - 2020-12-11 · C · [Catch the Flying Daggers](../sources/eugeneyan/2020-12-11-catch-the-flying-daggers.txt) · Eugene Yan
 - 2020-12-06 · C · [How I’m Reflecting on 2020 and Planning for 2021](../sources/eugeneyan/2020-12-06-how-i-m-reflecting-on-2020-and-planning-for-2021.txt) · Eugene Yan
+- 2020-11-29 · C · [Alexey Grigorev on His Career, Data Science, and Writing](../sources/eugeneyan/2020-11-29-alexey-grigorev-on-his-career-data-science-and-writing.txt) · Eugene Yan
 - 2020-11-24 · C · [Mailbag: What's the Architecture for your Blog?](../sources/eugeneyan/2020-11-24-mailbag-what-s-the-architecture-for-your-blog.txt) · Eugene Yan
 - 2020-11-22 · C · [What Machine Learning Can Teach Us About Life - 7 Lessons](../sources/eugeneyan/2020-11-22-what-machine-learning-can-teach-us-about-life-7-lessons.txt) · Eugene Yan
-- 2020-11-15 · C · [How to Prevent or Deal with a Data Science Role or Title Mismatch](../sources/eugeneyan/2020-11-15-how-to-prevent-or-deal-with-a-data-science-role-or-title-mismatch.txt) · Eugene Yan
+- 2020-11-15 · B · [How to Prevent or Deal with a Data Science Role or Title Mismatch](../sources/eugeneyan/2020-11-15-how-to-prevent-or-deal-with-a-data-science-role-or-title-mismatch.txt) · Eugene Yan
 - 2020-11-08 · C · [Applied / Research Scientist, ML Engineer: What’s the Difference?](../sources/eugeneyan/2020-11-08-applied-research-scientist-ml-engineer-what-s-the-difference.txt) · Eugene Yan
 - 2020-11-01 · C · [Chip Huyen on Her Career, Writing, and Machine Learning](../sources/eugeneyan/2020-11-01-chip-huyen-on-her-career-writing-and-machine-learning.txt) · Eugene Yan
-- 2020-10-25 · B · [Data Discovery Platforms and Their Open Source Solutions](../sources/eugeneyan/2020-10-25-data-discovery-platforms-and-their-open-source-solutions.txt) · Eugene Yan
+- 2020-10-25 · C · [Data Discovery Platforms and Their Open Source Solutions](../sources/eugeneyan/2020-10-25-data-discovery-platforms-and-their-open-source-solutions.txt) · Eugene Yan
 - 2020-10-21 · C · [Why I switched from Netlify back to GitHub Pages](../sources/eugeneyan/2020-10-21-why-i-switched-from-netlify-back-to-github-pages.txt) · Eugene Yan
 - 2020-10-18 · C · [Why Have a Data Science Portfolio and What It Shows](../sources/eugeneyan/2020-10-18-why-have-a-data-science-portfolio-and-what-it-shows.txt) · Eugene Yan
 - 2020-10-14 · C · [How to Install Google Scalable Nearest Neighbors (ScaNN) on Mac](../sources/eugeneyan/2020-10-14-how-to-install-google-scalable-nearest-neighbors-scann-on-mac.txt) · Eugene Yan
