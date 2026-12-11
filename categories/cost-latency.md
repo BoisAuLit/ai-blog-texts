@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-176 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+175 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -77,7 +77,6 @@
 - 2026-02-26 · A · [How to Monitor AI Agents in Production](../sources/langchain/2026-02-26-how-to-monitor-ai-agents-in-production.txt) · LangChain
 - 2026-02-10 · A · [The two patterns by which agents connect sandboxes](../sources/langchain/2026-02-10-the-two-patterns-by-which-agents-connect-sandboxes.txt) · LangChain
 - 2026-01-14 · A · [Choosing the Right Multi-Agent Architecture](../sources/langchain/2026-01-14-choosing-the-right-multi-agent-architecture.txt) · LangChain
-- 2026-01-13 · B · [Build your own content fact checker with gpt-oss-120B, Cerebras, and Parallel](../sources/openai-cookbook/2026-01-13-build-your-own-content-fact-checker-with-gpt-oss-120b-cerebras-and-par.txt) · OpenAI Cookbook
 - 2025-11-24 · A · [Introducing advanced tool use on the Claude Developer Platform](../sources/anthropic/2025-11-24-introducing-advanced-tool-use-on-the-claude-developer-platform.txt) · Anthropic Engineering
 - 2025-11-04 · A · [Code execution with MCP: Building more efficient agents](../sources/anthropic/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.txt) · Anthropic Engineering
 - 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook

@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-170 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+171 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -91,6 +91,7 @@
 - 2026-02-10 · A · [Skills in OpenAI API](../sources/openai-cookbook/2026-02-10-skills-in-openai-api.txt) · OpenAI Cookbook
 - 2026-01-16 · A · [How we built Agent Builder’s memory | Building memory into your agents](../sources/langchain/2026-01-16-how-we-built-agent-builder-s-memory-building-memory-into-your-agents.txt) · LangChain
 - 2026-01-14 · C · [Understanding Manus sandbox - your cloud computer](../sources/manus/2026-01-14-understanding-manus-sandbox-your-cloud-computer.txt) · Manus
+- 2026-01-13 · B · [Build your own content fact checker with gpt-oss-120B, Cerebras, and Parallel](../sources/openai-cookbook/2026-01-13-build-your-own-content-fact-checker-with-gpt-oss-120b-cerebras-and-par.txt) · OpenAI Cookbook
 - 2026-01-05 · A · [Context Engineering for Personalization - State Management with Long-Term Memory Notes](../sources/openai-cookbook/2026-01-05-context-engineering-for-personalization-state-management-with-long-ter.txt) · OpenAI Cookbook
 - 2025-11-13 · B · [Execute Code with Sandboxes for Deep Agents](../sources/langchain/2025-11-13-execute-code-with-sandboxes-for-deep-agents.txt) · LangChain
 - 2025-11-04 · A · [Code execution with MCP: Building more efficient agents](../sources/anthropic/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.txt) · Anthropic Engineering

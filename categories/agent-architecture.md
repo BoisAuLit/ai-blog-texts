@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-369 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+367 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -175,7 +175,6 @@
 - 2026-03-11 · B · [Autonomous context compression](../sources/langchain/2026-03-11-autonomous-context-compression.txt) · LangChain
 - 2026-03-11 · A · [The Anatomy of an Agent Harness](../sources/langchain/2026-03-11-the-anatomy-of-an-agent-harness.txt) · LangChain
 - 2026-03-06 · A · [Eval awareness in Claude Opus 4.6’s BrowseComp performance](../sources/anthropic/2026-03-06-eval-awareness-in-claude-opus-4-6-s-browsecomp-performance.txt) · Anthropic Engineering
-- 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide.txt) · OpenAI Cookbook
 - 2026-02-22 · A · [How we built Agent Builder’s memory system](../sources/langchain/2026-02-22-how-we-built-agent-builder-s-memory-system.txt) · LangChain
 - 2026-02-19 · B · [How to Use Memory in Agent Builder](../sources/langchain/2026-02-19-how-to-use-memory-in-agent-builder.txt) · LangChain
 - 2026-02-18 · A · [monday Service + LangSmith: Building a Code-First Evaluation Strategy from Day 1](../sources/langchain/2026-02-18-monday-service-langsmith-building-a-code-first-evaluation-strategy-fro.txt) · LangChain
@@ -199,7 +198,6 @@
 - 2025-11-25 · B · [Using skills with Deep Agents](../sources/langchain/2025-11-25-using-skills-with-deep-agents.txt) · LangChain
 - 2025-11-24 · A · [Introducing advanced tool use on the Claude Developer Platform](../sources/anthropic/2025-11-24-introducing-advanced-tool-use-on-the-claude-developer-platform.txt) · Anthropic Engineering
 - 2025-11-21 · A · [How agents can use filesystems for context engineering](../sources/langchain/2025-11-21-how-agents-can-use-filesystems-for-context-engineering.txt) · LangChain
-- 2025-11-19 · A · [Modernizing your Codebase with Codex](../sources/openai-cookbook/2025-11-19-modernizing-your-codebase-with-codex.txt) · OpenAI Cookbook
 - 2025-11-17 · C · [How ServiceNow uses LangSmith to get visibility into its customer success agents](../sources/langchain/2025-11-17-how-servicenow-uses-langsmith-to-get-visibility-into-its-customer-succ.txt) · LangChain
 - 2025-10-30 · B · [Introducing Deep Agents CLI](../sources/langchain/2025-10-30-introducing-deep-agents-cli.txt) · LangChain
 - 2025-10-29 · C · [Introducing LangSmith’s No Code Agent Builder](../sources/langchain/2025-10-29-introducing-langsmith-s-no-code-agent-builder.txt) · LangChain

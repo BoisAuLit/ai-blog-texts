@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-228 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+225 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -22,10 +22,7 @@
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-04-27 · B · [ChatGPT Enterprise Prompting Guide](../sources/openai-cookbook/2026-04-27-chatgpt-enterprise-prompting-guide.txt) · OpenAI Cookbook
 - 2026-03-26 · A · [The Revenge of the Data Scientist](../sources/hamel/2026-03-26-the-revenge-of-the-data-scientist.txt) · Hamel Husain
-- 2026-03-06 · B · [Getting the Most out of GPT-5.4 for Vision and Document Understanding](../sources/openai-cookbook/2026-03-06-getting-the-most-out-of-gpt-5-4-for-vision-and-document-understanding.txt) · OpenAI Cookbook
-- 2026-01-29 · A · [Image Evals for Image Generation and Editing Use Cases](../sources/openai-cookbook/2026-01-29-image-evals-for-image-generation-and-editing-use-cases.txt) · OpenAI Cookbook
 - 2025-11-23 · S · [Product Evals in Three Simple Steps](../sources/eugeneyan/2025-11-23-product-evals-in-three-simple-steps.txt) · Eugene Yan
-- 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook
 - 2025-09-14 · C · [Training an LLM-RecSys Hybrid for Steerable Recs with Semantic IDs](../sources/eugeneyan/2025-09-14-training-an-llm-recsys-hybrid-for-steerable-recs-with-semantic-ids.txt) · Eugene Yan
 - 2025-09-11 · A · [Data Organization and Query Routing for RAG Systems](../sources/jxnl/2025-09-11-data-organization-and-query-routing-for-rag-systems.txt) · Jason Liu
 - 2025-09-11 · A · [Encoder Stacking and Multi-Modal Retrieval (Daniel, Superlinked)](../sources/jxnl/2025-09-11-encoder-stacking-and-multi-modal-retrieval-daniel-superlinked.txt) · Jason Liu
