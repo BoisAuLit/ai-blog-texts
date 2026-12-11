@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-402 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+401 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -241,17 +241,16 @@
 - 2025-07-18 · S · [Context Engineering for AI Agents: Lessons from Building Manus](../sources/manus/2025-07-18-context-engineering-for-ai-agents-lessons-from-building-manus.txt) · Manus
 - 2025-07-16 · A · [Open Deep Research](../sources/langchain/2025-07-16-open-deep-research.txt) · LangChain
 - 2025-07-14 · A · [Observability in LLM Applications](../sources/hamel/2025-07-14-observability-in-llm-applications.txt) · Hamel Husain
-- 2025-07-10 · C · [How to Build an Agent](../sources/langchain/2025-07-10-how-to-build-an-agent.txt) · LangChain
+- 2025-07-10 · B · [How to Build an Agent](../sources/langchain/2025-07-10-how-to-build-an-agent.txt) · LangChain
 - 2025-07-02 · A · [Context Engineering](../sources/langchain/2025-07-02-context-engineering.txt) · LangChain
-- 2025-07-01 · C · [How Exa built a Web Research Multi-Agent System with LangGraph and LangSmith](../sources/langchain/2025-07-01-how-exa-built-a-web-research-multi-agent-system-with-langgraph-and-lan.txt) · LangChain
+- 2025-07-01 · B · [How Exa built a Web Research Multi-Agent System with LangGraph and LangSmith](../sources/langchain/2025-07-01-how-exa-built-a-web-research-multi-agent-system-with-langgraph-and-lan.txt) · LangChain
 - 2025-06-29 · S · [Q: How do I evaluate agentic workflows?](../sources/hamel/2025-06-29-q-how-do-i-evaluate-agentic-workflows.txt) · Hamel Husain
 - 2025-06-23 · A · [The rise of "context engineering"](../sources/langchain/2025-06-23-the-rise-of-context-engineering.txt) · LangChain
 - 2025-06-19 · B · [RAG for Coding Agents Lightning Series](../sources/jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
 - 2025-06-16 · A · [How and when to build multi-agent systems](../sources/langchain/2025-06-16-how-and-when-to-build-multi-agent-systems.txt) · LangChain
 - 2025-06-13 · S · [How we built our multi-agent research system](../sources/anthropic/2025-06-13-how-we-built-our-multi-agent-research-system.txt) · Anthropic Engineering
-- 2025-06-12 · B · [The Hidden Metric That Determines AI Product Success](../sources/langchain/2025-06-12-the-hidden-metric-that-determines-ai-product-success.txt) · LangChain
+- 2025-06-12 · A · [The Hidden Metric That Determines AI Product Success](../sources/langchain/2025-06-12-the-hidden-metric-that-determines-ai-product-success.txt) · LangChain
 - 2025-06-11 · A · [Benchmarking Multi-Agent Architectures](../sources/langchain/2025-06-11-benchmarking-multi-agent-architectures.txt) · LangChain
-- 2025-06-09 · C · [LangGraph Release Week Recap](../sources/langchain/2025-06-09-langgraph-release-week-recap.txt) · LangChain
 - 2025-06-09 · B · [How to invest in AI w/ MCPS and Data Analytics](../sources/jxnl/2025-06-09-how-to-invest-in-ai-w-mcps-and-data-analytics.txt) · Jason Liu
 - 2025-05-29 · A · [Q: How do I debug multi-turn conversation traces?](../sources/hamel/2025-05-29-q-how-do-i-debug-multi-turn-conversation-traces.txt) · Hamel Husain
 - 2025-05-22 · C · [Why do I need LangGraph Platform for agent deployment?](../sources/langchain/2025-05-22-why-do-i-need-langgraph-platform-for-agent-deployment.txt) · LangChain

@@ -1,6 +1,6 @@
 # Coding Agents（编码 Agent）
 
-124 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+125 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
@@ -99,6 +99,7 @@
 - 2025-08-06 · B · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../sources/langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain
 - 2025-07-30 · A · [Deep Agents](../sources/langchain/2025-07-30-deep-agents.txt) · LangChain
 - 2025-06-19 · B · [RAG for Coding Agents Lightning Series](../sources/jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
+- 2025-06-16 · A · [How and when to build multi-agent systems](../sources/langchain/2025-06-16-how-and-when-to-build-multi-agent-systems.txt) · LangChain
 - 2025-05-28 · A · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
 - 2025-04-18 · A · [Claude Code: Best practices for agentic coding](../sources/anthropic/2025-04-18-claude-code-best-practices-for-agentic-coding.txt) · Anthropic Engineering
 - 2025-03-18 · B · [Version Control for the Vibe Coder (Part 1)](../sources/jxnl/2025-03-18-version-control-for-the-vibe-coder-part-1.txt) · Jason Liu

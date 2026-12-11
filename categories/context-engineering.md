@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-274 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+273 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -172,7 +172,7 @@
 - 2025-07-14 · A · [RAG](../sources/hamel/2025-07-14-rag.txt) · Hamel Husain
 - 2025-07-12 · A · [Q: Should I stop writing prompts manually in favor of automated tools?](../sources/hamel/2025-07-12-q-should-i-stop-writing-prompts-manually-in-favor-of-automated-tools.txt) · Hamel Husain
 - 2025-07-02 · A · [Context Engineering](../sources/langchain/2025-07-02-context-engineering.txt) · LangChain
-- 2025-07-01 · C · [How Exa built a Web Research Multi-Agent System with LangGraph and LangSmith](../sources/langchain/2025-07-01-how-exa-built-a-web-research-multi-agent-system-with-langgraph-and-lan.txt) · LangChain
+- 2025-07-01 · B · [How Exa built a Web Research Multi-Agent System with LangGraph and LangSmith](../sources/langchain/2025-07-01-how-exa-built-a-web-research-multi-agent-system-with-langgraph-and-lan.txt) · LangChain
 - 2025-06-23 · A · [The rise of "context engineering"](../sources/langchain/2025-06-23-the-rise-of-context-engineering.txt) · LangChain
 - 2025-06-22 · S · [Evaluating Long-Context Question & Answer Systems](../sources/eugeneyan/2025-06-22-evaluating-long-context-question-answer-systems.txt) · Eugene Yan
 - 2025-06-19 · B · [RAG for Coding Agents Lightning Series](../sources/jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
@@ -180,7 +180,6 @@
 - 2025-06-13 · S · [How we built our multi-agent research system](../sources/anthropic/2025-06-13-how-we-built-our-multi-agent-research-system.txt) · Anthropic Engineering
 - 2025-06-11 · A · [Benchmarking Multi-Agent Architectures](../sources/langchain/2025-06-11-benchmarking-multi-agent-architectures.txt) · LangChain
 - 2025-06-11 · A · [RAG Anti-Patterns with Skylar Payne](../sources/jxnl/2025-06-11-rag-anti-patterns-with-skylar-payne.txt) · Jason Liu
-- 2025-06-09 · C · [LangGraph Release Week Recap](../sources/langchain/2025-06-09-langgraph-release-week-recap.txt) · LangChain
 - 2025-06-06 · A · [Q: How do I choose the right chunk size for my document processing tasks?](../sources/hamel/2025-06-06-q-how-do-i-choose-the-right-chunk-size-for-my-document-processing-task.txt) · Hamel Husain
 - 2025-05-28 · A · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
 - 2025-04-20 · A · [How to think about agent frameworks](../sources/langchain/2025-04-20-how-to-think-about-agent-frameworks.txt) · LangChain

@@ -116,7 +116,7 @@
 - 2025-07-16 · A · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
 - 2025-06-29 · A · [Q: What’s the difference between guardrails & evaluators?](../sources/hamel/2025-06-29-q-what-s-the-difference-between-guardrails-evaluators.txt) · Hamel Husain
 - 2025-06-18 · B · [Confidential Inference via Trusted Virtual Machines](../sources/anthropic/2025-06-18-confidential-inference-via-trusted-virtual-machines.txt) · Anthropic Engineering
-- 2025-06-12 · B · [The Hidden Metric That Determines AI Product Success](../sources/langchain/2025-06-12-the-hidden-metric-that-determines-ai-product-success.txt) · LangChain
+- 2025-06-12 · A · [The Hidden Metric That Determines AI Product Success](../sources/langchain/2025-06-12-the-hidden-metric-that-determines-ai-product-success.txt) · LangChain
 - 2025-06-11 · A · [RAG Anti-Patterns with Skylar Payne](../sources/jxnl/2025-06-11-rag-anti-patterns-with-skylar-payne.txt) · Jason Liu
 - 2025-05-01 · A · [Why We Think](../sources/lilianweng/2025-05-01-why-we-think.txt) · Lilian Weng
 - 2025-04-29 · B · [How DocentPro Built a Multi-Agent Travel Companion with LangGraph](../sources/langchain/2025-04-29-how-docentpro-built-a-multi-agent-travel-companion-with-langgraph.txt) · LangChain

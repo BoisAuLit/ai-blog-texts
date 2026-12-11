@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-313 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+312 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -199,7 +199,7 @@
 - 2025-07-14 · A · [Multi-Turn Chat Evals](../sources/hamel/2025-07-14-multi-turn-chat-evals.txt) · Hamel Husain
 - 2025-07-14 · A · [Observability in LLM Applications](../sources/hamel/2025-07-14-observability-in-llm-applications.txt) · Hamel Husain
 - 2025-07-06 · A · [Q: How can I efficiently sample production traces for review?](../sources/hamel/2025-07-06-q-how-can-i-efficiently-sample-production-traces-for-review.txt) · Hamel Husain
-- 2025-07-01 · C · [How Exa built a Web Research Multi-Agent System with LangGraph and LangSmith](../sources/langchain/2025-07-01-how-exa-built-a-web-research-multi-agent-system-with-langgraph-and-lan.txt) · LangChain
+- 2025-07-01 · B · [How Exa built a Web Research Multi-Agent System with LangGraph and LangSmith](../sources/langchain/2025-07-01-how-exa-built-a-web-research-multi-agent-system-with-langgraph-and-lan.txt) · LangChain
 - 2025-06-29 · A · [Q: How are evaluations used differently in CI/CD vs. monitoring production?](../sources/hamel/2025-06-29-q-how-are-evaluations-used-differently-in-ci-cd-vs-monitoring-producti.txt) · Hamel Husain
 - 2025-06-29 · S · [Q: How do I evaluate agentic workflows?](../sources/hamel/2025-06-29-q-how-do-i-evaluate-agentic-workflows.txt) · Hamel Husain
 - 2025-06-29 · A · [Q: What’s the difference between guardrails & evaluators?](../sources/hamel/2025-06-29-q-what-s-the-difference-between-guardrails-evaluators.txt) · Hamel Husain
@@ -214,7 +214,6 @@
 - 2025-05-29 · A · [Q: How do I debug multi-turn conversation traces?](../sources/hamel/2025-05-29-q-how-do-i-debug-multi-turn-conversation-traces.txt) · Hamel Husain
 - 2025-05-29 · A · [Systematically Improving RAG with Raindrop and Oleve](../sources/jxnl/2025-05-29-systematically-improving-rag-with-raindrop-and-oleve.txt) · Jason Liu
 - 2025-05-22 · C · [Why do I need LangGraph Platform for agent deployment?](../sources/langchain/2025-05-22-why-do-i-need-langgraph-platform-for-agent-deployment.txt) · LangChain
-- 2025-05-19 · C · [How Webtoon Entertainment built agentic workflows with LangGraph to scale story understanding](../sources/langchain/2025-05-19-how-webtoon-entertainment-built-agentic-workflows-with-langgraph-to-sc.txt) · LangChain
 - 2025-05-15 · C · [Recap of Interrupt 2025: The AI Agent Conference by LangChain](../sources/langchain/2025-05-15-recap-of-interrupt-2025-the-ai-agent-conference-by-langchain.txt) · LangChain
 - 2025-04-29 · B · [How DocentPro Built a Multi-Agent Travel Companion with LangGraph](../sources/langchain/2025-04-29-how-docentpro-built-a-multi-agent-travel-companion-with-langgraph.txt) · LangChain
 - 2025-04-22 · C · [Catch production failures early with LangSmith Alerts](../sources/langchain/2025-04-22-catch-production-failures-early-with-langsmith-alerts.txt) · LangChain

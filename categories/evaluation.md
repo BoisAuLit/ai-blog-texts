@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-472 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+471 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -254,7 +254,7 @@
 - 2025-07-14 · A · [Observability in LLM Applications](../sources/hamel/2025-07-14-observability-in-llm-applications.txt) · Hamel Husain
 - 2025-07-14 · C · [Open Office Hours](../sources/hamel/2025-07-14-open-office-hours.txt) · Hamel Husain
 - 2025-07-12 · A · [Q: Should I stop writing prompts manually in favor of automated tools?](../sources/hamel/2025-07-12-q-should-i-stop-writing-prompts-manually-in-favor-of-automated-tools.txt) · Hamel Husain
-- 2025-07-10 · C · [How to Build an Agent](../sources/langchain/2025-07-10-how-to-build-an-agent.txt) · LangChain
+- 2025-07-10 · B · [How to Build an Agent](../sources/langchain/2025-07-10-how-to-build-an-agent.txt) · LangChain
 - 2025-07-06 · A · [Q: How can I efficiently sample production traces for review?](../sources/hamel/2025-07-06-q-how-can-i-efficiently-sample-production-traces-for-review.txt) · Hamel Husain
 - 2025-07-06 · A · [Q: Should I use “ready-to-use” evaluation metrics?](../sources/hamel/2025-07-06-q-should-i-use-ready-to-use-evaluation-metrics.txt) · Hamel Husain
 - 2025-07-04 · A · [Q: Are similarity metrics (BERTScore, ROUGE, etc.) useful for evaluating LLM outputs?](../sources/hamel/2025-07-04-q-are-similarity-metrics-bertscore-rouge-etc-useful-for-evaluating-llm.txt) · Hamel Husain
@@ -268,7 +268,6 @@
 - 2025-06-23 · A · [Q: How much of my development budget should I allocate to evals?](../sources/hamel/2025-06-23-q-how-much-of-my-development-budget-should-i-allocate-to-evals.txt) · Hamel Husain
 - 2025-06-22 · S · [Evaluating Long-Context Question & Answer Systems](../sources/eugeneyan/2025-06-22-evaluating-long-context-question-answer-systems.txt) · Eugene Yan
 - 2025-06-18 · A · [Q: What makes a good custom interface for reviewing LLM outputs?](../sources/hamel/2025-06-18-q-what-makes-a-good-custom-interface-for-reviewing-llm-outputs.txt) · Hamel Husain
-- 2025-06-16 · A · [How and when to build multi-agent systems](../sources/langchain/2025-06-16-how-and-when-to-build-multi-agent-systems.txt) · LangChain
 - 2025-06-13 · S · [How we built our multi-agent research system](../sources/anthropic/2025-06-13-how-we-built-our-multi-agent-research-system.txt) · Anthropic Engineering
 - 2025-06-11 · A · [Benchmarking Multi-Agent Architectures](../sources/langchain/2025-06-11-benchmarking-multi-agent-architectures.txt) · LangChain
 - 2025-06-11 · A · [RAG Anti-Patterns with Skylar Payne](../sources/jxnl/2025-06-11-rag-anti-patterns-with-skylar-payne.txt) · Jason Liu
