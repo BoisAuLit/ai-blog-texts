@@ -11,7 +11,7 @@
 - 2026-10-28 · A · [Context Engineering with Deep Agents: How To Remember Without Keeping Everything In Context](../sources/langchain/2026-10-28-context-engineering-with-deep-agents-how-to-remember-without-keeping-e.txt) · LangChain
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
 - 2026-10-22 · B · [LangSmith LLM Gateway: Runtime Controls for Agents](../sources/langchain/2026-10-22-langsmith-llm-gateway-runtime-controls-for-agents.txt) · LangChain
-- 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
+- 2026-10-20 · A · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-15 · A · [The Most Common Questions About Agent Evals, Answered](../sources/langchain/2026-10-15-the-most-common-questions-about-agent-evals-answered.txt) · LangChain
 - 2026-10-13 · B · [Open Models have crossed a threshold](../sources/langchain/2026-10-13-open-models-have-crossed-a-threshold.txt) · LangChain
 - 2026-10-13 · B · [Building Long-Running Agents with ScaleDown and Deep Agents](../sources/langchain/2026-10-13-building-long-running-agents-with-scaledown-and-deep-agents.txt) · LangChain

@@ -27,7 +27,7 @@
 - 2026-10-27 · B · [Route customer-support messages with the Decisions API](../sources/openai-cookbook/2026-10-27-route-customer-support-messages-with-the-decisions-api.txt) · OpenAI Cookbook
 - 2026-10-26 · B · [Evals: Can I trust my scores?](../sources/hamel/2026-10-26-evals-can-i-trust-my-scores.txt) · Hamel Husain
 - 2026-10-25 · B · [Q: What does a good eval dashboard look like for sharing with stakeholders?](../sources/hamel/2026-10-25-q-what-does-a-good-eval-dashboard-look-like-for-sharing-with-stakehold.txt) · Hamel Husain
-- 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
+- 2026-10-20 · A · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-19 · A · [How Numan Built an Eval-First AI Health Coach with LangGraph and LangSmith](../sources/langchain/2026-10-19-how-numan-built-an-eval-first-ai-health-coach-with-langgraph-and-langs.txt) · LangChain
 - 2026-10-15 · A · [The Most Common Questions About Agent Evals, Answered](../sources/langchain/2026-10-15-the-most-common-questions-about-agent-evals-answered.txt) · LangChain
 - 2026-10-13 · A · [Context Management for Deep Agents](../sources/langchain/2026-10-13-context-management-for-deep-agents.txt) · LangChain
@@ -44,21 +44,21 @@
 - 2026-09-28 · B · [New in LangSmith: Engine v2, Managed Deep Agents, Fine-Tuning, and more](../sources/langchain/2026-09-28-new-in-langsmith-engine-v2-managed-deep-agents-fine-tuning-and-more.txt) · LangChain
 - 2026-09-27 · C · [Evals: Reducing time and cost](../sources/hamel/2026-09-27-evals-reducing-time-and-cost.txt) · Hamel Husain
 - 2026-09-27 · A · [Q: How often should I run my evals?](../sources/hamel/2026-09-27-q-how-often-should-i-run-my-evals.txt) · Hamel Husain
-- 2026-09-25 · A · [Evals: What to test](../sources/hamel/2026-09-25-evals-what-to-test.txt) · Hamel Husain
-- 2026-09-25 · C · [Q: How do I evaluate outputs in a language I don’t speak?](../sources/hamel/2026-09-25-q-how-do-i-evaluate-outputs-in-a-language-i-don-t-speak.txt) · Hamel Husain
+- 2026-09-25 · B · [Evals: What to test](../sources/hamel/2026-09-25-evals-what-to-test.txt) · Hamel Husain
+- 2026-09-25 · B · [Q: How do I evaluate outputs in a language I don’t speak?](../sources/hamel/2026-09-25-q-how-do-i-evaluate-outputs-in-a-language-i-don-t-speak.txt) · Hamel Husain
 - 2026-09-24 · B · [New in LangSmith Engine: red teaming and automated testing](../sources/langchain/2026-09-24-new-in-langsmith-engine-red-teaming-and-automated-testing.txt) · LangChain
 - 2026-09-24 · B · [Trajectories now in LangSmith: A readable view of every agent session](../sources/langchain/2026-09-24-trajectories-now-in-langsmith-a-readable-view-of-every-agent-session.txt) · LangChain
 - 2026-09-23 · S · [Harness-aware evaluation of plugins](../sources/openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook
 - 2026-09-22 · A · [The Reliability Layer for Healthcare AI: Common LangSmith Use Cases](../sources/langchain/2026-09-22-the-reliability-layer-for-healthcare-ai-common-langsmith-use-cases.txt) · LangChain
 - 2026-09-21 · B · [Can Jev Be a Better Agent Evaluator?](../sources/langchain/2026-09-21-can-jev-be-a-better-agent-evaluator.txt) · LangChain
-- 2026-09-19 · A · [AI evals resources](../sources/hamel/2026-09-19-ai-evals-resources.txt) · Hamel Husain
+- 2026-09-19 · B · [AI evals resources](../sources/hamel/2026-09-19-ai-evals-resources.txt) · Hamel Husain
 - 2026-09-19 · A · [Q: Can I use Jev for evals?](../sources/hamel/2026-09-19-q-can-i-use-jev-for-evals.txt) · Hamel Husain
 - 2026-09-19 · A · [Q: How do I combine my evals into a single metric?](../sources/hamel/2026-09-19-q-how-do-i-combine-my-evals-into-a-single-metric.txt) · Hamel Husain
 - 2026-09-19 · S · [Q: How do I know if I can trust my automated eval?](../sources/hamel/2026-09-19-q-how-do-i-know-if-i-can-trust-my-automated-eval.txt) · Hamel Husain
 - 2026-09-19 · A · [Q: How should I evaluate a coding agent?](../sources/hamel/2026-09-19-q-how-should-i-evaluate-a-coding-agent.txt) · Hamel Husain
 - 2026-09-19 · A · [Q: What model or LLM should I use to build automated evals?](../sources/hamel/2026-09-19-q-what-model-or-llm-should-i-use-to-build-automated-evals.txt) · Hamel Husain
 - 2026-09-19 · A · [Q: What should an internal eval platform standardize across teams?](../sources/hamel/2026-09-19-q-what-should-an-internal-eval-platform-standardize-across-teams.txt) · Hamel Husain
-- 2026-09-19 · S · [Q: What should I do when I can’t get my LLM judge to agree with human reviewers?](../sources/hamel/2026-09-19-q-what-should-i-do-when-i-can-t-get-my-llm-judge-to-agree-with-human-r.txt) · Hamel Husain
+- 2026-09-19 · A · [Q: What should I do when I can’t get my LLM judge to agree with human reviewers?](../sources/hamel/2026-09-19-q-what-should-i-do-when-i-can-t-get-my-llm-judge-to-agree-with-human-r.txt) · Hamel Husain
 - 2026-09-18 · C · [AI evals: Start here](../sources/hamel/2026-09-18-ai-evals-start-here.txt) · Hamel Husain
 - 2026-09-18 · S · [AI Evals: Everything You Need to Know](../sources/hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
 - 2026-09-17 · B · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain

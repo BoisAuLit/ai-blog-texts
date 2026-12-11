@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-106 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+109 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -11,8 +11,11 @@
 - 2026-11-12 · B · [How our GTM Agent builds consistent, high-quality sales artifacts](../sources/langchain/2026-11-12-how-our-gtm-agent-builds-consistent-high-quality-sales-artifacts.txt) · LangChain
 - 2026-10-29 · A · [How We Built Our Design Agent](../sources/langchain/2026-10-29-how-we-built-our-design-agent.txt) · LangChain
 - 2026-10-26 · B · [The five components of building a "company harness"](../sources/langchain/2026-10-26-the-five-components-of-building-a-company-harness.txt) · LangChain
+- 2026-10-25 · B · [Q: What does a good eval dashboard look like for sharing with stakeholders?](../sources/hamel/2026-10-25-q-what-does-a-good-eval-dashboard-look-like-for-sharing-with-stakehold.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
+- 2026-09-25 · B · [Q: How do I evaluate outputs in a language I don’t speak?](../sources/hamel/2026-09-25-q-how-do-i-evaluate-outputs-in-a-language-i-don-t-speak.txt) · Hamel Husain
 - 2026-09-22 · A · [The Reliability Layer for Healthcare AI: Common LangSmith Use Cases](../sources/langchain/2026-09-22-the-reliability-layer-for-healthcare-ai-common-langsmith-use-cases.txt) · LangChain
+- 2026-09-19 · A · [Q: What should an internal eval platform standardize across teams?](../sources/hamel/2026-09-19-q-what-should-an-internal-eval-platform-standardize-across-teams.txt) · Hamel Husain
 - 2026-09-17 · A · [Q: Can I help with evals if I’m not a domain expert?](../sources/hamel/2026-09-17-q-can-i-help-with-evals-if-i-m-not-a-domain-expert.txt) · Hamel Husain
 - 2026-09-16 · A · [Scaling Agents in Healthcare & Life Sciences: Lessons from Madrigal Pharmaceuticals, Abridge, and Vizient](../sources/langchain/2026-09-16-scaling-agents-in-healthcare-life-sciences-lessons-from-madrigal-pharm.txt) · LangChain
 - 2026-09-14 · B · [Connections: managed credentials and per-caller identity for Managed Deep Agents](../sources/langchain/2026-09-14-connections-managed-credentials-and-per-caller-identity-for-managed-de.txt) · LangChain
