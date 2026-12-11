@@ -1,10 +1,10 @@
 # LLM Fundamentals（LLM 基础）
 
-91 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+90 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
 - 2026-08-14 · B · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
-- 2026-06-24 · A · [Scaling Laws, Carefully](../sources/lilianweng/2026-06-24-scaling-laws-carefully.txt) · Lilian Weng
+- 2026-06-24 · B · [Scaling Laws, Carefully](../sources/lilianweng/2026-06-24-scaling-laws-carefully.txt) · Lilian Weng
 - 2026-04-27 · B · [ChatGPT Enterprise Prompting Guide](../sources/openai-cookbook/2026-04-27-chatgpt-enterprise-prompting-guide.txt) · OpenAI Cookbook
 - 2025-09-14 · B · [Training an LLM-RecSys Hybrid for Steerable Recs with Semantic IDs](../sources/eugeneyan/2025-09-14-training-an-llm-recsys-hybrid-for-steerable-recs-with-semantic-ids.txt) · Eugene Yan
 - 2025-09-03 · B · [Standard message content](../sources/langchain/2025-09-03-standard-message-content.txt) · LangChain
@@ -17,7 +17,6 @@
 - 2025-07-14 · C · [Summarizing](../sources/hamel/2025-07-14-summarizing.txt) · Hamel Husain
 - 2025-07-14 · C · [Tokenization Gotchas](../sources/hamel/2025-07-14-tokenization-gotchas.txt) · Hamel Husain
 - 2025-05-01 · A · [Why We Think](../sources/lilianweng/2025-05-01-why-we-think.txt) · Lilian Weng
-- 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
 - 2024-11-13 · B · [Promptim: an experimental library for prompt optimization](../sources/langchain/2024-11-13-promptim-an-experimental-library-for-prompt-optimization.txt) · LangChain
 - 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng
 - 2024-05-26 · B · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan

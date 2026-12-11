@@ -66,7 +66,7 @@
 - 2026-07-10 · B · [OpenWiki Brains: Proactive Memory for AI Agents](../sources/langchain/2026-07-10-openwiki-brains-proactive-memory-for-ai-agents.txt) · LangChain
 - 2026-07-09 · B · [Introducing Branch: One Context, Many Parallel Directions](../sources/manus/2026-07-09-introducing-branch-one-context-many-parallel-directions.txt) · Manus
 - 2026-07-08 · A · [Tuning the harness, not the model: a Nemotron 3 Ultra playbook](../sources/langchain/2026-07-08-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook.txt) · LangChain
-- 2026-07-04 · A · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
+- 2026-07-04 · S · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
 - 2026-07-01 · B · [OpenWiki: Open Source Repo Documentation for Coding Agents](../sources/langchain/2026-07-01-openwiki-open-source-repo-documentation-for-coding-agents.txt) · LangChain
 - 2026-07-01 · A · [How to Use RLMs in Deep Agents](../sources/langchain/2026-07-01-how-to-use-rlms-in-deep-agents.txt) · LangChain
 - 2026-07-01 · B · [How Pendo uses LangSmith to trace Novus from user behavior to code fixes](../sources/langchain/2026-07-01-how-pendo-uses-langsmith-to-trace-novus-from-user-behavior-to-code-fix.txt) · LangChain

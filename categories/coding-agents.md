@@ -1,6 +1,6 @@
 # Coding Agents（编码 Agent）
 
-120 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+122 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
@@ -34,7 +34,7 @@
 - 2026-07-15 · C · [Agents need their own computer. Here's how to give them one safely.](../sources/langchain/2026-07-15-agents-need-their-own-computer-here-s-how-to-give-them-one-safely.txt) · LangChain
 - 2026-07-14 · C · [How to Debug Coding Agents with LangSmith Traces](../sources/langchain/2026-07-14-how-to-debug-coding-agents-with-langsmith-traces.txt) · LangChain
 - 2026-07-08 · C · [Deep Agents Code on NVIDIA NemoClaw](../sources/langchain/2026-07-08-deep-agents-code-on-nvidia-nemoclaw.txt) · LangChain
-- 2026-07-04 · A · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
+- 2026-07-04 · S · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
 - 2026-07-02 · C · [Your coding agent bill doubled. Here’s how to fix it.](../sources/langchain/2026-07-02-your-coding-agent-bill-doubled-here-s-how-to-fix-it.txt) · LangChain
 - 2026-07-01 · B · [OpenWiki: Open Source Repo Documentation for Coding Agents](../sources/langchain/2026-07-01-openwiki-open-source-repo-documentation-for-coding-agents.txt) · LangChain
 - 2026-06-30 · C · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../sources/langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
@@ -98,12 +98,14 @@
 - 2025-06-19 · C · [RAG for Coding Agents Lightning Series](../sources/jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
 - 2025-06-16 · A · [How and when to build multi-agent systems](../sources/langchain/2025-06-16-how-and-when-to-build-multi-agent-systems.txt) · LangChain
 - 2025-05-28 · B · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
+- 2025-05-01 · A · [Why We Think](../sources/lilianweng/2025-05-01-why-we-think.txt) · Lilian Weng
 - 2025-04-18 · A · [Claude Code: Best practices for agentic coding](../sources/anthropic/2025-04-18-claude-code-best-practices-for-agentic-coding.txt) · Anthropic Engineering
 - 2025-03-18 · C · [Version Control for the Vibe Coder (Part 1)](../sources/jxnl/2025-03-18-version-control-for-the-vibe-coder-part-1.txt) · Jason Liu
 - 2025-03-18 · C · [Version Control for the Vibe Coder (Part 2)](../sources/jxnl/2025-03-18-version-control-for-the-vibe-coder-part-2.txt) · Jason Liu
 - 2025-01-06 · A · [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](../sources/anthropic/2025-01-06-raising-the-bar-on-swe-bench-verified-with-claude-3-5-sonnet.txt) · Anthropic Engineering
 - 2024-12-19 · S · [Building effective agents](../sources/anthropic/2024-12-19-building-effective-agents.txt) · Anthropic Engineering
 - 2024-12-01 · B · [Systematically Improving RAG Applications Speaker Series](../sources/jxnl/2024-12-01-systematically-improving-rag-applications-speaker-series.txt) · Jason Liu
+- 2024-11-28 · A · [Reward Hacking in Reinforcement Learning](../sources/lilianweng/2024-11-28-reward-hacking-in-reinforcement-learning.txt) · Lilian Weng
 - 2024-11-11 · B · [Composio’s SWE agent advances open-source on SweBench with a 48.6% score using LangGraph and LangSmith](../sources/langchain/2024-11-11-composio-s-swe-agent-advances-open-source-on-swebench-with-a-48-6-scor.txt) · LangChain
 - 2024-09-08 · C · [Building the Same App Using Various Web Frameworks](../sources/eugeneyan/2024-09-08-building-the-same-app-using-various-web-frameworks.txt) · Eugene Yan
 - 2024-02-27 · B · [LangGraph for Code Generation](../sources/langchain/2024-02-27-langgraph-for-code-generation.txt) · LangChain

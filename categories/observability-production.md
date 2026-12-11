@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-297 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+296 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -102,7 +102,6 @@
 - 2026-07-14 · C · [How to Debug Coding Agents with LangSmith Traces](../sources/langchain/2026-07-14-how-to-debug-coding-agents-with-langsmith-traces.txt) · LangChain
 - 2026-07-07 · B · [Improving Agents is a Data Mining Problem](../sources/langchain/2026-07-07-improving-agents-is-a-data-mining-problem.txt) · LangChain
 - 2026-07-07 · B · [How Schneider Electric Built Their LLMOps Foundations With LangSmith](../sources/langchain/2026-07-07-how-schneider-electric-built-their-llmops-foundations-with-langsmith.txt) · LangChain
-- 2026-07-04 · A · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
 - 2026-07-02 · C · [Your coding agent bill doubled. Here’s how to fix it.](../sources/langchain/2026-07-02-your-coding-agent-bill-doubled-here-s-how-to-fix-it.txt) · LangChain
 - 2026-07-01 · B · [How Pendo uses LangSmith to trace Novus from user behavior to code fixes](../sources/langchain/2026-07-01-how-pendo-uses-langsmith-to-trace-novus-from-user-behavior-to-code-fix.txt) · LangChain
 - 2026-06-30 · C · [Harbor x LangChain: A Unified Stack for Evaluating Agents](../sources/langchain/2026-06-30-harbor-x-langchain-a-unified-stack-for-evaluating-agents.txt) · LangChain
@@ -282,7 +281,7 @@
 - 2023-05-01 · C · [Callbacks Improvements](../sources/langchain/2023-05-01-callbacks-improvements.txt) · LangChain
 - 2023-04-04 · B · [Good LLM Observability is just plain observability](../sources/jxnl/2023-04-04-good-llm-observability-is-just-plain-observability.txt) · Jason Liu
 - 2023-01-30 · C · [Tracing](../sources/langchain/2023-01-30-tracing.txt) · LangChain
-- 2022-08-01 · C · [Recommendations with Flight at Stitch Fix](../sources/jxnl/2022-08-01-recommendations-with-flight-at-stitch-fix.txt) · Jason Liu
+- 2022-08-01 · B · [Recommendations with Flight at Stitch Fix](../sources/jxnl/2022-08-01-recommendations-with-flight-at-stitch-fix.txt) · Jason Liu
 - 2021-06-27 · B · [System Design for Recommendations and Search](../sources/eugeneyan/2021-06-27-system-design-for-recommendations-and-search.txt) · Eugene Yan
 - 2021-03-07 · A · [How to Write Design Docs for Machine Learning Systems](../sources/eugeneyan/2021-03-07-how-to-write-design-docs-for-machine-learning-systems.txt) · Eugene Yan
 - 2020-05-25 · B · [A Practical Guide to Maintaining Machine Learning in Production](../sources/eugeneyan/2020-05-25-a-practical-guide-to-maintaining-machine-learning-in-production.txt) · Eugene Yan

@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-475 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+476 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -139,7 +139,7 @@
 - 2026-07-08 · A · [Tuning the harness, not the model: a Nemotron 3 Ultra playbook](../sources/langchain/2026-07-08-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook.txt) · LangChain
 - 2026-07-07 · B · [Improving Agents is a Data Mining Problem](../sources/langchain/2026-07-07-improving-agents-is-a-data-mining-problem.txt) · LangChain
 - 2026-07-07 · B · [How Schneider Electric Built Their LLMOps Foundations With LangSmith](../sources/langchain/2026-07-07-how-schneider-electric-built-their-llmops-foundations-with-langsmith.txt) · LangChain
-- 2026-07-04 · A · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
+- 2026-07-04 · S · [Harness Engineering for Self-Improvement](../sources/lilianweng/2026-07-04-harness-engineering-for-self-improvement.txt) · Lilian Weng
 - 2026-07-01 · A · [Hamel’s Blog](../sources/hamel/2026-07-01-hamel-s-blog.txt) · Hamel Husain
 - 2026-07-01 · A · [How to Use RLMs in Deep Agents](../sources/langchain/2026-07-01-how-to-use-rlms-in-deep-agents.txt) · LangChain
 - 2026-07-01 · B · [How Pendo uses LangSmith to trace Novus from user behavior to code fixes](../sources/langchain/2026-07-01-how-pendo-uses-langsmith-to-trace-novus-from-user-behavior-to-code-fix.txt) · LangChain
@@ -364,7 +364,7 @@
 - 2024-02-05 · A · [Stop using LGTM@Few as a metric (Better RAG)](../sources/jxnl/2024-02-05-stop-using-lgtm-few-as-a-metric-better-rag.txt) · Jason Liu
 - 2024-02-05 · A · [Thinking about High-Quality Human Data](../sources/lilianweng/2024-02-05-thinking-about-high-quality-human-data.txt) · Lilian Weng
 - 2024-01-19 · A · [Tips for probabilistic software](../sources/jxnl/2024-01-19-tips-for-probabilistic-software.txt) · Jason Liu
-- 2024-01-07 · A · [How to build a terrible RAG system](../sources/jxnl/2024-01-07-how-to-build-a-terrible-rag-system.txt) · Jason Liu
+- 2024-01-07 · B · [How to build a terrible RAG system](../sources/jxnl/2024-01-07-how-to-build-a-terrible-rag-system.txt) · Jason Liu
 - 2023-12-24 · B · [Push Notifications: What to Push, What Not to Push, and How Often](../sources/eugeneyan/2023-12-24-push-notifications-what-to-push-what-not-to-push-and-how-often.txt) · Eugene Yan
 - 2023-12-20 · B · [Benchmarking Agent Tool Use](../sources/langchain/2023-12-20-benchmarking-agent-tool-use.txt) · LangChain
 - 2023-12-13 · B · [Benchmarking RAG on tables](../sources/langchain/2023-12-13-benchmarking-rag-on-tables.txt) · LangChain
@@ -395,6 +395,7 @@
 - 2023-05-16 · C · [Auto-Evaluation of Anthropic 100k Context Window](../sources/langchain/2023-05-16-auto-evaluation-of-anthropic-100k-context-window.txt) · LangChain
 - 2023-04-23 · B · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
 - 2023-04-16 · B · [Auto-Eval of Question-Answering Tasks](../sources/langchain/2023-04-16-auto-eval-of-question-answering-tasks.txt) · LangChain
+- 2023-04-04 · B · [Good LLM Observability is just plain observability](../sources/jxnl/2023-04-04-good-llm-observability-is-just-plain-observability.txt) · Jason Liu
 - 2023-03-12 · A · [How to Write Data Labeling/Annotation Guidelines](../sources/eugeneyan/2023-03-12-how-to-write-data-labeling-annotation-guidelines.txt) · Eugene Yan
 - 2023-03-02 · B · [Using the ChatGPT API to evaluate the ChatGPT API](../sources/langchain/2023-03-02-using-the-chatgpt-api-to-evaluate-the-chatgpt-api.txt) · LangChain
 - 2023-02-26 · A · [Content Moderation & Fraud Detection - Patterns in Industry](../sources/eugeneyan/2023-02-26-content-moderation-fraud-detection-patterns-in-industry.txt) · Eugene Yan

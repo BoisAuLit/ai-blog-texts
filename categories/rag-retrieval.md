@@ -127,7 +127,7 @@
 - 2024-02-05 · A · [Stop using LGTM@Few as a metric (Better RAG)](../sources/jxnl/2024-02-05-stop-using-lgtm-few-as-a-metric-better-rag.txt) · Jason Liu
 - 2024-01-31 · B · [OpenGPTs](../sources/langchain/2024-01-31-opengpts.txt) · LangChain
 - 2024-01-16 · C · [Build and deploy a RAG app with Pinecone Serverless](../sources/langchain/2024-01-16-build-and-deploy-a-rag-app-with-pinecone-serverless.txt) · LangChain
-- 2024-01-07 · A · [How to build a terrible RAG system](../sources/jxnl/2024-01-07-how-to-build-a-terrible-rag-system.txt) · Jason Liu
+- 2024-01-07 · B · [How to build a terrible RAG system](../sources/jxnl/2024-01-07-how-to-build-a-terrible-rag-system.txt) · Jason Liu
 - 2023-12-13 · B · [Benchmarking RAG on tables](../sources/langchain/2023-12-13-benchmarking-rag-on-tables.txt) · LangChain
 - 2023-12-06 · B · [Multi-modal RAG on slide decks](../sources/langchain/2023-12-06-multi-modal-rag-on-slide-decks.txt) · LangChain
 - 2023-12-05 · C · [Transforming Mortgage Ops with LangChain & LangSmith](../sources/langchain/2023-12-05-transforming-mortgage-ops-with-langchain-langsmith.txt) · LangChain
@@ -147,7 +147,7 @@
 - 2023-10-04 · B · [Using a Knowledge Graph to implement a DevOps RAG application](../sources/langchain/2023-10-04-using-a-knowledge-graph-to-implement-a-devops-rag-application.txt) · LangChain
 - 2023-10-04 · B · [Building (and Breaking) WebLangChain](../sources/langchain/2023-10-04-building-and-breaking-weblangchain.txt) · LangChain
 - 2023-09-27 · B · [Building Chat LangChain](../sources/langchain/2023-09-27-building-chat-langchain.txt) · LangChain
-- 2023-09-17 · A · [RAG is more than just embedding search](../sources/jxnl/2023-09-17-rag-is-more-than-just-embedding-search.txt) · Jason Liu
+- 2023-09-17 · B · [RAG is more than just embedding search](../sources/jxnl/2023-09-17-rag-is-more-than-just-embedding-search.txt) · Jason Liu
 - 2023-09-07 · C · [Neo4j x LangChain: Deep dive into the new Vector index implementation](../sources/langchain/2023-09-07-neo4j-x-langchain-deep-dive-into-the-new-vector-index-implementation.txt) · LangChain
 - 2023-09-06 · B · [Syncing data sources to vector stores](../sources/langchain/2023-09-06-syncing-data-sources-to-vector-stores.txt) · LangChain
 - 2023-09-05 · B · [Incorporating domain specific knowledge in SQL-LLM solutions](../sources/langchain/2023-09-05-incorporating-domain-specific-knowledge-in-sql-llm-solutions.txt) · LangChain
