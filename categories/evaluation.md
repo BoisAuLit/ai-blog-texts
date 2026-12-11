@@ -319,12 +319,12 @@
 - 2024-11-03 · B · [39 Lessons on Building ML Systems, Scaling, Execution, and More](../sources/eugeneyan/2024-11-03-39-lessons-on-building-ml-systems-scaling-execution-and-more.txt) · Eugene Yan
 - 2024-10-29 · S · [Using LLM-as-a-Judge For Evaluation: A Complete Guide](../sources/hamel/2024-10-29-using-llm-as-a-judge-for-evaluation-a-complete-guide.txt) · Hamel Husain
 - 2024-10-27 · A · [AlignEval: Building an App to Make Evals Easy, Fun, and Automated](../sources/eugeneyan/2024-10-27-aligneval-building-an-app-to-make-evals-easy-fun-and-automated.txt) · Eugene Yan
-- 2024-10-26 · B · [FAQ on Improving RAG Applications](../sources/jxnl/2024-10-26-faq-on-improving-rag-applications.txt) · Jason Liu
+- 2024-10-26 · C · [FAQ on Improving RAG Applications](../sources/jxnl/2024-10-26-faq-on-improving-rag-applications.txt) · Jason Liu
+- 2024-10-25 · B · [Running Effective AI Standups](../sources/jxnl/2024-10-25-running-effective-ai-standups.txt) · Jason Liu
 - 2024-10-15 · A · [Effective Communication in AI Engineering: Moving Beyond Vague Updates](../sources/jxnl/2024-10-15-effective-communication-in-ai-engineering-moving-beyond-vague-updates.txt) · Jason Liu
 - 2024-10-09 · C · [How Rexera’s AI agents drive quality control with LangGraph](../sources/langchain/2024-10-09-how-rexera-s-ai-agents-drive-quality-control-with-langgraph.txt) · LangChain
 - 2024-09-25 · C · [How Tradestack launched their MVP in 6 weeks using LangGraph Cloud](../sources/langchain/2024-09-25-how-tradestack-launched-their-mvp-in-6-weeks-using-langgraph-cloud.txt) · LangChain
 - 2024-09-19 · A · [Introducing Contextual Retrieval](../sources/anthropic/2024-09-19-introducing-contextual-retrieval.txt) · Anthropic Engineering
-- 2024-08-21 · A · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu
 - 2024-08-19 · A · [The RAG Playbook](../sources/jxnl/2024-08-19-the-rag-playbook.txt) · Jason Liu
 - 2024-08-18 · S · [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../sources/eugeneyan/2024-08-18-evaluating-the-effectiveness-of-llm-evaluators-aka-llm-as-judge.txt) · Eugene Yan
 - 2024-07-31 · B · [Dataset schemas for fast and iterative data curation in LangSmith](../sources/langchain/2024-07-31-dataset-schemas-for-fast-and-iterative-data-curation-in-langsmith.txt) · LangChain

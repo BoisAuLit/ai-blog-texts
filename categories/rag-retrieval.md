@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-279 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+280 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -100,11 +100,12 @@
 - 2024-11-18 · A · [Decomposing RAG Systems to Identify Bottlenecks](../sources/jxnl/2024-11-18-decomposing-rag-systems-to-identify-bottlenecks.txt) · Jason Liu
 - 2024-11-07 · B · [What is Retrieval Augmented Generation?](../sources/jxnl/2024-11-07-what-is-retrieval-augmented-generation.txt) · Jason Liu
 - 2024-11-04 · B · [How to Improve RAG Applications; 6 Proven Strategies](../sources/jxnl/2024-11-04-how-to-improve-rag-applications-6-proven-strategies.txt) · Jason Liu
-- 2024-10-26 · B · [FAQ on Improving RAG Applications](../sources/jxnl/2024-10-26-faq-on-improving-rag-applications.txt) · Jason Liu
+- 2024-10-26 · C · [FAQ on Improving RAG Applications](../sources/jxnl/2024-10-26-faq-on-improving-rag-applications.txt) · Jason Liu
 - 2024-10-19 · A · [Memory for agents](../sources/langchain/2024-10-19-memory-for-agents.txt) · LangChain
 - 2024-10-15 · A · [Effective Communication in AI Engineering: Moving Beyond Vague Updates](../sources/jxnl/2024-10-15-effective-communication-in-ai-engineering-moving-beyond-vague-updates.txt) · Jason Liu
 - 2024-09-19 · A · [Introducing Contextual Retrieval](../sources/anthropic/2024-09-19-introducing-contextual-retrieval.txt) · Anthropic Engineering
-- 2024-08-21 · A · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu
+- 2024-08-30 · B · [Implementing Naturalistic Dialogue in AI Companions](../sources/jxnl/2024-08-30-implementing-naturalistic-dialogue-in-ai-companions.txt) · Jason Liu
+- 2024-08-21 · B · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu
 - 2024-08-19 · A · [The RAG Playbook](../sources/jxnl/2024-08-19-the-rag-playbook.txt) · Jason Liu
 - 2024-07-29 · B · [An Open Course on LLMs, Led by Practitioners](../sources/hamel/2024-07-29-an-open-course-on-llms-led-by-practitioners.txt) · Hamel Husain
 - 2024-07-07 · S · [Extrinsic Hallucinations in LLMs](../sources/lilianweng/2024-07-07-extrinsic-hallucinations-in-llms.txt) · Lilian Weng

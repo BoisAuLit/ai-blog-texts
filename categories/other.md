@@ -1,6 +1,6 @@
 # Other（其他）
 
-446 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+448 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -216,8 +216,10 @@
 - 2024-10-04 · C · [Dear Future AI Consultant](../sources/jxnl/2024-10-04-dear-future-ai-consultant.txt) · Jason Liu
 - 2024-10-03 · C · [OpenRecovery: Transforming addiction recovery with LangGraph Platform](../sources/langchain/2024-10-03-openrecovery-transforming-addiction-recovery-with-langgraph-platform.txt) · LangChain
 - 2024-10-01 · C · [Content Creation Mastery: From Tweets to Long-Form](../sources/jxnl/2024-10-01-content-creation-mastery-from-tweets-to-long-form.txt) · Jason Liu
+- 2024-09-27 · C · [Why Freelancers Will Win the AI Gold Rush](../sources/jxnl/2024-09-27-why-freelancers-will-win-the-ai-gold-rush.txt) · Jason Liu
 - 2024-09-25 · C · [Introducing Assistant Editor for configuring agents in LangGraph Studio](../sources/langchain/2024-09-25-introducing-assistant-editor-for-configuring-agents-in-langgraph-studi.txt) · LangChain
 - 2024-09-21 · C · [Chasing Chase: Why I'll Never Trust Chase Bank Again, A Yuppie Nightmare](../sources/jxnl/2024-09-21-chasing-chase-why-i-ll-never-trust-chase-bank-again-a-yuppie-nightmare.txt) · Jason Liu
+- 2024-09-17 · C · [A surprising reason to not list your consulting prices](../sources/jxnl/2024-09-17-a-surprising-reason-to-not-list-your-consulting-prices.txt) · Jason Liu
 - 2024-09-16 · C · [Announcing LangChain v0.3](../sources/langchain/2024-09-16-announcing-langchain-v0-3.txt) · LangChain
 - 2024-09-13 · C · [Affective Consulting: Referrals](../sources/jxnl/2024-09-13-affective-consulting-referrals.txt) · Jason Liu
 - 2024-09-11 · C · [Build stateful conversational AI agents with LangGraph and assistant-ui](../sources/langchain/2024-09-11-build-stateful-conversational-ai-agents-with-langgraph-and-assistant-u.txt) · LangChain

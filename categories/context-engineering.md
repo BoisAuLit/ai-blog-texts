@@ -193,8 +193,8 @@
 - 2024-09-19 · A · [Introducing Contextual Retrieval](../sources/anthropic/2024-09-19-introducing-contextual-retrieval.txt) · Anthropic Engineering
 - 2024-09-12 · B · [Building a Data Visualization Agent with LangGraph Cloud](../sources/langchain/2024-09-12-building-a-data-visualization-agent-with-langgraph-cloud.txt) · LangChain
 - 2024-09-08 · C · [Building the Same App Using Various Web Frameworks](../sources/eugeneyan/2024-09-08-building-the-same-app-using-various-web-frameworks.txt) · Eugene Yan
-- 2024-08-30 · C · [Implementing Naturalistic Dialogue in AI Companions](../sources/jxnl/2024-08-30-implementing-naturalistic-dialogue-in-ai-companions.txt) · Jason Liu
-- 2024-08-21 · A · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu
+- 2024-08-30 · B · [Implementing Naturalistic Dialogue in AI Companions](../sources/jxnl/2024-08-30-implementing-naturalistic-dialogue-in-ai-companions.txt) · Jason Liu
+- 2024-08-21 · B · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu
 - 2024-07-24 · A · [Few-shot prompting to improve tool-calling performance](../sources/langchain/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.txt) · LangChain
 - 2024-07-20 · B · [Planning for Agents](../sources/langchain/2024-07-20-planning-for-agents.txt) · LangChain
 - 2024-07-18 · B · [Improving core tool interfaces and docs in LangChain](../sources/langchain/2024-07-18-improving-core-tool-interfaces-and-docs-in-langchain.txt) · LangChain

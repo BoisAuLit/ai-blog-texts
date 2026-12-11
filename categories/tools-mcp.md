@@ -97,7 +97,7 @@
 - 2025-01-01 · B · [Prompt Template Resource System Specification](../sources/jxnl/2025-01-01-prompt-template-resource-system-specification.txt) · Jason Liu
 - 2024-12-19 · S · [Building effective agents](../sources/anthropic/2024-12-19-building-effective-agents.txt) · Anthropic Engineering
 - 2024-11-04 · B · [How to Improve RAG Applications; 6 Proven Strategies](../sources/jxnl/2024-11-04-how-to-improve-rag-applications-6-proven-strategies.txt) · Jason Liu
-- 2024-08-21 · A · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu
+- 2024-08-21 · B · [Optimizing Tool Retrieval in RAG Systems: A Balanced Approach](../sources/jxnl/2024-08-21-optimizing-tool-retrieval-in-rag-systems-a-balanced-approach.txt) · Jason Liu
 - 2024-07-24 · A · [Few-shot prompting to improve tool-calling performance](../sources/langchain/2024-07-24-few-shot-prompting-to-improve-tool-calling-performance.txt) · LangChain
 - 2024-07-18 · B · [Improving core tool interfaces and docs in LangChain](../sources/langchain/2024-07-18-improving-core-tool-interfaces-and-docs-in-langchain.txt) · LangChain
 - 2024-05-16 · C · [Integrating LangChain with Azure Container Apps dynamic sessions](../sources/langchain/2024-05-16-integrating-langchain-with-azure-container-apps-dynamic-sessions.txt) · LangChain
