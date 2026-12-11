@@ -341,17 +341,17 @@
 - 2024-05-11 · A · [Low-Hanging Fruit for RAG Search](../sources/jxnl/2024-05-11-low-hanging-fruit-for-rag-search.txt) · Jason Liu
 - 2024-05-01 · C · [Regression Testing with LangSmith](../sources/langchain/2024-05-01-regression-testing-with-langsmith.txt) · LangChain
 - 2024-04-12 · A · [Debugging AI With Adversarial Validation](../sources/hamel/2024-04-12-debugging-ai-with-adversarial-validation.txt) · Hamel Husain
-- 2024-04-02 · C · [LangSmith: Production Monitoring & Automations](../sources/langchain/2024-04-02-langsmith-production-monitoring-automations.txt) · LangChain
+- 2024-04-02 · B · [LangSmith: Production Monitoring & Automations](../sources/langchain/2024-04-02-langsmith-production-monitoring-automations.txt) · LangChain
 - 2024-03-31 · S · [Task-Specific LLM Evals that Do & Don't Work](../sources/eugeneyan/2024-03-31-task-specific-llm-evals-that-do-don-t-work.txt) · Eugene Yan
 - 2024-03-29 · S · [Your AI Product Needs Evals](../sources/hamel/2024-03-29-your-ai-product-needs-evals.txt) · Hamel Husain
 - 2024-03-28 · B · [Data Flywheel Go Brrr: Using Your Users to Build Better Products](../sources/jxnl/2024-03-28-data-flywheel-go-brrr-using-your-users-to-build-better-products.txt) · Jason Liu
 - 2024-03-27 · A · [Is Fine-Tuning Still Valuable?](../sources/hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
-- 2024-03-20 · C · [Using Feedback to Improve Your Application: Self Learning GPTs](../sources/langchain/2024-03-20-using-feedback-to-improve-your-application-self-learning-gpts.txt) · LangChain
-- 2024-03-15 · A · [Benchmarking Query Analysis in High Cardinality Situations](../sources/langchain/2024-03-15-benchmarking-query-analysis-in-high-cardinality-situations.txt) · LangChain
-- 2024-03-13 · A · [Multi Needle in a Haystack](../sources/langchain/2024-03-13-multi-needle-in-a-haystack.txt) · LangChain
-- 2024-03-11 · A · [Iterating Towards LLM Reliability with Evaluation Driven Development](../sources/langchain/2024-03-11-iterating-towards-llm-reliability-with-evaluation-driven-development.txt) · LangChain
+- 2024-03-20 · B · [Using Feedback to Improve Your Application: Self Learning GPTs](../sources/langchain/2024-03-20-using-feedback-to-improve-your-application-self-learning-gpts.txt) · LangChain
+- 2024-03-15 · B · [Benchmarking Query Analysis in High Cardinality Situations](../sources/langchain/2024-03-15-benchmarking-query-analysis-in-high-cardinality-situations.txt) · LangChain
+- 2024-03-13 · B · [Multi Needle in a Haystack](../sources/langchain/2024-03-13-multi-needle-in-a-haystack.txt) · LangChain
+- 2024-03-11 · B · [Iterating Towards LLM Reliability with Evaluation Driven Development](../sources/langchain/2024-03-11-iterating-towards-llm-reliability-with-evaluation-driven-development.txt) · LangChain
 - 2024-02-28 · A · [Levels of Complexity: RAG Applications](../sources/jxnl/2024-02-28-levels-of-complexity-rag-applications.txt) · Jason Liu
-- 2024-02-27 · A · [LangGraph for Code Generation](../sources/langchain/2024-02-27-langgraph-for-code-generation.txt) · LangChain
+- 2024-02-27 · B · [LangGraph for Code Generation](../sources/langchain/2024-02-27-langgraph-for-code-generation.txt) · LangChain
 - 2024-02-25 · C · [Don't Mock Machine Learning Models In Unit Tests](../sources/eugeneyan/2024-02-25-don-t-mock-machine-learning-models-in-unit-tests.txt) · Eugene Yan
 - 2024-02-18 · A · [A feat of strength MVP for AI Apps](../sources/jxnl/2024-02-18-a-feat-of-strength-mvp-for-ai-apps.txt) · Jason Liu
 - 2024-02-15 · C · [Announcing the General Availability of LangSmith and Our Series A Led By Sequoia Capital](../sources/langchain/2024-02-15-announcing-the-general-availability-of-langsmith-and-our-series-a-led.txt) · LangChain

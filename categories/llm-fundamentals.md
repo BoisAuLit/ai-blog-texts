@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-246 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+242 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -75,15 +75,11 @@
 - 2024-05-26 · A · [Prompting Fundamentals and How to Apply them Effectively](../sources/eugeneyan/2024-05-26-prompting-fundamentals-and-how-to-apply-them-effectively.txt) · Eugene Yan
 - 2024-05-22 · B · [What is prompt optimization?](../sources/jxnl/2024-05-22-what-is-prompt-optimization.txt) · Jason Liu
 - 2024-04-12 · C · [Diffusion Models for Video Generation](../sources/lilianweng/2024-04-12-diffusion-models-for-video-generation.txt) · Lilian Weng
-- 2024-04-11 · C · [Tool Calling with LangChain](../sources/langchain/2024-04-11-tool-calling-with-langchain.txt) · LangChain
 - 2024-03-31 · S · [Task-Specific LLM Evals that Do & Don't Work](../sources/eugeneyan/2024-03-31-task-specific-llm-evals-that-do-don-t-work.txt) · Eugene Yan
 - 2024-03-29 · S · [Your AI Product Needs Evals](../sources/hamel/2024-03-29-your-ai-product-needs-evals.txt) · Hamel Husain
 - 2024-03-27 · A · [Is Fine-Tuning Still Valuable?](../sources/hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
-- 2024-03-26 · C · [Open Source Extraction Service](../sources/langchain/2024-03-26-open-source-extraction-service.txt) · LangChain
-- 2024-03-13 · A · [Multi Needle in a Haystack](../sources/langchain/2024-03-13-multi-needle-in-a-haystack.txt) · LangChain
-- 2024-03-06 · C · [Use Case Accelerant: Extraction Service](../sources/langchain/2024-03-06-use-case-accelerant-extraction-service.txt) · LangChain
+- 2024-03-06 · B · [Use Case Accelerant: Extraction Service](../sources/langchain/2024-03-06-use-case-accelerant-extraction-service.txt) · LangChain
 - 2024-02-25 · C · [Don't Mock Machine Learning Models In Unit Tests](../sources/eugeneyan/2024-02-25-don-t-mock-machine-learning-models-in-unit-tests.txt) · Eugene Yan
-- 2024-02-20 · C · [JSON agents with Ollama & LangChain](../sources/langchain/2024-02-20-json-agents-with-ollama-langchain.txt) · LangChain
 - 2024-02-20 · C · [Format your own prompts](../sources/jxnl/2024-02-20-format-your-own-prompts.txt) · Jason Liu
 - 2024-02-14 · A · [Fuck You, Show Me The Prompt.](../sources/hamel/2024-02-14-fuck-you-show-me-the-prompt.txt) · Hamel Husain
 - 2024-02-11 · A · [How to Generate and Use Synthetic Data for Finetuning](../sources/eugeneyan/2024-02-11-how-to-generate-and-use-synthetic-data-for-finetuning.txt) · Eugene Yan

@@ -120,9 +120,9 @@
 - 2024-04-22 · C · [Empowering Development with FlowTestAI: Bridging APIs and LLMs for Enhanced Testing and Privacy](../sources/langchain/2024-04-22-empowering-development-with-flowtestai-bridging-apis-and-llms-for-enha.txt) · LangChain
 - 2024-03-27 · A · [Is Fine-Tuning Still Valuable?](../sources/hamel/2024-03-27-is-fine-tuning-still-valuable.txt) · Hamel Husain
 - 2024-03-18 · C · [LangChain Integrates NVIDIA NIM for GPU-optimized LLM Inference in RAG](../sources/langchain/2024-03-18-langchain-integrates-nvidia-nim-for-gpu-optimized-llm-inference-in-rag.txt) · LangChain
-- 2024-03-15 · A · [Enhancing RAG-based application accuracy by constructing and leveraging knowledge graphs](../sources/langchain/2024-03-15-enhancing-rag-based-application-accuracy-by-constructing-and-leveragin.txt) · LangChain
-- 2024-03-15 · A · [Benchmarking Query Analysis in High Cardinality Situations](../sources/langchain/2024-03-15-benchmarking-query-analysis-in-high-cardinality-situations.txt) · LangChain
-- 2024-03-13 · A · [Multi Needle in a Haystack](../sources/langchain/2024-03-13-multi-needle-in-a-haystack.txt) · LangChain
+- 2024-03-15 · B · [Enhancing RAG-based application accuracy by constructing and leveraging knowledge graphs](../sources/langchain/2024-03-15-enhancing-rag-based-application-accuracy-by-constructing-and-leveragin.txt) · LangChain
+- 2024-03-15 · B · [Benchmarking Query Analysis in High Cardinality Situations](../sources/langchain/2024-03-15-benchmarking-query-analysis-in-high-cardinality-situations.txt) · LangChain
+- 2024-03-13 · B · [Multi Needle in a Haystack](../sources/langchain/2024-03-13-multi-needle-in-a-haystack.txt) · LangChain
 - 2024-02-28 · A · [Levels of Complexity: RAG Applications](../sources/jxnl/2024-02-28-levels-of-complexity-rag-applications.txt) · Jason Liu
 - 2024-02-18 · A · [A feat of strength MVP for AI Apps](../sources/jxnl/2024-02-18-a-feat-of-strength-mvp-for-ai-apps.txt) · Jason Liu
 - 2024-02-14 · C · [How Dataherald Makes Natural Language to SQL Easy](../sources/langchain/2024-02-14-how-dataherald-makes-natural-language-to-sql-easy.txt) · LangChain
