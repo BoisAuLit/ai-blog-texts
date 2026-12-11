@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-277 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+278 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -22,10 +22,11 @@
 - 2026-10-13 · B · [How We Made Our Docs Test Themselves](../sources/langchain/2026-10-13-how-we-made-our-docs-test-themselves.txt) · LangChain
 - 2026-10-13 · A · [Improving Deep Agents with harness engineering](../sources/langchain/2026-10-13-improving-deep-agents-with-harness-engineering.txt) · LangChain
 - 2026-10-13 · A · [Open SWE: An Open-Source Framework for Internal Coding Agents](../sources/langchain/2026-10-13-open-swe-an-open-source-framework-for-internal-coding-agents.txt) · LangChain
-- 2026-10-13 · C · [Building Long-Running Agents with ScaleDown and Deep Agents](../sources/langchain/2026-10-13-building-long-running-agents-with-scaledown-and-deep-agents.txt) · LangChain
-- 2026-10-13 · A · [Search agent traces by behavior with AI Search in LangSmith](../sources/langchain/2026-10-13-search-agent-traces-by-behavior-with-ai-search-in-langsmith.txt) · LangChain
+- 2026-10-13 · B · [Building Long-Running Agents with ScaleDown and Deep Agents](../sources/langchain/2026-10-13-building-long-running-agents-with-scaledown-and-deep-agents.txt) · LangChain
+- 2026-10-13 · B · [Search agent traces by behavior with AI Search in LangSmith](../sources/langchain/2026-10-13-search-agent-traces-by-behavior-with-ai-search-in-langsmith.txt) · LangChain
 - 2026-10-09 · A · [How to Build a Model Router in the Harness](../sources/langchain/2026-10-09-how-to-build-a-model-router-in-the-harness.txt) · LangChain
-- 2026-10-08 · A · [Revamping Skills in Deep Agents](../sources/langchain/2026-10-08-revamping-skills-in-deep-agents.txt) · LangChain
+- 2026-10-08 · B · [Managed Deep Agents delivers a better user experience for agents in production](../sources/langchain/2026-10-08-managed-deep-agents-delivers-a-better-user-experience-for-agents-in-pr.txt) · LangChain
+- 2026-10-08 · B · [Revamping Skills in Deep Agents](../sources/langchain/2026-10-08-revamping-skills-in-deep-agents.txt) · LangChain
 - 2026-10-07 · C · [What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions](../sources/langchain/2026-10-07-what-s-new-in-managed-deep-agents-schedules-per-run-configuration-and.txt) · LangChain
 - 2026-09-18 · S · [AI Evals: Everything You Need to Know](../sources/hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
 - 2026-09-17 · A · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain

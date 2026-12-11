@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-334 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+332 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -30,12 +30,10 @@
 - 2026-10-15 · A · [The Most Common Questions About Agent Evals, Answered](../sources/langchain/2026-10-15-the-most-common-questions-about-agent-evals-answered.txt) · LangChain
 - 2026-10-13 · B · [Deep Agents Deploy: an open alternative to Claude Managed Agents](../sources/langchain/2026-10-13-deep-agents-deploy-an-open-alternative-to-claude-managed-agents.txt) · LangChain
 - 2026-10-13 · B · [How Orange Business Built Live Intelligence with LangChain and LangSmith](../sources/langchain/2026-10-13-how-orange-business-built-live-intelligence-with-langchain-and-langsmi.txt) · LangChain
-- 2026-10-13 · A · [Improving Deep Agents with harness engineering](../sources/langchain/2026-10-13-improving-deep-agents-with-harness-engineering.txt) · LangChain
-- 2026-10-13 · A · [Search agent traces by behavior with AI Search in LangSmith](../sources/langchain/2026-10-13-search-agent-traces-by-behavior-with-ai-search-in-langsmith.txt) · LangChain
+- 2026-10-13 · B · [Search agent traces by behavior with AI Search in LangSmith](../sources/langchain/2026-10-13-search-agent-traces-by-behavior-with-ai-search-in-langsmith.txt) · LangChain
 - 2026-10-13 · B · [Redesigning source control at Anthropic](../sources/anthropic/2026-10-13-redesigning-source-control-at-anthropic.txt) · Anthropic Engineering
-- 2026-10-09 · A · [How to Build a Model Router in the Harness](../sources/langchain/2026-10-09-how-to-build-a-model-router-in-the-harness.txt) · LangChain
 - 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../sources/langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
-- 2026-10-08 · A · [Introducing LangSmith Fine-Tuning](../sources/langchain/2026-10-08-introducing-langsmith-fine-tuning.txt) · LangChain
+- 2026-10-08 · B · [Introducing LangSmith Fine-Tuning](../sources/langchain/2026-10-08-introducing-langsmith-fine-tuning.txt) · LangChain
 - 2026-09-30 · A · [Claude’s new auto eval tool](../sources/hamel/2026-09-30-claude-s-new-auto-eval-tool.txt) · Hamel Husain
 - 2026-09-29 · C · [Jev is now available in LangSmith Evals](../sources/langchain/2026-09-29-jev-is-now-available-in-langsmith-evals.txt) · LangChain
 - 2026-09-28 · C · [Building Production Agents with Jev and LangGraph](../sources/langchain/2026-09-28-building-production-agents-with-jev-and-langgraph.txt) · LangChain

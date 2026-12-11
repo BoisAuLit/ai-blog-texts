@@ -1,12 +1,11 @@
 # Other（其他）
 
-341 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+340 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
 - 2026-10-13 · C · [How This Boston Startup Is Giving Demolition Waste a Second Life](../sources/manus/2026-10-13-how-this-boston-startup-is-giving-demolition-waste-a-second-life.txt) · Manus
 - 2026-10-13 · C · [Manus Partners with OPPO to Bring Agentic AI Experiences to Smartphones](../sources/manus/2026-10-13-manus-partners-with-oppo-to-bring-agentic-ai-experiences-to-smartphone.txt) · Manus
-- 2026-10-09 · C · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
 - 2026-10-01 · C · [Introducing Video Editor in Manus 2.0: Anyone Can Now Make A Video Worth Posting](../sources/manus/2026-10-01-introducing-video-editor-in-manus-2-0-anyone-can-now-make-a-video-wort.txt) · Manus
 - 2026-10-01 · C · [Introducing Game Dev: Enabling Everyone to Make the Games They Want to Play](../sources/manus/2026-10-01-introducing-game-dev-enabling-everyone-to-make-the-games-they-want-to.txt) · Manus
 - 2026-09-29 · C · [Introducing Manus Flex: Use your own API key in the Manus workspace](../sources/manus/2026-09-29-introducing-manus-flex-use-your-own-api-key-in-the-manus-workspace.txt) · Manus

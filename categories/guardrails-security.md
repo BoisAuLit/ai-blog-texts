@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-177 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+176 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -20,10 +20,9 @@
 - 2026-10-22 · B · [LangSmith LLM Gateway: Runtime Controls for Agents](../sources/langchain/2026-10-22-langsmith-llm-gateway-runtime-controls-for-agents.txt) · LangChain
 - 2026-10-19 · A · [How Numan Built an Eval-First AI Health Coach with LangGraph and LangSmith](../sources/langchain/2026-10-19-how-numan-built-an-eval-first-ai-health-coach-with-langgraph-and-langs.txt) · LangChain
 - 2026-10-13 · B · [MCP in LangChain: Stateless Protocol, Elicitation, and More!](../sources/langchain/2026-10-13-mcp-in-langchain-stateless-protocol-elicitation-and-more.txt) · LangChain
-- 2026-10-13 · A · [Open SWE: An Open-Source Framework for Internal Coding Agents](../sources/langchain/2026-10-13-open-swe-an-open-source-framework-for-internal-coding-agents.txt) · LangChain
 - 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../sources/langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
-- 2026-10-08 · A · [Agents that can pay: building Restock with Stripe's Link and Managed Deep Agents](../sources/langchain/2026-10-08-agents-that-can-pay-building-restock-with-stripe-s-link-and-managed-de.txt) · LangChain
-- 2026-10-08 · C · [Managed Deep Agents delivers a better user experience for agents in production](../sources/langchain/2026-10-08-managed-deep-agents-delivers-a-better-user-experience-for-agents-in-pr.txt) · LangChain
+- 2026-10-08 · B · [Agents that can pay: building Restock with Stripe's Link and Managed Deep Agents](../sources/langchain/2026-10-08-agents-that-can-pay-building-restock-with-stripe-s-link-and-managed-de.txt) · LangChain
+- 2026-10-08 · B · [Managed Deep Agents delivers a better user experience for agents in production](../sources/langchain/2026-10-08-managed-deep-agents-delivers-a-better-user-experience-for-agents-in-pr.txt) · LangChain
 - 2026-10-01 · C · [What Is Jev? A Guide to TypeSafe AI’s System One Model](../sources/langchain/2026-10-01-what-is-jev-a-guide-to-typesafe-ai-s-system-one-model.txt) · LangChain
 - 2026-09-29 · B · [Run Agents API sandboxes on AWS Lambda MicroVMs](../sources/openai-cookbook/2026-09-29-run-agents-api-sandboxes-on-aws-lambda-microvms.txt) · OpenAI Cookbook
 - 2026-09-23 · A · [Harness-aware evaluation of plugins](../sources/openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook

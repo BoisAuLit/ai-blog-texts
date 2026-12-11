@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-191 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+189 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -13,13 +13,11 @@
 - 2026-10-22 · B · [LangSmith LLM Gateway: Runtime Controls for Agents](../sources/langchain/2026-10-22-langsmith-llm-gateway-runtime-controls-for-agents.txt) · LangChain
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-15 · A · [The Most Common Questions About Agent Evals, Answered](../sources/langchain/2026-10-15-the-most-common-questions-about-agent-evals-answered.txt) · LangChain
-- 2026-10-13 · A · [Improving Deep Agents with harness engineering](../sources/langchain/2026-10-13-improving-deep-agents-with-harness-engineering.txt) · LangChain
 - 2026-10-13 · B · [Open Models have crossed a threshold](../sources/langchain/2026-10-13-open-models-have-crossed-a-threshold.txt) · LangChain
-- 2026-10-13 · C · [Building Long-Running Agents with ScaleDown and Deep Agents](../sources/langchain/2026-10-13-building-long-running-agents-with-scaledown-and-deep-agents.txt) · LangChain
-- 2026-10-13 · A · [Search agent traces by behavior with AI Search in LangSmith](../sources/langchain/2026-10-13-search-agent-traces-by-behavior-with-ai-search-in-langsmith.txt) · LangChain
+- 2026-10-13 · B · [Building Long-Running Agents with ScaleDown and Deep Agents](../sources/langchain/2026-10-13-building-long-running-agents-with-scaledown-and-deep-agents.txt) · LangChain
 - 2026-10-09 · A · [How to Build a Model Router in the Harness](../sources/langchain/2026-10-09-how-to-build-a-model-router-in-the-harness.txt) · LangChain
-- 2026-10-08 · A · [Introducing LangSmith Fine-Tuning](../sources/langchain/2026-10-08-introducing-langsmith-fine-tuning.txt) · LangChain
-- 2026-10-08 · A · [Revamping Skills in Deep Agents](../sources/langchain/2026-10-08-revamping-skills-in-deep-agents.txt) · LangChain
+- 2026-10-08 · B · [Introducing LangSmith Fine-Tuning](../sources/langchain/2026-10-08-introducing-langsmith-fine-tuning.txt) · LangChain
+- 2026-10-08 · B · [Revamping Skills in Deep Agents](../sources/langchain/2026-10-08-revamping-skills-in-deep-agents.txt) · LangChain
 - 2026-10-01 · C · [What Is Jev? A Guide to TypeSafe AI’s System One Model](../sources/langchain/2026-10-01-what-is-jev-a-guide-to-typesafe-ai-s-system-one-model.txt) · LangChain
 - 2026-09-29 · C · [Jev is now available in LangSmith Evals](../sources/langchain/2026-09-29-jev-is-now-available-in-langsmith-evals.txt) · LangChain
 - 2026-09-28 · C · [Building Production Agents with Jev and LangGraph](../sources/langchain/2026-09-28-building-production-agents-with-jev-and-langgraph.txt) · LangChain

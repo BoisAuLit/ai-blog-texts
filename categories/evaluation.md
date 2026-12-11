@@ -33,10 +33,10 @@
 - 2026-10-13 · B · [How Orange Business Built Live Intelligence with LangChain and LangSmith](../sources/langchain/2026-10-13-how-orange-business-built-live-intelligence-with-langchain-and-langsmi.txt) · LangChain
 - 2026-10-13 · A · [Improving Deep Agents with harness engineering](../sources/langchain/2026-10-13-improving-deep-agents-with-harness-engineering.txt) · LangChain
 - 2026-10-13 · B · [Open Models have crossed a threshold](../sources/langchain/2026-10-13-open-models-have-crossed-a-threshold.txt) · LangChain
-- 2026-10-13 · A · [Search agent traces by behavior with AI Search in LangSmith](../sources/langchain/2026-10-13-search-agent-traces-by-behavior-with-ai-search-in-langsmith.txt) · LangChain
+- 2026-10-13 · B · [Search agent traces by behavior with AI Search in LangSmith](../sources/langchain/2026-10-13-search-agent-traces-by-behavior-with-ai-search-in-langsmith.txt) · LangChain
 - 2026-10-09 · A · [How to Build a Model Router in the Harness](../sources/langchain/2026-10-09-how-to-build-a-model-router-in-the-harness.txt) · LangChain
 - 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../sources/langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
-- 2026-10-08 · A · [Introducing LangSmith Fine-Tuning](../sources/langchain/2026-10-08-introducing-langsmith-fine-tuning.txt) · LangChain
+- 2026-10-08 · B · [Introducing LangSmith Fine-Tuning](../sources/langchain/2026-10-08-introducing-langsmith-fine-tuning.txt) · LangChain
 - 2026-09-30 · A · [Claude’s new auto eval tool](../sources/hamel/2026-09-30-claude-s-new-auto-eval-tool.txt) · Hamel Husain
 - 2026-09-29 · C · [Jev is now available in LangSmith Evals](../sources/langchain/2026-09-29-jev-is-now-available-in-langsmith-evals.txt) · LangChain
 - 2026-09-28 · C · [LangSmith Custom Apps: Build custom interfaces around your agent data](../sources/langchain/2026-09-28-langsmith-custom-apps-build-custom-interfaces-around-your-agent-data.txt) · LangChain

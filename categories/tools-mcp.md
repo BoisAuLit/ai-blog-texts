@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-255 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+251 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -13,13 +13,9 @@
 - 2026-10-28 · B · [How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Deep Agents](../sources/langchain/2026-10-28-how-to-build-proactive-always-on-agents-with-the-schedules-sdk-in-mana.txt) · LangChain
 - 2026-10-23 · B · [Run OpenAI agents on a Databricks Sandbox](../sources/openai-cookbook/2026-10-23-run-openai-agents-on-a-databricks-sandbox.txt) · OpenAI Cookbook
 - 2026-10-13 · B · [MCP in LangChain: Stateless Protocol, Elicitation, and More!](../sources/langchain/2026-10-13-mcp-in-langchain-stateless-protocol-elicitation-and-more.txt) · LangChain
-- 2026-10-13 · B · [Open Models have crossed a threshold](../sources/langchain/2026-10-13-open-models-have-crossed-a-threshold.txt) · LangChain
 - 2026-10-13 · A · [Open SWE: An Open-Source Framework for Internal Coding Agents](../sources/langchain/2026-10-13-open-swe-an-open-source-framework-for-internal-coding-agents.txt) · LangChain
-- 2026-10-13 · C · [Building Long-Running Agents with ScaleDown and Deep Agents](../sources/langchain/2026-10-13-building-long-running-agents-with-scaledown-and-deep-agents.txt) · LangChain
-- 2026-10-09 · A · [How Snyk Turned an Internal Support Agent into a Customer Feature](../sources/langchain/2026-10-09-how-snyk-turned-an-internal-support-agent-into-a-customer-feature.txt) · LangChain
-- 2026-10-08 · A · [Agents that can pay: building Restock with Stripe's Link and Managed Deep Agents](../sources/langchain/2026-10-08-agents-that-can-pay-building-restock-with-stripe-s-link-and-managed-de.txt) · LangChain
-- 2026-10-08 · C · [Managed Deep Agents delivers a better user experience for agents in production](../sources/langchain/2026-10-08-managed-deep-agents-delivers-a-better-user-experience-for-agents-in-pr.txt) · LangChain
-- 2026-10-08 · A · [Revamping Skills in Deep Agents](../sources/langchain/2026-10-08-revamping-skills-in-deep-agents.txt) · LangChain
+- 2026-10-08 · B · [Agents that can pay: building Restock with Stripe's Link and Managed Deep Agents](../sources/langchain/2026-10-08-agents-that-can-pay-building-restock-with-stripe-s-link-and-managed-de.txt) · LangChain
+- 2026-10-08 · B · [Revamping Skills in Deep Agents](../sources/langchain/2026-10-08-revamping-skills-in-deep-agents.txt) · LangChain
 - 2026-10-07 · C · [What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions](../sources/langchain/2026-10-07-what-s-new-in-managed-deep-agents-schedules-per-run-configuration-and.txt) · LangChain
 - 2026-09-28 · C · [Integrating Sign in with ChatGPT in your Opensource App](../sources/openai-cookbook/2026-09-28-integrating-sign-in-with-chatgpt-in-your-opensource-app.txt) · OpenAI Cookbook
 - 2026-09-23 · A · [Harness-aware evaluation of plugins](../sources/openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook
