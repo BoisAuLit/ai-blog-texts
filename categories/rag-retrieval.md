@@ -223,7 +223,7 @@
 - undated · B · [GPT Actions library - Sharepoint (Return Text)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-text.txt) · OpenAI Cookbook
 - undated · C · [How to build a tool-using agent with LangChain](../sources/openai-cookbook/undated-how-to-build-a-tool-using-agent-with-langchain.txt) · OpenAI Cookbook
 - undated · B · [How to combine GPT4o mini with RAG to create a clothing matchmaker app](../sources/openai-cookbook/undated-how-to-combine-gpt4o-mini-with-rag-to-create-a-clothing-matchmaker-app.txt) · OpenAI Cookbook
-- undated · A · [How to parse PDF docs for RAG](../sources/openai-cookbook/undated-how-to-parse-pdf-docs-for-rag.txt) · OpenAI Cookbook
+- undated · B · [How to parse PDF docs for RAG](../sources/openai-cookbook/undated-how-to-parse-pdf-docs-for-rag.txt) · OpenAI Cookbook
 - undated · B · [How to use functions with a knowledge base](../sources/openai-cookbook/undated-how-to-use-functions-with-a-knowledge-base.txt) · OpenAI Cookbook
 - undated · B · [Image Understanding with RAG](../sources/openai-cookbook/undated-image-understanding-with-rag.txt) · OpenAI Cookbook
 - undated · C · [Kusto as a vector database for embeddings](../sources/openai-cookbook/undated-kusto-as-a-vector-database-for-embeddings.txt) · OpenAI Cookbook
@@ -236,7 +236,7 @@
 - undated · B · [Philosophy with vector embeddings, OpenAI and Cassandra / Astra DB](../sources/openai-cookbook/undated-philosophy-with-vector-embeddings-openai-and-cassandra-astra-db-1468.txt) · OpenAI Cookbook
 - undated · C · [Philosophy with vector embeddings, OpenAI and Cassandra / Astra DB](../sources/openai-cookbook/undated-philosophy-with-vector-embeddings-openai-and-cassandra-astra-db.txt) · OpenAI Cookbook
 - undated · C · [Pinecone Vector Database and Retool Workflow with GPT Actions](../sources/openai-cookbook/undated-pinecone-vector-database-and-retool-workflow-with-gpt-actions.txt) · OpenAI Cookbook
-- undated · A · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
+- undated · B · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
 - undated · C · [Question Answering in Weaviate with OpenAI Q&A module](../sources/openai-cookbook/undated-question-answering-in-weaviate-with-openai-q-a-module.txt) · OpenAI Cookbook
 - undated · A · [Question answering using a search API and re-ranking](../sources/openai-cookbook/undated-question-answering-using-a-search-api-and-re-ranking.txt) · OpenAI Cookbook
 - undated · A · [Question answering using embeddings-based search](../sources/openai-cookbook/undated-question-answering-using-embeddings-based-search.txt) · OpenAI Cookbook

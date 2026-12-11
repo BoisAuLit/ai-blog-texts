@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-475 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+473 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -421,7 +421,7 @@
 - 2020-01-06 · C · [Building a Strong Baseline Recommender in PyTorch, on a Laptop](../sources/eugeneyan/2020-01-06-building-a-strong-baseline-recommender-in-pytorch-on-a-laptop.txt) · Eugene Yan
 - undated · B · [Batch processing with the Batch API](../sources/openai-cookbook/undated-batch-processing-with-the-batch-api.txt) · OpenAI Cookbook
 - undated · B · [Build, deploy, and optimize agentic workflows with AgentKit](../sources/openai-cookbook/undated-build-deploy-and-optimize-agentic-workflows-with-agentkit.txt) · OpenAI Cookbook
-- undated · A · [Building Governed AI Agents - A Practical Guide to Agentic Scaffolding](../sources/openai-cookbook/undated-building-governed-ai-agents-a-practical-guide-to-agentic-scaffolding.txt) · OpenAI Cookbook
+- undated · B · [Building Governed AI Agents - A Practical Guide to Agentic Scaffolding](../sources/openai-cookbook/undated-building-governed-ai-agents-a-practical-guide-to-agentic-scaffolding.txt) · OpenAI Cookbook
 - undated · A · [Building resilient prompts using an evaluation flywheel](../sources/openai-cookbook/undated-building-resilient-prompts-using-an-evaluation-flywheel.txt) · OpenAI Cookbook
 - undated · B · [Clustering for transaction classification](../sources/openai-cookbook/undated-clustering-for-transaction-classification.txt) · OpenAI Cookbook
 - undated · B · [Clustering](../sources/openai-cookbook/undated-clustering.txt) · OpenAI Cookbook
@@ -456,13 +456,11 @@
 - undated · B · [How to evaluate LLMs for SQL generation](../sources/openai-cookbook/undated-how-to-evaluate-llms-for-sql-generation.txt) · OpenAI Cookbook
 - undated · A · [How to implement LLM guardrails](../sources/openai-cookbook/undated-how-to-implement-llm-guardrails.txt) · OpenAI Cookbook
 - undated · B · [How to make your completions outputs consistent with the new seed parameter](../sources/openai-cookbook/undated-how-to-make-your-completions-outputs-consistent-with-the-new-seed-para.txt) · OpenAI Cookbook
-- undated · A · [How to parse PDF docs for RAG](../sources/openai-cookbook/undated-how-to-parse-pdf-docs-for-rag.txt) · OpenAI Cookbook
 - undated · B · [Image Understanding with RAG](../sources/openai-cookbook/undated-image-understanding-with-rag.txt) · OpenAI Cookbook
 - undated · B · [Leveraging model distillation to fine-tune a model](../sources/openai-cookbook/undated-leveraging-model-distillation-to-fine-tune-a-model.txt) · OpenAI Cookbook
 - undated · B · [Multiclass Classification for Transactions](../sources/openai-cookbook/undated-multiclass-classification-for-transactions.txt) · OpenAI Cookbook
-- undated · A · [o3/o4-mini Function Calling Guide](../sources/openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
 - undated · A · [Optimize Prompts](../sources/openai-cookbook/undated-optimize-prompts.txt) · OpenAI Cookbook
-- undated · A · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
+- undated · B · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
 - undated · A · [Prompt Migration Guide](../sources/openai-cookbook/undated-prompt-migration-guide.txt) · OpenAI Cookbook
 - undated · B · [Reinforcement Fine-Tuning for Conversational Reasoning with the OpenAI API](../sources/openai-cookbook/undated-reinforcement-fine-tuning-for-conversational-reasoning-with-the-openai.txt) · OpenAI Cookbook
 - undated · A · [Robust question answering with Chroma and OpenAI](../sources/openai-cookbook/undated-robust-question-answering-with-chroma-and-openai.txt) · OpenAI Cookbook
@@ -473,7 +471,7 @@
 - undated · B · [Using Evals API on Audio Inputs](../sources/openai-cookbook/undated-using-evals-api-on-audio-inputs.txt) · OpenAI Cookbook
 - undated · B · [Using Evals API on Image Inputs](../sources/openai-cookbook/undated-using-evals-api-on-image-inputs.txt) · OpenAI Cookbook
 - undated · A · [Using logprobs](../sources/openai-cookbook/undated-using-logprobs.txt) · OpenAI Cookbook
-- undated · A · [Using reasoning for data validation](../sources/openai-cookbook/undated-using-reasoning-for-data-validation.txt) · OpenAI Cookbook
+- undated · B · [Using reasoning for data validation](../sources/openai-cookbook/undated-using-reasoning-for-data-validation.txt) · OpenAI Cookbook
 - undated · A · [Using tool required for customer service](../sources/openai-cookbook/undated-using-tool-required-for-customer-service.txt) · OpenAI Cookbook
 - undated · B · [Vision Fine-tuning on GPT-4o for Visual Question Answering](../sources/openai-cookbook/undated-vision-fine-tuning-on-gpt-4o-for-visual-question-answering.txt) · OpenAI Cookbook
 - undated · C · [Voice Translation into Different Languages](../sources/openai-cookbook/undated-voice-translation-into-different-languages.txt) · OpenAI Cookbook

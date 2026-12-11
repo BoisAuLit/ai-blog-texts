@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-202 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+201 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -136,7 +136,7 @@
 - undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
 - undated · B · [Build a coding agent with GPT 5.1](../sources/openai-cookbook/undated-build-a-coding-agent-with-gpt-5-1.txt) · OpenAI Cookbook
 - undated · B · [Build Code Review with the Codex SDK](../sources/openai-cookbook/undated-build-code-review-with-the-codex-sdk.txt) · OpenAI Cookbook
-- undated · A · [Build Your Own Code Interpreter - Dynamic Tool Generation and Execution With o3-mini](../sources/openai-cookbook/undated-build-your-own-code-interpreter-dynamic-tool-generation-and-execution.txt) · OpenAI Cookbook
+- undated · B · [Build Your Own Code Interpreter - Dynamic Tool Generation and Execution With o3-mini](../sources/openai-cookbook/undated-build-your-own-code-interpreter-dynamic-tool-generation-and-execution.txt) · OpenAI Cookbook
 - undated · C · [Building a Bring Your Own Browser (BYOB) Tool for Web Browsing and Summarization](../sources/openai-cookbook/undated-building-a-bring-your-own-browser-byob-tool-for-web-browsing-and-summa.txt) · OpenAI Cookbook
 - undated · B · [Building a Deep Research MCP Server](../sources/openai-cookbook/undated-building-a-deep-research-mcp-server.txt) · OpenAI Cookbook
 - undated · B · [Building a Supply-Chain Copilot with OpenAI Agent SDK and Databricks MCP Servers](../sources/openai-cookbook/undated-building-a-supply-chain-copilot-with-openai-agent-sdk-and-databricks-m.txt) · OpenAI Cookbook
@@ -192,15 +192,14 @@
 - undated · B · [Multi-Agent Portfolio Collaboration with OpenAI Agents SDK](../sources/openai-cookbook/undated-multi-agent-portfolio-collaboration-with-openai-agents-sdk.txt) · OpenAI Cookbook
 - undated · B · [Multi-Tool Orchestration with RAG approach using OpenAI's Responses API](../sources/openai-cookbook/undated-multi-tool-orchestration-with-rag-approach-using-openai-s-responses-ap.txt) · OpenAI Cookbook
 - undated · C · [Named Entity Recognition to Enrich Text](../sources/openai-cookbook/undated-named-entity-recognition-to-enrich-text.txt) · OpenAI Cookbook
-- undated · A · [o3/o4-mini Function Calling Guide](../sources/openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
+- undated · B · [o3/o4-mini Function Calling Guide](../sources/openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
 - undated · A · [Orchestrating Agents: Routines and Handoffs](../sources/openai-cookbook/undated-orchestrating-agents-routines-and-handoffs.txt) · OpenAI Cookbook
-- undated · A · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
 - undated · B · [Practical guide to data-intensive apps with the Realtime API](../sources/openai-cookbook/undated-practical-guide-to-data-intensive-apps-with-the-realtime-api.txt) · OpenAI Cookbook
 - undated · A · [Prompt Caching 201](../sources/openai-cookbook/undated-prompt-caching-201.txt) · OpenAI Cookbook
 - undated · B · [RAG with a Graph database](../sources/openai-cookbook/undated-rag-with-a-graph-database.txt) · OpenAI Cookbook
 - undated · A · [Realtime Prompting Guide](../sources/openai-cookbook/undated-realtime-prompting-guide.txt) · OpenAI Cookbook
 - undated · B · [Structured Outputs for Multi-Agent Systems](../sources/openai-cookbook/undated-structured-outputs-for-multi-agent-systems.txt) · OpenAI Cookbook
 - undated · B · [Using GPT4 Vision with Function Calling](../sources/openai-cookbook/undated-using-gpt4-vision-with-function-calling.txt) · OpenAI Cookbook
-- undated · A · [Using reasoning for routine generation](../sources/openai-cookbook/undated-using-reasoning-for-routine-generation.txt) · OpenAI Cookbook
+- undated · B · [Using reasoning for routine generation](../sources/openai-cookbook/undated-using-reasoning-for-routine-generation.txt) · OpenAI Cookbook
 - undated · A · [Using tool required for customer service](../sources/openai-cookbook/undated-using-tool-required-for-customer-service.txt) · OpenAI Cookbook
 - undated · C · [Web Search and States with Responses API](../sources/openai-cookbook/undated-web-search-and-states-with-responses-api.txt) · OpenAI Cookbook

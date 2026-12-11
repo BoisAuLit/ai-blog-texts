@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-266 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+267 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -252,11 +252,12 @@
 - undated · B · [GPT Actions library - Sharepoint (Return Text)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-text.txt) · OpenAI Cookbook
 - undated · B · [Guide to Using the Responses API's MCP Tool](../sources/openai-cookbook/undated-guide-to-using-the-responses-api-s-mcp-tool.txt) · OpenAI Cookbook
 - undated · B · [How to count tokens with Tiktoken](../sources/openai-cookbook/undated-how-to-count-tokens-with-tiktoken.txt) · OpenAI Cookbook
-- undated · A · [How to parse PDF docs for RAG](../sources/openai-cookbook/undated-how-to-parse-pdf-docs-for-rag.txt) · OpenAI Cookbook
 - undated · B · [Introduction to deep research in the OpenAI API](../sources/openai-cookbook/undated-introduction-to-deep-research-in-the-openai-api.txt) · OpenAI Cookbook
 - undated · C · [Long document content extraction](../sources/openai-cookbook/undated-long-document-content-extraction.txt) · OpenAI Cookbook
-- undated · A · [o3/o4-mini Function Calling Guide](../sources/openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
+- undated · B · [o3/o4-mini Function Calling Guide](../sources/openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
+- undated · A · [Optimize Prompts](../sources/openai-cookbook/undated-optimize-prompts.txt) · OpenAI Cookbook
 - undated · B · [Optimizing Retrieval-Augmented Generation using GPT-4o Vision Modality](../sources/openai-cookbook/undated-optimizing-retrieval-augmented-generation-using-gpt-4o-vision-modality.txt) · OpenAI Cookbook
+- undated · A · [Orchestrating Agents: Routines and Handoffs](../sources/openai-cookbook/undated-orchestrating-agents-routines-and-handoffs.txt) · OpenAI Cookbook
 - undated · B · [Practical guide to data-intensive apps with the Realtime API](../sources/openai-cookbook/undated-practical-guide-to-data-intensive-apps-with-the-realtime-api.txt) · OpenAI Cookbook
 - undated · A · [Prompt Caching 101](../sources/openai-cookbook/undated-prompt-caching-101.txt) · OpenAI Cookbook
 - undated · A · [Prompt Caching 201](../sources/openai-cookbook/undated-prompt-caching-201.txt) · OpenAI Cookbook
@@ -266,5 +267,5 @@
 - undated · B · [Summarizing Long Documents](../sources/openai-cookbook/undated-summarizing-long-documents.txt) · OpenAI Cookbook
 - undated · C · [Transcribing User Audio with a Separate Realtime Request](../sources/openai-cookbook/undated-transcribing-user-audio-with-a-separate-realtime-request.txt) · OpenAI Cookbook
 - undated · A · [Using PLANS.md for multi-hour problem solving](../sources/openai-cookbook/undated-using-plans-md-for-multi-hour-problem-solving.txt) · OpenAI Cookbook
-- undated · A · [Using reasoning for routine generation](../sources/openai-cookbook/undated-using-reasoning-for-routine-generation.txt) · OpenAI Cookbook
+- undated · B · [Using reasoning for routine generation](../sources/openai-cookbook/undated-using-reasoning-for-routine-generation.txt) · OpenAI Cookbook
 - undated · B · [What makes documentation good](../sources/openai-cookbook/undated-what-makes-documentation-good.txt) · OpenAI Cookbook

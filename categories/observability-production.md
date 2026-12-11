@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-299 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+297 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -290,8 +290,7 @@
 - 2020-05-18 · A · [6 Little-Known Challenges After Deploying Machine Learning](../sources/eugeneyan/2020-05-18-6-little-known-challenges-after-deploying-machine-learning.txt) · Eugene Yan
 - 2020-03-15 · C · [Simpler Experimentation with Jupyter, Papermill, and MLflow](../sources/eugeneyan/2020-03-15-simpler-experimentation-with-jupyter-papermill-and-mlflow.txt) · Eugene Yan
 - undated · B · [Building Consistent Workflows with Codex CLI & Agents SDK](../sources/openai-cookbook/undated-building-consistent-workflows-with-codex-cli-agents-sdk.txt) · OpenAI Cookbook
-- undated · A · [Building Governed AI Agents - A Practical Guide to Agentic Scaffolding](../sources/openai-cookbook/undated-building-governed-ai-agents-a-practical-guide-to-agentic-scaffolding.txt) · OpenAI Cookbook
-- undated · S · [Eval Driven System Design - From Prototype to Production](../sources/openai-cookbook/undated-eval-driven-system-design-from-prototype-to-production.txt) · OpenAI Cookbook
+- undated · B · [Building Governed AI Agents - A Practical Guide to Agentic Scaffolding](../sources/openai-cookbook/undated-building-governed-ai-agents-a-practical-guide-to-agentic-scaffolding.txt) · OpenAI Cookbook
 - undated · B · [Evals API Use-case - Monitoring stored completions](../sources/openai-cookbook/undated-evals-api-use-case-monitoring-stored-completions.txt) · OpenAI Cookbook
 - undated · B · [Evaluating Agents with Langfuse](../sources/openai-cookbook/undated-evaluating-agents-with-langfuse.txt) · OpenAI Cookbook
 - undated · B · [GPT-5 Troubleshooting Guide](../sources/openai-cookbook/undated-gpt-5-troubleshooting-guide.txt) · OpenAI Cookbook
@@ -299,5 +298,4 @@
 - undated · B · [How to run gpt-oss with vLLM](../sources/openai-cookbook/undated-how-to-run-gpt-oss-with-vllm.txt) · OpenAI Cookbook
 - undated · B · [Multi-Agent Portfolio Collaboration with OpenAI Agents SDK](../sources/openai-cookbook/undated-multi-agent-portfolio-collaboration-with-openai-agents-sdk.txt) · OpenAI Cookbook
 - undated · C · [OpenAI API Monitoring with Weights & Biases Weave](../sources/openai-cookbook/undated-openai-api-monitoring-with-weights-biases-weave.txt) · OpenAI Cookbook
-- undated · A · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
 - undated · A · [Self-Evolving Agents - A Cookbook for Autonomous Agent Retraining](../sources/openai-cookbook/undated-self-evolving-agents-a-cookbook-for-autonomous-agent-retraining.txt) · OpenAI Cookbook
