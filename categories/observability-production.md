@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-325 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+321 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -64,19 +64,15 @@
 - 2026-08-26 · C · [How Factory used LangSmith to automate their feedback loop and improve iteration speed by 2x](../sources/langchain/2026-08-26-how-factory-used-langsmith-to-automate-their-feedback-loop-and-improve.txt) · LangChain
 - 2026-08-26 · C · [How LangSmith and LangChain OSS Help You Meet EU AI Act Requirements](../sources/langchain/2026-08-26-how-langsmith-and-langchain-oss-help-you-meet-eu-ai-act-requirements.txt) · LangChain
 - 2026-08-26 · B · [How Podium optimized agent behavior and reduced engineering intervention by 90% with LangSmith](../sources/langchain/2026-08-26-how-podium-optimized-agent-behavior-and-reduced-engineering-interventi.txt) · LangChain
-- 2026-08-26 · C · [January 2026: LangChain Newsletter](../sources/langchain/2026-08-26-january-2026-langchain-newsletter.txt) · LangChain
 - 2026-08-26 · C · [Pushing LangSmith to new limits with Replit Agent's complex workflows](../sources/langchain/2026-08-26-pushing-langsmith-to-new-limits-with-replit-agent-s-complex-workflows.txt) · LangChain
-- 2026-08-26 · C · [Reflections on Three Years of Building LangChain](../sources/langchain/2026-08-26-reflections-on-three-years-of-building-langchain.txt) · LangChain
-- 2026-08-26 · A · [Why We Rebuilt LangChain’s Chatbot and What We Learned](../sources/langchain/2026-08-26-why-we-rebuilt-langchain-s-chatbot-and-what-we-learned.txt) · LangChain
-- 2026-08-26 · C · [AI Agent Latency 101: How do I speed up my AI agent?](../sources/langchain/2026-08-26-ai-agent-latency-101-how-do-i-speed-up-my-ai-agent.txt) · LangChain
-- 2026-08-26 · C · [LangChain Announces Enterprise Agentic AI Platform Built with NVIDIA](../sources/langchain/2026-08-26-langchain-announces-enterprise-agentic-ai-platform-built-with-nvidia.txt) · LangChain
+- 2026-08-26 · B · [Reflections on Three Years of Building LangChain](../sources/langchain/2026-08-26-reflections-on-three-years-of-building-langchain.txt) · LangChain
+- 2026-08-26 · B · [AI Agent Latency 101: How do I speed up my AI agent?](../sources/langchain/2026-08-26-ai-agent-latency-101-how-do-i-speed-up-my-ai-agent.txt) · LangChain
 - 2026-08-26 · C · [LangGraph Platform is now Generally Available: Deploy & manage long-running, stateful Agents](../sources/langchain/2026-08-26-langgraph-platform-is-now-generally-available-deploy-manage-long-runni.txt) · LangChain
 - 2026-08-26 · A · [Agent observability needs feedback to power learning](../sources/langchain/2026-08-26-agent-observability-needs-feedback-to-power-learning.txt) · LangChain
-- 2026-08-26 · A · [Build an Auditable VC Research Agent with Perplexity](../sources/langchain/2026-08-26-build-an-auditable-vc-research-agent-with-perplexity.txt) · LangChain
 - 2026-08-26 · C · [Building a company due diligence Agent with Deep Agents](../sources/langchain/2026-08-26-building-a-company-due-diligence-agent-with-deep-agents.txt) · LangChain
 - 2026-08-26 · C · [EU Macroeconomic Analysis with Deep Agents and You.com](../sources/langchain/2026-08-26-eu-macroeconomic-analysis-with-deep-agents-and-you-com.txt) · LangChain
 - 2026-08-26 · A · [How Candidly Built State-Aware Agent Harnesses in LangSmith](../sources/langchain/2026-08-26-how-candidly-built-state-aware-agent-harnesses-in-langsmith.txt) · LangChain
-- 2026-08-26 · C · [How Harmonic Rebuilt Scout on Deep Agents and 4x'd Retention](../sources/langchain/2026-08-26-how-harmonic-rebuilt-scout-on-deep-agents-and-4x-d-retention.txt) · LangChain
+- 2026-08-26 · B · [How Harmonic Rebuilt Scout on Deep Agents and 4x'd Retention](../sources/langchain/2026-08-26-how-harmonic-rebuilt-scout-on-deep-agents-and-4x-d-retention.txt) · LangChain
 - 2026-08-26 · A · [LangSmith Engine: How We Built an Agent for Improving Agents](../sources/langchain/2026-08-26-langsmith-engine-how-we-built-an-agent-for-improving-agents.txt) · LangChain
 - 2026-08-26 · C · [Proving Agentic AI ROI in Financial Services](../sources/langchain/2026-08-26-proving-agentic-ai-roi-in-financial-services.txt) · LangChain
 - 2026-08-26 · A · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain

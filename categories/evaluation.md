@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-475 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+474 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -88,11 +88,10 @@
 - 2026-08-26 · C · [How Factory used LangSmith to automate their feedback loop and improve iteration speed by 2x](../sources/langchain/2026-08-26-how-factory-used-langsmith-to-automate-their-feedback-loop-and-improve.txt) · LangChain
 - 2026-08-26 · C · [How LangSmith and LangChain OSS Help You Meet EU AI Act Requirements](../sources/langchain/2026-08-26-how-langsmith-and-langchain-oss-help-you-meet-eu-ai-act-requirements.txt) · LangChain
 - 2026-08-26 · B · [How Podium optimized agent behavior and reduced engineering intervention by 90% with LangSmith](../sources/langchain/2026-08-26-how-podium-optimized-agent-behavior-and-reduced-engineering-interventi.txt) · LangChain
-- 2026-08-26 · C · [January 2026: LangChain Newsletter](../sources/langchain/2026-08-26-january-2026-langchain-newsletter.txt) · LangChain
 - 2026-08-26 · A · [Evaluating OpenWiki with WikiBench](../sources/langchain/2026-08-26-evaluating-openwiki-with-wikibench.txt) · LangChain
 - 2026-08-26 · A · [Agent observability needs feedback to power learning](../sources/langchain/2026-08-26-agent-observability-needs-feedback-to-power-learning.txt) · LangChain
 - 2026-08-26 · A · [Auto-Evaluator Opportunities](../sources/langchain/2026-08-26-auto-evaluator-opportunities.txt) · LangChain
-- 2026-08-26 · A · [Build an Auditable VC Research Agent with Perplexity](../sources/langchain/2026-08-26-build-an-auditable-vc-research-agent-with-perplexity.txt) · LangChain
+- 2026-08-26 · B · [Build an Auditable VC Research Agent with Perplexity](../sources/langchain/2026-08-26-build-an-auditable-vc-research-agent-with-perplexity.txt) · LangChain
 - 2026-08-26 · C · [EU Macroeconomic Analysis with Deep Agents and You.com](../sources/langchain/2026-08-26-eu-macroeconomic-analysis-with-deep-agents-and-you-com.txt) · LangChain
 - 2026-08-26 · A · [How Candidly Built State-Aware Agent Harnesses in LangSmith](../sources/langchain/2026-08-26-how-candidly-built-state-aware-agent-harnesses-in-langsmith.txt) · LangChain
 - 2026-08-26 · C · [LangChain State of AI 2023](../sources/langchain/2026-08-26-langchain-state-of-ai-2023.txt) · LangChain

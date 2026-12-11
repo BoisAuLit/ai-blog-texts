@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-176 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+174 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -39,8 +39,6 @@
 - 2026-09-03 · A · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a.txt) · OpenAI Cookbook
 - 2026-08-31 · A · [Inspect AI, An OSS Python Library For LLM Evals](../sources/hamel/2026-08-31-inspect-ai-an-oss-python-library-for-llm-evals.txt) · Hamel Husain
 - 2026-08-26 · C · [How LangSmith and LangChain OSS Help You Meet EU AI Act Requirements](../sources/langchain/2026-08-26-how-langsmith-and-langchain-oss-help-you-meet-eu-ai-act-requirements.txt) · LangChain
-- 2026-08-26 · A · [Why We Rebuilt LangChain’s Chatbot and What We Learned](../sources/langchain/2026-08-26-why-we-rebuilt-langchain-s-chatbot-and-what-we-learned.txt) · LangChain
-- 2026-08-26 · C · [LangChain and NVIDIA Launch NemoClaw Deep Agents Blueprint](../sources/langchain/2026-08-26-langchain-and-nvidia-launch-nemoclaw-deep-agents-blueprint.txt) · LangChain
 - 2026-08-26 · C · [Meet Connery: An Open-Source Plugin Infrastructure for OpenGPTs and LLM apps](../sources/langchain/2026-08-26-meet-connery-an-open-source-plugin-infrastructure-for-opengpts-and-llm.txt) · LangChain
 - 2026-08-17 · C · [AgentCore Payments middleware for LangChain agents](../sources/langchain/2026-08-17-agentcore-payments-middleware-for-langchain-agents.txt) · LangChain
 - 2026-08-17 · A · [Build a per-run spending controller with the Responses API](../sources/openai-cookbook/2026-08-17-build-a-per-run-spending-controller-with-the-responses-api.txt) · OpenAI Cookbook

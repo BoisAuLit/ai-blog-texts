@@ -1,6 +1,6 @@
 # Other（其他）
 
-344 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+346 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -18,9 +18,11 @@
 - 2026-08-27 · C · [August 2026: LangChain Newsletter — Managed Deep Agents, LLM Gateway, and More](../sources/langchain/2026-08-27-august-2026-langchain-newsletter-managed-deep-agents-llm-gateway-and-m.txt) · LangChain
 - 2026-08-27 · C · [Manage SharePoint site access with the ChatGPT Admin API](../sources/openai-cookbook/2026-08-27-manage-sharepoint-site-access-with-the-chatgpt-admin-api.txt) · OpenAI Cookbook
 - 2026-08-26 · C · [Introducing Interrupt: The AI Agent Conference by LangChain](../sources/langchain/2026-08-26-introducing-interrupt-the-ai-agent-conference-by-langchain.txt) · LangChain
+- 2026-08-26 · C · [January 2026: LangChain Newsletter](../sources/langchain/2026-08-26-january-2026-langchain-newsletter.txt) · LangChain
 - 2026-08-26 · C · [LangChain's Second Birthday](../sources/langchain/2026-08-26-langchain-s-second-birthday.txt) · LangChain
 - 2026-08-26 · C · [LangChain State of AI 2024 Report](../sources/langchain/2026-08-26-langchain-state-of-ai-2024-report.txt) · LangChain
 - 2026-08-26 · C · [LangSmith: Redesigned product homepage and Resource Tags for better organization](../sources/langchain/2026-08-26-langsmith-redesigned-product-homepage-and-resource-tags-for-better-org.txt) · LangChain
+- 2026-08-26 · C · [LangChain Announces Enterprise Agentic AI Platform Built with NVIDIA](../sources/langchain/2026-08-26-langchain-announces-enterprise-agentic-ai-platform-built-with-nvidia.txt) · LangChain
 - 2026-08-26 · C · [LangChain raises $125M to build the platform for agent engineering](../sources/langchain/2026-08-26-langchain-raises-125m-to-build-the-platform-for-agent-engineering.txt) · LangChain
 - 2026-08-26 · C · [Eden AI x LangChain: Harnessing LLMs, Embeddings, and AI](../sources/langchain/2026-08-26-eden-ai-x-langchain-harnessing-llms-embeddings-and-ai.txt) · LangChain
 - 2026-08-26 · C · [Announcing our $10M seed round led by Benchmark](../sources/langchain/2026-08-26-announcing-our-10m-seed-round-led-by-benchmark.txt) · LangChain
