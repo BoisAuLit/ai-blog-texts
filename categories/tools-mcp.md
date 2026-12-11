@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-198 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+197 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -23,7 +23,6 @@
 - 2026-09-10 · B · [Build a Slack bot with the Agents API](../sources/openai-cookbook/2026-09-10-build-a-slack-bot-with-the-agents-api.txt) · OpenAI Cookbook
 - 2026-09-10 · B · [Build an SRE agent for incident response](../sources/openai-cookbook/2026-09-10-build-an-sre-agent-for-incident-response.txt) · OpenAI Cookbook
 - 2026-09-03 · B · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a.txt) · OpenAI Cookbook
-- 2026-08-31 · A · [Inspect AI, An OSS Python Library For LLM Evals](../sources/hamel/2026-08-31-inspect-ai-an-oss-python-library-for-llm-evals.txt) · Hamel Husain
 - 2026-08-26 · A · [Why We Rebuilt LangChain’s Chatbot and What We Learned](../sources/langchain/2026-08-26-why-we-rebuilt-langchain-s-chatbot-and-what-we-learned.txt) · LangChain
 - 2026-08-26 · B · [Building a company due diligence Agent with Deep Agents](../sources/langchain/2026-08-26-building-a-company-due-diligence-agent-with-deep-agents.txt) · LangChain
 - 2026-08-26 · B · [How to design an Agent for Production](../sources/langchain/2026-08-26-how-to-design-an-agent-for-production.txt) · LangChain

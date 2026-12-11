@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-296 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+295 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -56,7 +56,6 @@
 - 2026-09-10 · A · [GPT-Live evaluation guide](../sources/openai-cookbook/2026-09-10-gpt-live-evaluation-guide.txt) · OpenAI Cookbook
 - 2026-09-03 · C · [Agents That Pay | How Nevermined Empowers LangChain Agents to Buy and Sell Services](../sources/langchain/2026-09-03-agents-that-pay-how-nevermined-empowers-langchain-agents-to-buy-and-se.txt) · LangChain
 - 2026-09-03 · B · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a.txt) · OpenAI Cookbook
-- 2026-09-01 · S · [Q: How many examples do I need for an eval?](../sources/hamel/2026-09-01-q-how-many-examples-do-i-need-for-an-eval.txt) · Hamel Husain
 - 2026-08-31 · A · [Inspect AI, An OSS Python Library For LLM Evals](../sources/hamel/2026-08-31-inspect-ai-an-oss-python-library-for-llm-evals.txt) · Hamel Husain
 - 2026-08-26 · B · [Announcing LangGraph v0.1 & LangGraph Cloud: Running agents at scale, reliably](../sources/langchain/2026-08-26-announcing-langgraph-v0-1-langgraph-cloud-running-agents-at-scale-reli.txt) · LangChain
 - 2026-08-26 · C · [How Factory used LangSmith to automate their feedback loop and improve iteration speed by 2x](../sources/langchain/2026-08-26-how-factory-used-langsmith-to-automate-their-feedback-loop-and-improve.txt) · LangChain

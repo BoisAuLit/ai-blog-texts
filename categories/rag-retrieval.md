@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-282 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+280 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -12,9 +12,8 @@
 - 2026-08-31 · A · [P6: Context Rot](../sources/hamel/2026-08-31-p6-context-rot.txt) · Hamel Husain
 - 2026-08-31 · A · [P7: You Don’t Need a Graph DB (Probably)](../sources/hamel/2026-08-31-p7-you-don-t-need-a-graph-db-probably.txt) · Hamel Husain
 - 2026-08-31 · A · [P2: Modern IR Evals For RAG](../sources/hamel/2026-08-31-p2-modern-ir-evals-for-rag.txt) · Hamel Husain
-- 2026-08-31 · A · [P3: Optimizing Retrieval with Reasoning Models](../sources/hamel/2026-08-31-p3-optimizing-retrieval-with-reasoning-models.txt) · Hamel Husain
-- 2026-08-31 · A · [P1: I don’t use RAG, I just retrieve documents](../sources/hamel/2026-08-31-p1-i-don-t-use-rag-i-just-retrieve-documents.txt) · Hamel Husain
-- 2026-08-31 · A · [How to Process Documents at Scale with LLMs](../sources/hamel/2026-08-31-how-to-process-documents-at-scale-with-llms.txt) · Hamel Husain
+- 2026-08-31 · B · [P3: Optimizing Retrieval with Reasoning Models](../sources/hamel/2026-08-31-p3-optimizing-retrieval-with-reasoning-models.txt) · Hamel Husain
+- 2026-08-31 · B · [P1: I don’t use RAG, I just retrieve documents](../sources/hamel/2026-08-31-p1-i-don-t-use-rag-i-just-retrieve-documents.txt) · Hamel Husain
 - 2026-08-26 · A · [Why We Rebuilt LangChain’s Chatbot and What We Learned](../sources/langchain/2026-08-26-why-we-rebuilt-langchain-s-chatbot-and-what-we-learned.txt) · LangChain
 - 2026-08-26 · A · [Evaluating OpenWiki with WikiBench](../sources/langchain/2026-08-26-evaluating-openwiki-with-wikibench.txt) · LangChain
 - 2026-08-26 · B · [Applying OpenAI's RAG Strategies](../sources/langchain/2026-08-26-applying-openai-s-rag-strategies.txt) · LangChain
@@ -32,7 +31,6 @@
 - 2026-08-26 · C · [Timescale Vector x LangChain: Making PostgreSQL A Better Vector Database for AI Applications](../sources/langchain/2026-08-26-timescale-vector-x-langchain-making-postgresql-a-better-vector-databas.txt) · LangChain
 - 2026-08-25 · A · [Building Self-Correcting Memory in OpenWiki](../sources/langchain/2026-08-25-building-self-correcting-memory-in-openwiki.txt) · LangChain
 - 2026-08-24 · C · [Toyota Scales Enterprise AI with Deep Agents and LangSmith](../sources/langchain/2026-08-24-toyota-scales-enterprise-ai-with-deep-agents-and-langsmith.txt) · LangChain
-- 2026-08-16 · A · [AI Product Engineering Notes](../sources/hamel/2026-08-16-ai-product-engineering-notes.txt) · Hamel Husain
 - 2026-08-14 · A · [How to Improve Search Agents](../sources/hamel/2026-08-14-how-to-improve-search-agents.txt) · Hamel Husain
 - 2026-08-14 · A · [An Intro to Multivector Retrieval](../sources/hamel/2026-08-14-an-intro-to-multivector-retrieval.txt) · Hamel Husain
 - 2026-08-14 · A · [How to Choose an OCR Model](../sources/hamel/2026-08-14-how-to-choose-an-ocr-model.txt) · Hamel Husain

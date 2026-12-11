@@ -1,6 +1,6 @@
 # Coding Agents（编码 Agent）
 
-119 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+120 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
@@ -19,6 +19,7 @@
 - 2026-09-19 · A · [Q: How should I evaluate a coding agent?](../sources/hamel/2026-09-19-q-how-should-i-evaluate-a-coding-agent.txt) · Hamel Husain
 - 2026-09-14 · C · [How Credit Genie keeps codebase docs fresh with OpenWiki](../sources/langchain/2026-09-14-how-credit-genie-keeps-codebase-docs-fresh-with-openwiki.txt) · LangChain
 - 2026-09-08 · A · [Organizing Context in a Multi-Agent Harness](../sources/langchain/2026-09-08-organizing-context-in-a-multi-agent-harness.txt) · LangChain
+- 2026-08-31 · A · [Inspect AI, An OSS Python Library For LLM Evals](../sources/hamel/2026-08-31-inspect-ai-an-oss-python-library-for-llm-evals.txt) · Hamel Husain
 - 2026-08-25 · A · [How We Build Agent Environments & Tasks](../sources/langchain/2026-08-25-how-we-build-agent-environments-tasks.txt) · LangChain
 - 2026-08-14 · A · [The Case for Agent Sandboxes](../sources/hamel/2026-08-14-the-case-for-agent-sandboxes.txt) · Hamel Husain
 - 2026-08-05 · A · [Combining security scanners with the Agents SDK](../sources/openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook

@@ -36,7 +36,7 @@
 - 2026-09-08 · A · [Organizing Context in a Multi-Agent Harness](../sources/langchain/2026-09-08-organizing-context-in-a-multi-agent-harness.txt) · LangChain
 - 2026-08-31 · A · [P5: RAG with Multiple Representations](../sources/hamel/2026-08-31-p5-rag-with-multiple-representations.txt) · Hamel Husain
 - 2026-08-31 · A · [P6: Context Rot](../sources/hamel/2026-08-31-p6-context-rot.txt) · Hamel Husain
-- 2026-08-31 · A · [P7: You Don’t Need a Graph DB (Probably)](../sources/hamel/2026-08-31-p7-you-don-t-need-a-graph-db-probably.txt) · Hamel Husain
+- 2026-08-31 · B · [P1: I don’t use RAG, I just retrieve documents](../sources/hamel/2026-08-31-p1-i-don-t-use-rag-i-just-retrieve-documents.txt) · Hamel Husain
 - 2026-08-31 · A · [How to Process Documents at Scale with LLMs](../sources/hamel/2026-08-31-how-to-process-documents-at-scale-with-llms.txt) · Hamel Husain
 - 2026-08-26 · B · [Reflections on Three Years of Building LangChain](../sources/langchain/2026-08-26-reflections-on-three-years-of-building-langchain.txt) · LangChain
 - 2026-08-26 · A · [Why We Rebuilt LangChain’s Chatbot and What We Learned](../sources/langchain/2026-08-26-why-we-rebuilt-langchain-s-chatbot-and-what-we-learned.txt) · LangChain
@@ -50,7 +50,7 @@
 - 2026-08-26 · B · [Autonomous Agents & Agent Simulations](../sources/langchain/2026-08-26-autonomous-agents-agent-simulations.txt) · LangChain
 - 2026-08-26 · B · [Plan-and-Execute Agents](../sources/langchain/2026-08-26-plan-and-execute-agents.txt) · LangChain
 - 2026-08-25 · A · [Building Self-Correcting Memory in OpenWiki](../sources/langchain/2026-08-25-building-self-correcting-memory-in-openwiki.txt) · LangChain
-- 2026-08-16 · A · [AI Product Engineering Notes](../sources/hamel/2026-08-16-ai-product-engineering-notes.txt) · Hamel Husain
+- 2026-08-16 · B · [AI Product Engineering Notes](../sources/hamel/2026-08-16-ai-product-engineering-notes.txt) · Hamel Husain
 - 2026-08-14 · A · [Turn Eval Results Into a Better Model](../sources/hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain
 - 2026-08-14 · C · [Steer AI Writing With Footnotes for Agents](../sources/hamel/2026-08-14-steer-ai-writing-with-footnotes-for-agents.txt) · Hamel Husain
 - 2026-08-14 · A · [How to Choose an OCR Model](../sources/hamel/2026-08-14-how-to-choose-an-ocr-model.txt) · Hamel Husain
