@@ -23,8 +23,8 @@
 - 2026-09-28 · C · [Building Production Agents with Jev and LangGraph](../sources/langchain/2026-09-28-building-production-agents-with-jev-and-langgraph.txt) · LangChain
 - 2026-09-27 · A · [Q: How often should I run my evals?](../sources/hamel/2026-09-27-q-how-often-should-i-run-my-evals.txt) · Hamel Husain
 - 2026-09-21 · B · [Can Jev Be a Better Agent Evaluator?](../sources/langchain/2026-09-21-can-jev-be-a-better-agent-evaluator.txt) · LangChain
+- 2026-09-19 · B · [Q: Can I use Jev for evals?](../sources/hamel/2026-09-19-q-can-i-use-jev-for-evals.txt) · Hamel Husain
 - 2026-09-19 · A · [Q: What model or LLM should I use to build automated evals?](../sources/hamel/2026-09-19-q-what-model-or-llm-should-i-use-to-build-automated-evals.txt) · Hamel Husain
-- 2026-09-18 · S · [AI Evals: Everything You Need to Know](../sources/hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
 - 2026-09-14 · A · [Optimizing Customer Support Agents for Cost and Quality](../sources/openai-cookbook/2026-09-14-optimizing-customer-support-agents-for-cost-and-quality.txt) · OpenAI Cookbook
 - 2026-09-08 · A · [Organizing Context in a Multi-Agent Harness](../sources/langchain/2026-09-08-organizing-context-in-a-multi-agent-harness.txt) · LangChain
 - 2026-09-03 · C · [Agents That Pay | How Nevermined Empowers LangChain Agents to Buy and Sell Services](../sources/langchain/2026-09-03-agents-that-pay-how-nevermined-empowers-langchain-agents-to-buy-and-se.txt) · LangChain

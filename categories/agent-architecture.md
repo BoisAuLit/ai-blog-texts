@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-361 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+360 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -51,7 +51,6 @@
 - 2026-09-15 · B · [Scaling Agents in Europe & The Middle East: Lessons from Schneider Electric, Vodafone, and monday.com](../sources/langchain/2026-09-15-scaling-agents-in-europe-the-middle-east-lessons-from-schneider-electr.txt) · LangChain
 - 2026-09-14 · A · [How we built LangChain’s GTM Agent](../sources/langchain/2026-09-14-how-we-built-langchain-s-gtm-agent.txt) · LangChain
 - 2026-09-14 · A · [Optimizing Customer Support Agents for Cost and Quality](../sources/openai-cookbook/2026-09-14-optimizing-customer-support-agents-for-cost-and-quality.txt) · OpenAI Cookbook
-- 2026-09-13 · A · [Q: How do you review a trace that is really large?](../sources/hamel/2026-09-13-q-how-do-you-review-a-trace-that-is-really-large.txt) · Hamel Husain
 - 2026-09-10 · B · [Build a data analyst with the Agents API](../sources/openai-cookbook/2026-09-10-build-a-data-analyst-with-the-agents-api.txt) · OpenAI Cookbook
 - 2026-09-10 · B · [Build a Slack bot with the Agents API](../sources/openai-cookbook/2026-09-10-build-a-slack-bot-with-the-agents-api.txt) · OpenAI Cookbook
 - 2026-09-10 · B · [Build an SRE agent for incident response](../sources/openai-cookbook/2026-09-10-build-an-sre-agent-for-incident-response.txt) · OpenAI Cookbook

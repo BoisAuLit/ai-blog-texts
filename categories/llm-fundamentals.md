@@ -1,9 +1,8 @@
 # LLM Fundamentals（LLM 基础）
 
-128 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+127 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
-- 2026-09-19 · S · [Q: How do I know if I can trust my automated eval?](../sources/hamel/2026-09-19-q-how-do-i-know-if-i-can-trust-my-automated-eval.txt) · Hamel Husain
 - 2026-09-01 · S · [Q: How many examples do I need for an eval?](../sources/hamel/2026-09-01-q-how-many-examples-do-i-need-for-an-eval.txt) · Hamel Husain
 - 2026-08-31 · A · [P4: Late Interaction Models For RAG](../sources/hamel/2026-08-31-p4-late-interaction-models-for-rag.txt) · Hamel Husain
 - 2026-08-31 · A · [P6: Context Rot](../sources/hamel/2026-08-31-p6-context-rot.txt) · Hamel Husain

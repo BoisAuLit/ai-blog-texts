@@ -52,22 +52,22 @@
 - 2026-09-22 · A · [The Reliability Layer for Healthcare AI: Common LangSmith Use Cases](../sources/langchain/2026-09-22-the-reliability-layer-for-healthcare-ai-common-langsmith-use-cases.txt) · LangChain
 - 2026-09-21 · B · [Can Jev Be a Better Agent Evaluator?](../sources/langchain/2026-09-21-can-jev-be-a-better-agent-evaluator.txt) · LangChain
 - 2026-09-19 · B · [AI evals resources](../sources/hamel/2026-09-19-ai-evals-resources.txt) · Hamel Husain
-- 2026-09-19 · A · [Q: Can I use Jev for evals?](../sources/hamel/2026-09-19-q-can-i-use-jev-for-evals.txt) · Hamel Husain
+- 2026-09-19 · B · [Q: Can I use Jev for evals?](../sources/hamel/2026-09-19-q-can-i-use-jev-for-evals.txt) · Hamel Husain
 - 2026-09-19 · A · [Q: How do I combine my evals into a single metric?](../sources/hamel/2026-09-19-q-how-do-i-combine-my-evals-into-a-single-metric.txt) · Hamel Husain
-- 2026-09-19 · S · [Q: How do I know if I can trust my automated eval?](../sources/hamel/2026-09-19-q-how-do-i-know-if-i-can-trust-my-automated-eval.txt) · Hamel Husain
+- 2026-09-19 · A · [Q: How do I know if I can trust my automated eval?](../sources/hamel/2026-09-19-q-how-do-i-know-if-i-can-trust-my-automated-eval.txt) · Hamel Husain
 - 2026-09-19 · A · [Q: How should I evaluate a coding agent?](../sources/hamel/2026-09-19-q-how-should-i-evaluate-a-coding-agent.txt) · Hamel Husain
 - 2026-09-19 · A · [Q: What model or LLM should I use to build automated evals?](../sources/hamel/2026-09-19-q-what-model-or-llm-should-i-use-to-build-automated-evals.txt) · Hamel Husain
 - 2026-09-19 · A · [Q: What should an internal eval platform standardize across teams?](../sources/hamel/2026-09-19-q-what-should-an-internal-eval-platform-standardize-across-teams.txt) · Hamel Husain
 - 2026-09-19 · A · [Q: What should I do when I can’t get my LLM judge to agree with human reviewers?](../sources/hamel/2026-09-19-q-what-should-i-do-when-i-can-t-get-my-llm-judge-to-agree-with-human-r.txt) · Hamel Husain
-- 2026-09-18 · C · [AI evals: Start here](../sources/hamel/2026-09-18-ai-evals-start-here.txt) · Hamel Husain
+- 2026-09-18 · B · [AI evals: Start here](../sources/hamel/2026-09-18-ai-evals-start-here.txt) · Hamel Husain
 - 2026-09-18 · S · [AI Evals: Everything You Need to Know](../sources/hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
 - 2026-09-17 · B · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
-- 2026-09-17 · A · [Q: Can I help with evals if I’m not a domain expert?](../sources/hamel/2026-09-17-q-can-i-help-with-evals-if-i-m-not-a-domain-expert.txt) · Hamel Husain
+- 2026-09-17 · B · [Q: Can I help with evals if I’m not a domain expert?](../sources/hamel/2026-09-17-q-can-i-help-with-evals-if-i-m-not-a-domain-expert.txt) · Hamel Husain
 - 2026-09-17 · A · [Q: How can I make AI outputs easier for people to evaluate?](../sources/hamel/2026-09-17-q-how-can-i-make-ai-outputs-easier-for-people-to-evaluate.txt) · Hamel Husain
-- 2026-09-17 · A · [Q: Should I record problems that aren’t the model’s fault?](../sources/hamel/2026-09-17-q-should-i-record-problems-that-aren-t-the-model-s-fault.txt) · Hamel Husain
+- 2026-09-17 · B · [Q: Should I record problems that aren’t the model’s fault?](../sources/hamel/2026-09-17-q-should-i-record-problems-that-aren-t-the-model-s-fault.txt) · Hamel Husain
 - 2026-09-16 · A · [Scaling Agents in Healthcare & Life Sciences: Lessons from Madrigal Pharmaceuticals, Abridge, and Vizient](../sources/langchain/2026-09-16-scaling-agents-in-healthcare-life-sciences-lessons-from-madrigal-pharm.txt) · LangChain
 - 2026-09-15 · B · [Scaling Agents in Europe & The Middle East: Lessons from Schneider Electric, Vodafone, and monday.com](../sources/langchain/2026-09-15-scaling-agents-in-europe-the-middle-east-lessons-from-schneider-electr.txt) · LangChain
-- 2026-09-15 · A · [Q: What should I do when my “gold” eval dataset becomes stale?](../sources/hamel/2026-09-15-q-what-should-i-do-when-my-gold-eval-dataset-becomes-stale.txt) · Hamel Husain
+- 2026-09-15 · B · [Q: What should I do when my “gold” eval dataset becomes stale?](../sources/hamel/2026-09-15-q-what-should-i-do-when-my-gold-eval-dataset-becomes-stale.txt) · Hamel Husain
 - 2026-09-14 · A · [How we built LangChain’s GTM Agent](../sources/langchain/2026-09-14-how-we-built-langchain-s-gtm-agent.txt) · LangChain
 - 2026-09-14 · A · [Q: Do I need a reference answer or rubric before annotating data?](../sources/hamel/2026-09-14-q-do-i-need-a-reference-answer-or-rubric-before-annotating-data.txt) · Hamel Husain
 - 2026-09-14 · A · [Q: How can I do evals when traces contain sensitive data?](../sources/hamel/2026-09-14-q-how-can-i-do-evals-when-traces-contain-sensitive-data.txt) · Hamel Husain
