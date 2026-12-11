@@ -94,7 +94,7 @@
 - 2023-09-03 · A · [Evaluation & Hallucination Detection for Abstractive Summaries](../sources/eugeneyan/2023-09-03-evaluation-hallucination-detection-for-abstractive-summaries.txt) · Eugene Yan
 - 2023-07-30 · A · [Patterns for Building LLM-based Systems & Products](../sources/eugeneyan/2023-07-30-patterns-for-building-llm-based-systems-products.txt) · Eugene Yan
 - 2023-06-23 · A · [LLM Powered Autonomous Agents](../sources/lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
-- 2023-05-22 · C · [Going Beyond Chatbots: How to Make GPT-4 Output Structured Data Using LangChain](../sources/langchain/2023-05-22-going-beyond-chatbots-how-to-make-gpt-4-output-structured-data-using-l.txt) · LangChain
+- 2023-05-22 · B · [Going Beyond Chatbots: How to Make GPT-4 Output Structured Data Using LangChain](../sources/langchain/2023-05-22-going-beyond-chatbots-how-to-make-gpt-4-output-structured-data-using-l.txt) · LangChain
 - 2023-05-21 · A · [Some Intuition on Attention and the Transformer](../sources/eugeneyan/2023-05-21-some-intuition-on-attention-and-the-transformer.txt) · Eugene Yan
 - 2023-03-19 · C · [LLM-powered Biographies](../sources/eugeneyan/2023-03-19-llm-powered-biographies.txt) · Eugene Yan
 - 2023-03-15 · A · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng

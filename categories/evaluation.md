@@ -387,9 +387,9 @@
 - 2023-08-14 · B · [Label Studio x LangChain: From Foundation Models to Fine-Tuned Applications Using Label Studio](../sources/langchain/2023-08-14-label-studio-x-langchain-from-foundation-models-to-fine-tuned-applicat.txt) · LangChain
 - 2023-08-13 · B · [How to Match LLM Patterns to Problems](../sources/eugeneyan/2023-08-13-how-to-match-llm-patterns-to-problems.txt) · Eugene Yan
 - 2023-07-30 · A · [Patterns for Building LLM-based Systems & Products](../sources/eugeneyan/2023-07-30-patterns-for-building-llm-based-systems-products.txt) · Eugene Yan
-- 2023-07-18 · C · [Announcing LangSmith, a unified platform for debugging, testing, evaluating, and monitoring your LLM applications](../sources/langchain/2023-07-18-announcing-langsmith-a-unified-platform-for-debugging-testing-evaluati.txt) · LangChain
+- 2023-07-18 · B · [Announcing LangSmith, a unified platform for debugging, testing, evaluating, and monitoring your LLM applications](../sources/langchain/2023-07-18-announcing-langsmith-a-unified-platform-for-debugging-testing-evaluati.txt) · LangChain
 - 2023-06-23 · A · [LLM Powered Autonomous Agents](../sources/lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
-- 2023-05-16 · B · [Auto-Evaluation of Anthropic 100k Context Window](../sources/langchain/2023-05-16-auto-evaluation-of-anthropic-100k-context-window.txt) · LangChain
+- 2023-05-16 · C · [Auto-Evaluation of Anthropic 100k Context Window](../sources/langchain/2023-05-16-auto-evaluation-of-anthropic-100k-context-window.txt) · LangChain
 - 2023-04-23 · A · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
 - 2023-04-16 · B · [Auto-Eval of Question-Answering Tasks](../sources/langchain/2023-04-16-auto-eval-of-question-answering-tasks.txt) · LangChain
 - 2023-03-12 · A · [How to Write Data Labeling/Annotation Guidelines](../sources/eugeneyan/2023-03-12-how-to-write-data-labeling-annotation-guidelines.txt) · Eugene Yan

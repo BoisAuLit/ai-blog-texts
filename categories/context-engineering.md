@@ -232,7 +232,7 @@
 - 2023-08-08 · B · [Chat with your data using OpenAI, Pinecone, Airbyte and Langchain](../sources/langchain/2023-08-08-chat-with-your-data-using-openai-pinecone-airbyte-and-langchain.txt) · LangChain
 - 2023-08-04 · C · [Yeager.ai x LangChain: Exploring GenWorlds a Framework for Coordinating AI Agents](../sources/langchain/2023-08-04-yeager-ai-x-langchain-exploring-genworlds-a-framework-for-coordinating.txt) · LangChain
 - 2023-06-11 · A · [Obsidian-Copilot: An Assistant for Writing & Reflecting](../sources/eugeneyan/2023-06-11-obsidian-copilot-an-assistant-for-writing-reflecting.txt) · Eugene Yan
-- 2023-06-05 · C · [GPTeam: A multi-agent simulation](../sources/langchain/2023-06-05-gpteam-a-multi-agent-simulation.txt) · LangChain
+- 2023-06-05 · B · [GPTeam: A multi-agent simulation](../sources/langchain/2023-06-05-gpteam-a-multi-agent-simulation.txt) · LangChain
 - 2023-05-09 · B · [Feature Stores and LLMs](../sources/langchain/2023-05-09-feature-stores-and-llms.txt) · LangChain
 - 2023-04-30 · B · [Interacting with LLMs with Minimal Chat](../sources/eugeneyan/2023-04-30-interacting-with-llms-with-minimal-chat.txt) · Eugene Yan
 - 2023-04-21 · B · [Improving Document Retrieval with Contextual Compression](../sources/langchain/2023-04-21-improving-document-retrieval-with-contextual-compression.txt) · LangChain

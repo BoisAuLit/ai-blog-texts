@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-372 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+370 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -321,10 +321,8 @@
 - 2023-08-13 · C · [GPT Researcher x LangChain](../sources/langchain/2023-08-13-gpt-researcher-x-langchain.txt) · LangChain
 - 2023-08-04 · C · [Yeager.ai x LangChain: Exploring GenWorlds a Framework for Coordinating AI Agents](../sources/langchain/2023-08-04-yeager-ai-x-langchain-exploring-genworlds-a-framework-for-coordinating.txt) · LangChain
 - 2023-08-03 · B · [Conversational Retrieval Agents](../sources/langchain/2023-08-03-conversational-retrieval-agents.txt) · LangChain
-- 2023-08-01 · C · [LangChain Expression Language](../sources/langchain/2023-08-01-langchain-expression-language.txt) · LangChain
-- 2023-07-16 · C · [Code Interpreter API](../sources/langchain/2023-07-16-code-interpreter-api.txt) · LangChain
 - 2023-06-23 · A · [LLM Powered Autonomous Agents](../sources/lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
-- 2023-06-05 · C · [GPTeam: A multi-agent simulation](../sources/langchain/2023-06-05-gpteam-a-multi-agent-simulation.txt) · LangChain
+- 2023-06-05 · B · [GPTeam: A multi-agent simulation](../sources/langchain/2023-06-05-gpteam-a-multi-agent-simulation.txt) · LangChain
 - 2023-05-03 · B · [Structured Tools](../sources/langchain/2023-05-03-structured-tools.txt) · LangChain
 - 2023-04-28 · C · [Unleashing the power of AI Collaboration with Parallelized LLM Agent Actor Trees](../sources/langchain/2023-04-28-unleashing-the-power-of-ai-collaboration-with-parallelized-llm-agent-a.txt) · LangChain
 - 2023-04-23 · A · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan

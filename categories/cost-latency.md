@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-180 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+178 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -128,11 +128,9 @@
 - 2023-10-04 · B · [Building (and Breaking) WebLangChain](../sources/langchain/2023-10-04-building-and-breaking-weblangchain.txt) · LangChain
 - 2023-09-06 · B · [Syncing data sources to vector stores](../sources/langchain/2023-09-06-syncing-data-sources-to-vector-stores.txt) · LangChain
 - 2023-08-04 · C · [Yeager.ai x LangChain: Exploring GenWorlds a Framework for Coordinating AI Agents](../sources/langchain/2023-08-04-yeager-ai-x-langchain-exploring-genworlds-a-framework-for-coordinating.txt) · LangChain
-- 2023-08-02 · C · [Unifying AI endpoints with Genoss, powered by LangChain](../sources/langchain/2023-08-02-unifying-ai-endpoints-with-genoss-powered-by-langchain.txt) · LangChain
 - 2023-07-30 · A · [Patterns for Building LLM-based Systems & Products](../sources/eugeneyan/2023-07-30-patterns-for-building-llm-based-systems-products.txt) · Eugene Yan
-- 2023-07-26 · C · [Zep x LangChain: Diagnosing and Fixing Slow Chatbots](../sources/langchain/2023-07-26-zep-x-langchain-diagnosing-and-fixing-slow-chatbots.txt) · LangChain
+- 2023-07-26 · B · [Zep x LangChain: Diagnosing and Fixing Slow Chatbots](../sources/langchain/2023-07-26-zep-x-langchain-diagnosing-and-fixing-slow-chatbots.txt) · LangChain
 - 2023-07-13 · B · [Analyzing User Interactions with LLMs to Improve our Documentation](../sources/langchain/2023-07-13-analyzing-user-interactions-with-llms-to-improve-our-documentation.txt) · LangChain
-- 2023-05-16 · B · [Auto-Evaluation of Anthropic 100k Context Window](../sources/langchain/2023-05-16-auto-evaluation-of-anthropic-100k-context-window.txt) · LangChain
 - 2023-04-30 · B · [Interacting with LLMs with Minimal Chat](../sources/eugeneyan/2023-04-30-interacting-with-llms-with-minimal-chat.txt) · Eugene Yan
 - 2023-04-23 · A · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
 - 2023-02-26 · A · [Content Moderation & Fraud Detection - Patterns in Industry](../sources/eugeneyan/2023-02-26-content-moderation-fraud-detection-patterns-in-industry.txt) · Eugene Yan

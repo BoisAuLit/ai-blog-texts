@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-293 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+292 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -171,9 +171,8 @@
 - 2023-07-13 · B · [Analyzing User Interactions with LLMs to Improve our Documentation](../sources/langchain/2023-07-13-analyzing-user-interactions-with-llms-to-improve-our-documentation.txt) · LangChain
 - 2023-07-12 · C · [Neon x LangChain: HNSW in Postgres with pg_embedding](../sources/langchain/2023-07-12-neon-x-langchain-hnsw-in-postgres-with-pg-embedding.txt) · LangChain
 - 2023-06-23 · A · [LLM Powered Autonomous Agents](../sources/lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
-- 2023-06-22 · C · [LangChain <> MongoDB Atlas](../sources/langchain/2023-06-22-langchain-mongodb-atlas.txt) · LangChain
 - 2023-06-11 · A · [Obsidian-Copilot: An Assistant for Writing & Reflecting](../sources/eugeneyan/2023-06-11-obsidian-copilot-an-assistant-for-writing-reflecting.txt) · Eugene Yan
-- 2023-05-16 · B · [Auto-Evaluation of Anthropic 100k Context Window](../sources/langchain/2023-05-16-auto-evaluation-of-anthropic-100k-context-window.txt) · LangChain
+- 2023-05-16 · C · [Auto-Evaluation of Anthropic 100k Context Window](../sources/langchain/2023-05-16-auto-evaluation-of-anthropic-100k-context-window.txt) · LangChain
 - 2023-04-21 · B · [Improving Document Retrieval with Contextual Compression](../sources/langchain/2023-04-21-improving-document-retrieval-with-contextual-compression.txt) · LangChain
 - 2023-04-16 · B · [Auto-Eval of Question-Answering Tasks](../sources/langchain/2023-04-16-auto-eval-of-question-answering-tasks.txt) · LangChain
 - 2023-04-09 · A · [Experimenting with LLMs to Research, Reflect, and Plan](../sources/eugeneyan/2023-04-09-experimenting-with-llms-to-research-reflect-and-plan.txt) · Eugene Yan

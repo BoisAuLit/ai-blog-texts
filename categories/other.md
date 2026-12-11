@@ -1,6 +1,6 @@
 # Other（其他）
 
-394 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+396 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -267,9 +267,11 @@
 - 2023-08-17 · C · [Langchain x Predibase: The easiest way to fine-tune and productionize OSS LLMs](../sources/langchain/2023-08-17-langchain-x-predibase-the-easiest-way-to-fine-tune-and-productionize-o.txt) · LangChain
 - 2023-08-15 · C · [MultiOn x LangChain: Powering Next-Gen Web Automation & Navigation with AI](../sources/langchain/2023-08-15-multion-x-langchain-powering-next-gen-web-automation-navigation-with-a.txt) · LangChain
 - 2023-08-10 · C · [Villagers x LangSmith: Simulating multi-agent social networks with LangSmith](../sources/langchain/2023-08-10-villagers-x-langsmith-simulating-multi-agent-social-networks-with-lang.txt) · LangChain
+- 2023-08-01 · C · [LangChain Expression Language](../sources/langchain/2023-08-01-langchain-expression-language.txt) · LangChain
 - 2023-07-24 · C · [Lepton x LangChain: Earning Sage, How to Transform AI into a Savvy CFO](../sources/langchain/2023-07-24-lepton-x-langchain-earning-sage-how-to-transform-ai-into-a-savvy-cfo.txt) · LangChain
 - 2023-07-11 · C · [LangChain 🤝 Streamlit](../sources/langchain/2023-07-11-langchain-streamlit.txt) · LangChain
 - 2023-06-26 · C · [🎉 Prem Challenge🎉](../sources/langchain/2023-06-26-prem-challenge.txt) · LangChain
+- 2023-06-22 · C · [LangChain <> MongoDB Atlas](../sources/langchain/2023-06-22-langchain-mongodb-atlas.txt) · LangChain
 - 2023-06-06 · C · [LangChain + Vectara: better together](../sources/langchain/2023-06-06-langchain-vectara-better-together.txt) · LangChain
 - 2023-06-01 · C · [Kojima's Philosophy in LLMs: From Sticks to Ropes](../sources/jxnl/2023-06-01-kojima-s-philosophy-in-llms-from-sticks-to-ropes.txt) · Jason Liu
 - 2023-05-30 · C · [On commercializing nbdev](../sources/hamel/2023-05-30-on-commercializing-nbdev.txt) · Hamel Husain
