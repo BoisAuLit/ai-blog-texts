@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-330 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+325 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -60,16 +60,11 @@
 - 2026-09-03 · A · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a.txt) · OpenAI Cookbook
 - 2026-09-01 · S · [Q: How many examples do I need for an eval?](../sources/hamel/2026-09-01-q-how-many-examples-do-i-need-for-an-eval.txt) · Hamel Husain
 - 2026-08-31 · A · [Inspect AI, An OSS Python Library For LLM Evals](../sources/hamel/2026-08-31-inspect-ai-an-oss-python-library-for-llm-evals.txt) · Hamel Husain
-- 2026-08-27 · C · [August 2026: LangChain Newsletter — Managed Deep Agents, LLM Gateway, and More](../sources/langchain/2026-08-27-august-2026-langchain-newsletter-managed-deep-agents-llm-gateway-and-m.txt) · LangChain
-- 2026-08-26 · C · [Aligning LLM-as-a-Judge with Human Preferences](../sources/langchain/2026-08-26-aligning-llm-as-a-judge-with-human-preferences.txt) · LangChain
-- 2026-08-26 · C · [Announcing LangGraph v0.1 & LangGraph Cloud: Running agents at scale, reliably](../sources/langchain/2026-08-26-announcing-langgraph-v0-1-langgraph-cloud-running-agents-at-scale-reli.txt) · LangChain
+- 2026-08-26 · B · [Announcing LangGraph v0.1 & LangGraph Cloud: Running agents at scale, reliably](../sources/langchain/2026-08-26-announcing-langgraph-v0-1-langgraph-cloud-running-agents-at-scale-reli.txt) · LangChain
 - 2026-08-26 · C · [How Factory used LangSmith to automate their feedback loop and improve iteration speed by 2x](../sources/langchain/2026-08-26-how-factory-used-langsmith-to-automate-their-feedback-loop-and-improve.txt) · LangChain
 - 2026-08-26 · C · [How LangSmith and LangChain OSS Help You Meet EU AI Act Requirements](../sources/langchain/2026-08-26-how-langsmith-and-langchain-oss-help-you-meet-eu-ai-act-requirements.txt) · LangChain
-- 2026-08-26 · C · [How Podium optimized agent behavior and reduced engineering intervention by 90% with LangSmith](../sources/langchain/2026-08-26-how-podium-optimized-agent-behavior-and-reduced-engineering-interventi.txt) · LangChain
+- 2026-08-26 · B · [How Podium optimized agent behavior and reduced engineering intervention by 90% with LangSmith](../sources/langchain/2026-08-26-how-podium-optimized-agent-behavior-and-reduced-engineering-interventi.txt) · LangChain
 - 2026-08-26 · C · [January 2026: LangChain Newsletter](../sources/langchain/2026-08-26-january-2026-langchain-newsletter.txt) · LangChain
-- 2026-08-26 · C · [LangChain's Second Birthday](../sources/langchain/2026-08-26-langchain-s-second-birthday.txt) · LangChain
-- 2026-08-26 · C · [LangChain State of AI 2024 Report](../sources/langchain/2026-08-26-langchain-state-of-ai-2024-report.txt) · LangChain
-- 2026-08-26 · C · [LangSmith: Redesigned product homepage and Resource Tags for better organization](../sources/langchain/2026-08-26-langsmith-redesigned-product-homepage-and-resource-tags-for-better-org.txt) · LangChain
 - 2026-08-26 · C · [Pushing LangSmith to new limits with Replit Agent's complex workflows](../sources/langchain/2026-08-26-pushing-langsmith-to-new-limits-with-replit-agent-s-complex-workflows.txt) · LangChain
 - 2026-08-26 · C · [Reflections on Three Years of Building LangChain](../sources/langchain/2026-08-26-reflections-on-three-years-of-building-langchain.txt) · LangChain
 - 2026-08-26 · A · [Why We Rebuilt LangChain’s Chatbot and What We Learned](../sources/langchain/2026-08-26-why-we-rebuilt-langchain-s-chatbot-and-what-we-learned.txt) · LangChain

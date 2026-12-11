@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-477 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+475 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -84,13 +84,11 @@
 - 2026-08-31 · C · [Evals Flashcards](../sources/hamel/2026-08-31-evals-flashcards.txt) · Hamel Husain
 - 2026-08-31 · A · [Inspect AI, An OSS Python Library For LLM Evals](../sources/hamel/2026-08-31-inspect-ai-an-oss-python-library-for-llm-evals.txt) · Hamel Husain
 - 2026-08-31 · A · [How to Process Documents at Scale with LLMs](../sources/hamel/2026-08-31-how-to-process-documents-at-scale-with-llms.txt) · Hamel Husain
-- 2026-08-27 · C · [August 2026: LangChain Newsletter — Managed Deep Agents, LLM Gateway, and More](../sources/langchain/2026-08-27-august-2026-langchain-newsletter-managed-deep-agents-llm-gateway-and-m.txt) · LangChain
 - 2026-08-26 · C · [Aligning LLM-as-a-Judge with Human Preferences](../sources/langchain/2026-08-26-aligning-llm-as-a-judge-with-human-preferences.txt) · LangChain
 - 2026-08-26 · C · [How Factory used LangSmith to automate their feedback loop and improve iteration speed by 2x](../sources/langchain/2026-08-26-how-factory-used-langsmith-to-automate-their-feedback-loop-and-improve.txt) · LangChain
 - 2026-08-26 · C · [How LangSmith and LangChain OSS Help You Meet EU AI Act Requirements](../sources/langchain/2026-08-26-how-langsmith-and-langchain-oss-help-you-meet-eu-ai-act-requirements.txt) · LangChain
-- 2026-08-26 · C · [How Podium optimized agent behavior and reduced engineering intervention by 90% with LangSmith](../sources/langchain/2026-08-26-how-podium-optimized-agent-behavior-and-reduced-engineering-interventi.txt) · LangChain
+- 2026-08-26 · B · [How Podium optimized agent behavior and reduced engineering intervention by 90% with LangSmith](../sources/langchain/2026-08-26-how-podium-optimized-agent-behavior-and-reduced-engineering-interventi.txt) · LangChain
 - 2026-08-26 · C · [January 2026: LangChain Newsletter](../sources/langchain/2026-08-26-january-2026-langchain-newsletter.txt) · LangChain
-- 2026-08-26 · C · [LangChain State of AI 2024 Report](../sources/langchain/2026-08-26-langchain-state-of-ai-2024-report.txt) · LangChain
 - 2026-08-26 · A · [Evaluating OpenWiki with WikiBench](../sources/langchain/2026-08-26-evaluating-openwiki-with-wikibench.txt) · LangChain
 - 2026-08-26 · A · [Agent observability needs feedback to power learning](../sources/langchain/2026-08-26-agent-observability-needs-feedback-to-power-learning.txt) · LangChain
 - 2026-08-26 · A · [Auto-Evaluator Opportunities](../sources/langchain/2026-08-26-auto-evaluator-opportunities.txt) · LangChain
