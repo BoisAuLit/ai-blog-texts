@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-280 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+279 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -79,16 +79,15 @@
 - 2025-07-04 · A · [Q: Are similarity metrics (BERTScore, ROUGE, etc.) useful for evaluating LLM outputs?](../sources/hamel/2025-07-04-q-are-similarity-metrics-bertscore-rouge-etc-useful-for-evaluating-llm.txt) · Hamel Husain
 - 2025-07-02 · A · [Context Engineering](../sources/langchain/2025-07-02-context-engineering.txt) · LangChain
 - 2025-06-22 · S · [Evaluating Long-Context Question & Answer Systems](../sources/eugeneyan/2025-06-22-evaluating-long-context-question-answer-systems.txt) · Eugene Yan
-- 2025-06-19 · B · [RAG for Coding Agents Lightning Series](../sources/jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
+- 2025-06-19 · C · [RAG for Coding Agents Lightning Series](../sources/jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
 - 2025-06-11 · A · [RAG Anti-Patterns with Skylar Payne](../sources/jxnl/2025-06-11-rag-anti-patterns-with-skylar-payne.txt) · Jason Liu
 - 2025-06-10 · A · [Q: How should I approach evaluating my RAG system?](../sources/hamel/2025-06-10-q-how-should-i-approach-evaluating-my-rag-system.txt) · Hamel Husain
 - 2025-06-06 · B · [Q: How do I choose the right chunk size for my document processing tasks?](../sources/hamel/2025-06-06-q-how-do-i-choose-the-right-chunk-size-for-my-document-processing-task.txt) · Hamel Husain
-- 2025-05-29 · A · [Systematically Improving RAG with Raindrop and Oleve](../sources/jxnl/2025-05-29-systematically-improving-rag-with-raindrop-and-oleve.txt) · Jason Liu
 - 2025-05-28 · B · [Q: Is RAG dead?](../sources/hamel/2025-05-28-q-is-rag-dead.txt) · Hamel Husain
 - 2025-05-19 · A · [There Are Only 6 RAG Evals](../sources/jxnl/2025-05-19-there-are-only-6-rag-evals.txt) · Jason Liu
 - 2025-03-16 · B · [Improving Recommendation Systems & Search in the Age of LLMs](../sources/eugeneyan/2025-03-16-improving-recommendation-systems-search-in-the-age-of-llms.txt) · Eugene Yan
-- 2025-03-06 · A · [Authority in RAG Systems: The Missing Piece in Your Retrieval Strategy](../sources/jxnl/2025-03-06-authority-in-rag-systems-the-missing-piece-in-your-retrieval-strategy.txt) · Jason Liu
-- 2025-03-06 · A · [Fine-Tuning Embedding Models for Enterprise RAG: Lessons from Glean](../sources/jxnl/2025-03-06-fine-tuning-embedding-models-for-enterprise-rag-lessons-from-glean.txt) · Jason Liu
+- 2025-03-06 · B · [Authority in RAG Systems: The Missing Piece in Your Retrieval Strategy](../sources/jxnl/2025-03-06-authority-in-rag-systems-the-missing-piece-in-your-retrieval-strategy.txt) · Jason Liu
+- 2025-03-06 · B · [Fine-Tuning Embedding Models for Enterprise RAG: Lessons from Glean](../sources/jxnl/2025-03-06-fine-tuning-embedding-models-for-enterprise-rag-lessons-from-glean.txt) · Jason Liu
 - 2025-03-05 · A · [Hard Truths From the AI Trenches](../sources/jxnl/2025-03-05-hard-truths-from-the-ai-trenches.txt) · Jason Liu
 - 2025-02-27 · C · [How MUFG Bank increased sales efficiency by 10x with LangChain](../sources/langchain/2025-02-27-how-mufg-bank-increased-sales-efficiency-by-10x-with-langchain.txt) · LangChain
 - 2025-02-22 · B · [Beyond RAG: Implementing Agent Search with LangGraph for Smarter Knowledge Retrieval](../sources/langchain/2025-02-22-beyond-rag-implementing-agent-search-with-langgraph-for-smarter-knowle.txt) · LangChain

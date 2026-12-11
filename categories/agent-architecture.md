@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-357 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+356 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -224,7 +224,6 @@
 - 2025-08-29 · A · [Slash Commands vs Subagents: How to Keep AI Tools Focused](../sources/jxnl/2025-08-29-slash-commands-vs-subagents-how-to-keep-ai-tools-focused.txt) · Jason Liu
 - 2025-08-28 · B · [Context Engineering Series: Building Better Agentic RAG Systems](../sources/jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
 - 2025-08-27 · A · [Beyond Chunks: Why Context Engineering is the Future of RAG](../sources/jxnl/2025-08-27-beyond-chunks-why-context-engineering-is-the-future-of-rag.txt) · Jason Liu
-- 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-08-06 · B · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../sources/langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain
 - 2025-07-31 · C · [Introducing Wide Research](../sources/manus/2025-07-31-introducing-wide-research.txt) · Manus
 - 2025-07-30 · A · [Deep Agents](../sources/langchain/2025-07-30-deep-agents.txt) · LangChain
@@ -239,13 +238,13 @@
 - 2025-07-01 · B · [How Exa built a Web Research Multi-Agent System with LangGraph and LangSmith](../sources/langchain/2025-07-01-how-exa-built-a-web-research-multi-agent-system-with-langgraph-and-lan.txt) · LangChain
 - 2025-06-29 · S · [Q: How do I evaluate agentic workflows?](../sources/hamel/2025-06-29-q-how-do-i-evaluate-agentic-workflows.txt) · Hamel Husain
 - 2025-06-23 · A · [The rise of "context engineering"](../sources/langchain/2025-06-23-the-rise-of-context-engineering.txt) · LangChain
-- 2025-06-19 · B · [RAG for Coding Agents Lightning Series](../sources/jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
+- 2025-06-19 · C · [RAG for Coding Agents Lightning Series](../sources/jxnl/2025-06-19-rag-for-coding-agents-lightning-series.txt) · Jason Liu
 - 2025-06-16 · A · [How and when to build multi-agent systems](../sources/langchain/2025-06-16-how-and-when-to-build-multi-agent-systems.txt) · LangChain
 - 2025-06-13 · S · [How we built our multi-agent research system](../sources/anthropic/2025-06-13-how-we-built-our-multi-agent-research-system.txt) · Anthropic Engineering
 - 2025-06-12 · A · [The Hidden Metric That Determines AI Product Success](../sources/langchain/2025-06-12-the-hidden-metric-that-determines-ai-product-success.txt) · LangChain
 - 2025-06-11 · A · [Benchmarking Multi-Agent Architectures](../sources/langchain/2025-06-11-benchmarking-multi-agent-architectures.txt) · LangChain
-- 2025-06-09 · B · [How to invest in AI w/ MCPS and Data Analytics](../sources/jxnl/2025-06-09-how-to-invest-in-ai-w-mcps-and-data-analytics.txt) · Jason Liu
 - 2025-05-29 · A · [Q: How do I debug multi-turn conversation traces?](../sources/hamel/2025-05-29-q-how-do-i-debug-multi-turn-conversation-traces.txt) · Hamel Husain
+- 2025-05-29 · A · [Systematically Improving RAG with Raindrop and Oleve](../sources/jxnl/2025-05-29-systematically-improving-rag-with-raindrop-and-oleve.txt) · Jason Liu
 - 2025-05-22 · C · [Why do I need LangGraph Platform for agent deployment?](../sources/langchain/2025-05-22-why-do-i-need-langgraph-platform-for-agent-deployment.txt) · LangChain
 - 2025-05-19 · C · [How Webtoon Entertainment built agentic workflows with LangGraph to scale story understanding](../sources/langchain/2025-05-19-how-webtoon-entertainment-built-agentic-workflows-with-langgraph-to-sc.txt) · LangChain
 - 2025-05-04 · B · [Building News Agents for Daily News Recaps with MCP, Q, and tmux](../sources/eugeneyan/2025-05-04-building-news-agents-for-daily-news-recaps-with-mcp-q-and-tmux.txt) · Eugene Yan

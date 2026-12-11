@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-155 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+154 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -83,7 +83,6 @@
 - 2025-09-09 · A · [Context Engineering - Short-Term Memory Management with Sessions](../sources/openai-cookbook/2025-09-09-context-engineering-short-term-memory-management-with-sessions.txt) · OpenAI Cookbook
 - 2025-09-04 · A · [Building LangGraph: Designing an Agent Runtime from first principles](../sources/langchain/2025-09-04-building-langgraph-designing-an-agent-runtime-from-first-principles.txt) · LangChain
 - 2025-08-29 · A · [Slash Commands vs Subagents: How to Keep AI Tools Focused](../sources/jxnl/2025-08-29-slash-commands-vs-subagents-how-to-keep-ai-tools-focused.txt) · Jason Liu
-- 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-07-18 · S · [Context Engineering for AI Agents: Lessons from Building Manus](../sources/manus/2025-07-18-context-engineering-for-ai-agents-lessons-from-building-manus.txt) · Manus
 - 2025-07-16 · A · [Open Deep Research](../sources/langchain/2025-07-16-open-deep-research.txt) · LangChain
 - 2025-07-16 · B · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain

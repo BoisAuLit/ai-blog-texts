@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-294 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+295 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -190,6 +190,7 @@
 - 2025-08-30 · B · [Two Experiments We Need to Run on AI Agent Compaction](../sources/jxnl/2025-08-30-two-experiments-we-need-to-run-on-ai-agent-compaction.txt) · Jason Liu
 - 2025-08-29 · B · [Automating Code Quality and Security Fixes with Codex CLI on GitLab](../sources/openai-cookbook/2025-08-29-automating-code-quality-and-security-fixes-with-codex-cli-on-gitlab.txt) · OpenAI Cookbook
 - 2025-08-16 · B · [Q: How should I version and manage prompts?](../sources/hamel/2025-08-16-q-how-should-i-version-and-manage-prompts.txt) · Hamel Husain
+- 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-07-28 · C · [Why agent infrastructure matters](../sources/langchain/2025-07-28-why-agent-infrastructure-matters.txt) · LangChain
 - 2025-07-27 · A · [Q: How do I evaluate complex multi-step workflows?](../sources/hamel/2025-07-27-q-how-do-i-evaluate-complex-multi-step-workflows.txt) · Hamel Husain
 - 2025-07-27 · B · [Q: How do I evaluate sessions with human handoffs?](../sources/hamel/2025-07-27-q-how-do-i-evaluate-sessions-with-human-handoffs.txt) · Hamel Husain

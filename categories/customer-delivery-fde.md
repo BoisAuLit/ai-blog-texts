@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-120 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+119 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -63,9 +63,8 @@
 - 2025-07-10 · B · [How to Build an Agent](../sources/langchain/2025-07-10-how-to-build-an-agent.txt) · LangChain
 - 2025-06-26 · B · [Desktop Extensions: One-click MCP server installation for Claude Desktop](../sources/anthropic/2025-06-26-desktop-extensions-one-click-mcp-server-installation-for-claude-deskto.txt) · Anthropic Engineering
 - 2025-06-12 · A · [The Hidden Metric That Determines AI Product Success](../sources/langchain/2025-06-12-the-hidden-metric-that-determines-ai-product-success.txt) · LangChain
-- 2025-06-12 · C · [Lovable, Monetization, and the Vibe Coder Economy](../sources/jxnl/2025-06-12-lovable-monetization-and-the-vibe-coder-economy.txt) · Jason Liu
 - 2025-06-09 · B · [How to invest in AI w/ MCPS and Data Analytics](../sources/jxnl/2025-06-09-how-to-invest-in-ai-w-mcps-and-data-analytics.txt) · Jason Liu
-- 2025-05-20 · C · [Pricing AI Agents, Headcount, and the Economic Reality](../sources/jxnl/2025-05-20-pricing-ai-agents-headcount-and-the-economic-reality.txt) · Jason Liu
+- 2025-05-20 · B · [Pricing AI Agents, Headcount, and the Economic Reality](../sources/jxnl/2025-05-20-pricing-ai-agents-headcount-and-the-economic-reality.txt) · Jason Liu
 - 2025-03-30 · B · [Frequently Asked Questions about My Writing Process](../sources/eugeneyan/2025-03-30-frequently-asked-questions-about-my-writing-process.txt) · Eugene Yan
 - 2025-03-24 · S · [A Field Guide to Rapidly Improving AI Products](../sources/hamel/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.txt) · Hamel Husain
 - 2025-03-05 · A · [Hard Truths From the AI Trenches](../sources/jxnl/2025-03-05-hard-truths-from-the-ai-trenches.txt) · Jason Liu
