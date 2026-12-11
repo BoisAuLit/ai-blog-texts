@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-102 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+103 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -74,11 +74,12 @@
 - 2024-01-22 · C · [Indie Consulting](../sources/jxnl/2024-01-22-indie-consulting.txt) · Jason Liu
 - 2023-10-23 · B · [Beyond Text: Making GenAI Applications Accessible to All](../sources/langchain/2023-10-23-beyond-text-making-genai-applications-accessible-to-all.txt) · LangChain
 - 2023-08-13 · B · [How to Match LLM Patterns to Problems](../sources/eugeneyan/2023-08-13-how-to-match-llm-patterns-to-problems.txt) · Eugene Yan
-- 2023-01-22 · A · [Mechanisms for Effective Machine Learning Projects](../sources/eugeneyan/2023-01-22-mechanisms-for-effective-machine-learning-projects.txt) · Eugene Yan
-- 2023-01-08 · C · [What To Do If Dependency Teams Can’t Help](../sources/eugeneyan/2023-01-08-what-to-do-if-dependency-teams-can-t-help.txt) · Eugene Yan
-- 2022-05-22 · C · [What I Wish I Knew About Onboarding Effectively](../sources/eugeneyan/2022-05-22-what-i-wish-i-knew-about-onboarding-effectively.txt) · Eugene Yan
-- 2022-03-20 · C · [Traversing High-Level Intent and Low-Level Requirements](../sources/eugeneyan/2022-03-20-traversing-high-level-intent-and-low-level-requirements.txt) · Eugene Yan
-- 2022-03-06 · A · [Data Science Project Quick-Start](../sources/eugeneyan/2022-03-06-data-science-project-quick-start.txt) · Eugene Yan
+- 2023-01-22 · B · [Mechanisms for Effective Machine Learning Projects](../sources/eugeneyan/2023-01-22-mechanisms-for-effective-machine-learning-projects.txt) · Eugene Yan
+- 2022-05-22 · B · [What I Wish I Knew About Onboarding Effectively](../sources/eugeneyan/2022-05-22-what-i-wish-i-knew-about-onboarding-effectively.txt) · Eugene Yan
+- 2022-03-20 · B · [Traversing High-Level Intent and Low-Level Requirements](../sources/eugeneyan/2022-03-20-traversing-high-level-intent-and-low-level-requirements.txt) · Eugene Yan
+- 2022-03-06 · B · [Data Science Project Quick-Start](../sources/eugeneyan/2022-03-06-data-science-project-quick-start.txt) · Eugene Yan
+- 2022-02-18 · C · [Mailbag: How to Define a Data Team's Vision and Roadmap](../sources/eugeneyan/2022-02-18-mailbag-how-to-define-a-data-team-s-vision-and-roadmap.txt) · Eugene Yan
+- 2021-09-19 · B · [The First Rule of Machine Learning: Start without Machine Learning](../sources/eugeneyan/2021-09-19-the-first-rule-of-machine-learning-start-without-machine-learning.txt) · Eugene Yan
 - 2021-07-04 · A · [Influencing without Authority for Data Scientists](../sources/eugeneyan/2021-07-04-influencing-without-authority-for-data-scientists.txt) · Eugene Yan
 - 2021-05-02 · A · [The Metagame of Applying Machine Learning](../sources/eugeneyan/2021-05-02-the-metagame-of-applying-machine-learning.txt) · Eugene Yan
 - 2021-03-21 · A · [Choosing Problems in Data Science and Machine Learning](../sources/eugeneyan/2021-03-21-choosing-problems-in-data-science-and-machine-learning.txt) · Eugene Yan

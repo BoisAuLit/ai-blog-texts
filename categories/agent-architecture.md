@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-360 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+361 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -324,10 +324,11 @@
 - 2023-06-05 · B · [GPTeam: A multi-agent simulation](../sources/langchain/2023-06-05-gpteam-a-multi-agent-simulation.txt) · LangChain
 - 2023-05-03 · B · [Structured Tools](../sources/langchain/2023-05-03-structured-tools.txt) · LangChain
 - 2023-04-28 · C · [Unleashing the power of AI Collaboration with Parallelized LLM Agent Actor Trees](../sources/langchain/2023-04-28-unleashing-the-power-of-ai-collaboration-with-parallelized-llm-agent-a.txt) · LangChain
-- 2023-04-23 · A · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
-- 2023-04-09 · A · [Experimenting with LLMs to Research, Reflect, and Plan](../sources/eugeneyan/2023-04-09-experimenting-with-llms-to-research-reflect-and-plan.txt) · Eugene Yan
+- 2023-04-23 · B · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
 - 2023-04-03 · C · [Custom Agents](../sources/langchain/2023-04-03-custom-agents.txt) · LangChain
 - 2023-03-15 · A · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
+- 2023-02-26 · A · [Content Moderation & Fraud Detection - Patterns in Industry](../sources/eugeneyan/2023-02-26-content-moderation-fraud-detection-patterns-in-industry.txt) · Eugene Yan
+- 2022-08-14 · B · [Simplicity is An Advantage but Sadly Complexity Sells Better](../sources/eugeneyan/2022-08-14-simplicity-is-an-advantage-but-sadly-complexity-sells-better.txt) · Eugene Yan
 - undated · B · [Automating Dispute Management with Agents SDK and Stripe API](../sources/openai-cookbook/undated-automating-dispute-management-with-agents-sdk-and-stripe-api.txt) · OpenAI Cookbook
 - undated · B · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
 - undated · B · [Build, deploy, and optimize agentic workflows with AgentKit](../sources/openai-cookbook/undated-build-deploy-and-optimize-agentic-workflows-with-agentkit.txt) · OpenAI Cookbook

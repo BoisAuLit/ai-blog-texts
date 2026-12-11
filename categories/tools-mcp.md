@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-199 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+198 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -123,7 +123,6 @@
 - 2023-05-22 · B · [Going Beyond Chatbots: How to Make GPT-4 Output Structured Data Using LangChain](../sources/langchain/2023-05-22-going-beyond-chatbots-how-to-make-gpt-4-output-structured-data-using-l.txt) · LangChain
 - 2023-05-03 · B · [Structured Tools](../sources/langchain/2023-05-03-structured-tools.txt) · LangChain
 - 2023-04-24 · C · [Gradio & LLM Agents](../sources/langchain/2023-04-24-gradio-llm-agents.txt) · LangChain
-- 2023-04-09 · A · [Experimenting with LLMs to Research, Reflect, and Plan](../sources/eugeneyan/2023-04-09-experimenting-with-llms-to-research-reflect-and-plan.txt) · Eugene Yan
 - 2023-03-16 · C · [LangChain + Zapier Natural Language Actions (NLA)](../sources/langchain/2023-03-16-langchain-zapier-natural-language-actions-nla.txt) · LangChain
 - 2023-03-15 · A · [Prompt Engineering](../sources/lilianweng/2023-03-15-prompt-engineering.txt) · Lilian Weng
 - 2023-03-13 · B · [LLMs and SQL](../sources/langchain/2023-03-13-llms-and-sql.txt) · LangChain

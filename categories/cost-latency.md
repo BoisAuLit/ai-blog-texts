@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-159 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+158 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -127,12 +127,11 @@
 - 2023-07-26 · B · [Zep x LangChain: Diagnosing and Fixing Slow Chatbots](../sources/langchain/2023-07-26-zep-x-langchain-diagnosing-and-fixing-slow-chatbots.txt) · LangChain
 - 2023-07-13 · B · [Analyzing User Interactions with LLMs to Improve our Documentation](../sources/langchain/2023-07-13-analyzing-user-interactions-with-llms-to-improve-our-documentation.txt) · LangChain
 - 2023-04-30 · B · [Interacting with LLMs with Minimal Chat](../sources/eugeneyan/2023-04-30-interacting-with-llms-with-minimal-chat.txt) · Eugene Yan
-- 2023-04-23 · A · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
 - 2023-02-26 · A · [Content Moderation & Fraud Detection - Patterns in Industry](../sources/eugeneyan/2023-02-26-content-moderation-fraud-detection-patterns-in-industry.txt) · Eugene Yan
 - 2023-02-15 · C · [Streaming Support in LangChain](../sources/langchain/2023-02-15-streaming-support-in-langchain.txt) · LangChain
 - 2023-01-27 · A · [The Transformer Family Version 2.0](../sources/lilianweng/2023-01-27-the-transformer-family-version-2-0.txt) · Lilian Weng
 - 2023-01-10 · A · [Large Transformer Model Inference Optimization](../sources/lilianweng/2023-01-10-large-transformer-model-inference-optimization.txt) · Lilian Weng
-- 2022-06-12 · C · [Design Patterns in Machine Learning Code and Systems](../sources/eugeneyan/2022-06-12-design-patterns-in-machine-learning-code-and-systems.txt) · Eugene Yan
+- 2022-06-12 · B · [Design Patterns in Machine Learning Code and Systems](../sources/eugeneyan/2022-06-12-design-patterns-in-machine-learning-code-and-systems.txt) · Eugene Yan
 - 2021-06-27 · A · [System Design for Recommendations and Search](../sources/eugeneyan/2021-06-27-system-design-for-recommendations-and-search.txt) · Eugene Yan
 - 2021-01-10 · C · [Real-time Machine Learning For Recommendations](../sources/eugeneyan/2021-01-10-real-time-machine-learning-for-recommendations.txt) · Eugene Yan
 - 2020-06-28 · C · [My Notes From Spark+AI Summit 2020 (Application-Agnostic Talks)](../sources/eugeneyan/2020-06-28-my-notes-from-spark-ai-summit-2020-application-agnostic-talks.txt) · Eugene Yan

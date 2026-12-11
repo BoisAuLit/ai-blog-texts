@@ -1,6 +1,6 @@
 # Other（其他）
 
-435 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+436 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
@@ -291,6 +291,7 @@
 - 2023-04-16 · C · [Raspberry-LLM - Making My Raspberry Pico a Little Smarter](../sources/eugeneyan/2023-04-16-raspberry-llm-making-my-raspberry-pico-a-little-smarter.txt) · Eugene Yan
 - 2023-04-11 · C · [Announcing LangChainJS Support for Multiple JS Environments](../sources/langchain/2023-04-11-announcing-langchainjs-support-for-multiple-js-environments.txt) · LangChain
 - 2023-04-08 · C · [LangChain x Supabase](../sources/langchain/2023-04-08-langchain-x-supabase.txt) · LangChain
+- 2023-03-19 · C · [LLM-powered Biographies](../sources/eugeneyan/2023-03-19-llm-powered-biographies.txt) · Eugene Yan
 - 2023-03-08 · C · [Origin Web Browser](../sources/langchain/2023-03-08-origin-web-browser.txt) · LangChain
 - 2023-03-08 · C · [Prompt Selectors](../sources/langchain/2023-03-08-prompt-selectors.txt) · LangChain
 - 2023-03-06 · C · [Chat Models](../sources/langchain/2023-03-06-chat-models.txt) · LangChain
@@ -305,20 +306,20 @@
 - 2023-01-24 · C · [LangChainHub](../sources/langchain/2023-01-24-langchainhub.txt) · LangChain
 - 2023-01-16 · C · [Why Should ML Engineers Learn Kubernetes?](../sources/hamel/2023-01-16-why-should-ml-engineers-learn-kubernetes.txt) · Hamel Husain
 - 2023-01-15 · C · [Goodbye Roam Research, Hello Obsidian](../sources/eugeneyan/2023-01-15-goodbye-roam-research-hello-obsidian.txt) · Eugene Yan
+- 2023-01-08 · C · [What To Do If Dependency Teams Can’t Help](../sources/eugeneyan/2023-01-08-what-to-do-if-dependency-teams-can-t-help.txt) · Eugene Yan
 - 2022-12-24 · C · [2022 in Review & 2023 Goals](../sources/eugeneyan/2022-12-24-2022-in-review-2023-goals.txt) · Eugene Yan
+- 2022-12-11 · C · [Autoencoders and Diffusers: A Brief Comparison](../sources/eugeneyan/2022-12-11-autoencoders-and-diffusers-a-brief-comparison.txt) · Eugene Yan
+- 2022-11-27 · C · [Text-to-Image: Diffusion, Text Conditioning, Guidance, Latent Space](../sources/eugeneyan/2022-11-27-text-to-image-diffusion-text-conditioning-guidance-latent-space.txt) · Eugene Yan
 - 2022-10-02 · C · [RecSys 2022: Recap, Favorite Papers, and Lessons](../sources/eugeneyan/2022-10-02-recsys-2022-recap-favorite-papers-and-lessons.txt) · Eugene Yan
-- 2022-09-04 · C · [Writing Robust Tests for Data & Machine Learning Pipelines](../sources/eugeneyan/2022-09-04-writing-robust-tests-for-data-machine-learning-pipelines.txt) · Eugene Yan
-- 2022-08-14 · C · [Simplicity is An Advantage but Sadly Complexity Sells Better](../sources/eugeneyan/2022-08-14-simplicity-is-an-advantage-but-sadly-complexity-sells-better.txt) · Eugene Yan
 - 2022-07-31 · C · [Uncommon Uses of Python in Commonly Used Libraries](../sources/eugeneyan/2022-07-31-uncommon-uses-of-python-in-commonly-used-libraries.txt) · Eugene Yan
 - 2022-06-26 · C · [Why You Should Write Weekly 15-5s](../sources/eugeneyan/2022-06-26-why-you-should-write-weekly-15-5s.txt) · Eugene Yan
-- 2022-05-08 · C · [Bandits for Recommender Systems](../sources/eugeneyan/2022-05-08-bandits-for-recommender-systems.txt) · Eugene Yan
-- 2022-02-18 · C · [Mailbag: How to Define a Data Team's Vision and Roadmap](../sources/eugeneyan/2022-02-18-mailbag-how-to-define-a-data-team-s-vision-and-roadmap.txt) · Eugene Yan
-- 2022-02-13 · C · [Red Flags to Look Out for When Joining a Data Team](../sources/eugeneyan/2022-02-13-red-flags-to-look-out-for-when-joining-a-data-team.txt) · Eugene Yan
+- 2022-02-13 · B · [Red Flags to Look Out for When Joining a Data Team](../sources/eugeneyan/2022-02-13-red-flags-to-look-out-for-when-joining-a-data-team.txt) · Eugene Yan
 - 2022-01-19 · C · [How to Keep Learning about Machine Learning](../sources/eugeneyan/2022-01-19-how-to-keep-learning-about-machine-learning.txt) · Eugene Yan
 - 2021-11-28 · C · [2021 Year in Review](../sources/eugeneyan/2021-11-28-2021-year-in-review.txt) · Eugene Yan
 - 2021-11-25 · C · [Informal Mentors Grew into ApplyingML.com!](../sources/eugeneyan/2021-11-25-informal-mentors-grew-into-applyingml-com.txt) · Eugene Yan
 - 2021-11-07 · C · [5 Lessons I Learned from Writing Online (Guest post by Susan Shu)](../sources/eugeneyan/2021-11-07-5-lessons-i-learned-from-writing-online-guest-post-by-susan-shu.txt) · Eugene Yan
 - 2021-10-17 · C · [What I Learned from Writing Online - For Fellow Non-Writers](../sources/eugeneyan/2021-10-17-what-i-learned-from-writing-online-for-fellow-non-writers.txt) · Eugene Yan
+- 2021-10-03 · C · [RecSys 2021 - Papers and Talks to Chew on](../sources/eugeneyan/2021-10-03-recsys-2021-papers-and-talks-to-chew-on.txt) · Eugene Yan
 - 2021-04-18 · C · [My Impostor Syndrome Stories (Guest Post by Susan Shu)](../sources/eugeneyan/2021-04-18-my-impostor-syndrome-stories-guest-post-by-susan-shu.txt) · Eugene Yan
 - 2021-04-11 · C · [How to Live with Chronic Imposter Syndrome](../sources/eugeneyan/2021-04-11-how-to-live-with-chronic-imposter-syndrome.txt) · Eugene Yan
 - 2021-04-04 · C · [Planning Your Career: Values and Superpowers](../sources/eugeneyan/2021-04-04-planning-your-career-values-and-superpowers.txt) · Eugene Yan

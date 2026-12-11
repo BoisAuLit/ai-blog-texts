@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-473 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+475 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
@@ -394,17 +394,19 @@
 - 2023-07-18 · B · [Announcing LangSmith, a unified platform for debugging, testing, evaluating, and monitoring your LLM applications](../sources/langchain/2023-07-18-announcing-langsmith-a-unified-platform-for-debugging-testing-evaluati.txt) · LangChain
 - 2023-06-23 · A · [LLM Powered Autonomous Agents](../sources/lilianweng/2023-06-23-llm-powered-autonomous-agents.txt) · Lilian Weng
 - 2023-05-16 · C · [Auto-Evaluation of Anthropic 100k Context Window](../sources/langchain/2023-05-16-auto-evaluation-of-anthropic-100k-context-window.txt) · LangChain
-- 2023-04-23 · A · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
+- 2023-04-23 · B · [More Design Patterns For Machine Learning Systems](../sources/eugeneyan/2023-04-23-more-design-patterns-for-machine-learning-systems.txt) · Eugene Yan
 - 2023-04-16 · B · [Auto-Eval of Question-Answering Tasks](../sources/langchain/2023-04-16-auto-eval-of-question-answering-tasks.txt) · LangChain
 - 2023-03-12 · A · [How to Write Data Labeling/Annotation Guidelines](../sources/eugeneyan/2023-03-12-how-to-write-data-labeling-annotation-guidelines.txt) · Eugene Yan
 - 2023-03-02 · B · [Using the ChatGPT API to evaluate the ChatGPT API](../sources/langchain/2023-03-02-using-the-chatgpt-api-to-evaluate-the-chatgpt-api.txt) · LangChain
 - 2023-02-26 · A · [Content Moderation & Fraud Detection - Patterns in Industry](../sources/eugeneyan/2023-02-26-content-moderation-fraud-detection-patterns-in-industry.txt) · Eugene Yan
-- 2023-01-22 · A · [Mechanisms for Effective Machine Learning Projects](../sources/eugeneyan/2023-01-22-mechanisms-for-effective-machine-learning-projects.txt) · Eugene Yan
-- 2022-04-17 · C · [How to Measure and Mitigate Position Bias](../sources/eugeneyan/2022-04-17-how-to-measure-and-mitigate-position-bias.txt) · Eugene Yan
+- 2023-01-22 · B · [Mechanisms for Effective Machine Learning Projects](../sources/eugeneyan/2023-01-22-mechanisms-for-effective-machine-learning-projects.txt) · Eugene Yan
+- 2022-09-04 · B · [Writing Robust Tests for Data & Machine Learning Pipelines](../sources/eugeneyan/2022-09-04-writing-robust-tests-for-data-machine-learning-pipelines.txt) · Eugene Yan
+- 2022-05-08 · B · [Bandits for Recommender Systems](../sources/eugeneyan/2022-05-08-bandits-for-recommender-systems.txt) · Eugene Yan
+- 2022-04-17 · B · [How to Measure and Mitigate Position Bias](../sources/eugeneyan/2022-04-17-how-to-measure-and-mitigate-position-bias.txt) · Eugene Yan
 - 2022-04-15 · B · [Learning with not Enough Data Part 3: Data Generation](../sources/lilianweng/2022-04-15-learning-with-not-enough-data-part-3-data-generation.txt) · Lilian Weng
-- 2022-04-10 · C · [Counterfactual Evaluation for Recommendation Systems](../sources/eugeneyan/2022-04-10-counterfactual-evaluation-for-recommendation-systems.txt) · Eugene Yan
-- 2022-03-06 · A · [Data Science Project Quick-Start](../sources/eugeneyan/2022-03-06-data-science-project-quick-start.txt) · Eugene Yan
-- 2021-09-19 · A · [The First Rule of Machine Learning: Start without Machine Learning](../sources/eugeneyan/2021-09-19-the-first-rule-of-machine-learning-start-without-machine-learning.txt) · Eugene Yan
+- 2022-04-10 · B · [Counterfactual Evaluation for Recommendation Systems](../sources/eugeneyan/2022-04-10-counterfactual-evaluation-for-recommendation-systems.txt) · Eugene Yan
+- 2022-03-06 · B · [Data Science Project Quick-Start](../sources/eugeneyan/2022-03-06-data-science-project-quick-start.txt) · Eugene Yan
+- 2021-09-19 · B · [The First Rule of Machine Learning: Start without Machine Learning](../sources/eugeneyan/2021-09-19-the-first-rule-of-machine-learning-start-without-machine-learning.txt) · Eugene Yan
 - 2021-09-05 · C · [Reinforcement Learning for Recommendations and Search](../sources/eugeneyan/2021-09-05-reinforcement-learning-for-recommendations-and-search.txt) · Eugene Yan
 - 2021-08-01 · A · [Bootstrapping Labels via ___ Supervision & Human-In-The-Loop](../sources/eugeneyan/2021-08-01-bootstrapping-labels-via-supervision-human-in-the-loop.txt) · Eugene Yan
 - 2021-07-20 · B · [Mailbag: How to Bootstrap Labels for Relevant Docs in Search](../sources/eugeneyan/2021-07-20-mailbag-how-to-bootstrap-labels-for-relevant-docs-in-search.txt) · Eugene Yan
