@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-264 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+265 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -143,8 +143,9 @@
 - 2025-09-11 · A · [Domain Experts: The Lever for Vertical AI](../sources/jxnl/2025-09-11-domain-experts-the-lever-for-vertical-ai.txt) · Jason Liu
 - 2025-09-11 · A · [Rethinking RAG Architecture for the Age of Agents](../sources/jxnl/2025-09-11-rethinking-rag-architecture-for-the-age-of-agents.txt) · Jason Liu
 - 2025-09-11 · A · [Text Chunking Strategies for RAG Applications](../sources/jxnl/2025-09-11-text-chunking-strategies-for-rag-applications.txt) · Jason Liu
-- 2025-09-11 · A · [TurboPuffer: Object Storage-First Vector Database Architecture](../sources/jxnl/2025-09-11-turbopuffer-object-storage-first-vector-database-architecture.txt) · Jason Liu
+- 2025-09-11 · B · [TurboPuffer: Object Storage-First Vector Database Architecture](../sources/jxnl/2025-09-11-turbopuffer-object-storage-first-vector-database-architecture.txt) · Jason Liu
 - 2025-09-11 · A · [Why Cognition does not use multi-agent systems](../sources/jxnl/2025-09-11-why-cognition-does-not-use-multi-agent-systems.txt) · Jason Liu
+- 2025-09-11 · B · [Why Google Search Sucks for AI (Will Bryk, Exa)](../sources/jxnl/2025-09-11-why-google-search-sucks-for-ai-will-bryk-exa.txt) · Jason Liu
 - 2025-09-11 · A · [Why I Stopped Using RAG for Coding Agents (And You Should Too)](../sources/jxnl/2025-09-11-why-i-stopped-using-rag-for-coding-agents-and-you-should-too.txt) · Jason Liu
 - 2025-09-11 · B · [Why Most Document Parsing Sucks (Adit, Reducto)](../sources/jxnl/2025-09-11-why-most-document-parsing-sucks-adit-reducto.txt) · Jason Liu
 - 2025-09-09 · A · [Context Engineering - Short-Term Memory Management with Sessions](../sources/openai-cookbook/2025-09-09-context-engineering-short-term-memory-management-with-sessions.txt) · OpenAI Cookbook
@@ -152,7 +153,7 @@
 - 2025-09-04 · A · [Context Engineering: Rapid Agent Prototyping](../sources/jxnl/2025-09-04-context-engineering-rapid-agent-prototyping.txt) · Jason Liu
 - 2025-08-30 · B · [Two Experiments We Need to Run on AI Agent Compaction](../sources/jxnl/2025-08-30-two-experiments-we-need-to-run-on-ai-agent-compaction.txt) · Jason Liu
 - 2025-08-29 · A · [Slash Commands vs Subagents: How to Keep AI Tools Focused](../sources/jxnl/2025-08-29-slash-commands-vs-subagents-how-to-keep-ai-tools-focused.txt) · Jason Liu
-- 2025-08-28 · A · [Context Engineering Series: Building Better Agentic RAG Systems](../sources/jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
+- 2025-08-28 · B · [Context Engineering Series: Building Better Agentic RAG Systems](../sources/jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
 - 2025-08-27 · A · [Beyond Chunks: Why Context Engineering is the Future of RAG](../sources/jxnl/2025-08-27-beyond-chunks-why-context-engineering-is-the-future-of-rag.txt) · Jason Liu
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-08-07 · B · [GPT-5 Prompt Migration and Improvement Using the New Optimizer](../sources/openai-cookbook/2025-08-07-gpt-5-prompt-migration-and-improvement-using-the-new-optimizer.txt) · OpenAI Cookbook

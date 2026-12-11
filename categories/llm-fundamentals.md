@@ -1,13 +1,12 @@
 # LLM Fundamentals（LLM 基础）
 
-98 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+97 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
 - 2026-08-14 · B · [Debugging Inference Latency](../sources/hamel/2026-08-14-debugging-inference-latency.txt) · Hamel Husain
 - 2026-06-24 · A · [Scaling Laws, Carefully](../sources/lilianweng/2026-06-24-scaling-laws-carefully.txt) · Lilian Weng
 - 2026-04-27 · B · [ChatGPT Enterprise Prompting Guide](../sources/openai-cookbook/2026-04-27-chatgpt-enterprise-prompting-guide.txt) · OpenAI Cookbook
 - 2025-09-14 · B · [Training an LLM-RecSys Hybrid for Steerable Recs with Semantic IDs](../sources/eugeneyan/2025-09-14-training-an-llm-recsys-hybrid-for-steerable-recs-with-semantic-ids.txt) · Eugene Yan
-- 2025-09-11 · A · [Encoder Stacking and Multi-Modal Retrieval (Daniel, Superlinked)](../sources/jxnl/2025-09-11-encoder-stacking-and-multi-modal-retrieval-daniel-superlinked.txt) · Jason Liu
 - 2025-09-03 · B · [Standard message content](../sources/langchain/2025-09-03-standard-message-content.txt) · LangChain
 - 2025-08-05 · B · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
 - 2025-07-14 · C · [Inferring](../sources/hamel/2025-07-14-inferring.txt) · Hamel Husain

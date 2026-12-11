@@ -1,6 +1,6 @@
 # Coding Agents（编码 Agent）
 
-122 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+120 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-25 · S · [Migrating our Messages API to Rust](../sources/anthropic/2026-11-25-migrating-our-messages-api-to-rust.txt) · Anthropic Engineering
@@ -88,11 +88,9 @@
 - 2025-09-11 · A · [How to turn Claude Code into a domain specific coding agent](../sources/langchain/2025-09-11-how-to-turn-claude-code-into-a-domain-specific-coding-agent.txt) · LangChain
 - 2025-09-11 · B · [Coding Agents Speaker Series: Lessons from Industry Leaders](../sources/jxnl/2025-09-11-coding-agents-speaker-series-lessons-from-industry-leaders.txt) · Jason Liu
 - 2025-09-11 · C · [Do Your Engineers Know How to Leverage AI?](../sources/jxnl/2025-09-11-do-your-engineers-know-how-to-leverage-ai.txt) · Jason Liu
-- 2025-09-11 · A · [Rethinking RAG Architecture for the Age of Agents](../sources/jxnl/2025-09-11-rethinking-rag-architecture-for-the-age-of-agents.txt) · Jason Liu
 - 2025-09-11 · A · [Why Cognition does not use multi-agent systems](../sources/jxnl/2025-09-11-why-cognition-does-not-use-multi-agent-systems.txt) · Jason Liu
 - 2025-09-11 · A · [Why Grep Beat Embeddings in Our SWE-Bench Agent (Lessons from Augment)](../sources/jxnl/2025-09-11-why-grep-beat-embeddings-in-our-swe-bench-agent-lessons-from-augment.txt) · Jason Liu
 - 2025-09-11 · A · [Why I Stopped Using RAG for Coding Agents (And You Should Too)](../sources/jxnl/2025-09-11-why-i-stopped-using-rag-for-coding-agents-and-you-should-too.txt) · Jason Liu
-- 2025-09-04 · A · [Context Engineering: Rapid Agent Prototyping](../sources/jxnl/2025-09-04-context-engineering-rapid-agent-prototyping.txt) · Jason Liu
 - 2025-08-29 · A · [Slash Commands vs Subagents: How to Keep AI Tools Focused](../sources/jxnl/2025-08-29-slash-commands-vs-subagents-how-to-keep-ai-tools-focused.txt) · Jason Liu
 - 2025-08-29 · B · [Automating Code Quality and Security Fixes with Codex CLI on GitLab](../sources/openai-cookbook/2025-08-29-automating-code-quality-and-security-fixes-with-codex-cli-on-gitlab.txt) · OpenAI Cookbook
 - 2025-08-06 · B · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../sources/langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain

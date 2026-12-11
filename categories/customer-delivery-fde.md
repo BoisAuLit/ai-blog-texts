@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-118 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+120 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -52,7 +52,9 @@
 - 2025-09-11 · A · [Data Organization and Query Routing for RAG Systems](../sources/jxnl/2025-09-11-data-organization-and-query-routing-for-rag-systems.txt) · Jason Liu
 - 2025-09-11 · A · [Domain Experts: The Lever for Vertical AI](../sources/jxnl/2025-09-11-domain-experts-the-lever-for-vertical-ai.txt) · Jason Liu
 - 2025-09-11 · A · [How Extend Achieves 95%+ Document Automation (Lessons from Eli Badgio)](../sources/jxnl/2025-09-11-how-extend-achieves-95-document-automation-lessons-from-eli-badgio.txt) · Jason Liu
+- 2025-09-11 · A · [How Zapier 4x'd Their AI Feedback Collection (Vitor)](../sources/jxnl/2025-09-11-how-zapier-4x-d-their-ai-feedback-collection-vitor.txt) · Jason Liu
 - 2025-09-11 · A · [Why Your AI Is Failing in Production (Ben & Sidhant)](../sources/jxnl/2025-09-11-why-your-ai-is-failing-in-production-ben-sidhant.txt) · Jason Liu
+- 2025-09-04 · A · [Context Engineering: Agent Frameworks and Form Factors](../sources/jxnl/2025-09-04-context-engineering-agent-frameworks-and-form-factors.txt) · Jason Liu
 - 2025-08-16 · A · [Q: How do I make the case for investing in evaluations to my team?](../sources/hamel/2025-08-16-q-how-do-i-make-the-case-for-investing-in-evaluations-to-my-team.txt) · Hamel Husain
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-07-27 · B · [Q: How do I evaluate sessions with human handoffs?](../sources/hamel/2025-07-27-q-how-do-i-evaluate-sessions-with-human-handoffs.txt) · Hamel Husain

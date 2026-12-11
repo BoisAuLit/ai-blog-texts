@@ -1,6 +1,6 @@
 # Agent Architecture（Agent 架构）
 
-358 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+357 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
@@ -212,7 +212,6 @@
 - 2025-09-11 · B · [Coding Agents Speaker Series: Lessons from Industry Leaders](../sources/jxnl/2025-09-11-coding-agents-speaker-series-lessons-from-industry-leaders.txt) · Jason Liu
 - 2025-09-11 · A · [How Extend Achieves 95%+ Document Automation (Lessons from Eli Badgio)](../sources/jxnl/2025-09-11-how-extend-achieves-95-document-automation-lessons-from-eli-badgio.txt) · Jason Liu
 - 2025-09-11 · B · [How OpenBB Ditched APIs and Put RAG in the Browser (Michael Struwig)](../sources/jxnl/2025-09-11-how-openbb-ditched-apis-and-put-rag-in-the-browser-michael-struwig.txt) · Jason Liu
-- 2025-09-11 · A · [How Zapier 4x'd Their AI Feedback Collection (Vitor)](../sources/jxnl/2025-09-11-how-zapier-4x-d-their-ai-feedback-collection-vitor.txt) · Jason Liu
 - 2025-09-11 · A · [Rethinking RAG Architecture for the Age of Agents](../sources/jxnl/2025-09-11-rethinking-rag-architecture-for-the-age-of-agents.txt) · Jason Liu
 - 2025-09-11 · A · [Why Cognition does not use multi-agent systems](../sources/jxnl/2025-09-11-why-cognition-does-not-use-multi-agent-systems.txt) · Jason Liu
 - 2025-09-11 · A · [Why I Stopped Using RAG for Coding Agents (And You Should Too)](../sources/jxnl/2025-09-11-why-i-stopped-using-rag-for-coding-agents-and-you-should-too.txt) · Jason Liu
@@ -223,7 +222,7 @@
 - 2025-09-04 · A · [Context Engineering: Rapid Agent Prototyping](../sources/jxnl/2025-09-04-context-engineering-rapid-agent-prototyping.txt) · Jason Liu
 - 2025-09-02 · C · [LangChain & LangGraph 1.0 alpha releases](../sources/langchain/2025-09-02-langchain-langgraph-1-0-alpha-releases.txt) · LangChain
 - 2025-08-29 · A · [Slash Commands vs Subagents: How to Keep AI Tools Focused](../sources/jxnl/2025-08-29-slash-commands-vs-subagents-how-to-keep-ai-tools-focused.txt) · Jason Liu
-- 2025-08-28 · A · [Context Engineering Series: Building Better Agentic RAG Systems](../sources/jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
+- 2025-08-28 · B · [Context Engineering Series: Building Better Agentic RAG Systems](../sources/jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
 - 2025-08-27 · A · [Beyond Chunks: Why Context Engineering is the Future of RAG](../sources/jxnl/2025-08-27-beyond-chunks-why-context-engineering-is-the-future-of-rag.txt) · Jason Liu
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-08-06 · B · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../sources/langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain

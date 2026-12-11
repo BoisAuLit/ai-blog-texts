@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-195 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+192 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
@@ -73,13 +73,10 @@
 - 2025-09-11 · S · [Writing effective tools for agents — with agents](../sources/anthropic/2025-09-11-writing-effective-tools-for-agents-with-agents.txt) · Anthropic Engineering
 - 2025-09-11 · B · [How OpenBB Ditched APIs and Put RAG in the Browser (Michael Struwig)](../sources/jxnl/2025-09-11-how-openbb-ditched-apis-and-put-rag-in-the-browser-michael-struwig.txt) · Jason Liu
 - 2025-09-11 · A · [Lexical Search in RAG Applications](../sources/jxnl/2025-09-11-lexical-search-in-rag-applications.txt) · Jason Liu
-- 2025-09-11 · A · [Rethinking RAG Architecture for the Age of Agents](../sources/jxnl/2025-09-11-rethinking-rag-architecture-for-the-age-of-agents.txt) · Jason Liu
-- 2025-09-11 · B · [Why Google Search Sucks for AI (Will Bryk, Exa)](../sources/jxnl/2025-09-11-why-google-search-sucks-for-ai-will-bryk-exa.txt) · Jason Liu
 - 2025-09-11 · A · [Why Grep Beat Embeddings in Our SWE-Bench Agent (Lessons from Augment)](../sources/jxnl/2025-09-11-why-grep-beat-embeddings-in-our-swe-bench-agent-lessons-from-augment.txt) · Jason Liu
 - 2025-09-04 · A · [Context Engineering: Agent Frameworks and Form Factors](../sources/jxnl/2025-09-04-context-engineering-agent-frameworks-and-form-factors.txt) · Jason Liu
 - 2025-09-04 · A · [Context Engineering: Rapid Agent Prototyping](../sources/jxnl/2025-09-04-context-engineering-rapid-agent-prototyping.txt) · Jason Liu
 - 2025-09-03 · B · [Standard message content](../sources/langchain/2025-09-03-standard-message-content.txt) · LangChain
-- 2025-08-28 · A · [Context Engineering Series: Building Better Agentic RAG Systems](../sources/jxnl/2025-08-28-context-engineering-series-building-better-agentic-rag-systems.txt) · Jason Liu
 - 2025-08-27 · A · [Beyond Chunks: Why Context Engineering is the Future of RAG](../sources/jxnl/2025-08-27-beyond-chunks-why-context-engineering-is-the-future-of-rag.txt) · Jason Liu
 - 2025-08-11 · B · [Verifying gpt-oss implementations](../sources/openai-cookbook/2025-08-11-verifying-gpt-oss-implementations.txt) · OpenAI Cookbook
 - 2025-08-05 · B · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
