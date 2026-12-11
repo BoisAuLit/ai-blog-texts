@@ -1,6 +1,6 @@
 # LLM Fundamentals（LLM 基础）
 
-131 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+129 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-10-20 · S · [How To Use Decision Models for Evals](../sources/hamel/2026-10-20-how-to-use-decision-models-for-evals.txt) · Hamel Husain
 - 2026-10-09 · B · [How to build great out-of-the-box user experiences with Managed Deep Agents](../sources/langchain/2026-10-09-how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-a.txt) · LangChain
@@ -90,8 +90,6 @@
 - 2020-08-06 · C · [Neural Architecture Search](../sources/lilianweng/2020-08-06-neural-architecture-search.txt) · Lilian Weng
 - 2020-04-07 · C · [The Transformer Family](../sources/lilianweng/2020-04-07-the-transformer-family.txt) · Lilian Weng
 - 2020-01-29 · C · [Curriculum for Reinforcement Learning](../sources/lilianweng/2020-01-29-curriculum-for-reinforcement-learning.txt) · Lilian Weng
-- 2020-01-13 · C · [Beating the Baseline Recommender with Graph & NLP in Pytorch](../sources/eugeneyan/2020-01-13-beating-the-baseline-recommender-with-graph-nlp-in-pytorch.txt) · Eugene Yan
-- 2020-01-06 · C · [Building a Strong Baseline Recommender in PyTorch, on a Laptop](../sources/eugeneyan/2020-01-06-building-a-strong-baseline-recommender-in-pytorch-on-a-laptop.txt) · Eugene Yan
 - 2019-11-10 · C · [Self-Supervised Representation Learning](../sources/lilianweng/2019-11-10-self-supervised-representation-learning.txt) · Lilian Weng
 - 2019-09-05 · C · [Evolution Strategies](../sources/lilianweng/2019-09-05-evolution-strategies.txt) · Lilian Weng
 - 2019-06-23 · C · [Meta Reinforcement Learning](../sources/lilianweng/2019-06-23-meta-reinforcement-learning.txt) · Lilian Weng

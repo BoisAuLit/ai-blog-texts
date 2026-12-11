@@ -369,13 +369,13 @@
 - 2020-04-12 · C · [Commando, Soldier, Police and Your Career Choices](../sources/eugeneyan/2020-04-12-commando-soldier-police-and-your-career-choices.txt) · Eugene Yan
 - 2020-04-05 · C · [Stop Taking Regular Notes; Use a Zettelkasten Instead](../sources/eugeneyan/2020-04-05-stop-taking-regular-notes-use-a-zettelkasten-instead.txt) · Eugene Yan
 - 2020-03-28 · C · [Writing is Learning: How I Learned an Easier Way to Write](../sources/eugeneyan/2020-03-28-writing-is-learning-how-i-learned-an-easier-way-to-write.txt) · Eugene Yan
+- 2020-01-13 · C · [Beating the Baseline Recommender with Graph & NLP in Pytorch](../sources/eugeneyan/2020-01-13-beating-the-baseline-recommender-with-graph-nlp-in-pytorch.txt) · Eugene Yan
 - 2019-12-15 · C · [OMSCS CS6200 (Introduction to OS) Review and Tips](../sources/eugeneyan/2019-12-15-omscs-cs6200-introduction-to-os-review-and-tips.txt) · Eugene Yan
 - 2019-09-03 · C · [OMSCS CS6750 (Human Computer Interaction) Review and Tips](../sources/eugeneyan/2019-09-03-omscs-cs6750-human-computer-interaction-review-and-tips.txt) · Eugene Yan
 - 2019-08-25 · C · [Goodbye Wordpress, Hello Jekyll!](../sources/eugeneyan/2019-08-25-goodbye-wordpress-hello-jekyll.txt) · Eugene Yan
 - 2019-08-04 · C · [OMSCS CS6440 (Intro to Health Informatics) Review and Tips](../sources/eugeneyan/2019-08-04-omscs-cs6440-intro-to-health-informatics-review-and-tips.txt) · Eugene Yan
 - 2019-05-11 · C · [OMSCS CS7646 (Machine Learning for Trading) Review and Tips](../sources/eugeneyan/2019-05-11-omscs-cs7646-machine-learning-for-trading-review-and-tips.txt) · Eugene Yan
 - 2019-05-05 · C · [Domain Randomization for Sim2Real Transfer](../sources/lilianweng/2019-05-05-domain-randomization-for-sim2real-transfer.txt) · Lilian Weng
-- 2019-04-30 · C · [What does a Data Scientist really do?](../sources/eugeneyan/2019-04-30-what-does-a-data-scientist-really-do.txt) · Eugene Yan
 - 2019-01-26 · C · [Data Science and Agile (What Works, and What Doesn't)](../sources/eugeneyan/2019-01-26-data-science-and-agile-what-works-and-what-doesn-t.txt) · Eugene Yan
 - 2018-12-27 · C · [Object Detection Part 4: Fast Detection Models](../sources/lilianweng/2018-12-27-object-detection-part-4-fast-detection-models.txt) · Lilian Weng
 - 2018-12-20 · C · [OMSCS CS6601 (Artificial Intelligence) Review and Tips](../sources/eugeneyan/2018-12-20-omscs-cs6601-artificial-intelligence-review-and-tips.txt) · Eugene Yan
