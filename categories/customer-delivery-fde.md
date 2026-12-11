@@ -1,6 +1,6 @@
 # Customer Delivery / FDE（客户交付）
 
-119 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+120 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-06 · B · [The unreasonable effectiveness of ticketing systems for agents](../sources/langchain/2026-12-06-the-unreasonable-effectiveness-of-ticketing-systems-for-agents.txt) · LangChain
@@ -69,6 +69,7 @@
 - 2025-03-24 · S · [A Field Guide to Rapidly Improving AI Products](../sources/hamel/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.txt) · Hamel Husain
 - 2025-03-05 · A · [Hard Truths From the AI Trenches](../sources/jxnl/2025-03-05-hard-truths-from-the-ai-trenches.txt) · Jason Liu
 - 2025-01-20 · C · [How Minimal built a multi-agent customer support system with LangGraph & LangSmith](../sources/langchain/2025-01-20-how-minimal-built-a-multi-agent-customer-support-system-with-langgraph.txt) · LangChain
+- 2024-11-18 · A · [Decomposing RAG Systems to Identify Bottlenecks](../sources/jxnl/2024-11-18-decomposing-rag-systems-to-identify-bottlenecks.txt) · Jason Liu
 - 2024-10-31 · C · [How to Get Started in AI Consulting:](../sources/jxnl/2024-10-31-how-to-get-started-in-ai-consulting.txt) · Jason Liu
 - 2024-10-29 · S · [Using LLM-as-a-Judge For Evaluation: A Complete Guide](../sources/hamel/2024-10-29-using-llm-as-a-judge-for-evaluation-a-complete-guide.txt) · Hamel Husain
 - 2024-10-25 · C · [Running Effective AI Standups](../sources/jxnl/2024-10-25-running-effective-ai-standups.txt) · Jason Liu

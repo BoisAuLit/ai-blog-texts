@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-262 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+261 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -184,10 +184,9 @@
 - 2025-01-28 · A · [Exploring Prompt Optimization](../sources/langchain/2025-01-28-exploring-prompt-optimization.txt) · LangChain
 - 2025-01-12 · B · [Building AI Reading Club: Features & Behind the Scenes](../sources/eugeneyan/2025-01-12-building-ai-reading-club-features-behind-the-scenes.txt) · Eugene Yan
 - 2025-01-06 · B · [I Used AI Agents to Add 50+ Cross-Links to My Blog (And You Can Too)](../sources/jxnl/2025-01-06-i-used-ai-agents-to-add-50-cross-links-to-my-blog-and-you-can-too.txt) · Jason Liu
-- 2025-01-01 · C · [Prompt Template Resource System Specification](../sources/jxnl/2025-01-01-prompt-template-resource-system-specification.txt) · Jason Liu
+- 2025-01-01 · B · [Prompt Template Resource System Specification](../sources/jxnl/2025-01-01-prompt-template-resource-system-specification.txt) · Jason Liu
 - 2024-12-16 · C · [How AppFolio transformed property management workflows with Realm-X, built using LangGraph and LangSmith](../sources/langchain/2024-12-16-how-appfolio-transformed-property-management-workflows-with-realm-x-bu.txt) · LangChain
 - 2024-12-03 · C · [How Cleric’s AI SRE leveled up with continuous learning through LangSmith](../sources/langchain/2024-12-03-how-cleric-s-ai-sre-leveled-up-with-continuous-learning-through-langsm.txt) · LangChain
-- 2024-12-01 · A · [Systematically Improving RAG Applications Speaker Series](../sources/jxnl/2024-12-01-systematically-improving-rag-applications-speaker-series.txt) · Jason Liu
 - 2024-10-26 · B · [Communication is all you need](../sources/langchain/2024-10-26-communication-is-all-you-need.txt) · LangChain
 - 2024-10-19 · A · [Memory for agents](../sources/langchain/2024-10-19-memory-for-agents.txt) · LangChain
 - 2024-10-08 · B · [Launching Long-Term Memory Support in LangGraph](../sources/langchain/2024-10-08-launching-long-term-memory-support-in-langgraph.txt) · LangChain

@@ -223,14 +223,14 @@
 - 2025-03-25 · C · [How Lovable uses LangSmith to debug & monitor agents in production](../sources/langchain/2025-03-25-how-lovable-uses-langsmith-to-debug-monitor-agents-in-production.txt) · LangChain
 - 2025-03-24 · S · [A Field Guide to Rapidly Improving AI Products](../sources/hamel/2025-03-24-a-field-guide-to-rapidly-improving-ai-products.txt) · Hamel Husain
 - 2025-01-29 · B · [Introducing the LangGraph Functional API](../sources/langchain/2025-01-29-introducing-the-langgraph-functional-api.txt) · LangChain
-- 2025-01-24 · A · [Systematically Improving RAG Applications](../sources/jxnl/2025-01-24-systematically-improving-rag-applications.txt) · Jason Liu
+- 2025-01-24 · S · [Systematically Improving RAG Applications](../sources/jxnl/2025-01-24-systematically-improving-rag-applications.txt) · Jason Liu
 - 2025-01-22 · B · [Introducing Pytest and Vitest integrations for LangSmith Evaluations](../sources/langchain/2025-01-22-introducing-pytest-and-vitest-integrations-for-langsmith-evaluations.txt) · LangChain
 - 2025-01-13 · C · [Acxiom's use of LangSmith for enhanced audience segmentation](../sources/langchain/2025-01-13-acxiom-s-use-of-langsmith-for-enhanced-audience-segmentation.txt) · LangChain
 - 2024-12-19 · B · [Custom Authentication and Access Control for LangGraph Platform](../sources/langchain/2024-12-19-custom-authentication-and-access-control-for-langgraph-platform.txt) · LangChain
 - 2024-12-16 · C · [How AppFolio transformed property management workflows with Realm-X, built using LangGraph and LangSmith](../sources/langchain/2024-12-16-how-appfolio-transformed-property-management-workflows-with-realm-x-bu.txt) · LangChain
 - 2024-12-09 · C · [Introducing OpenTelemetry support for LangSmith](../sources/langchain/2024-12-09-introducing-opentelemetry-support-for-langsmith.txt) · LangChain
 - 2024-12-03 · C · [How Cleric’s AI SRE leveled up with continuous learning through LangSmith](../sources/langchain/2024-12-03-how-cleric-s-ai-sre-leveled-up-with-continuous-learning-through-langsm.txt) · LangChain
-- 2024-12-01 · A · [Systematically Improving RAG Applications Speaker Series](../sources/jxnl/2024-12-01-systematically-improving-rag-applications-speaker-series.txt) · Jason Liu
+- 2024-12-01 · B · [Systematically Improving RAG Applications Speaker Series](../sources/jxnl/2024-12-01-systematically-improving-rag-applications-speaker-series.txt) · Jason Liu
 - 2024-11-18 · A · [Decomposing RAG Systems to Identify Bottlenecks](../sources/jxnl/2024-11-18-decomposing-rag-systems-to-identify-bottlenecks.txt) · Jason Liu
 - 2024-11-07 · A · [SCIPE - Systematic Chain Improvement and Problem Evaluation](../sources/langchain/2024-11-07-scipe-systematic-chain-improvement-and-problem-evaluation.txt) · LangChain
 - 2024-11-03 · B · [39 Lessons on Building ML Systems, Scaling, Execution, and More](../sources/eugeneyan/2024-11-03-39-lessons-on-building-ml-systems-scaling-execution-and-more.txt) · Eugene Yan
