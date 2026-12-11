@@ -160,7 +160,7 @@
 - undated · B · [Building a Supply-Chain Copilot with OpenAI Agent SDK and Databricks MCP Servers](../sources/openai-cookbook/undated-building-a-supply-chain-copilot-with-openai-agent-sdk-and-databricks-m.txt) · OpenAI Cookbook
 - undated · A · [Building Governed AI Agents - A Practical Guide to Agentic Scaffolding](../sources/openai-cookbook/undated-building-governed-ai-agents-a-practical-guide-to-agentic-scaffolding.txt) · OpenAI Cookbook
 - undated · B · [Building with Realtime Mini](../sources/openai-cookbook/undated-building-with-realtime-mini.txt) · OpenAI Cookbook
-- undated · A · [Developing Hallucination Guardrails](../sources/openai-cookbook/undated-developing-hallucination-guardrails.txt) · OpenAI Cookbook
+- undated · B · [Developing Hallucination Guardrails](../sources/openai-cookbook/undated-developing-hallucination-guardrails.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Sharepoint (Return Docs)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-docs.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Sharepoint (Return Text)](../sources/openai-cookbook/undated-gpt-actions-library-sharepoint-return-text.txt) · OpenAI Cookbook
 - undated · B · [GPT Actions library - Snowflake Middleware](../sources/openai-cookbook/undated-gpt-actions-library-snowflake-middleware.txt) · OpenAI Cookbook

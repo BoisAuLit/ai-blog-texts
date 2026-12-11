@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-171 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+170 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-18 · B · [LangSmith for Coding Agents: Now track spend by outcome](../sources/langchain/2026-11-18-langsmith-for-coding-agents-now-track-spend-by-outcome.txt) · LangChain
@@ -141,7 +141,6 @@
 - undated · B · [Batch processing with the Batch API](../sources/openai-cookbook/undated-batch-processing-with-the-batch-api.txt) · OpenAI Cookbook
 - undated · A · [Better performance from reasoning models using the Responses API](../sources/openai-cookbook/undated-better-performance-from-reasoning-models-using-the-responses-api.txt) · OpenAI Cookbook
 - undated · B · [Context Summarization with Realtime API](../sources/openai-cookbook/undated-context-summarization-with-realtime-api.txt) · OpenAI Cookbook
-- undated · C · [Data Extraction and Transformation in ELT Workflows using GPT-4o as an OCR Alternative](../sources/openai-cookbook/undated-data-extraction-and-transformation-in-elt-workflows-using-gpt-4o-as-an.txt) · OpenAI Cookbook
 - undated · S · [Eval Driven System Design - From Prototype to Production](../sources/openai-cookbook/undated-eval-driven-system-design-from-prototype-to-production.txt) · OpenAI Cookbook
 - undated · A · [Exploring Model Graders for Reinforcement Fine-Tuning](../sources/openai-cookbook/undated-exploring-model-graders-for-reinforcement-fine-tuning.txt) · OpenAI Cookbook
 - undated · A · [Fine tuning for function calling](../sources/openai-cookbook/undated-fine-tuning-for-function-calling.txt) · OpenAI Cookbook
@@ -165,7 +164,7 @@
 - undated · B · [Optimizing Retrieval-Augmented Generation using GPT-4o Vision Modality](../sources/openai-cookbook/undated-optimizing-retrieval-augmented-generation-using-gpt-4o-vision-modality.txt) · OpenAI Cookbook
 - undated · B · [Parallel Agents with the OpenAI Agents SDK](../sources/openai-cookbook/undated-parallel-agents-with-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - undated · A · [Practical Guide for Model Selection for Real‑World Use Cases](../sources/openai-cookbook/undated-practical-guide-for-model-selection-for-real-world-use-cases.txt) · OpenAI Cookbook
-- undated · A · [Practical guide to data-intensive apps with the Realtime API](../sources/openai-cookbook/undated-practical-guide-to-data-intensive-apps-with-the-realtime-api.txt) · OpenAI Cookbook
+- undated · B · [Practical guide to data-intensive apps with the Realtime API](../sources/openai-cookbook/undated-practical-guide-to-data-intensive-apps-with-the-realtime-api.txt) · OpenAI Cookbook
 - undated · A · [Prompt Caching 101](../sources/openai-cookbook/undated-prompt-caching-101.txt) · OpenAI Cookbook
 - undated · A · [Prompt Caching 201](../sources/openai-cookbook/undated-prompt-caching-201.txt) · OpenAI Cookbook
 - undated · A · [Selecting a Model Based on Stripe Conversion – A Practical Eval for Startups](../sources/openai-cookbook/undated-selecting-a-model-based-on-stripe-conversion-a-practical-eval-for-star.txt) · OpenAI Cookbook

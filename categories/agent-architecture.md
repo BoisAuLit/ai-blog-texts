@@ -345,7 +345,7 @@
 - undated · C · [How to build a tool-using agent with LangChain](../sources/openai-cookbook/undated-how-to-build-a-tool-using-agent-with-langchain.txt) · OpenAI Cookbook
 - undated · C · [How to build an agent with the OpenAI Node.js SDK](../sources/openai-cookbook/undated-how-to-build-an-agent-with-the-openai-node-js-sdk.txt) · OpenAI Cookbook
 - undated · B · [How to call functions with chat models](../sources/openai-cookbook/undated-how-to-call-functions-with-chat-models.txt) · OpenAI Cookbook
-- undated · C · [Introduction to deep research in the OpenAI API](../sources/openai-cookbook/undated-introduction-to-deep-research-in-the-openai-api.txt) · OpenAI Cookbook
+- undated · B · [Introduction to deep research in the OpenAI API](../sources/openai-cookbook/undated-introduction-to-deep-research-in-the-openai-api.txt) · OpenAI Cookbook
 - undated · B · [MCP-Powered Agentic Voice Framework](../sources/openai-cookbook/undated-mcp-powered-agentic-voice-framework.txt) · OpenAI Cookbook
 - undated · B · [Multi-Agent Portfolio Collaboration with OpenAI Agents SDK](../sources/openai-cookbook/undated-multi-agent-portfolio-collaboration-with-openai-agents-sdk.txt) · OpenAI Cookbook
 - undated · B · [Multi-Tool Orchestration with RAG approach using OpenAI's Responses API](../sources/openai-cookbook/undated-multi-tool-orchestration-with-rag-approach-using-openai-s-responses-ap.txt) · OpenAI Cookbook

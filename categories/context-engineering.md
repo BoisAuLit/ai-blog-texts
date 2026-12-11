@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-263 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+266 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-21 · A · [How to build a knowledge factory for AI agents](../sources/langchain/2026-11-21-how-to-build-a-knowledge-factory-for-ai-agents.txt) · LangChain
@@ -241,6 +241,8 @@
 - 2023-03-13 · B · [LLMs and SQL](../sources/langchain/2023-03-13-llms-and-sql.txt) · LangChain
 - 2023-01-16 · B · [LangChain Chat](../sources/langchain/2023-01-16-langchain-chat.txt) · LangChain
 - undated · B · [Context Summarization with Realtime API](../sources/openai-cookbook/undated-context-summarization-with-realtime-api.txt) · OpenAI Cookbook
+- undated · B · [Data Extraction and Transformation in ELT Workflows using GPT-4o as an OCR Alternative](../sources/openai-cookbook/undated-data-extraction-and-transformation-in-elt-workflows-using-gpt-4o-as-an.txt) · OpenAI Cookbook
+- undated · B · [Deep Research API with the Agents SDK](../sources/openai-cookbook/undated-deep-research-api-with-the-agents-sdk.txt) · OpenAI Cookbook
 - undated · B · [Embedding Wikipedia articles for search](../sources/openai-cookbook/undated-embedding-wikipedia-articles-for-search.txt) · OpenAI Cookbook
 - undated · A · [GPT-4.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-4-1-prompting-guide.txt) · OpenAI Cookbook
 - undated · A · [GPT-5.1 Prompting Guide](../sources/openai-cookbook/undated-gpt-5-1-prompting-guide.txt) · OpenAI Cookbook
@@ -251,10 +253,11 @@
 - undated · A · [Guide to Using the Responses API's MCP Tool](../sources/openai-cookbook/undated-guide-to-using-the-responses-api-s-mcp-tool.txt) · OpenAI Cookbook
 - undated · C · [How to count tokens with Tiktoken](../sources/openai-cookbook/undated-how-to-count-tokens-with-tiktoken.txt) · OpenAI Cookbook
 - undated · A · [How to parse PDF docs for RAG](../sources/openai-cookbook/undated-how-to-parse-pdf-docs-for-rag.txt) · OpenAI Cookbook
+- undated · B · [Introduction to deep research in the OpenAI API](../sources/openai-cookbook/undated-introduction-to-deep-research-in-the-openai-api.txt) · OpenAI Cookbook
 - undated · C · [Long document content extraction](../sources/openai-cookbook/undated-long-document-content-extraction.txt) · OpenAI Cookbook
 - undated · A · [o3/o4-mini Function Calling Guide](../sources/openai-cookbook/undated-o3-o4-mini-function-calling-guide.txt) · OpenAI Cookbook
 - undated · B · [Optimizing Retrieval-Augmented Generation using GPT-4o Vision Modality](../sources/openai-cookbook/undated-optimizing-retrieval-augmented-generation-using-gpt-4o-vision-modality.txt) · OpenAI Cookbook
-- undated · A · [Practical guide to data-intensive apps with the Realtime API](../sources/openai-cookbook/undated-practical-guide-to-data-intensive-apps-with-the-realtime-api.txt) · OpenAI Cookbook
+- undated · B · [Practical guide to data-intensive apps with the Realtime API](../sources/openai-cookbook/undated-practical-guide-to-data-intensive-apps-with-the-realtime-api.txt) · OpenAI Cookbook
 - undated · A · [Prompt Caching 101](../sources/openai-cookbook/undated-prompt-caching-101.txt) · OpenAI Cookbook
 - undated · A · [Prompt Caching 201](../sources/openai-cookbook/undated-prompt-caching-201.txt) · OpenAI Cookbook
 - undated · A · [Prompt Migration Guide](../sources/openai-cookbook/undated-prompt-migration-guide.txt) · OpenAI Cookbook

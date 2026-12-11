@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-290 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+291 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -201,7 +201,8 @@
 - undated · B · [Clustering for transaction classification](../sources/openai-cookbook/undated-clustering-for-transaction-classification.txt) · OpenAI Cookbook
 - undated · B · [Clustering](../sources/openai-cookbook/undated-clustering.txt) · OpenAI Cookbook
 - undated · C · [Code search using embeddings](../sources/openai-cookbook/undated-code-search-using-embeddings.txt) · OpenAI Cookbook
-- undated · A · [Customizing embeddings](../sources/openai-cookbook/undated-customizing-embeddings.txt) · OpenAI Cookbook
+- undated · B · [Customizing embeddings](../sources/openai-cookbook/undated-customizing-embeddings.txt) · OpenAI Cookbook
+- undated · B · [Developing Hallucination Guardrails](../sources/openai-cookbook/undated-developing-hallucination-guardrails.txt) · OpenAI Cookbook
 - undated · A · [Doing RAG on PDFs using File Search in the Responses API](../sources/openai-cookbook/undated-doing-rag-on-pdfs-using-file-search-in-the-responses-api.txt) · OpenAI Cookbook
 - undated · C · [Elasticsearch](../sources/openai-cookbook/undated-elasticsearch.txt) · OpenAI Cookbook
 - undated · B · [Embedding texts that are longer than the model's maximum context length](../sources/openai-cookbook/undated-embedding-texts-that-are-longer-than-the-model-s-maximum-context-lengt.txt) · OpenAI Cookbook
