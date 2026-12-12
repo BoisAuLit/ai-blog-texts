@@ -1,7 +1,11 @@
 # Evaluation（评估）
 
-479 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+483 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-12 · C · [December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases](../sources/langchain/2026-12-12-december-2026-langchain-newsletter-state-of-agent-engineering-findings.txt) · LangChain
+- 2026-12-11 · B · [Audio Understanding Diarization Cookbook](../sources/openai-cookbook/2026-12-11-audio-understanding-diarization-cookbook.txt) · OpenAI Cookbook
+- 2026-12-11 · A · [Evaluating and tuning GPT-Live voices with Audio Understanding](../sources/openai-cookbook/2026-12-11-evaluating-and-tuning-gpt-live-voices-with-audio-understanding.txt) · OpenAI Cookbook
+- 2026-12-11 · A · [Guide on Evaluating & Tuning GPT-Live Conversations with Audio Understanding](../sources/openai-cookbook/2026-12-11-guide-on-evaluating-tuning-gpt-live-conversations-with-audio-understan.txt) · OpenAI Cookbook
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain

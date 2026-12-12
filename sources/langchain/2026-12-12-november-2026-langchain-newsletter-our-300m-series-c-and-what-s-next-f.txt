@@ -1,0 +1,121 @@
+November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents
+
+Source: LangChain
+URL: https://www.langchain.com/blog/november-2026-langchain-newsletter
+Published: 2026-12-12
+
+---
+
+Today we announced our Series C, a $300M raise at a $3B valuation led by CapitalG, to help every company own its intelligence. Thank you to our community and 7,000+ organizations that rely on LangSmith.
+
+On November 20th, Harrison will share his views on the future of agents and new LangSmith capabilities for running, improving, and governing agents.
+
+Win LangChain swag!
+
+Take the 5-minute State of Agent Engineering survey and tell us what’s blocking your agents from production.
+
+Take the survey →
+
+Learn with LangChain Academy
+
+🎓 New course: Building and Deploying Managed Agents
+
+A comprehensive course on how you can write your agent’s intelligence and how LangSmith Managed Agents provide everything underneath, from the agent harness to a managed runtime.
+
+Start the course →
+
+🛠️ Live Workshop: Agent Runtime 101
+
+Learn how to build and deploy an agent with LangSmith Managed Agents, then trace and improve it once it’s live.
+
+Register now →
+
+From the blog
+
+🧪 What Is Eval-Driven Development? How to Improve Agents
+
+🔎 Context Engineering Starts with Retrieval
+
+❓ The Most Common Questions About Agent Evals, Answered
+
+Upcoming events
+
+Interrupt 2027: The Agent Conference by LangChain
+
+📍 San Francisco, March 24 + 25, 2027
+
+Early bird pricing ends December 7.
+
+Register →
+
+North America
+
+Build and Deploy an Agent with Managed Deep Agents
+
+📍 San Francisco, Tuesday, November 17
+
+Register →
+
+Own Your Intelligence: LangChain at the Exploratorium
+
+📍 San Francisco, Tuesday, December 8
+
+Register →
+
+AWS re:Invent, booth #1740
+
+📍 Las Vegas, November 30 to December 5
+
+Learn more →
+
+Agents and Ales
+
+📍 Minneapolis, Wednesday, December 9
+
+Register →
+
+The AI Summit After Hours
+
+📍 New York, Wednesday, December 9
+
+Register →
+
+The AI Summit New York
+
+📍 New York, December 9 to 10
+
+Learn more →
+
+Europe
+
+LangChain Financial Services Hackathon
+
+📍 London, Wednesday 25 November
+
+Register →
+
+Virtual
+
+Give Your Agents Domain Expertise with Knowledge Layers
+
+💻 Virtual, Thursday, December 3
+
+Register →
+
+Building & Governing Banking Agents with Deep Agents & Arcade.dev
+
+💻 Virtual, Wednesday, December 9
+
+Register →
+
+Lunch & Learn : Tout ce que vous avez raté d’Interrupt
+
+🇫🇷 Virtual, in French, Tuesday, December 15
+
+Register →
+
+See all events →
+
+‍
+
+How can you follow along with the Lang Latest? Check out the LangChain blog, Changelog, and YouTube channel for more product and content updates.

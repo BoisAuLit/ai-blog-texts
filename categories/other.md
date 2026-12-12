@@ -1,7 +1,8 @@
 # Other（其他）
 
-465 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+466 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-12 · C · [November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents](../sources/langchain/2026-12-12-november-2026-langchain-newsletter-our-300m-series-c-and-what-s-next-f.txt) · LangChain
 - 2026-11-13 · C · [LangChain Raises $300M Series C at $3B Valuation](../sources/langchain/2026-11-13-langchain-raises-300m-series-c-at-3b-valuation.txt) · LangChain
 - 2026-10-15 · C · [October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London](../sources/langchain/2026-10-15-october-2026-langchain-newsletter-everything-we-shipped-at-interrupt-n.txt) · LangChain
 - 2026-10-13 · C · [How This Boston Startup Is Giving Demolition Waste a Second Life](../sources/manus/2026-10-13-how-this-boston-startup-is-giving-demolition-waste-a-second-life.txt) · Manus

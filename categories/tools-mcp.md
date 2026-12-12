@@ -1,7 +1,8 @@
 # Tools & MCP（工具与 MCP）
 
-192 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+193 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-11 · B · [Audio Understanding Diarization Cookbook](../sources/openai-cookbook/2026-12-11-audio-understanding-diarization-cookbook.txt) · OpenAI Cookbook
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
 - 2026-11-19 · B · [LangSmith Tool Gateway: Secure, governed tool use for agents](../sources/langchain/2026-11-19-langsmith-tool-gateway-secure-governed-tool-use-for-agents.txt) · LangChain

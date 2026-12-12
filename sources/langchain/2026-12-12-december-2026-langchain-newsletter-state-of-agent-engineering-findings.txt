@@ -1,0 +1,97 @@
+December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases
+
+Source: LangChain
+URL: https://www.langchain.com/blog/december-2026-langchain-newsletter
+Published: 2026-12-12
+
+---
+
+Our 2027 State of Agent Engineering report is out. Below are the top findings, plus the latest product updates and resources to close out the year.
+
+Teams are now more focused than ever on what it takes to run agents in production. We surveyed 1,100+ agent engineers and executives on where their companies are putting AI investment and engineering time.
+
+Our findings:
+
+- Security is the #1 blocker. 33% of companies cite security and compliance as a barrier to deploying agents.
+
+- Evals are becoming standard, but confidence is behind. 87% of companies use evals, yet only 12% are very confident they can catch quality regressions in production.
+
+- Knowledge engineering is a core pillar of agent engineering. Business context, memory, and subject matter experts are shaping the next generation of agents.
+
+See how your organization compares in the full report.
+
+Read the full report →
+
+Product launches
+
+🤖 Managed Agents: Build, deploy and improve persistent agents easily on LangSmith.
+
+🎯 Engine Goals: Tell Engine what your agent improvement goals are, and it gets to work until they’re done.
+
+New course: Improving Agents With Evals
+
+A free course on testing agents before launch and catching regressions in production.
+
+Enroll for free →
+
+Introducing LangSmith Hands-on Labs
+
+Live, hands-on sessions for LangSmith users, starting January 13.
+
+Register today →
+
+Upcoming events
+
+Interrupt 2027: The Agent Conference by LangChain
+
+📍 San Francisco, March 24 + 25, 2027
+
+Register →
+
+North America
+
+Lunch and Learn: The Agentic Operating Model
+
+📍 Nashville, Tuesday, January 19
+
+RSVP →
+
+Europe
+
+LangChain x Zed Meetup
+
+📍 Berlin, Thursday 14 January
+
+RSVP →
+
+Interrupt Resume
+
+📍 Paris, Tuesday 19 January
+
+RSVP →
+
+Virtual
+
+GTM Engineering Live: GTM Agent 2.0 Outcomes > Actions
+
+💻 Virtual, Wednesday, January 13
+
+Register →
+
+Roundtable: Scaling Agents in Healthcare & Life Sciences
+
+💻 Virtual, Wednesday, January 20
+
+Register →
+
+See all events →
+
+How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith
+
+Cogent’s security agents produce more than 50,000 traces a week. LangSmith Engine reviews them for failures the team’s evals miss, and in its first week it independently flagged 3 real production issues.
+
+Read the story →
+
+‍
+
+How can you follow along with the Lang Latest? Check out the LangChain blog, Changelog, and YouTube channel for more product and content updates.
