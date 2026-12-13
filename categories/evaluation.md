@@ -1,7 +1,9 @@
 # Evaluation（评估）
 
-483 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+485 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-12 · S · [Evaluation of Agentic Products Powered by LangSmith at Expedia Group](../sources/langchain/2026-12-12-evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group.txt) · LangChain
+- 2026-12-12 · A · [What It Actually Takes to Build on the Second Frontier of Intelligence](../sources/langchain/2026-12-12-what-it-actually-takes-to-build-on-the-second-frontier-of-intelligence.txt) · LangChain
 - 2026-12-12 · C · [December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases](../sources/langchain/2026-12-12-december-2026-langchain-newsletter-state-of-agent-engineering-findings.txt) · LangChain
 - 2026-12-11 · B · [Audio Understanding Diarization Cookbook](../sources/openai-cookbook/2026-12-11-audio-understanding-diarization-cookbook.txt) · OpenAI Cookbook
 - 2026-12-11 · A · [Evaluating and tuning GPT-Live voices with Audio Understanding](../sources/openai-cookbook/2026-12-11-evaluating-and-tuning-gpt-live-voices-with-audio-understanding.txt) · OpenAI Cookbook

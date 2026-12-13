@@ -1,0 +1,142 @@
+Evaluation of Agentic Products Powered by LangSmith at Expedia Group
+
+Source: LangChain
+URL: https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group
+Published: 2026-12-12
+
+---
+
+‍
+
+Where we started
+
+Expedia Group helps millions of travelers plan, book and manage trips across our brands, and AI agents are becoming part of how that work gets done. Travelers meet them as trip planners that help discover and compare options, answer questions about a booking, or step in when plans change. Our lodging and travel partners meet them in the tools they use to run their business, and our own teams use them as copilots. Evaluating this growing portfolio of agents requires an operating model, and ours has taken two forms.
+
+The first version was a central evaluation service, built around the observability tool we had at the time. It fetched datasets, called the agent, ran the evaluators, published the results and drew its own dashboards to carry our first agents into production. Onboarding a new agent or adding a new metric meant going through that single shared layer, meaning the pace of evaluation was set by that layer instead of the speed of teams building the agents. Around this service, judge prompts that were defined and implemented differently from one repository to the next drifted apart, and dataset management had no shared standard.
+
+Version two took form when we standardized on LangSmith for observability and redesigned our evaluation process. Much of what the previous service had done (storing datasets with splits, running experiments, recording feedback on traces, showing results on dashboards) was now available on the platform, effectively shifting those responsibilities to LangSmith. Our own engineering team then focused on the parts that are specific to us including creating a contract for every evaluator to follow, shared templates for tracking the metrics that matter across agents, a calibration standard for LLM judges, and a thin harness that ties them together. The rest of this post describes how we built v2.
+
+Four decisions shaped how we iterated on evaluations:
+
+- An evaluator is written once, not once per stage. Every evaluator is a function of an agent’s inputs and outputs, with no knowledge of where those came from. The harness decides whether to feed it a dataset row, a CI run or a production trace. Evaluators that need a reference answer only ever see dataset rows, and the evaluators we run in production are a subset of the ones we run offline.
+
+- Build on LangSmith, not around it. If LangSmith already solves for something, we use it.
+
+- Agentic development teams own their evaluations. Each team owns its datasets, LLM judges, thresholds and release gate. The centralized evaluation team owns the evaluator contract, the shared templates, the calibration standard and the harness. It no longer sits in the path of any single agent.
+
+- Evaluations are code. Everything a team needs to run an evaluation lives in its repository as code and configuration, so it is reviewed in pull requests, repeatable, and runnable in CI. The LangSmith UI is where results are read and compared, not where evaluations are defined.
+
+The evaluation lifecycle
+
+‍
+
+Figure 1. The end-to-end evaluation lifecycle.
+
+Every agent team runs the seven-step loop in Figure 1, from product requirements to production traffic feeding back into the datasets.
+
+- Scope. We start from the product requirements. Which behaviors define success for the customer? And in which ways can the agent fail? Each failure mode becomes a metric, meaning we write the requirements in the evaluation suite .
+
+- Datasets. We build one small, focused dataset per failure mode. Datasets fall into four groups: functional behavior, reliability under repeated runs, red-team and safety, and brand and tone. We split every dataset into a development set and a held-out test set, so we never tune against the test set.
+
+- Evaluators. We choose the cheapest evaluator that can measure a metric reliably. Deterministic code checks come first, because they are fast, free and repeatable. Trained ML classifiers come next where a pattern is learnable. LLM judges come after that, where judgment is genuinely required. Human review sits at the top of the ladder, and we use it to calibrate the judges rather than to grade traffic. An LLM judge uses a model at least one capability tier above the agent's own model, from a different model family. Since a judge only scores a sample, it’s more affordable to use a large model for the judge than the live agent. Every judge is calibrated against human labels before it gates anything. Every evaluator, code or judge, carries an evaluator card (a description of what it measures and what inputs it needs, its known limitations, and its calibration status).
+
+Abridged, a card looks like this:
+
+name: answer_faithfulness
+description: Does the answer make only claims supported by the retrieved sources?
+inputs: question, answer, retrieved sources
+output: PASS or FAIL, with the unsupported claim quoted
+method: LLM judge, structured output, reasoning before verdict
+limitations: cannot judge claims that need knowledge outside the sources
+calibration:
+  status: trusted
+  last_checked: 2026-08
+  metrics: Cohen's kappa, true positive rate, true negative rate, each with a 95% lower bound
+
+- Development loop. We run offline evaluations on the development set whenever the agent changes. Each run is a LangSmith experiment, compared with the previous one side by side.
+
+- Release gate. On every pull request that touches the agent, CI runs the full suite on the held-out test set. If a score falls below its threshold, the build fails. This gate is the automated part of a broader, risk-tiered release process.
+
+- Online monitoring. We score a sample of production traffic with the online subset of the same evaluators, under the same feedback keys, either through LangSmith's online evaluation rules or through our harness on a schedule. For those evaluators, the offline and online scores come from the same evaluator code and the same rubric, written under the same feedback key, so a score in production means exactly what the same score meant in the release gate. For faithfulness, for example, the judge’s rubric asks whether each claim in the answer is supported by the retrieved sources, and the code check confirms that every citation points to a source that was retrieved.
+
+- Closing the loop. Low-scoring production traces go to a LangSmith annotation queue. A reviewer confirms the failure, and the trace becomes a new example in the development dataset. We then re-run the release gate. Drift between production traffic and the golden datasets is checked periodically. ‍
+
+‍Our platform
+
+Figure 2. The three evaluation layers built on LangSmith, connecting agent repositories and datasets to experiments and feedback.
+
+We redesigned our platform into three layers. LangSmith sits underneath all of them and holds the datasets, experiments, feedback, dashboards and alerts. The agent repository. Each agent repository owns its evaluation configuration, thresholds and datasets, and the traces the agent sends to LangSmith. The configuration is short. One file names the datasets, where they come from, and the evaluators to run:
+
+datasets:
+  grounded_answers:
+    name: "travel-agent/grounded-answers"
+    source:
+      path: "datasets/grounded_answers.jsonl"
+      split_by: "split"  # each row tagged dev or test
+    evaluators:
+      - "evals.judges:answer_faithfulness"
+      - "evals.checks:cites_only_retrieved_sources"
+    thresholds:  # illustrative values
+      answer_faithfulness: 0.90
+      cites_only_retrieved_sources: 0.98
+
+The harness. An internal toolkit that agent teams install into their repository. It reads the evaluation configuration shown above and then syncs the team's datasets to LangSmith with native dev and test splits; runs the real agent against a dataset; calls the evaluators; records everything as a LangSmith experiment with the commit, model and prompt versions as metadata; applies the thresholds; and fails the GitHub Actions check when they are breached. The same toolkit runs online evaluations on a schedule, as a Kubernetes CronJob on our internal platform. It samples recent production traces from the agent's LangSmith project, scores them with the online evaluators, and writes the scores back as feedback on the original traces. Judge prompts live in LangSmith Prompt Hub, so a prompt is versioned and promoted rather than edited in place. Judges are LangChain chat models behind our LiteLLM proxy, so switching the judge model is just a configuration change.
+
+The evaluator standard. We considered one central set of evaluators for every agent and could not align on one, since what counts as a good answer differs from one agent to the next. So each team chooses its own evaluators, and we standardized what could be standardized. Reusable templates cover the metrics that matter across agents, such as faithfulness to retrieved sources or brand tone, and a team adopts a template as-is or adapts it. A contract binds every evaluator as a pure function written to the openevals standard, which receives the agent's input and output and returns a score with an explanation. It never runs the agent, loads data or calls LangSmith, so the same function runs anywhere. A shared skill writes new LLM judges to the same prompt template, so prompts stay consistent across teams without a central team owning them. No evaluator is used without its evaluator card. This is what an evaluator looks like in openevals:
+
+from openevals.llm import create_llm_as_judge
+from openevals.prompts import CORRECTNESS_PROMPT
+
+correctness = create_llm_as_judge(
+    prompt=CORRECTNESS_PROMPT,
+    feedback_key="correctness",
+    model="<judge model>",
+)
+
+result = correctness(inputs=question, outputs=answer, reference_outputs=expected)
+
+Running our evaluator offline, in CI and in production
+
+This is what the platform looks like all together for a single evaluator, from an engineer's change to a production alert.
+
+An engineer changes the agent and runs the harness against the development set. The result appears in LangSmith as an experiment. The engineer opens the comparison view and sees which examples regressed and why, with the evaluator's explanation next to each score.
+
+Figure 3. Offline evaluation scores for one dataset, one point per experiment run, one panel per metric. Screenshot from our evaluation dashboard, built on LangSmith experiments.
+
+The pull request triggers the harness against the held-out test set for a CI gate. The experiment carries the commit, the model and the prompt versions as metadata, so any score can be traced back to exactly what produced it. If a threshold is breached, the check fails and the pull request isn’t merged.
+
+The scheduled job samples recent production traces from the agent's LangSmith project, scores them with the online evaluators, and writes the scores back as feedback on those traces. For evaluators a team wants scored the moment a trace arrives, it attaches a LangSmith online evaluation rule instead, using the same rubric from Prompt Hub with a chained code evaluator computing the final score (more on LangSmith evaluators here). Either way, the feedback key and the scoring logic are identical to the offline run.
+
+Teams build LangSmith dashboards for their offline and online evaluations, and watch for sustained drops rather than one-off spikes.
+
+An alert on each online feedback key tells the team when the average over a window falls below its threshold. Low-scoring traces land in an annotation queue, a reviewer confirms the failure, and the trace is promoted into the development dataset.
+
+An LLM judge returns structured labels and an explanation. Every roll-up, threshold and rate is computed in code, the same code offline and online, so a number on the online chart means what it meant in CI.
+
+What we learned
+
+Redesign rather than port. Connecting the old framework to LangSmith as a storage backend would have been a smaller change to our operating model, but it would have kept us maintaining what LangSmith already provides, and perpetuated the old ownership model. The redesign put evaluation where it belongs, in each agent team's own repository.
+
+Use the same key wherever an evaluator runs. Offline and online numbers are only comparable when the scoring logic and the feedback key are identical, and when every experiment records the commit, model and prompt versions that produced it. Online numbers are computed on a sample, so they are noisier. We read them as a trend and treat the offline test set as the source of truth for a release decision.
+
+Leverage judges to label but count in code. Once an LLM judge is allowed to compute a rate or apply a threshold, the number is no longer auditable. Keeping the arithmetic in code also keeps the online and offline pipelines identical in meaning.
+
+Cheap evaluators first. Deterministic checks are free, fast and never wrong about what they check. Running them on every pull request caught a large share of our regressions and kept LLM judge cost to only the metrics requiring judgment.
+
+Results and what comes next
+
+All results are directional.
+
+- 100% of metrics that matter across agents are standardized: one template, one contract, an evaluator card on every metric.
+
+- Deterministic checks run on every pull request at no LLM cost. Judge cost in production is kept down by sampling.
+
+- Onboarding a new agent is self-service: one command scaffolds the harness, syncs the datasets to LangSmith and runs the first experiment.
+
+The platform can run an evaluator, but it cannot tell us whether that evaluator measures the right thing. Without calibration against human labels, an LLM judge can produce confident-looking scores that do not reliably reflect quality. In a future article, we will cover how a new agent gets to its first datasets and judges in days rather than weeks, and how we decide which judges we trust enough to block a release.
+
+References
+
+- Xavier Amatriain, Building the Operating Model for Agentic AI at Expedia Group, Expedia Group Tech Blog, September 2026.
+
+- LangChain, LangSmith documentation: Evaluators.
