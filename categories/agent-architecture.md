@@ -1,7 +1,8 @@
 # Agent Architecture（Agent 架构）
 
-357 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+358 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-14 · A · [How we rebuilt LangSmith Chat into a persistent agent](../sources/langchain/2026-12-14-how-we-rebuilt-langsmith-chat-into-a-persistent-agent.txt) · LangChain
 - 2026-12-12 · A · [What It Actually Takes to Build on the Second Frontier of Intelligence](../sources/langchain/2026-12-12-what-it-actually-takes-to-build-on-the-second-frontier-of-intelligence.txt) · LangChain
 - 2026-12-11 · B · [Audio Understanding Diarization Cookbook](../sources/openai-cookbook/2026-12-11-audio-understanding-diarization-cookbook.txt) · OpenAI Cookbook
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
