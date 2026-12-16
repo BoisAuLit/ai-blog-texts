@@ -1,7 +1,8 @@
 # Evaluation（评估）
 
-486 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+487 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-15 · B · [Protein binder design with Deep Agents and open-weight models](../sources/langchain/2026-12-15-protein-binder-design-with-deep-agents-and-open-weight-models.txt) · LangChain
 - 2026-12-14 · A · [How we rebuilt LangSmith Chat into a persistent agent](../sources/langchain/2026-12-14-how-we-rebuilt-langsmith-chat-into-a-persistent-agent.txt) · LangChain
 - 2026-12-12 · S · [Evaluation of Agentic Products Powered by LangSmith at Expedia Group](../sources/langchain/2026-12-12-evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group.txt) · LangChain
 - 2026-12-12 · A · [What It Actually Takes to Build on the Second Frontier of Intelligence](../sources/langchain/2026-12-12-what-it-actually-takes-to-build-on-the-second-frontier-of-intelligence.txt) · LangChain
