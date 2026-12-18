@@ -1,7 +1,8 @@
 # Browser Agents & Testing（浏览器 Agent）
 
-17 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+18 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-17 · S · [Lies, Damned Lies, and AI Benchmarks](../sources/hamel/2026-12-17-lies-damned-lies-and-ai-benchmarks.txt) · Hamel Husain
 - 2026-11-19 · S · [How Public Evals Work and Fail, and What Should Change](../sources/eugeneyan/2026-11-19-how-public-evals-work-and-fail-and-what-should-change.txt) · Eugene Yan
 - 2026-11-03 · A · [How We Optimized Browser Use for Deep Agents](../sources/langchain/2026-11-03-how-we-optimized-browser-use-for-deep-agents.txt) · LangChain
 - 2026-11-02 · B · [New context engineering challenges in late 2026](../sources/langchain/2026-11-02-new-context-engineering-challenges-in-late-2026.txt) · LangChain
