@@ -1,7 +1,8 @@
 # Guardrails & Security（安全）
 
-172 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+173 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-19 · A · [Patterns for building persistent agents](../sources/langchain/2026-12-19-patterns-for-building-persistent-agents.txt) · LangChain
 - 2026-12-14 · A · [How we rebuilt LangSmith Chat into a persistent agent](../sources/langchain/2026-12-14-how-we-rebuilt-langsmith-chat-into-a-persistent-agent.txt) · LangChain
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain

@@ -1,7 +1,8 @@
 # Context Engineering（上下文工程）
 
-264 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+265 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-19 · A · [Patterns for building persistent agents](../sources/langchain/2026-12-19-patterns-for-building-persistent-agents.txt) · LangChain
 - 2026-12-16 · A · [How we built raven-1 to evaluate million-token agent trajectories](../sources/langchain/2026-12-16-how-we-built-raven-1-to-evaluate-million-token-agent-trajectories.txt) · LangChain
 - 2026-12-15 · B · [Protein binder design with Deep Agents and open-weight models](../sources/langchain/2026-12-15-protein-binder-design-with-deep-agents-and-open-weight-models.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
