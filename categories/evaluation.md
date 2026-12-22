@@ -1,13 +1,15 @@
 # Evaluation（评估）
 
-491 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+493 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-18 · A · [Building a CLI for coding agents](../sources/langchain/2026-12-18-building-a-cli-for-coding-agents.txt) · LangChain
+- 2026-12-18 · B · [Replay an agent evaluation](../sources/openai-cookbook/2026-12-18-replay-an-agent-evaluation.txt) · OpenAI Cookbook
 - 2026-12-17 · S · [Lies, Damned Lies, and AI Benchmarks](../sources/hamel/2026-12-17-lies-damned-lies-and-ai-benchmarks.txt) · Hamel Husain
 - 2026-12-16 · A · [How we built raven-1 to evaluate million-token agent trajectories](../sources/langchain/2026-12-16-how-we-built-raven-1-to-evaluate-million-token-agent-trajectories.txt) · LangChain
 - 2026-12-16 · B · [raven-1: a model for evaluating agent trajectories](../sources/langchain/2026-12-16-raven-1-a-model-for-evaluating-agent-trajectories.txt) · LangChain
 - 2026-12-15 · B · [Protein binder design with Deep Agents and open-weight models](../sources/langchain/2026-12-15-protein-binder-design-with-deep-agents-and-open-weight-models.txt) · LangChain
 - 2026-12-14 · A · [How we rebuilt LangSmith Chat into a persistent agent](../sources/langchain/2026-12-14-how-we-rebuilt-langsmith-chat-into-a-persistent-agent.txt) · LangChain
+- 2026-12-14 · B · [Migrate from Claude Managed Agents to the OpenAI Agents API](../sources/openai-cookbook/2026-12-14-migrate-from-claude-managed-agents-to-the-openai-agents-api.txt) · OpenAI Cookbook
 - 2026-12-12 · S · [Evaluation of Agentic Products Powered by LangSmith at Expedia Group](../sources/langchain/2026-12-12-evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group.txt) · LangChain
 - 2026-12-12 · A · [What It Actually Takes to Build on the Second Frontier of Intelligence](../sources/langchain/2026-12-12-what-it-actually-takes-to-build-on-the-second-frontier-of-intelligence.txt) · LangChain
 - 2026-12-12 · C · [December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases](../sources/langchain/2026-12-12-december-2026-langchain-newsletter-state-of-agent-engineering-findings.txt) · LangChain

@@ -1,9 +1,10 @@
 # Guardrails & Security（安全）
 
-173 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+174 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-19 · A · [Patterns for building persistent agents](../sources/langchain/2026-12-19-patterns-for-building-persistent-agents.txt) · LangChain
 - 2026-12-14 · A · [How we rebuilt LangSmith Chat into a persistent agent](../sources/langchain/2026-12-14-how-we-rebuilt-langsmith-chat-into-a-persistent-agent.txt) · LangChain
+- 2026-12-14 · B · [Migrate from Claude Managed Agents to the OpenAI Agents API](../sources/openai-cookbook/2026-12-14-migrate-from-claude-managed-agents-to-the-openai-agents-api.txt) · OpenAI Cookbook
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain
 - 2026-12-08 · A · [Building Persistent Agents](../sources/langchain/2026-12-08-building-persistent-agents.txt) · LangChain
 - 2026-11-25 · B · [How We Achieved ISO 42001 with LangSmith](../sources/langchain/2026-11-25-how-we-achieved-iso-42001-with-langsmith.txt) · LangChain

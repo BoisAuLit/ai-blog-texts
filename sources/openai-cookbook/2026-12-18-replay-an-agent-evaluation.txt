@@ -1,0 +1,23 @@
+Replay an agent evaluation
+
+Source: OpenAI Cookbook
+URL: https://developers.openai.com/cookbook/examples/agents_sdk/agent_improvement/readme
+Published: 2026-12-18
+
+---
+
+Inspect the evidence behind an agent change before running the full agent improvement loop. From the root of an OpenAI Cookbook checkout, run the replay script with Python 3.11 or later. This replay needs no credentials or packages.
+
+python examples/agents_sdk/agent_improvement/replay.py
+
+The synthetic saved run has two checks. One passed. In the other, the agent claimed an audit had finished. Look at audit-status in the output to find the trace and the grader’s explanation. A useful next change would be to ask the agent to cite the audit stage before it claims completion. Run the same checks again after a change to see whether that helped.
+
+Use a single-provider report with the same flat assertions as the notebook. Replace the path below with your local report. Keep reports private if they include customer data.
+
+python examples/agents_sdk/agent_improvement/replay.py path/to/promptfoo_results.json
+
+The script reads recorded grades and exits successfully even when an agent fails a check. It stops with an error if it cannot confirm that every declared rubric received a grade. Use the complete export from the notebook’s pinned Promptfoo version. If a grader was unavailable, fix that before using the results to change your agent.
+
+Only the notebook has the full suite to check for missing results. The live steps run agents and graders and can incur costs.
+
+See Agent evals for more on choosing tests. To run the local checks, use uv run --with openai python examples/agents_sdk/test_agent_improvement_workspace.py.

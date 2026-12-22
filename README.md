@@ -14,19 +14,19 @@ An article can be in several categories. Articles still waiting for analysis are
 - [LangChain](sources/langchain/) · 583 articles
 - [Lilian Weng](sources/lilianweng/) · 52 articles
 - [Manus](sources/manus/) · 122 articles
-- [OpenAI Cookbook](sources/openai-cookbook/) · 329 articles
+- [OpenAI Cookbook](sources/openai-cookbook/) · 331 articles
 
 ## Categories
 
-- [Evaluation（评估）](categories/evaluation.md) · 491 articles
-- [Agent Architecture（Agent 架构）](categories/agent-architecture.md) · 361 articles
+- [Evaluation（评估）](categories/evaluation.md) · 493 articles
+- [Agent Architecture（Agent 架构）](categories/agent-architecture.md) · 362 articles
 - [Context Engineering（上下文工程）](categories/context-engineering.md) · 265 articles
 - [RAG & Retrieval（检索增强）](categories/rag-retrieval.md) · 277 articles
-- [Tools & MCP（工具与 MCP）](categories/tools-mcp.md) · 195 articles
+- [Tools & MCP（工具与 MCP）](categories/tools-mcp.md) · 196 articles
 - [Coding Agents（编码 Agent）](categories/coding-agents.md) · 123 articles
 - [Browser Agents & Testing（浏览器 Agent）](categories/browser-agents-testing.md) · 18 articles
-- [Guardrails & Security（安全）](categories/guardrails-security.md) · 173 articles
-- [Observability & Production（可观测性与上线）](categories/observability-production.md) · 303 articles
+- [Guardrails & Security（安全）](categories/guardrails-security.md) · 174 articles
+- [Observability & Production（可观测性与上线）](categories/observability-production.md) · 304 articles
 - [Cost & Latency（成本与延迟）](categories/cost-latency.md) · 157 articles
 - [LLM Fundamentals（LLM 基础）](categories/llm-fundamentals.md) · 66 articles
 - [Customer Delivery / FDE（客户交付）](categories/customer-delivery-fde.md) · 121 articles
