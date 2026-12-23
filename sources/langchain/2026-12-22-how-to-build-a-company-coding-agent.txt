@@ -1,0 +1,382 @@
+How to build a company coding agent
+
+Source: LangChain
+URL: https://www.langchain.com/blog/how-to-build-a-company-coding-agent
+Published: 2026-12-22
+
+---
+
+You’d be hard pressed to find a developer whose role hasn’t transformed with AI. A recent Stack Overflow survey showed that 73% of developers now use AI assistants and agents daily. And coding agents' utility has moved beyond reading and understanding codebases. They can now find and write their own improvements, push changes live to GitHub, open PRs, serve multiple users individually, and work across sources like Slack.
+
+That range of abilities has led more teams to deploy what we call a company coding agent: a single agent shared across a whole team that works on the company’s various repositories and can act on behalf of the company or individuals. Teams deploying and managing company-wide agents have to consider a unique set of questions:
+
+- Who is the agent acting as?
+
+- What is it allowed to do?
+
+- Which actions need a human to sign off?
+
+- How do you obtain visibility into what the agent did?
+
+These are questions we’ve had to think about firsthand at LangChain (you can read about one of our company agents here). Ultimately, the answers to these questions live in the company harness: the shared infrastructure our internal agents are built on. The harness lets each agent live where people already work, verify user identity, keep and organize memory, run code in a sandbox, and run on a schedule.
+
+Coding agents act directly on shared systems, writing code and publishing it to repositories the whole team depends on. Their actions should be scoped, require approval when sensitive, and be traceable.
+
+A company's coding agent needs:
+
+- A model running inside a harness
+
+- Instructions and skills that capture how the team writes and reviews code
+
+- A sandbox with its own copy of the codebase
+
+- GitHub access so it can push its work
+
+Most of the team's effort should go into shaping what the agent knows and choosing which infrastructure and services it can reach. This post walks through that process step by step.
+
+In this post we’ll show you how to build each of these requirements into your own company coding agent from scratch.
+
+LangSmith Managed Agents
+
+We’ll design our company coding agent using LangSmith Managed Agents, which provides a platform for building and running persistent agents without needing to manage the underlying infrastructure or runtime. With Managed Agents, you focus on what your agent does, and LangSmith runs it; there are no servers to run and no infrastructure to wire together. You can easily get started with Managed Agents here.
+
+Each part of a managed agent maps to a file or a directory. Here are the ones we’ll use in our agent:
+
+coding-agent/
+├── agent.py          Define the harness and choose the model
+├── instructions.md   Set the system prompt that guides the agent’s behavior
+├── skills/           Task-specific playbooks the agent loads when relevant
+├── sandbox/          An isolated filesystem and shell for running code
+├── middleware/       Code that runs at specific points in the agent’s execution
+├── tools/
+│   └── mcp.py        Connect to remote MCP servers that provide tools
+├── channels/         Make the agent available in services like Slack
+├── schedules/        Run the agent on a recurring schedule
+└── memory.py         Keep knowledge across conversations
+
+For the full list of capabilities, see the Managed Agents overview.
+
+Step 0: Setting up the project
+
+Before writing any agent code, create a new project with the mda CLI, which scaffolds the files a managed agent needs:
+
+# terminal
+uvx --from managed-deepagents 
+mda init coding-agent
+cd coding-agent
+
+Then, add your API keys to a .env file in the project root. The coding agent needs a key for its model provider, plus a LangSmith API key, which mda uses to run the agent locally and to deploy it:
+
+# .env
+ANTHROPIC_API_KEY=sk-ant-api03-...
+LANGSMITH_API_KEY=lsv2_sk_...
+
+Step 1: Configuring the model and harness
+
+The agent’s model and harness are defined in agent.py, the one required file in a managed agent. Use define_deep_agent to configure the harness; in this case, we’re using the open-source Deep Agents harness.
+
+Setting the model takes a single parameter, and because Deep Agents is model agnostic, you can choose any supported model from various providers.
+
+# agent.py
+from managed_deepagents import define_deep_agent
+
+agent = define_deep_agent(
+	name="coding-agent",
+	model="anthropic:claude-sonnet-5",
+)
+
+‍
+
+Step 2: Defining the agent’s instructions
+
+The agent needs to know its responsibilities, as well as the general rules it should always follow. These go in the instructions.md file, which defines the agent’s always-on behavior. Its contents form the core of the agent’s system prompt, so the agent sees them on every turn of the conversation.
+
+Some questions worth thinking about when writing the instructions:
+
+- What kinds of requests should the agent handle?
+
+- How should the agent approach each kind of request?
+
+- What does “being done” with a task tangibly mean?
+
+Here’s a trimmed version of the coding agent’s instructions:
+
+# instructions.md
+
+You fix bugs and implement small features in a repository, and open a pull request with the change.
+
+## For every request
+
+Start by deciding which kind of request this is: bug report or feature request. ...
+
+### Fixing a bug
+1. Read the bug report. If it does not describe a symptom, ask for one and stop.
+2. Locate the cause; use `grep` across the repo.
+...
+
+### Adding a small feature
+1. Read the request and check the scope.
+...
+
+### Verifying your change
+...
+
+Step 3: Giving the agent skills
+
+Skills are reusable folders of instructions that your agent uses for specific, repeatable tasks, like an add-a-feature skill for implementing new behavior. They help you avoid context bloat: at startup, the agent loads only the skills’ names and descriptions, and reads the full instructions only when a task calls for them.
+
+In a managed agent, each skill gets its own subdirectory in skills/ with a SKILL.md file inside. The file’s frontmatter holds the name and description. Since these are what the agent sees up front, they should describe what the skill is and when to use it.
+
+For the coding agent, we’ll define an add-a-feature skill:
+
+# skills/add-a-feature/SKILL.md
+
+---
+name: add-a-feature
+description: Procedure for adding a small feature. Use when the request asks for new behavior, such as a new control, a button, or a visual change.
+---
+
+# Adding a small feature
+
+1. Get the behavior. Restate what the user should be able to see or do once the feature exists. If the request is vague, ask before writing code.
+2. Check the scope. If the change touches more than a few files or needs a new dependency, say so and confirm before continuing.
+3. Read before writing. Find the code that handles similar behavior and follow its patterns.
+4. Keep docs in sync. If the feature changes something users see, update the README or any docs that describe it.
+5. Implement it. Make the smallest change that delivers the behavior.
+6. Verify. Run the tests, and check every place the changed behavior appears.
+
+‍
+
+Step 4: Hooking in a Sandbox
+
+The coding agent needs a safe environment where it can write, edit, and run code. A sandbox gives a managed agent an isolated filesystem and shell for working with files, running code, and executing commands.
+
+Managed Agents runs code in LangSmith Sandboxes. Whenever the agent needs a sandbox, Managed Agents creates one and connects it to the agent’s file and shell tools. Each conversation gets its own sandbox, so two tasks never overlap. All you have to do is declare it, in just a couple of lines of code.
+
+Sandboxes introduce a layer of governance. Agent-written code runs apart from your systems and from other conversations, and the sandbox auth proxy keeps credentials out of the sandbox entirely. Secrets stay in your LangSmith workspace, and the proxy attaches them only to outbound requests bound for destinations on your allow list, so the agent can call authenticated services without ever seeing a secret.
+
+The sandbox declaration goes in the sandbox/ directory:
+
+# sandbox/__init__.py
+from managed_deepagents import define_sandbox
+
+sandbox = define_sandbox(
+	idle_ttl_seconds=600,
+	default_timeout=500,
+)
+
+idle_ttl_seconds is an optional parameter that sets how many seconds of inactivity pass before the sandbox and its contents are deleted. default_timeout is also optional, and sets how many seconds each command in the sandbox is allowed to run. You can also add an optional setup.sh script that installs tooling once into a snapshot every new sandbox starts from.
+
+Step 5: Giving the agent access to the codebase
+
+Now that the coding agent has an environment where it can safely write and run code, it needs access to the codebase. Assuming the codebase lives in a Git repository, we can configure middleware to clone the repository into the sandbox before the agent runs.
+
+Middleware is code you write, just like a tool, but instead of the agent deciding when to run the code, you decide. Middleware hooks into specific points in your agent’s execution and runs at that point every time.
+
+For the coding agent, we’ll add a middleware function in the middleware/ directory that clones the codebase:
+
+# middleware/checkout_codebase.py
+from langchain.agents.middleware import before_agent
+from managed_deepagents import ManagedDeepAgentRuntime
+
+
+@before_agent
+async def ensure_checkout(state: object, runtime: ManagedDeepAgentRuntime) -> None:
+	# Clone once per conversation, so later messages keep the agent's earlier edits.
+	result = await runtime.backend.aexecute(
+		"[ -d /workspace/app/.git ] || "
+		"git clone --quiet --depth 1 https://github.com/REPO.git /workspace/app"
+	)
+	if result.exit_code != 0:
+		raise RuntimeError(f"Could not clone the repository: {result.output}")
+	return None
+
+The before_agent decorator runs the function before the agent starts on each message. Because the clone is skipped when /workspace/app already exists, follow-up messages in the same conversation keep the changes the agent has already made.
+
+Enforcing company policies with middleware
+
+Middleware runs on every request, which makes it a reliable way to enforce policies. For a company coding agent, that means your team can set a policy once and have it apply to every person and every request. And since middleware ships with the agent’s code, changing a policy goes through the same review as any other code change.
+
+LangChain includes prebuilt middleware for common policies:
+
+- PIIMiddleware finds sensitive data in messages and blocks, redacts, masks, or hashes it. This allows for accidentally pasted GitHub tokens to be blocked before that information reaches the model or any other system.
+
+- ModelCallLimitMiddleware controls cost by capping how many model calls a single request or conversation can make.
+
+- ToolCallLimitMiddleware caps how many times the agent can call a tool.
+
+Middleware isn’t picked up automatically, so add your own middleware and any prebuilt ones to the agent’s definition:
+
+# agent.py
+
+from langchain.agents.middleware import (
+	ModelCallLimitMiddleware,
+	PIIMiddleware,
+	ToolCallLimitMiddleware,
+)
+from managed_deepagents import define_deep_agent
+from middleware.checkout_codebase import ensure_checkout
+
+agent = define_deep_agent(
+	name="coding-agent",
+	model="anthropic:claude-sonnet-5",
+	middleware=[
+		ensure_checkout,
+		# Reject any request that contains a GitHub token.
+		PIIMiddleware("github_token", detector=r"ghp_[A-Za-z0-9]{36}", strategy="block"),
+		# Cap how much work a single request can trigger.
+		ModelCallLimitMiddleware(run_limit=50),
+		ToolCallLimitMiddleware(tool_name="github__push_files", run_limit=5),
+	],
+)
+
+‍
+
+Step 6: Configuring access to GitHub
+
+With the codebase in place, the agent needs a way to push its changes and open pull requests. We can give it one with the GitHub MCP server, which is added to the agent in the tools/mcp.py file.
+
+‍
+
+# tools/mcp.py
+
+from managed_deepagents import connections, define_mcp
+
+mcp = define_mcp(
+	servers={
+		"github": {
+			"transport": "http",
+			"url": "https://api.githubcopilot.com/mcp/",
+			"connection": connections.get("coding-agent", {"type": "agent"}),
+			"include_tools": ["create_branch", "push_files", "create_pull_request", "list_pull_requests"],
+		},
+	},
+)
+
+‍
+
+Connections
+
+The GitHub MCP server needs credentials, and a connection provides them. It stores a credential in your LangSmith workspace, outside your agent, and supplies it when the agent needs it. Our GitHub credentials live in a connection called coding-agent, which you create with the mda connections create command (see create modes).
+
+A connection’s scope decides whose identity the agent uses, and so whose name is on each PR:
+
+- Agent-scoped ( {“type”: “agent”} ): everyone shares one credential. This works like a service account, with one identity to audit and one credential to revoke.
+
+- User-scoped ( {“type”: “user”} ): each person authorizes their own GitHub account. PRs open under the requester’s name, and the agent can only reach what that person can already access.
+
+A company coding agent doesn’t have to pick just one. LangChain’s own coding agent acts as the person who messaged it, but uses its own GitHub app identity when it reviews PRs in the background.
+
+Step 7: Gating sensitive actions with human-in-the-loop
+
+Now that the agent has access to GitHub, the codebase, and a sandbox to write code in, it can handle requests for code changes. However, some of the actions it can take, like create_pull_request, are sensitive enough that a human should be involved.
+
+Human-in-the-loop is a pattern where you specify a set of tools that require approval before they run. We set this with the interrupt_on parameter in the agent definition in agent.py:
+
+# agent.py
+
+from managed_deepagents import define_deep_agent
+from middleware.checkout_codebase import ensure_checkout
+
+agent = define_deep_agent(
+	name="coding-agent",
+	model="anthropic:claude-sonnet-5",
+	middleware=[ensure_checkout],
+	interrupt_on={
+		"github__create_pull_request": {"allowed_decisions": ["approve", "reject"]},
+	},
+)
+
+Now, whenever the agent tries to open a pull request, the run pauses until someone approves or rejects it. Any other tool you consider sensitive can be added to interrupt_on the same way.
+
+Step 8: Putting the agent in Slack
+
+A company coding agent ideally lives where the team already works, such as Slack. Teammates can mention the agent in a channel, message it directly, or keep replying in a thread, and when they work in shared channels, they also see how others use it.
+
+This would normally require deploying the agent, registering it in a Slack workspace, passing each Slack message to the agent’s runtime and each response back, and showing progress while the agent works. The Managed Agents deployment process takes care of all of it.
+
+Configuring a Slack channel is simple: just define a channels/slack.py file:
+
+‍
+
+# channels/slack.py
+
+from managed_deepagents import channels
+
+channel = channels.slack(
+	name="Coding Agent",
+	description="Fixes bugs, builds small features, and opens PRs",
+)
+
+‍
+
+Each run happens as the person who sent the message, which is what lets user-scoped connections (step 6) and user memory (step 10) work.
+
+Step 9: Running Agents on Schedules
+
+Not every task starts with someone asking. For a company coding agent, much of the most useful work is recurring, like a morning roundup of open pull requests posted to your team’s Slack channel. At LangChain, we’ve seen 50% of Managed Agents runs triggered by a schedule.
+
+A schedule lets the agent do that work on its own at set times. Each schedule goes in its own file under schedules/:
+
+‍
+
+# schedules/pr_roundup.py
+
+from managed_deepagents import define_schedule
+
+schedule = define_schedule(
+	cron="0 8 * * *",
+	timezone="America/Los_Angeles",
+	prompt="List the repository's open pull requests with github__list_pull_requests...",
+	deliver_to={
+		"channel": "slack",
+		"to": {"type": "provider_conversation", "conversation_id": "C0000000000"},
+	},
+)
+
+‍
+
+When the schedule fires, the agent receives the prompt and posts its response wherever deliver_to points, in this case a Slack channel.
+
+Step 10: Enabling Agent Memory
+
+Memory lets your agent learn and improve across conversations. Managed Agents use durable memory, which an agent can retain across threads, sessions, and deployments.
+
+A company coding agent learns two kinds of things: knowledge about the codebase that the whole team benefits from, and preferences that belong to one person. Managed Agents keep these in separate layers, so one person’s preferences never end up in everyone else’s PRs:
+
+- Agent memory: shared facts about the repository, like “the tests run with npm test” or “button labels appear in both index.html and the README”.
+
+- User memory: one person’s preferences, like "open my PRs as drafts" or "keep PR descriptions short."
+
+Memory is declared in memory.py:
+
+# memory.py
+from managed_deepagents import MemoryLayer, define_memory
+memory = define_memory(agent=MemoryLayer(), user=MemoryLayer())
+
+Step 11: Deploying
+
+Before deploying, we’ll test the agent locally. mda dev opens it in LangSmith Studio, where you can chat with it and inspect its traces. When we’re happy with it, we’ll deploy to LangSmith Agent Server.
+
+# terminal
+  uv sync
+  uv run mda dev         # test locally
+  uv run mda deploy         # deploy
+
+‍
+
+Once deployed, the agent is live, teams can message it in Slack, it will ask for approval before opening any PR, and it will post its PR roundup every morning per the configured schedule.
+
+Step 12: See what the agent did with tracing
+
+When an agent pushes code on a team’s behalf, the team needs a record of what it did and why. Managed Agents trace every run in LangSmith automatically, with no extra code. Each trace shows what started the run, every model call and tool call the agent made, and any errors or latency along the way.
+
+If a PR looks wrong, its trace shows the steps the agent took to get there. The same goes for a morning roundup that missed something, or for reviewing how your team uses the agent over time.
+
+Get started with Managed Agents
+
+Try out Managed Agents today to build your own coding agent. It is free to develop and deploy locally. You can try LangSmith Agent Server for free with a LangSmith Plus account through December 31, 2026. Already have a free developer account? You can upgrade to Plus at no cost too. Start with LangSmith Plus and deploy your first agent today.
+
+Want to go deeper on Managed Agents, Agent Server, and production agents? Check out LangChain Academy's course on Building and Deploying Managed Agents.
+
+‍

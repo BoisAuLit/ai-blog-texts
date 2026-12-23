@@ -1,7 +1,8 @@
 # Agent Architecture（Agent 架构）
 
-362 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+363 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-22 · B · [How to build a company coding agent](../sources/langchain/2026-12-22-how-to-build-a-company-coding-agent.txt) · LangChain
 - 2026-12-19 · A · [Patterns for building persistent agents](../sources/langchain/2026-12-19-patterns-for-building-persistent-agents.txt) · LangChain
 - 2026-12-18 · A · [Building a CLI for coding agents](../sources/langchain/2026-12-18-building-a-cli-for-coding-agents.txt) · LangChain
 - 2026-12-15 · B · [Protein binder design with Deep Agents and open-weight models](../sources/langchain/2026-12-15-protein-binder-design-with-deep-agents-and-open-weight-models.txt) · LangChain

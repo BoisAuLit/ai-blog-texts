@@ -11,7 +11,7 @@ An article can be in several categories. Articles still waiting for analysis are
 - [Eugene Yan](sources/eugeneyan/) · 183 articles
 - [Hamel Husain](sources/hamel/) · 146 articles
 - [Jason Liu](sources/jxnl/) · 125 articles
-- [LangChain](sources/langchain/) · 583 articles
+- [LangChain](sources/langchain/) · 584 articles
 - [Lilian Weng](sources/lilianweng/) · 52 articles
 - [Manus](sources/manus/) · 122 articles
 - [OpenAI Cookbook](sources/openai-cookbook/) · 331 articles
@@ -19,13 +19,13 @@ An article can be in several categories. Articles still waiting for analysis are
 ## Categories
 
 - [Evaluation（评估）](categories/evaluation.md) · 493 articles
-- [Agent Architecture（Agent 架构）](categories/agent-architecture.md) · 362 articles
-- [Context Engineering（上下文工程）](categories/context-engineering.md) · 265 articles
+- [Agent Architecture（Agent 架构）](categories/agent-architecture.md) · 363 articles
+- [Context Engineering（上下文工程）](categories/context-engineering.md) · 266 articles
 - [RAG & Retrieval（检索增强）](categories/rag-retrieval.md) · 277 articles
 - [Tools & MCP（工具与 MCP）](categories/tools-mcp.md) · 196 articles
-- [Coding Agents（编码 Agent）](categories/coding-agents.md) · 123 articles
+- [Coding Agents（编码 Agent）](categories/coding-agents.md) · 124 articles
 - [Browser Agents & Testing（浏览器 Agent）](categories/browser-agents-testing.md) · 18 articles
-- [Guardrails & Security（安全）](categories/guardrails-security.md) · 174 articles
+- [Guardrails & Security（安全）](categories/guardrails-security.md) · 175 articles
 - [Observability & Production（可观测性与上线）](categories/observability-production.md) · 304 articles
 - [Cost & Latency（成本与延迟）](categories/cost-latency.md) · 157 articles
 - [LLM Fundamentals（LLM 基础）](categories/llm-fundamentals.md) · 66 articles
