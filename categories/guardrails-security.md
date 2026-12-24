@@ -1,9 +1,12 @@
 # Guardrails & Security（安全）
 
-175 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+178 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-23 · A · [Everything you need to take an agent to production](../sources/langchain/2026-12-23-everything-you-need-to-take-an-agent-to-production.txt) · LangChain
+- 2026-12-23 · A · [How current models misbehave](../sources/langchain/2026-12-23-how-current-models-misbehave.txt) · LangChain
 - 2026-12-22 · B · [How to build a company coding agent](../sources/langchain/2026-12-22-how-to-build-a-company-coding-agent.txt) · LangChain
 - 2026-12-19 · A · [Patterns for building persistent agents](../sources/langchain/2026-12-19-patterns-for-building-persistent-agents.txt) · LangChain
+- 2026-12-18 · A · [Building Guardrails for GPT-Live Voice Agents](../sources/openai-cookbook/2026-12-18-building-guardrails-for-gpt-live-voice-agents.txt) · OpenAI Cookbook
 - 2026-12-14 · A · [How we rebuilt LangSmith Chat into a persistent agent](../sources/langchain/2026-12-14-how-we-rebuilt-langsmith-chat-into-a-persistent-agent.txt) · LangChain
 - 2026-12-14 · B · [Migrate from Claude Managed Agents to the OpenAI Agents API](../sources/openai-cookbook/2026-12-14-migrate-from-claude-managed-agents-to-the-openai-agents-api.txt) · OpenAI Cookbook
 - 2026-12-09 · B · [Build persistent agents with LangSmith Managed Agents](../sources/langchain/2026-12-09-build-persistent-agents-with-langsmith-managed-agents.txt) · LangChain

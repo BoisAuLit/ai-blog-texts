@@ -1,7 +1,10 @@
 # Observability & Production（可观测性与上线）
 
-304 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+307 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-23 · A · [Everything you need to take an agent to production](../sources/langchain/2026-12-23-everything-you-need-to-take-an-agent-to-production.txt) · LangChain
+- 2026-12-23 · A · [What classic machine learning finds in your eval scores](../sources/langchain/2026-12-23-what-classic-machine-learning-finds-in-your-eval-scores.txt) · LangChain
+- 2026-12-23 · A · [How current models misbehave](../sources/langchain/2026-12-23-how-current-models-misbehave.txt) · LangChain
 - 2026-12-18 · B · [Replay an agent evaluation](../sources/openai-cookbook/2026-12-18-replay-an-agent-evaluation.txt) · OpenAI Cookbook
 - 2026-12-17 · S · [Lies, Damned Lies, and AI Benchmarks](../sources/hamel/2026-12-17-lies-damned-lies-and-ai-benchmarks.txt) · Hamel Husain
 - 2026-12-16 · A · [How we built raven-1 to evaluate million-token agent trajectories](../sources/langchain/2026-12-16-how-we-built-raven-1-to-evaluate-million-token-agent-trajectories.txt) · LangChain

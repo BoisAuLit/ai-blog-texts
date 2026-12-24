@@ -1,8 +1,10 @@
 # Cost & Latency（成本与延迟）
 
-157 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+159 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-23 · A · [What classic machine learning finds in your eval scores](../sources/langchain/2026-12-23-what-classic-machine-learning-finds-in-your-eval-scores.txt) · LangChain
 - 2026-12-18 · A · [Building a CLI for coding agents](../sources/langchain/2026-12-18-building-a-cli-for-coding-agents.txt) · LangChain
+- 2026-12-18 · A · [Building Guardrails for GPT-Live Voice Agents](../sources/openai-cookbook/2026-12-18-building-guardrails-for-gpt-live-voice-agents.txt) · OpenAI Cookbook
 - 2026-12-16 · A · [How we built raven-1 to evaluate million-token agent trajectories](../sources/langchain/2026-12-16-how-we-built-raven-1-to-evaluate-million-token-agent-trajectories.txt) · LangChain
 - 2026-12-16 · B · [raven-1: a model for evaluating agent trajectories](../sources/langchain/2026-12-16-raven-1-a-model-for-evaluating-agent-trajectories.txt) · LangChain
 - 2026-12-12 · S · [Evaluation of Agentic Products Powered by LangSmith at Expedia Group](../sources/langchain/2026-12-12-evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group.txt) · LangChain
