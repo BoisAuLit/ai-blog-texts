@@ -1,7 +1,8 @@
 # Guardrails & Security（安全）
 
-178 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+179 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-24 · B · [Give a support ticket a model-token budget](../sources/openai-cookbook/2026-12-24-give-a-support-ticket-a-model-token-budget.txt) · OpenAI Cookbook
 - 2026-12-23 · A · [Everything you need to take an agent to production](../sources/langchain/2026-12-23-everything-you-need-to-take-an-agent-to-production.txt) · LangChain
 - 2026-12-23 · A · [How current models misbehave](../sources/langchain/2026-12-23-how-current-models-misbehave.txt) · LangChain
 - 2026-12-22 · B · [How to build a company coding agent](../sources/langchain/2026-12-22-how-to-build-a-company-coding-agent.txt) · LangChain

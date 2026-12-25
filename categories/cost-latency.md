@@ -1,7 +1,8 @@
 # Cost & Latency（成本与延迟）
 
-159 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+160 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-24 · B · [Give a support ticket a model-token budget](../sources/openai-cookbook/2026-12-24-give-a-support-ticket-a-model-token-budget.txt) · OpenAI Cookbook
 - 2026-12-23 · A · [What classic machine learning finds in your eval scores](../sources/langchain/2026-12-23-what-classic-machine-learning-finds-in-your-eval-scores.txt) · LangChain
 - 2026-12-18 · A · [Building a CLI for coding agents](../sources/langchain/2026-12-18-building-a-cli-for-coding-agents.txt) · LangChain
 - 2026-12-18 · A · [Building Guardrails for GPT-Live Voice Agents](../sources/openai-cookbook/2026-12-18-building-guardrails-for-gpt-live-voice-agents.txt) · OpenAI Cookbook
