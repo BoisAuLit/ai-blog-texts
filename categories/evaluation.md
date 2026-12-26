@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-497 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+499 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-23 · A · [Everything you need to take an agent to production](../sources/langchain/2026-12-23-everything-you-need-to-take-an-agent-to-production.txt) · LangChain
 - 2026-12-23 · A · [What classic machine learning finds in your eval scores](../sources/langchain/2026-12-23-what-classic-machine-learning-finds-in-your-eval-scores.txt) · LangChain
@@ -207,6 +207,7 @@
 - 2026-03-04 · B · [LangSmith CLI & Skills](../sources/langchain/2026-03-04-langsmith-cli-skills.txt) · LangChain
 - 2026-03-02 · B · [Evals Skills for Coding Agents](../sources/hamel/2026-03-02-evals-skills-for-coding-agents.txt) · Hamel Husain
 - 2026-02-26 · A · [How to Monitor AI Agents in Production](../sources/langchain/2026-02-26-how-to-monitor-ai-agents-in-production.txt) · LangChain
+- 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide-1588.txt) · OpenAI Cookbook
 - 2026-02-18 · A · [monday Service + LangSmith: Building a Code-First Evaluation Strategy from Day 1](../sources/langchain/2026-02-18-monday-service-langsmith-building-a-code-first-evaluation-strategy-fro.txt) · LangChain
 - 2026-02-05 · S · [Building a C compiler with a team of parallel Claudes](../sources/anthropic/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.txt) · Anthropic Engineering
 - 2026-02-05 · A · [Quantifying infrastructure noise in agentic coding evals](../sources/anthropic/2026-02-05-quantifying-infrastructure-noise-in-agentic-coding-evals.txt) · Anthropic Engineering
@@ -220,6 +221,7 @@
 - 2026-01-10 · B · [In software, the code documents the app. In AI, the traces do.](../sources/langchain/2026-01-10-in-software-the-code-documents-the-app-in-ai-the-traces-do.txt) · LangChain
 - 2026-01-09 · S · [Demystifying evals for AI agents](../sources/anthropic/2026-01-09-demystifying-evals-for-ai-agents.txt) · Anthropic Engineering
 - 2026-01-05 · A · [Context Engineering for Personalization - State Management with Long-Term Memory Notes](../sources/openai-cookbook/2026-01-05-context-engineering-for-personalization-state-management-with-long-ter.txt) · OpenAI Cookbook
+- 2026-01-05 · B · [Prompt Personalities](../sources/openai-cookbook/2026-01-05-prompt-personalities-1589.txt) · OpenAI Cookbook
 - 2025-12-16 · B · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../sources/langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
 - 2025-12-10 · B · [Debugging Deep Agents with LangSmith](../sources/langchain/2025-12-10-debugging-deep-agents-with-langsmith.txt) · LangChain
 - 2025-12-09 · B · [Agent Engineering: A New Discipline](../sources/langchain/2025-12-09-agent-engineering-a-new-discipline.txt) · LangChain

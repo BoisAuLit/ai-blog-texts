@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-196 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+197 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-18 · A · [Building a CLI for coding agents](../sources/langchain/2026-12-18-building-a-cli-for-coding-agents.txt) · LangChain
 - 2026-12-14 · A · [How we rebuilt LangSmith Chat into a persistent agent](../sources/langchain/2026-12-14-how-we-rebuilt-langsmith-chat-into-a-persistent-agent.txt) · LangChain
@@ -62,6 +62,7 @@
 - 2026-03-23 · B · [Two different types of agent authorization](../sources/langchain/2026-03-23-two-different-types-of-agent-authorization.txt) · LangChain
 - 2026-03-11 · A · [The Anatomy of an Agent Harness](../sources/langchain/2026-03-11-the-anatomy-of-an-agent-harness.txt) · LangChain
 - 2026-03-06 · B · [Getting the Most out of GPT-5.4 for Vision and Document Understanding](../sources/openai-cookbook/2026-03-06-getting-the-most-out-of-gpt-5-4-for-vision-and-document-understanding.txt) · OpenAI Cookbook
+- 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide-1588.txt) · OpenAI Cookbook
 - 2026-02-25 · B · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide.txt) · OpenAI Cookbook
 - 2026-02-10 · A · [Skills in OpenAI API](../sources/openai-cookbook/2026-02-10-skills-in-openai-api.txt) · OpenAI Cookbook
 - 2026-01-27 · B · [Manus AI Embraces Open Standards: Integrating Agent Skills to Usher in a New Chapter for Agents](../sources/manus/2026-01-27-manus-ai-embraces-open-standards-integrating-agent-skills-to-usher-in.txt) · Manus

@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-179 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+180 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-24 · B · [Give a support ticket a model-token budget](../sources/openai-cookbook/2026-12-24-give-a-support-ticket-a-model-token-budget.txt) · OpenAI Cookbook
 - 2026-12-23 · A · [Everything you need to take an agent to production](../sources/langchain/2026-12-23-everything-you-need-to-take-an-agent-to-production.txt) · LangChain
@@ -90,6 +90,7 @@
 - 2026-03-19 · C · [Introducing LangSmith Fleet](../sources/langchain/2026-03-19-introducing-langsmith-fleet.txt) · LangChain
 - 2026-03-17 · B · [Introducing LangSmith Sandboxes: Secure Code Execution for Agents](../sources/langchain/2026-03-17-introducing-langsmith-sandboxes-secure-code-execution-for-agents.txt) · LangChain
 - 2026-03-06 · A · [Eval awareness in Claude Opus 4.6’s BrowseComp performance](../sources/anthropic/2026-03-06-eval-awareness-in-claude-opus-4-6-s-browsecomp-performance.txt) · Anthropic Engineering
+- 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide-1588.txt) · OpenAI Cookbook
 - 2026-02-22 · A · [How we built Agent Builder’s memory system](../sources/langchain/2026-02-22-how-we-built-agent-builder-s-memory-system.txt) · LangChain
 - 2026-02-10 · A · [The two patterns by which agents connect sandboxes](../sources/langchain/2026-02-10-the-two-patterns-by-which-agents-connect-sandboxes.txt) · LangChain
 - 2026-02-10 · A · [Skills in OpenAI API](../sources/openai-cookbook/2026-02-10-skills-in-openai-api.txt) · OpenAI Cookbook
