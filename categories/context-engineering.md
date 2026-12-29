@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-268 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+270 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-22 · B · [How to build a company coding agent](../sources/langchain/2026-12-22-how-to-build-a-company-coding-agent.txt) · LangChain
 - 2026-12-19 · A · [Patterns for building persistent agents](../sources/langchain/2026-12-19-patterns-for-building-persistent-agents.txt) · LangChain
@@ -101,6 +101,7 @@
 - 2026-05-01 · B · [Building Reliable Agents with Memory and Compaction](../sources/openai-cookbook/2026-05-01-building-reliable-agents-with-memory-and-compaction.txt) · OpenAI Cookbook
 - 2026-04-29 · B · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
 - 2026-04-27 · B · [Stop Saying RAG Is Dead](../sources/hamel/2026-04-27-stop-saying-rag-is-dead.txt) · Hamel Husain
+- 2026-04-27 · B · [ChatGPT Enterprise Prompting Guide](../sources/openai-cookbook/2026-04-27-chatgpt-enterprise-prompting-guide-1607.txt) · OpenAI Cookbook
 - 2026-04-27 · B · [ChatGPT Enterprise Prompting Guide](../sources/openai-cookbook/2026-04-27-chatgpt-enterprise-prompting-guide.txt) · OpenAI Cookbook
 - 2026-04-23 · A · [An update on recent Claude Code quality reports](../sources/anthropic/2026-04-23-an-update-on-recent-claude-code-quality-reports.txt) · Anthropic Engineering
 - 2026-04-16 · B · [Running Subagents in the Background](../sources/langchain/2026-04-16-running-subagents-in-the-background.txt) · LangChain
@@ -129,6 +130,7 @@
 - 2026-01-16 · A · [How we built Agent Builder’s memory | Building memory into your agents](../sources/langchain/2026-01-16-how-we-built-agent-builder-s-memory-building-memory-into-your-agents.txt) · LangChain
 - 2026-01-14 · A · [Choosing the Right Multi-Agent Architecture](../sources/langchain/2026-01-14-choosing-the-right-multi-agent-architecture.txt) · LangChain
 - 2026-01-05 · A · [Context Engineering for Personalization - State Management with Long-Term Memory Notes](../sources/openai-cookbook/2026-01-05-context-engineering-for-personalization-state-management-with-long-ter.txt) · OpenAI Cookbook
+- 2026-01-05 · B · [Prompt Personalities](../sources/openai-cookbook/2026-01-05-prompt-personalities-1610.txt) · OpenAI Cookbook
 - 2026-01-05 · B · [Prompt Personalities](../sources/openai-cookbook/2026-01-05-prompt-personalities.txt) · OpenAI Cookbook
 - 2025-11-26 · S · [Effective harnesses for long-running agents](../sources/anthropic/2025-11-26-effective-harnesses-for-long-running-agents.txt) · Anthropic Engineering
 - 2025-11-25 · B · [Using skills with Deep Agents](../sources/langchain/2025-11-25-using-skills-with-deep-agents.txt) · LangChain

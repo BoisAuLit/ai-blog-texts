@@ -1,6 +1,6 @@
 # Coding Agents（编码 Agent）
 
-128 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+132 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-24 · A · [Turn agent feedback into regression tests for Codex](../sources/openai-cookbook/2026-12-24-turn-agent-feedback-into-regression-tests-for-codex.txt) · OpenAI Cookbook
 - 2026-12-23 · A · [How current models misbehave](../sources/langchain/2026-12-23-how-current-models-misbehave.txt) · LangChain
@@ -52,12 +52,15 @@
 - 2026-05-21 · B · [How Auth Proxy secures LangSmith agent sandboxes](../sources/langchain/2026-05-21-how-auth-proxy-secures-langsmith-agent-sandboxes.txt) · LangChain
 - 2026-05-13 · B · [LangSmith Sandboxes are Generally Available](../sources/langchain/2026-05-13-langsmith-sandboxes-are-generally-available.txt) · LangChain
 - 2026-05-12 · A · [Build an Agent Improvement Loop with Traces, Evals, and Codex](../sources/openai-cookbook/2026-05-12-build-an-agent-improvement-loop-with-traces-evals-and-codex.txt) · OpenAI Cookbook
+- 2026-05-11 · A · [Build iterative repair loops with Codex](../sources/openai-cookbook/2026-05-11-build-iterative-repair-loops-with-codex-1604.txt) · OpenAI Cookbook
 - 2026-05-11 · A · [Build iterative repair loops with Codex](../sources/openai-cookbook/2026-05-11-build-iterative-repair-loops-with-codex.txt) · OpenAI Cookbook
 - 2026-05-10 · B · [Codex-maxxing](../sources/jxnl/2026-05-10-codex-maxxing.txt) · Jason Liu
+- 2026-05-09 · B · [Using Goals in Codex](../sources/openai-cookbook/2026-05-09-using-goals-in-codex-1605.txt) · OpenAI Cookbook
 - 2026-05-09 · A · [Using Goals in Codex](../sources/openai-cookbook/2026-05-09-using-goals-in-codex.txt) · OpenAI Cookbook
 - 2026-05-03 · A · [How to Work and Compound with AI](../sources/eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan
 - 2026-04-29 · B · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
 - 2026-04-17 · B · [Agentic Engineering: How Swarms of AI Agents Are Redefining Software Engineering](../sources/langchain/2026-04-17-agentic-engineering-how-swarms-of-ai-agents-are-redefining-software-en.txt) · LangChain
+- 2026-04-07 · B · [Migrate a Legacy Codebase with Sandbox Agents](../sources/openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents-1609.txt) · OpenAI Cookbook
 - 2026-04-07 · A · [Migrate a Legacy Codebase with Sandbox Agents](../sources/openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents.txt) · OpenAI Cookbook
 - 2026-04-03 · A · [How My Agents Self-Heal in Production](../sources/langchain/2026-04-03-how-my-agents-self-heal-in-production.txt) · LangChain
 - 2026-03-31 · A · [The Agent Improvement Loop Starts with a Trace](../sources/langchain/2026-03-31-the-agent-improvement-loop-starts-with-a-trace.txt) · LangChain
@@ -87,6 +90,7 @@
 - 2025-12-03 · A · [Evaluating Deep Agents: Our Learnings](../sources/langchain/2025-12-03-evaluating-deep-agents-our-learnings.txt) · LangChain
 - 2025-11-26 · S · [Effective harnesses for long-running agents](../sources/anthropic/2025-11-26-effective-harnesses-for-long-running-agents.txt) · Anthropic Engineering
 - 2025-11-21 · A · [How agents can use filesystems for context engineering](../sources/langchain/2025-11-21-how-agents-can-use-filesystems-for-context-engineering.txt) · LangChain
+- 2025-11-19 · A · [Modernizing your Codebase with Codex](../sources/openai-cookbook/2025-11-19-modernizing-your-codebase-with-codex-1611.txt) · OpenAI Cookbook
 - 2025-11-19 · B · [Modernizing your Codebase with Codex](../sources/openai-cookbook/2025-11-19-modernizing-your-codebase-with-codex.txt) · OpenAI Cookbook
 - 2025-11-13 · B · [Execute Code with Sandboxes for Deep Agents](../sources/langchain/2025-11-13-execute-code-with-sandboxes-for-deep-agents.txt) · LangChain
 - 2025-10-30 · B · [Introducing Deep Agents CLI](../sources/langchain/2025-10-30-introducing-deep-agents-cli.txt) · LangChain

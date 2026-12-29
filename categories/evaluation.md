@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-509 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+517 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-27 · A · [Recover from timeouts and empty searches in an Agents SDK tool](../sources/openai-cookbook/2026-12-27-recover-from-timeouts-and-empty-searches-in-an-agents-sdk-tool.txt) · OpenAI Cookbook
 - 2026-12-24 · A · [Turn agent feedback into regression tests for Codex](../sources/openai-cookbook/2026-12-24-turn-agent-feedback-into-regression-tests-for-codex.txt) · OpenAI Cookbook
@@ -185,14 +185,18 @@
 - 2026-06-01 · A · [How Rippling built production AI in 6 months with Deep Agents and LangSmith](../sources/langchain/2026-06-01-how-rippling-built-production-ai-in-6-months-with-deep-agents-and-lang.txt) · LangChain
 - 2026-05-29 · A · [Interpreter Skills: Building Workflows for Agents](../sources/langchain/2026-05-29-interpreter-skills-building-workflows-for-agents.txt) · LangChain
 - 2026-05-27 · A · [How Lyft Built a Self-Serve AI Agent Platform with LangGraph and LangSmith](../sources/langchain/2026-05-27-how-lyft-built-a-self-serve-ai-agent-platform-with-langgraph-and-langs.txt) · LangChain
+- 2026-05-19 · A · [Find recurring handoff patterns in agent traces](../sources/openai-cookbook/2026-05-19-find-recurring-handoff-patterns-in-agent-traces.txt) · OpenAI Cookbook
 - 2026-05-19 · A · [Macro Evals for Agentic Systems](../sources/openai-cookbook/2026-05-19-macro-evals-for-agentic-systems.txt) · OpenAI Cookbook
 - 2026-05-14 · B · [Everything we shipped at Interrupt](../sources/langchain/2026-05-14-everything-we-shipped-at-interrupt.txt) · LangChain
 - 2026-05-13 · B · [Introducing Langsmith Engine](../sources/langchain/2026-05-13-introducing-langsmith-engine.txt) · LangChain
 - 2026-05-12 · A · [Build an Agent Improvement Loop with Traces, Evals, and Codex](../sources/openai-cookbook/2026-05-12-build-an-agent-improvement-loop-with-traces-evals-and-codex.txt) · OpenAI Cookbook
+- 2026-05-11 · A · [Build iterative repair loops with Codex](../sources/openai-cookbook/2026-05-11-build-iterative-repair-loops-with-codex-1604.txt) · OpenAI Cookbook
 - 2026-05-11 · A · [Build iterative repair loops with Codex](../sources/openai-cookbook/2026-05-11-build-iterative-repair-loops-with-codex.txt) · OpenAI Cookbook
 - 2026-05-11 · A · [Evaluating Grounded Spatial Reasoning with GPT-5.5](../sources/openai-cookbook/2026-05-11-evaluating-grounded-spatial-reasoning-with-gpt-5-5.txt) · OpenAI Cookbook
 - 2026-05-09 · B · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../sources/langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
+- 2026-05-09 · B · [Using Goals in Codex](../sources/openai-cookbook/2026-05-09-using-goals-in-codex-1605.txt) · OpenAI Cookbook
 - 2026-05-09 · A · [Using Goals in Codex](../sources/openai-cookbook/2026-05-09-using-goals-in-codex.txt) · OpenAI Cookbook
+- 2026-05-07 · B · [Build Live Translation Apps with gpt-realtime-translate](../sources/openai-cookbook/2026-05-07-build-live-translation-apps-with-gpt-realtime-translate-1606.txt) · OpenAI Cookbook
 - 2026-05-07 · B · [Build Live Translation Apps with gpt-realtime-translate](../sources/openai-cookbook/2026-05-07-build-live-translation-apps-with-gpt-realtime-translate.txt) · OpenAI Cookbook
 - 2026-05-05 · B · [LLMs on the command line](../sources/applied-llms/2026-05-05-llms-on-the-command-line.txt) · Applied LLMs
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
@@ -204,6 +208,7 @@
 - 2026-04-16 · B · [Reusable Evaluators and Evaluator Templates in LangSmith](../sources/langchain/2026-04-16-reusable-evaluators-and-evaluator-templates-in-langsmith.txt) · LangChain
 - 2026-04-09 · A · [Human judgment in the agent improvement loop](../sources/langchain/2026-04-09-human-judgment-in-the-agent-improvement-loop.txt) · LangChain
 - 2026-04-08 · A · [Better Harness: A Recipe for Harness Hill-Climbing with Evals](../sources/langchain/2026-04-08-better-harness-a-recipe-for-harness-hill-climbing-with-evals.txt) · LangChain
+- 2026-04-07 · B · [Migrate a Legacy Codebase with Sandbox Agents](../sources/openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents-1609.txt) · OpenAI Cookbook
 - 2026-04-07 · A · [Migrate a Legacy Codebase with Sandbox Agents](../sources/openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents.txt) · OpenAI Cookbook
 - 2026-03-31 · A · [The Agent Improvement Loop Starts with a Trace](../sources/langchain/2026-03-31-the-agent-improvement-loop-starts-with-a-trace.txt) · LangChain
 - 2026-03-27 · S · [Agent Evaluation Readiness Checklist](../sources/langchain/2026-03-27-agent-evaluation-readiness-checklist.txt) · LangChain
@@ -232,12 +237,14 @@
 - 2026-01-09 · S · [Demystifying evals for AI agents](../sources/anthropic/2026-01-09-demystifying-evals-for-ai-agents.txt) · Anthropic Engineering
 - 2026-01-05 · A · [Context Engineering for Personalization - State Management with Long-Term Memory Notes](../sources/openai-cookbook/2026-01-05-context-engineering-for-personalization-state-management-with-long-ter.txt) · OpenAI Cookbook
 - 2026-01-05 · B · [Prompt Personalities](../sources/openai-cookbook/2026-01-05-prompt-personalities-1589.txt) · OpenAI Cookbook
+- 2026-01-05 · B · [Prompt Personalities](../sources/openai-cookbook/2026-01-05-prompt-personalities-1610.txt) · OpenAI Cookbook
 - 2025-12-16 · B · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../sources/langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
 - 2025-12-10 · B · [Debugging Deep Agents with LangSmith](../sources/langchain/2025-12-10-debugging-deep-agents-with-langsmith.txt) · LangChain
 - 2025-12-09 · B · [Agent Engineering: A New Discipline](../sources/langchain/2025-12-09-agent-engineering-a-new-discipline.txt) · LangChain
 - 2025-12-05 · B · [Evaluating Deep Agents CLI on Terminal Bench 2.0](../sources/langchain/2025-12-05-evaluating-deep-agents-cli-on-terminal-bench-2-0.txt) · LangChain
 - 2025-12-03 · A · [Evaluating Deep Agents: Our Learnings](../sources/langchain/2025-12-03-evaluating-deep-agents-our-learnings.txt) · LangChain
 - 2025-11-23 · S · [Product Evals in Three Simple Steps](../sources/eugeneyan/2025-11-23-product-evals-in-three-simple-steps.txt) · Eugene Yan
+- 2025-11-19 · A · [Modernizing your Codebase with Codex](../sources/openai-cookbook/2025-11-19-modernizing-your-codebase-with-codex-1611.txt) · OpenAI Cookbook
 - 2025-11-17 · C · [How ServiceNow uses LangSmith to get visibility into its customer success agents](../sources/langchain/2025-11-17-how-servicenow-uses-langsmith-to-get-visibility-into-its-customer-succ.txt) · LangChain
 - 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook
 - 2025-10-23 · B · [Improve agent quality with Insights Agent and Multi-turn Evals, now in LangSmith](../sources/langchain/2025-10-23-improve-agent-quality-with-insights-agent-and-multi-turn-evals-now-in.txt) · LangChain
@@ -281,6 +288,7 @@
 - 2025-07-27 · B · [Q: Will today’s evaluation methods still be relevant in 5-10 years given how fast AI is changing?](../sources/hamel/2025-07-27-q-will-today-s-evaluation-methods-still-be-relevant-in-5-10-years-give.txt) · Hamel Husain
 - 2025-07-24 · A · [Q: Should I outsource annotation & labeling to a third party?](../sources/hamel/2025-07-24-q-should-i-outsource-annotation-labeling-to-a-third-party.txt) · Hamel Husain
 - 2025-07-24 · A · [Q: What parts of evals can be automated with LLMs?](../sources/hamel/2025-07-24-q-what-parts-of-evals-can-be-automated-with-llms.txt) · Hamel Husain
+- 2025-07-22 · A · [Answer questions with a time-aware knowledge graph](../sources/openai-cookbook/2025-07-22-answer-questions-with-a-time-aware-knowledge-graph.txt) · OpenAI Cookbook
 - 2025-07-16 · B · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
 - 2025-07-14 · B · [Llama-3 Func Calling](../sources/hamel/2025-07-14-llama-3-func-calling.txt) · Hamel Husain
 - 2025-07-14 · B · [RAG](../sources/hamel/2025-07-14-rag.txt) · Hamel Husain

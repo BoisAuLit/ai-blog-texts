@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-201 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+203 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-27 · A · [Recover from timeouts and empty searches in an Agents SDK tool](../sources/openai-cookbook/2026-12-27-recover-from-timeouts-and-empty-searches-in-an-agents-sdk-tool.txt) · OpenAI Cookbook
 - 2026-12-18 · A · [Building a CLI for coding agents](../sources/langchain/2026-12-18-building-a-cli-for-coding-agents.txt) · LangChain
@@ -54,6 +54,7 @@
 - 2026-05-07 · B · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - 2026-05-05 · C · [New: Manus Now Recommends Connectors For You](../sources/manus/2026-05-05-new-manus-now-recommends-connectors-for-you.txt) · Manus
 - 2026-04-22 · B · [Building workspace agents in ChatGPT to complete repeatable, end-to-end work](../sources/openai-cookbook/2026-04-22-building-workspace-agents-in-chatgpt-to-complete-repeatable-end-to-end.txt) · OpenAI Cookbook
+- 2026-04-19 · B · [Computer Use Agents in Daytona Sandboxes](../sources/openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes-1608.txt) · OpenAI Cookbook
 - 2026-04-19 · B · [Computer Use Agents in Daytona Sandboxes](../sources/openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes.txt) · OpenAI Cookbook
 - 2026-04-17 · B · [Agentic Engineering: How Swarms of AI Agents Are Redefining Software Engineering](../sources/langchain/2026-04-17-agentic-engineering-how-swarms-of-ai-agents-are-redefining-software-en.txt) · LangChain
 - 2026-04-16 · B · [Running Subagents in the Background](../sources/langchain/2026-04-16-running-subagents-in-the-background.txt) · LangChain
@@ -90,6 +91,7 @@
 - 2025-08-11 · B · [Verifying gpt-oss implementations](../sources/openai-cookbook/2025-08-11-verifying-gpt-oss-implementations.txt) · OpenAI Cookbook
 - 2025-08-05 · B · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
 - 2025-08-05 · B · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
+- 2025-07-22 · A · [Answer questions with a time-aware knowledge graph](../sources/openai-cookbook/2025-07-22-answer-questions-with-a-time-aware-knowledge-graph.txt) · OpenAI Cookbook
 - 2025-07-18 · S · [Context Engineering for AI Agents: Lessons from Building Manus](../sources/manus/2025-07-18-context-engineering-for-ai-agents-lessons-from-building-manus.txt) · Manus
 - 2025-07-14 · B · [Llama-3 Func Calling](../sources/hamel/2025-07-14-llama-3-func-calling.txt) · Hamel Husain
 - 2025-07-14 · B · [Function prompts](../sources/hamel/2025-07-14-function-prompts.txt) · Hamel Husain

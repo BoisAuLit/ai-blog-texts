@@ -1,6 +1,6 @@
 # Guardrails & Security（安全）
 
-190 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+194 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-27 · A · [Recover from timeouts and empty searches in an Agents SDK tool](../sources/openai-cookbook/2026-12-27-recover-from-timeouts-and-empty-searches-in-an-agents-sdk-tool.txt) · OpenAI Cookbook
 - 2026-12-24 · B · [Give a support ticket a model-token budget](../sources/openai-cookbook/2026-12-24-give-a-support-ticket-a-model-token-budget.txt) · OpenAI Cookbook
@@ -83,6 +83,7 @@
 - 2026-05-14 · B · [Everything we shipped at Interrupt](../sources/langchain/2026-05-14-everything-we-shipped-at-interrupt.txt) · LangChain
 - 2026-05-13 · B · [LangSmith Sandboxes are Generally Available](../sources/langchain/2026-05-13-langsmith-sandboxes-are-generally-available.txt) · LangChain
 - 2026-05-13 · B · [LangSmith LLM Gateway: runtime governance built into the agent lifecycle](../sources/langchain/2026-05-13-langsmith-llm-gateway-runtime-governance-built-into-the-agent-lifecycl.txt) · LangChain
+- 2026-05-11 · A · [Build iterative repair loops with Codex](../sources/openai-cookbook/2026-05-11-build-iterative-repair-loops-with-codex-1604.txt) · OpenAI Cookbook
 - 2026-05-11 · A · [Evaluating Grounded Spatial Reasoning with GPT-5.5](../sources/openai-cookbook/2026-05-11-evaluating-grounded-spatial-reasoning-with-gpt-5-5.txt) · OpenAI Cookbook
 - 2026-05-09 · B · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../sources/langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
 - 2026-05-07 · B · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
@@ -92,6 +93,7 @@
 - 2026-04-16 · C · [A Developer’s First 10 Minutes: Secure LangChain Agents with Cisco AI Defense](../sources/langchain/2026-04-16-a-developer-s-first-10-minutes-secure-langchain-agents-with-cisco-ai-d.txt) · LangChain
 - 2026-04-08 · A · [Scaling Managed Agents: Decoupling the brain from the hands](../sources/anthropic/2026-04-08-scaling-managed-agents-decoupling-the-brain-from-the-hands.txt) · Anthropic Engineering
 - 2026-04-07 · B · [Arcade.dev tools now in LangSmith Fleet](../sources/langchain/2026-04-07-arcade-dev-tools-now-in-langsmith-fleet.txt) · LangChain
+- 2026-04-07 · B · [Migrate a Legacy Codebase with Sandbox Agents](../sources/openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents-1609.txt) · OpenAI Cookbook
 - 2026-04-07 · A · [Migrate a Legacy Codebase with Sandbox Agents](../sources/openai-cookbook/2026-04-07-migrate-a-legacy-codebase-with-sandbox-agents.txt) · OpenAI Cookbook
 - 2026-04-03 · A · [How My Agents Self-Heal in Production](../sources/langchain/2026-04-03-how-my-agents-self-heal-in-production.txt) · LangChain
 - 2026-03-26 · B · [How Middleware Lets You Customize Your Agent Harness](../sources/langchain/2026-03-26-how-middleware-lets-you-customize-your-agent-harness.txt) · LangChain
@@ -108,6 +110,7 @@
 - 2026-01-14 · C · [Understanding Manus sandbox - your cloud computer](../sources/manus/2026-01-14-understanding-manus-sandbox-your-cloud-computer.txt) · Manus
 - 2026-01-13 · B · [Build your own content fact checker with gpt-oss-120B, Cerebras, and Parallel](../sources/openai-cookbook/2026-01-13-build-your-own-content-fact-checker-with-gpt-oss-120b-cerebras-and-par.txt) · OpenAI Cookbook
 - 2026-01-05 · A · [Context Engineering for Personalization - State Management with Long-Term Memory Notes](../sources/openai-cookbook/2026-01-05-context-engineering-for-personalization-state-management-with-long-ter.txt) · OpenAI Cookbook
+- 2025-11-19 · A · [Modernizing your Codebase with Codex](../sources/openai-cookbook/2025-11-19-modernizing-your-codebase-with-codex-1611.txt) · OpenAI Cookbook
 - 2025-11-13 · B · [Execute Code with Sandboxes for Deep Agents](../sources/langchain/2025-11-13-execute-code-with-sandboxes-for-deep-agents.txt) · LangChain
 - 2025-11-04 · A · [Code execution with MCP: Building more efficient agents](../sources/anthropic/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.txt) · Anthropic Engineering
 - 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook
@@ -126,6 +129,7 @@
 - 2025-08-06 · B · [Introducing Open SWE: An Open-Source Asynchronous Coding Agent](../sources/langchain/2025-08-06-introducing-open-swe-an-open-source-asynchronous-coding-agent.txt) · LangChain
 - 2025-08-05 · B · [How to handle the raw chain of thought in gpt-oss](../sources/openai-cookbook/2025-08-05-how-to-handle-the-raw-chain-of-thought-in-gpt-oss.txt) · OpenAI Cookbook
 - 2025-08-05 · B · [OpenAI Harmony Response Format](../sources/openai-cookbook/2025-08-05-openai-harmony-response-format.txt) · OpenAI Cookbook
+- 2025-07-22 · A · [Answer questions with a time-aware knowledge graph](../sources/openai-cookbook/2025-07-22-answer-questions-with-a-time-aware-knowledge-graph.txt) · OpenAI Cookbook
 - 2025-07-16 · B · [Q: Can my evaluators also be used to automatically fix or correct outputs in production?](../sources/hamel/2025-07-16-q-can-my-evaluators-also-be-used-to-automatically-fix-or-correct-outpu.txt) · Hamel Husain
 - 2025-07-14 · B · [Function prompts](../sources/hamel/2025-07-14-function-prompts.txt) · Hamel Husain
 - 2025-06-29 · A · [Q: What’s the difference between guardrails & evaluators?](../sources/hamel/2025-06-29-q-what-s-the-difference-between-guardrails-evaluators.txt) · Hamel Husain

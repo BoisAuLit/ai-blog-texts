@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-162 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+164 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-24 · B · [Give a support ticket a model-token budget](../sources/openai-cookbook/2026-12-24-give-a-support-ticket-a-model-token-budget.txt) · OpenAI Cookbook
 - 2026-12-23 · A · [What classic machine learning finds in your eval scores](../sources/langchain/2026-12-23-what-classic-machine-learning-finds-in-your-eval-scores.txt) · LangChain
@@ -75,6 +75,7 @@
 - 2026-05-13 · B · [New in Deep Agents v0.6](../sources/langchain/2026-05-13-new-in-deep-agents-v0-6.txt) · LangChain
 - 2026-05-13 · B · [LangSmith LLM Gateway: runtime governance built into the agent lifecycle](../sources/langchain/2026-05-13-langsmith-llm-gateway-runtime-governance-built-into-the-agent-lifecycl.txt) · LangChain
 - 2026-05-12 · B · [Delta Channels: How We’re Evolving our Runtime for Long-Running Agents](../sources/langchain/2026-05-12-delta-channels-how-we-re-evolving-our-runtime-for-long-running-agents.txt) · LangChain
+- 2026-05-07 · B · [Build Live Translation Apps with gpt-realtime-translate](../sources/openai-cookbook/2026-05-07-build-live-translation-apps-with-gpt-realtime-translate-1606.txt) · OpenAI Cookbook
 - 2026-04-23 · A · [An update on recent Claude Code quality reports](../sources/anthropic/2026-04-23-an-update-on-recent-claude-code-quality-reports.txt) · Anthropic Engineering
 - 2026-04-08 · A · [Scaling Managed Agents: Decoupling the brain from the hands](../sources/anthropic/2026-04-08-scaling-managed-agents-decoupling-the-brain-from-the-hands.txt) · Anthropic Engineering
 - 2026-03-26 · A · [How we build evals for Deep Agents](../sources/langchain/2026-03-26-how-we-build-evals-for-deep-agents.txt) · LangChain
@@ -106,6 +107,7 @@
 - 2025-02-22 · B · [Beyond RAG: Implementing Agent Search with LangGraph for Smarter Knowledge Retrieval](../sources/langchain/2025-02-22-beyond-rag-implementing-agent-search-with-langgraph-for-smarter-knowle.txt) · LangChain
 - 2025-01-22 · B · [10 Foot Guns in Fine-Tuning and Few-Shots](../sources/jxnl/2025-01-22-10-foot-guns-in-fine-tuning-and-few-shots.txt) · Jason Liu
 - 2025-01-14 · C · [How to use the Usage API and Cost API to monitor your OpenAI usage](../sources/openai-cookbook/2025-01-14-how-to-use-the-usage-api-and-cost-api-to-monitor-your-openai-usage.txt) · OpenAI Cookbook
+- 2025-01-14 · C · [Monitor project usage and costs with the Admin API](../sources/openai-cookbook/2025-01-14-monitor-project-usage-and-costs-with-the-admin-api.txt) · OpenAI Cookbook
 - 2025-01-06 · B · [I Used AI Agents to Add 50+ Cross-Links to My Blog (And You Can Too)](../sources/jxnl/2025-01-06-i-used-ai-agents-to-add-50-cross-links-to-my-blog-and-you-can-too.txt) · Jason Liu
 - 2025-01-01 · B · [Prompt Template Resource System Specification](../sources/jxnl/2025-01-01-prompt-template-resource-system-specification.txt) · Jason Liu
 - 2024-10-15 · A · [Effective Communication in AI Engineering: Moving Beyond Vague Updates](../sources/jxnl/2024-10-15-effective-communication-in-ai-engineering-moving-beyond-vague-updates.txt) · Jason Liu

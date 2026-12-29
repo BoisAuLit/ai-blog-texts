@@ -18,16 +18,16 @@ An article can be in several categories. Articles still waiting for analysis are
 
 ## Categories
 
-- [Evaluation（评估）](categories/evaluation.md) · 509 articles
-- [Agent Architecture（Agent 架构）](categories/agent-architecture.md) · 369 articles
-- [Context Engineering（上下文工程）](categories/context-engineering.md) · 268 articles
-- [RAG & Retrieval（检索增强）](categories/rag-retrieval.md) · 277 articles
-- [Tools & MCP（工具与 MCP）](categories/tools-mcp.md) · 201 articles
-- [Coding Agents（编码 Agent）](categories/coding-agents.md) · 128 articles
-- [Browser Agents & Testing（浏览器 Agent）](categories/browser-agents-testing.md) · 18 articles
-- [Guardrails & Security（安全）](categories/guardrails-security.md) · 190 articles
-- [Observability & Production（可观测性与上线）](categories/observability-production.md) · 308 articles
-- [Cost & Latency（成本与延迟）](categories/cost-latency.md) · 162 articles
+- [Evaluation（评估）](categories/evaluation.md) · 517 articles
+- [Agent Architecture（Agent 架构）](categories/agent-architecture.md) · 371 articles
+- [Context Engineering（上下文工程）](categories/context-engineering.md) · 270 articles
+- [RAG & Retrieval（检索增强）](categories/rag-retrieval.md) · 278 articles
+- [Tools & MCP（工具与 MCP）](categories/tools-mcp.md) · 203 articles
+- [Coding Agents（编码 Agent）](categories/coding-agents.md) · 132 articles
+- [Browser Agents & Testing（浏览器 Agent）](categories/browser-agents-testing.md) · 19 articles
+- [Guardrails & Security（安全）](categories/guardrails-security.md) · 194 articles
+- [Observability & Production（可观测性与上线）](categories/observability-production.md) · 310 articles
+- [Cost & Latency（成本与延迟）](categories/cost-latency.md) · 164 articles
 - [LLM Fundamentals（LLM 基础）](categories/llm-fundamentals.md) · 66 articles
-- [Customer Delivery / FDE（客户交付）](categories/customer-delivery-fde.md) · 122 articles
+- [Customer Delivery / FDE（客户交付）](categories/customer-delivery-fde.md) · 123 articles
 - [Other（其他）](categories/other.md) · 467 articles
