@@ -1,11 +1,13 @@
 # Tools & MCP（工具与 MCP）
 
-197 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+201 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-27 · A · [Recover from timeouts and empty searches in an Agents SDK tool](../sources/openai-cookbook/2026-12-27-recover-from-timeouts-and-empty-searches-in-an-agents-sdk-tool.txt) · OpenAI Cookbook
 - 2026-12-18 · A · [Building a CLI for coding agents](../sources/langchain/2026-12-18-building-a-cli-for-coding-agents.txt) · LangChain
 - 2026-12-14 · A · [How we rebuilt LangSmith Chat into a persistent agent](../sources/langchain/2026-12-14-how-we-rebuilt-langsmith-chat-into-a-persistent-agent.txt) · LangChain
 - 2026-12-14 · B · [Migrate from Claude Managed Agents to the OpenAI Agents API](../sources/openai-cookbook/2026-12-14-migrate-from-claude-managed-agents-to-the-openai-agents-api.txt) · OpenAI Cookbook
 - 2026-12-11 · B · [Audio Understanding Diarization Cookbook](../sources/openai-cookbook/2026-12-11-audio-understanding-diarization-cookbook.txt) · OpenAI Cookbook
+- 2026-12-11 · B · [Review speaker labels and timing with audio understanding](../sources/openai-cookbook/2026-12-11-review-speaker-labels-and-timing-with-audio-understanding.txt) · OpenAI Cookbook
 - 2026-12-08 · A · [How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith](../sources/langchain/2026-12-08-how-cogent-security-is-building-the-first-ai-native-cyber-defense-fact.txt) · LangChain
 - 2026-11-28 · B · [Q: How can I collect traces when my plugin runs inside someone else’s harness?](../sources/hamel/2026-11-28-q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-else-s-h.txt) · Hamel Husain
 - 2026-11-19 · B · [LangSmith Tool Gateway: Secure, governed tool use for agents](../sources/langchain/2026-11-19-langsmith-tool-gateway-secure-governed-tool-use-for-agents.txt) · LangChain
@@ -20,6 +22,7 @@
 - 2026-10-08 · B · [Agents that can pay: building Restock with Stripe's Link and Managed Deep Agents](../sources/langchain/2026-10-08-agents-that-can-pay-building-restock-with-stripe-s-link-and-managed-de.txt) · LangChain
 - 2026-10-08 · B · [Revamping Skills in Deep Agents](../sources/langchain/2026-10-08-revamping-skills-in-deep-agents.txt) · LangChain
 - 2026-10-07 · B · [What's New in Managed Deep Agents: schedules, per-run configuration, and Slack reactions](../sources/langchain/2026-10-07-what-s-new-in-managed-deep-agents-schedules-per-run-configuration-and.txt) · LangChain
+- 2026-09-23 · A · [Evaluate one plugin across model harnesses](../sources/openai-cookbook/2026-09-23-evaluate-one-plugin-across-model-harnesses.txt) · OpenAI Cookbook
 - 2026-09-23 · S · [Harness-aware evaluation of plugins](../sources/openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook
 - 2026-09-15 · B · [Scaling Agents in Europe & The Middle East: Lessons from Schneider Electric, Vodafone, and monday.com](../sources/langchain/2026-09-15-scaling-agents-in-europe-the-middle-east-lessons-from-schneider-electr.txt) · LangChain
 - 2026-09-14 · B · [Connections: managed credentials and per-caller identity for Managed Deep Agents](../sources/langchain/2026-09-14-connections-managed-credentials-and-per-caller-identity-for-managed-de.txt) · LangChain
@@ -33,6 +36,7 @@
 - 2026-08-26 · C · [Meet Connery: An Open-Source Plugin Infrastructure for OpenGPTs and LLM apps](../sources/langchain/2026-08-26-meet-connery-an-open-source-plugin-infrastructure-for-opengpts-and-llm.txt) · LangChain
 - 2026-08-26 · B · [Benchmarking Question/Answering Over CSV Data](../sources/langchain/2026-08-26-benchmarking-question-answering-over-csv-data.txt) · LangChain
 - 2026-08-17 · B · [AgentCore Payments middleware for LangChain agents](../sources/langchain/2026-08-17-agentcore-payments-middleware-for-langchain-agents.txt) · LangChain
+- 2026-08-13 · A · [Controlled Agentic Commerce with AgentCore Payments](../sources/openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments-1598.txt) · OpenAI Cookbook
 - 2026-08-13 · B · [Controlled Agentic Commerce with AgentCore Payments](../sources/openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments.txt) · OpenAI Cookbook
 - 2026-08-11 · A · [Building monday.com Sidekick: why capable agents need more than just tools](../sources/langchain/2026-08-11-building-monday-com-sidekick-why-capable-agents-need-more-than-just-to.txt) · LangChain
 - 2026-08-03 · B · [How Stripe Built Kai on Deep Agents in 1 Week](../sources/langchain/2026-08-03-how-stripe-built-kai-on-deep-agents-in-1-week.txt) · LangChain

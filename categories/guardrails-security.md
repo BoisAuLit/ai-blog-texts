@@ -1,12 +1,14 @@
 # Guardrails & Security（安全）
 
-180 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+190 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-27 · A · [Recover from timeouts and empty searches in an Agents SDK tool](../sources/openai-cookbook/2026-12-27-recover-from-timeouts-and-empty-searches-in-an-agents-sdk-tool.txt) · OpenAI Cookbook
 - 2026-12-24 · B · [Give a support ticket a model-token budget](../sources/openai-cookbook/2026-12-24-give-a-support-ticket-a-model-token-budget.txt) · OpenAI Cookbook
 - 2026-12-23 · A · [Everything you need to take an agent to production](../sources/langchain/2026-12-23-everything-you-need-to-take-an-agent-to-production.txt) · LangChain
 - 2026-12-23 · A · [How current models misbehave](../sources/langchain/2026-12-23-how-current-models-misbehave.txt) · LangChain
 - 2026-12-22 · B · [How to build a company coding agent](../sources/langchain/2026-12-22-how-to-build-a-company-coding-agent.txt) · LangChain
 - 2026-12-19 · A · [Patterns for building persistent agents](../sources/langchain/2026-12-19-patterns-for-building-persistent-agents.txt) · LangChain
+- 2026-12-18 · B · [Building Guardrails for GPT-Live Voice Agents](../sources/openai-cookbook/2026-12-18-building-guardrails-for-gpt-live-voice-agents-1592.txt) · OpenAI Cookbook
 - 2026-12-18 · A · [Building Guardrails for GPT-Live Voice Agents](../sources/openai-cookbook/2026-12-18-building-guardrails-for-gpt-live-voice-agents.txt) · OpenAI Cookbook
 - 2026-12-14 · A · [How we rebuilt LangSmith Chat into a persistent agent](../sources/langchain/2026-12-14-how-we-rebuilt-langsmith-chat-into-a-persistent-agent.txt) · LangChain
 - 2026-12-14 · B · [Migrate from Claude Managed Agents to the OpenAI Agents API](../sources/openai-cookbook/2026-12-14-migrate-from-claude-managed-agents-to-the-openai-agents-api.txt) · OpenAI Cookbook
@@ -15,6 +17,7 @@
 - 2026-11-25 · B · [How We Achieved ISO 42001 with LangSmith](../sources/langchain/2026-11-25-how-we-achieved-iso-42001-with-langsmith.txt) · LangChain
 - 2026-11-20 · B · [Why agent governance starts with observability](../sources/langchain/2026-11-20-why-agent-governance-starts-with-observability.txt) · LangChain
 - 2026-11-19 · B · [LangSmith Tool Gateway: Secure, governed tool use for agents](../sources/langchain/2026-11-19-langsmith-tool-gateway-secure-governed-tool-use-for-agents.txt) · LangChain
+- 2026-11-18 · B · [Catch product and campaign mistakes with the Decisions API](../sources/openai-cookbook/2026-11-18-catch-product-and-campaign-mistakes-with-the-decisions-api-1594.txt) · OpenAI Cookbook
 - 2026-11-18 · B · [Catch product and campaign mistakes with the Decisions API](../sources/openai-cookbook/2026-11-18-catch-product-and-campaign-mistakes-with-the-decisions-api.txt) · OpenAI Cookbook
 - 2026-11-17 · B · [Protect sensitive data in your traces: new controls in LangSmith](../sources/langchain/2026-11-17-protect-sensitive-data-in-your-traces-new-controls-in-langsmith.txt) · LangChain
 - 2026-11-16 · A · [From tasks to goals](../sources/langchain/2026-11-16-from-tasks-to-goals.txt) · LangChain
@@ -38,12 +41,14 @@
 - 2026-09-17 · B · [How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents](../sources/langchain/2026-09-17-how-included-health-built-federated-healthcare-agents-with-langgraph-a.txt) · LangChain
 - 2026-09-14 · B · [Connections: managed credentials and per-caller identity for Managed Deep Agents](../sources/langchain/2026-09-14-connections-managed-credentials-and-per-caller-identity-for-managed-de.txt) · LangChain
 - 2026-09-14 · A · [Q: How can I do evals when traces contain sensitive data?](../sources/hamel/2026-09-14-q-how-can-i-do-evals-when-traces-contain-sensitive-data.txt) · Hamel Husain
+- 2026-09-14 · A · [Measure cost and quality on the same support tickets](../sources/openai-cookbook/2026-09-14-measure-cost-and-quality-on-the-same-support-tickets.txt) · OpenAI Cookbook
 - 2026-09-10 · B · [Build a data analyst with the Agents API](../sources/openai-cookbook/2026-09-10-build-a-data-analyst-with-the-agents-api.txt) · OpenAI Cookbook
 - 2026-09-10 · B · [Build a Slack bot with the Agents API](../sources/openai-cookbook/2026-09-10-build-a-slack-bot-with-the-agents-api.txt) · OpenAI Cookbook
 - 2026-09-10 · B · [Build an SRE agent for incident response](../sources/openai-cookbook/2026-09-10-build-an-sre-agent-for-incident-response.txt) · OpenAI Cookbook
 - 2026-09-03 · C · [Agents That Pay | How Nevermined Empowers LangChain Agents to Buy and Sell Services](../sources/langchain/2026-09-03-agents-that-pay-how-nevermined-empowers-langchain-agents-to-buy-and-se.txt) · LangChain
 - 2026-09-03 · B · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a.txt) · OpenAI Cookbook
 - 2026-08-31 · A · [Inspect AI, An OSS Python Library For LLM Evals](../sources/hamel/2026-08-31-inspect-ai-an-oss-python-library-for-llm-evals.txt) · Hamel Husain
+- 2026-08-27 · C · [Manage SharePoint site access with the ChatGPT Admin API](../sources/openai-cookbook/2026-08-27-manage-sharepoint-site-access-with-the-chatgpt-admin-api-1597.txt) · OpenAI Cookbook
 - 2026-08-26 · C · [How LangSmith and LangChain OSS Help You Meet EU AI Act Requirements](../sources/langchain/2026-08-26-how-langsmith-and-langchain-oss-help-you-meet-eu-ai-act-requirements.txt) · LangChain
 - 2026-08-26 · B · [How to design an Agent for Production](../sources/langchain/2026-08-26-how-to-design-an-agent-for-production.txt) · LangChain
 - 2026-08-20 · B · [Test Agent Changes with LangSmith Preview Builds](../sources/langchain/2026-08-20-test-agent-changes-with-langsmith-preview-builds.txt) · LangChain
@@ -51,21 +56,26 @@
 - 2026-08-17 · A · [Build a per-run spending controller with the Responses API](../sources/openai-cookbook/2026-08-17-build-a-per-run-spending-controller-with-the-responses-api.txt) · OpenAI Cookbook
 - 2026-08-14 · B · [Open Weight Model Economics](../sources/hamel/2026-08-14-open-weight-model-economics.txt) · Hamel Husain
 - 2026-08-14 · B · [The Case for Agent Sandboxes](../sources/hamel/2026-08-14-the-case-for-agent-sandboxes.txt) · Hamel Husain
+- 2026-08-13 · A · [Controlled Agentic Commerce with AgentCore Payments](../sources/openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments-1598.txt) · OpenAI Cookbook
 - 2026-08-13 · B · [Controlled Agentic Commerce with AgentCore Payments](../sources/openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments.txt) · OpenAI Cookbook
 - 2026-08-10 · A · [Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-08-10-build-a-prior-authorization-review-assistant-with-the-openai-agents-sd.txt) · OpenAI Cookbook
 - 2026-08-07 · B · [Managed Deep Agents is now in public beta](../sources/langchain/2026-08-07-managed-deep-agents-is-now-in-public-beta.txt) · LangChain
 - 2026-08-05 · A · [How we built an autonomous SRE agent for Kubernetes](../sources/langchain/2026-08-05-how-we-built-an-autonomous-sre-agent-for-kubernetes.txt) · LangChain
 - 2026-08-05 · A · [Combining security scanners with the Agents SDK](../sources/openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook
+- 2026-08-03 · A · [Iterating Development Workflows with Codex](../sources/openai-cookbook/2026-08-03-iterating-development-workflows-with-codex-1599.txt) · OpenAI Cookbook
 - 2026-07-23 · A · [AML Analysis with the Agents SDK on Amazon Bedrock](../sources/openai-cookbook/2026-07-23-aml-analysis-with-the-agents-sdk-on-amazon-bedrock.txt) · OpenAI Cookbook
 - 2026-07-20 · B · [Building Governed Agents: A Framework for Cost, Control, and Compliance](../sources/langchain/2026-07-20-building-governed-agents-a-framework-for-cost-control-and-compliance.txt) · LangChain
 - 2026-07-15 · C · [Agents need their own computer. Here's how to give them one safely.](../sources/langchain/2026-07-15-agents-need-their-own-computer-here-s-how-to-give-them-one-safely.txt) · LangChain
 - 2026-07-08 · C · [Deep Agents Code on NVIDIA NemoClaw](../sources/langchain/2026-07-08-deep-agents-code-on-nvidia-nemoclaw.txt) · LangChain
 - 2026-06-30 · A · [How Deep Agents Run Untrusted Code Without a Sandbox](../sources/langchain/2026-06-30-how-deep-agents-run-untrusted-code-without-a-sandbox.txt) · LangChain
 - 2026-06-18 · A · [Build a Speaker-Aware Meeting Intelligence Pipeline with Audio Diarization](../sources/openai-cookbook/2026-06-18-build-a-speaker-aware-meeting-intelligence-pipeline-with-audio-diariza.txt) · OpenAI Cookbook
+- 2026-06-18 · B · [Trace meeting notes back to the speaker](../sources/openai-cookbook/2026-06-18-trace-meeting-notes-back-to-the-speaker.txt) · OpenAI Cookbook
+- 2026-06-18 · B · [Trigger a Workspace Agent from the API](../sources/openai-cookbook/2026-06-18-trigger-a-workspace-agent-from-the-api-1601.txt) · OpenAI Cookbook
 - 2026-06-18 · B · [Trigger a Workspace Agent from the API](../sources/openai-cookbook/2026-06-18-trigger-a-workspace-agent-from-the-api.txt) · OpenAI Cookbook
 - 2026-06-16 · B · [Three Ways Codex Can Use a Computer](../sources/jxnl/2026-06-16-three-ways-codex-can-use-a-computer.txt) · Jason Liu
 - 2026-06-12 · A · [How to Choose the Right Sandbox for AI Agents](../sources/langchain/2026-06-12-how-to-choose-the-right-sandbox-for-ai-agents.txt) · LangChain
 - 2026-06-05 · C · [Give your agent its own computer](../sources/langchain/2026-06-05-give-your-agent-its-own-computer.txt) · LangChain
+- 2026-06-05 · A · [Rehearse a database change with the OpenAI Agents SDK](../sources/openai-cookbook/2026-06-05-rehearse-a-database-change-with-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - 2026-06-05 · B · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../sources/openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook
 - 2026-06-03 · B · [How to Build a Custom Agent Harness](../sources/langchain/2026-06-03-how-to-build-a-custom-agent-harness.txt) · LangChain
 - 2026-05-21 · B · [How Auth Proxy secures LangSmith agent sandboxes](../sources/langchain/2026-05-21-how-auth-proxy-secures-langsmith-agent-sandboxes.txt) · LangChain

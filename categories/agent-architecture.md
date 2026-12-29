@@ -1,7 +1,8 @@
 # Agent Architecture（Agent 架构）
 
-365 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+369 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-27 · A · [Recover from timeouts and empty searches in an Agents SDK tool](../sources/openai-cookbook/2026-12-27-recover-from-timeouts-and-empty-searches-in-an-agents-sdk-tool.txt) · OpenAI Cookbook
 - 2026-12-23 · A · [Everything you need to take an agent to production](../sources/langchain/2026-12-23-everything-you-need-to-take-an-agent-to-production.txt) · LangChain
 - 2026-12-22 · B · [How to build a company coding agent](../sources/langchain/2026-12-22-how-to-build-a-company-coding-agent.txt) · LangChain
 - 2026-12-19 · A · [Patterns for building persistent agents](../sources/langchain/2026-12-19-patterns-for-building-persistent-agents.txt) · LangChain
@@ -53,6 +54,7 @@
 - 2026-10-01 · B · [What Is Jev? A Guide to TypeSafe AI’s System One Model](../sources/langchain/2026-10-01-what-is-jev-a-guide-to-typesafe-ai-s-system-one-model.txt) · LangChain
 - 2026-09-29 · B · [Run Agents API sandboxes on AWS Lambda MicroVMs](../sources/openai-cookbook/2026-09-29-run-agents-api-sandboxes-on-aws-lambda-microvms.txt) · OpenAI Cookbook
 - 2026-09-28 · C · [Building Production Agents with Jev and LangGraph](../sources/langchain/2026-09-28-building-production-agents-with-jev-and-langgraph.txt) · LangChain
+- 2026-09-23 · A · [Evaluate one plugin across model harnesses](../sources/openai-cookbook/2026-09-23-evaluate-one-plugin-across-model-harnesses.txt) · OpenAI Cookbook
 - 2026-09-23 · S · [Harness-aware evaluation of plugins](../sources/openai-cookbook/2026-09-23-harness-aware-evaluation-of-plugins.txt) · OpenAI Cookbook
 - 2026-09-18 · S · [AI Evals: Everything You Need to Know](../sources/hamel/2026-09-18-ai-evals-everything-you-need-to-know.txt) · Hamel Husain
 - 2026-09-17 · C · [Building an Agent Harness for Life Sciences: Introducing Deep Life Sci](../sources/langchain/2026-09-17-building-an-agent-harness-for-life-sciences-introducing-deep-life-sci.txt) · LangChain
@@ -91,6 +93,7 @@
 - 2026-08-16 · B · [AI Product Engineering Notes](../sources/hamel/2026-08-16-ai-product-engineering-notes.txt) · Hamel Husain
 - 2026-08-14 · A · [Turn Eval Results Into a Better Model](../sources/hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain
 - 2026-08-14 · B · [Evals for Data Agents](../sources/hamel/2026-08-14-evals-for-data-agents.txt) · Hamel Husain
+- 2026-08-13 · A · [Controlled Agentic Commerce with AgentCore Payments](../sources/openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments-1598.txt) · OpenAI Cookbook
 - 2026-08-13 · B · [Controlled Agentic Commerce with AgentCore Payments](../sources/openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments.txt) · OpenAI Cookbook
 - 2026-08-12 · B · [Why managed agents are the next big thing in agent building](../sources/langchain/2026-08-12-why-managed-agents-are-the-next-big-thing-in-agent-building.txt) · LangChain
 - 2026-08-11 · A · [How many of your agent's calls actually need a frontier model?](../sources/langchain/2026-08-11-how-many-of-your-agent-s-calls-actually-need-a-frontier-model.txt) · LangChain
@@ -133,6 +136,7 @@
 - 2026-06-12 · B · [How Box AI built enterprise content agents with Deep Agents](../sources/langchain/2026-06-12-how-box-ai-built-enterprise-content-agents-with-deep-agents.txt) · LangChain
 - 2026-06-12 · A · [How to Choose the Right Sandbox for AI Agents](../sources/langchain/2026-06-12-how-to-choose-the-right-sandbox-for-ai-agents.txt) · LangChain
 - 2026-06-10 · B · [The Missing Link Between Agents and Applications](../sources/langchain/2026-06-10-the-missing-link-between-agents-and-applications.txt) · LangChain
+- 2026-06-05 · A · [Rehearse a database change with the OpenAI Agents SDK](../sources/openai-cookbook/2026-06-05-rehearse-a-database-change-with-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - 2026-06-05 · B · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../sources/openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook
 - 2026-06-04 · B · [Model Neutrality: Why Avoiding AI Vendor Lock-In Matters](../sources/langchain/2026-06-04-model-neutrality-why-avoiding-ai-vendor-lock-in-matters.txt) · LangChain
 - 2026-06-04 · B · [Fault Tolerance in LangGraph: Retries, Timeouts and Error Handlers](../sources/langchain/2026-06-04-fault-tolerance-in-langgraph-retries-timeouts-and-error-handlers.txt) · LangChain

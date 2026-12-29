@@ -1,6 +1,6 @@
 # Observability & Production（可观测性与上线）
 
-307 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+308 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-23 · A · [Everything you need to take an agent to production](../sources/langchain/2026-12-23-everything-you-need-to-take-an-agent-to-production.txt) · LangChain
 - 2026-12-23 · A · [What classic machine learning finds in your eval scores](../sources/langchain/2026-12-23-what-classic-machine-learning-finds-in-your-eval-scores.txt) · LangChain
@@ -119,6 +119,7 @@
 - 2026-06-26 · B · [Prompt Caching with Deep Agents](../sources/langchain/2026-06-26-prompt-caching-with-deep-agents.txt) · LangChain
 - 2026-06-24 · B · [How to Build Memory into AI Agents](../sources/langchain/2026-06-24-how-to-build-memory-into-ai-agents.txt) · LangChain
 - 2026-06-18 · A · [Build a Speaker-Aware Meeting Intelligence Pipeline with Audio Diarization](../sources/openai-cookbook/2026-06-18-build-a-speaker-aware-meeting-intelligence-pipeline-with-audio-diariza.txt) · OpenAI Cookbook
+- 2026-06-18 · B · [Trigger a Workspace Agent from the API](../sources/openai-cookbook/2026-06-18-trigger-a-workspace-agent-from-the-api-1601.txt) · OpenAI Cookbook
 - 2026-06-18 · B · [Trigger a Workspace Agent from the API](../sources/openai-cookbook/2026-06-18-trigger-a-workspace-agent-from-the-api.txt) · OpenAI Cookbook
 - 2026-06-15 · A · [Building a 100x Cheaper Trace Judge with Fireworks](../sources/langchain/2026-06-15-building-a-100x-cheaper-trace-judge-with-fireworks.txt) · LangChain
 - 2026-06-15 · B · [How LangChain Made Coding Agent Spend Predictable](../sources/langchain/2026-06-15-how-langchain-made-coding-agent-spend-predictable.txt) · LangChain

@@ -1,7 +1,8 @@
 # Coding Agents（编码 Agent）
 
-126 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+128 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-24 · A · [Turn agent feedback into regression tests for Codex](../sources/openai-cookbook/2026-12-24-turn-agent-feedback-into-regression-tests-for-codex.txt) · OpenAI Cookbook
 - 2026-12-23 · A · [How current models misbehave](../sources/langchain/2026-12-23-how-current-models-misbehave.txt) · LangChain
 - 2026-12-22 · B · [How to build a company coding agent](../sources/langchain/2026-12-22-how-to-build-a-company-coding-agent.txt) · LangChain
 - 2026-12-17 · S · [Lies, Damned Lies, and AI Benchmarks](../sources/hamel/2026-12-17-lies-damned-lies-and-ai-benchmarks.txt) · Hamel Husain
@@ -27,6 +28,7 @@
 - 2026-08-14 · A · [Turn Eval Results Into a Better Model](../sources/hamel/2026-08-14-turn-eval-results-into-a-better-model.txt) · Hamel Husain
 - 2026-08-14 · B · [The Case for Agent Sandboxes](../sources/hamel/2026-08-14-the-case-for-agent-sandboxes.txt) · Hamel Husain
 - 2026-08-05 · A · [Combining security scanners with the Agents SDK](../sources/openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook
+- 2026-08-03 · A · [Iterating Development Workflows with Codex](../sources/openai-cookbook/2026-08-03-iterating-development-workflows-with-codex-1599.txt) · OpenAI Cookbook
 - 2026-08-03 · A · [Iterating Development Workflows with Codex](../sources/openai-cookbook/2026-08-03-iterating-development-workflows-with-codex.txt) · OpenAI Cookbook
 - 2026-07-31 · S · [Evaluating code review agents with ReviewBench](../sources/langchain/2026-07-31-evaluating-code-review-agents-with-reviewbench.txt) · LangChain
 - 2026-07-23 · A · [How We Benchmark Deep Agents](../sources/langchain/2026-07-23-how-we-benchmark-deep-agents.txt) · LangChain

@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-266 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+268 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-22 · B · [How to build a company coding agent](../sources/langchain/2026-12-22-how-to-build-a-company-coding-agent.txt) · LangChain
 - 2026-12-19 · A · [Patterns for building persistent agents](../sources/langchain/2026-12-19-patterns-for-building-persistent-agents.txt) · LangChain
@@ -36,6 +36,7 @@
 - 2026-09-14 · C · [How Credit Genie keeps codebase docs fresh with OpenWiki](../sources/langchain/2026-09-14-how-credit-genie-keeps-codebase-docs-fresh-with-openwiki.txt) · LangChain
 - 2026-09-14 · A · [How we built LangChain’s GTM Agent](../sources/langchain/2026-09-14-how-we-built-langchain-s-gtm-agent.txt) · LangChain
 - 2026-09-14 · A · [Q: How much context should I give a LLM judge?](../sources/hamel/2026-09-14-q-how-much-context-should-i-give-a-llm-judge.txt) · Hamel Husain
+- 2026-09-14 · A · [Measure cost and quality on the same support tickets](../sources/openai-cookbook/2026-09-14-measure-cost-and-quality-on-the-same-support-tickets.txt) · OpenAI Cookbook
 - 2026-09-10 · B · [Build a data analyst with the Agents API](../sources/openai-cookbook/2026-09-10-build-a-data-analyst-with-the-agents-api.txt) · OpenAI Cookbook
 - 2026-09-08 · A · [Organizing Context in a Multi-Agent Harness](../sources/langchain/2026-09-08-organizing-context-in-a-multi-agent-harness.txt) · LangChain
 - 2026-08-31 · A · [P5: RAG with Multiple Representations](../sources/hamel/2026-08-31-p5-rag-with-multiple-representations.txt) · Hamel Husain
@@ -61,6 +62,7 @@
 - 2026-08-11 · A · [Building monday.com Sidekick: why capable agents need more than just tools](../sources/langchain/2026-08-11-building-monday-com-sidekick-why-capable-agents-need-more-than-just-to.txt) · LangChain
 - 2026-08-06 · C · [Deep Agents vs LangChain vs LangGraph](../sources/langchain/2026-08-06-deep-agents-vs-langchain-vs-langgraph.txt) · LangChain
 - 2026-08-03 · B · [How Stripe Built Kai on Deep Agents in 1 Week](../sources/langchain/2026-08-03-how-stripe-built-kai-on-deep-agents-in-1-week.txt) · LangChain
+- 2026-08-03 · A · [Iterating Development Workflows with Codex](../sources/openai-cookbook/2026-08-03-iterating-development-workflows-with-codex-1599.txt) · OpenAI Cookbook
 - 2026-08-03 · A · [Iterating Development Workflows with Codex](../sources/openai-cookbook/2026-08-03-iterating-development-workflows-with-codex.txt) · OpenAI Cookbook
 - 2026-07-31 · S · [Evaluating code review agents with ReviewBench](../sources/langchain/2026-07-31-evaluating-code-review-agents-with-reviewbench.txt) · LangChain
 - 2026-07-29 · B · [Deep Agents v0.7](../sources/langchain/2026-07-29-deep-agents-v0-7.txt) · LangChain
