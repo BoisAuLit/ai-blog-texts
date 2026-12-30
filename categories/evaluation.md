@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-534 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+536 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-27 · A · [Recover from timeouts and empty searches in an Agents SDK tool](../sources/openai-cookbook/2026-12-27-recover-from-timeouts-and-empty-searches-in-an-agents-sdk-tool.txt) · OpenAI Cookbook
 - 2026-12-24 · A · [Turn agent feedback into regression tests for Codex](../sources/openai-cookbook/2026-12-24-turn-agent-feedback-into-regression-tests-for-codex-1615.txt) · OpenAI Cookbook
@@ -283,12 +283,14 @@
 - 2025-09-11 · A · [Why Grep Beat Embeddings in Our SWE-Bench Agent (Lessons from Augment)](../sources/jxnl/2025-09-11-why-grep-beat-embeddings-in-our-swe-bench-agent-lessons-from-augment.txt) · Jason Liu
 - 2025-09-11 · B · [Why Most Document Parsing Sucks (Adit, Reducto)](../sources/jxnl/2025-09-11-why-most-document-parsing-sucks-adit-reducto.txt) · Jason Liu
 - 2025-09-11 · A · [Why Your AI Is Failing in Production (Ben & Sidhant)](../sources/jxnl/2025-09-11-why-your-ai-is-failing-in-production-ben-sidhant.txt) · Jason Liu
+- 2025-09-09 · A · [Context Engineering - Short-Term Memory Management with Sessions](../sources/openai-cookbook/2025-09-09-context-engineering-short-term-memory-management-with-sessions-1641.txt) · OpenAI Cookbook
 - 2025-09-09 · A · [Context Engineering - Short-Term Memory Management with Sessions](../sources/openai-cookbook/2025-09-09-context-engineering-short-term-memory-management-with-sessions.txt) · OpenAI Cookbook
 - 2025-09-04 · A · [Context Engineering: Rapid Agent Prototyping](../sources/jxnl/2025-09-04-context-engineering-rapid-agent-prototyping.txt) · Jason Liu
 - 2025-08-30 · B · [Two Experiments We Need to Run on AI Agent Compaction](../sources/jxnl/2025-08-30-two-experiments-we-need-to-run-on-ai-agent-compaction.txt) · Jason Liu
 - 2025-08-17 · A · [Q: How do we evaluate a model’s ability to express uncertainty or “know what it doesn’t know”?](../sources/hamel/2025-08-17-q-how-do-we-evaluate-a-model-s-ability-to-express-uncertainty-or-know.txt) · Hamel Husain
 - 2025-08-16 · A · [Q: How do I make the case for investing in evaluations to my team?](../sources/hamel/2025-08-16-q-how-do-i-make-the-case-for-investing-in-evaluations-to-my-team.txt) · Hamel Husain
 - 2025-08-16 · B · [Q: How should I version and manage prompts?](../sources/hamel/2025-08-16-q-how-should-i-version-and-manage-prompts.txt) · Hamel Husain
+- 2025-08-11 · C · [Verifying gpt-oss implementations](../sources/openai-cookbook/2025-08-11-verifying-gpt-oss-implementations-1643.txt) · OpenAI Cookbook
 - 2025-08-11 · B · [Verifying gpt-oss implementations](../sources/openai-cookbook/2025-08-11-verifying-gpt-oss-implementations.txt) · OpenAI Cookbook
 - 2025-08-10 · A · [Frequently Asked Questions](../sources/jxnl/2025-08-10-frequently-asked-questions.txt) · Jason Liu
 - 2025-08-07 · B · [GPT-5 Prompt Migration and Improvement Using the New Optimizer](../sources/openai-cookbook/2025-08-07-gpt-5-prompt-migration-and-improvement-using-the-new-optimizer.txt) · OpenAI Cookbook

@@ -1,6 +1,6 @@
 # Other（其他）
 
-469 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+471 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-26 · C · [2026 Year in Review](../sources/eugeneyan/2026-12-26-2026-year-in-review.txt) · Eugene Yan
 - 2026-12-12 · C · [November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents](../sources/langchain/2026-12-12-november-2026-langchain-newsletter-our-300m-series-c-and-what-s-next-f.txt) · LangChain
@@ -163,8 +163,10 @@
 - 2025-10-19 · C · [Advice for New Principal Tech ICs (i.e., Notes to Myself)](../sources/eugeneyan/2025-10-19-advice-for-new-principal-tech-ics-i-e-notes-to-myself.txt) · Eugene Yan
 - 2025-10-16 · C · [Introducing Manus 1.5](../sources/manus/2025-10-16-introducing-manus-1-5.txt) · Manus
 - 2025-08-10 · C · [RAG Office Hours — Preview and Next Cohort](../sources/jxnl/2025-08-10-rag-office-hours-preview-and-next-cohort.txt) · Jason Liu
+- 2025-08-05 · C · [Fine-tuning with gpt-oss and Hugging Face Transformers](../sources/openai-cookbook/2025-08-05-fine-tuning-with-gpt-oss-and-hugging-face-transformers-1644.txt) · OpenAI Cookbook
 - 2025-08-05 · C · [Fine-tuning with gpt-oss and Hugging Face Transformers](../sources/openai-cookbook/2025-08-05-fine-tuning-with-gpt-oss-and-hugging-face-transformers.txt) · OpenAI Cookbook
 - 2025-08-05 · C · [How to run gpt-oss locally with Ollama](../sources/openai-cookbook/2025-08-05-how-to-run-gpt-oss-locally-with-ollama.txt) · OpenAI Cookbook
+- 2025-08-05 · C · [How to run gpt-oss with Transformers](../sources/openai-cookbook/2025-08-05-how-to-run-gpt-oss-with-transformers-1646.txt) · OpenAI Cookbook
 - 2025-08-05 · C · [How to run gpt-oss with Transformers](../sources/openai-cookbook/2025-08-05-how-to-run-gpt-oss-with-transformers.txt) · OpenAI Cookbook
 - 2025-07-16 · C · [LangSmith and LangGraph Platform are now available in AWS Marketplace](../sources/langchain/2025-07-16-langsmith-and-langgraph-platform-are-now-available-in-aws-marketplace.txt) · LangChain
 - 2025-07-14 · C · [Course](../sources/hamel/2025-07-14-course.txt) · Hamel Husain
