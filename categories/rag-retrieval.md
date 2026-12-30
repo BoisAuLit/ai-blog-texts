@@ -1,6 +1,6 @@
 # RAG & Retrieval（检索增强）
 
-279 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+280 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
@@ -49,6 +49,7 @@
 - 2026-04-27 · B · [Stop Saying RAG Is Dead](../sources/hamel/2026-04-27-stop-saying-rag-is-dead.txt) · Hamel Husain
 - 2026-03-26 · B · [How Kensho built a multi-agent framework with LangGraph to solve trusted financial data retrieval](../sources/langchain/2026-03-26-how-kensho-built-a-multi-agent-framework-with-langgraph-to-solve-trust.txt) · LangChain
 - 2026-02-02 · B · [Sunsetting 567 Labs and Open Sourcing the Course Content](../sources/jxnl/2026-02-02-sunsetting-567-labs-and-open-sourcing-the-course-content.txt) · Jason Liu
+- 2026-01-13 · B · [Build your own content fact checker with gpt-oss-120B, Cerebras, and Parallel](../sources/openai-cookbook/2026-01-13-build-your-own-content-fact-checker-with-gpt-oss-120b-cerebras-and-par-1638.txt) · OpenAI Cookbook
 - 2026-01-13 · B · [Build your own content fact checker with gpt-oss-120B, Cerebras, and Parallel](../sources/openai-cookbook/2026-01-13-build-your-own-content-fact-checker-with-gpt-oss-120b-cerebras-and-par.txt) · OpenAI Cookbook
 - 2025-12-16 · B · [Fastweb + Vodafone: Transforming Customer Experience with AI Agents using LangGraph and LangSmith](../sources/langchain/2025-12-16-fastweb-vodafone-transforming-customer-experience-with-ai-agents-using.txt) · LangChain
 - 2025-11-21 · A · [How agents can use filesystems for context engineering](../sources/langchain/2025-11-21-how-agents-can-use-filesystems-for-context-engineering.txt) · LangChain

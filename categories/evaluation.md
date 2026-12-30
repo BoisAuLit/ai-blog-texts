@@ -1,6 +1,6 @@
 # Evaluation（评估）
 
-527 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+534 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-27 · A · [Recover from timeouts and empty searches in an Agents SDK tool](../sources/openai-cookbook/2026-12-27-recover-from-timeouts-and-empty-searches-in-an-agents-sdk-tool.txt) · OpenAI Cookbook
 - 2026-12-24 · A · [Turn agent feedback into regression tests for Codex](../sources/openai-cookbook/2026-12-24-turn-agent-feedback-into-regression-tests-for-codex-1615.txt) · OpenAI Cookbook
@@ -199,9 +199,11 @@
 - 2026-05-19 · A · [Macro Evals for Agentic Systems](../sources/openai-cookbook/2026-05-19-macro-evals-for-agentic-systems.txt) · OpenAI Cookbook
 - 2026-05-14 · B · [Everything we shipped at Interrupt](../sources/langchain/2026-05-14-everything-we-shipped-at-interrupt.txt) · LangChain
 - 2026-05-13 · B · [Introducing Langsmith Engine](../sources/langchain/2026-05-13-introducing-langsmith-engine.txt) · LangChain
+- 2026-05-12 · A · [Build an Agent Improvement Loop with Traces, Evals, and Codex](../sources/openai-cookbook/2026-05-12-build-an-agent-improvement-loop-with-traces-evals-and-codex-1629.txt) · OpenAI Cookbook
 - 2026-05-12 · A · [Build an Agent Improvement Loop with Traces, Evals, and Codex](../sources/openai-cookbook/2026-05-12-build-an-agent-improvement-loop-with-traces-evals-and-codex.txt) · OpenAI Cookbook
 - 2026-05-11 · A · [Build iterative repair loops with Codex](../sources/openai-cookbook/2026-05-11-build-iterative-repair-loops-with-codex-1604.txt) · OpenAI Cookbook
 - 2026-05-11 · A · [Build iterative repair loops with Codex](../sources/openai-cookbook/2026-05-11-build-iterative-repair-loops-with-codex.txt) · OpenAI Cookbook
+- 2026-05-11 · A · [Evaluate a floor plan with vision and Structured Outputs](../sources/openai-cookbook/2026-05-11-evaluate-a-floor-plan-with-vision-and-structured-outputs.txt) · OpenAI Cookbook
 - 2026-05-11 · A · [Evaluating Grounded Spatial Reasoning with GPT-5.5](../sources/openai-cookbook/2026-05-11-evaluating-grounded-spatial-reasoning-with-gpt-5-5.txt) · OpenAI Cookbook
 - 2026-05-09 · B · [The Agent Development Lifecycle: Build, Test, Deploy & Monitor AI Agents](../sources/langchain/2026-05-09-the-agent-development-lifecycle-build-test-deploy-monitor-ai-agents.txt) · LangChain
 - 2026-05-09 · B · [Using Goals in Codex](../sources/openai-cookbook/2026-05-09-using-goals-in-codex-1605.txt) · OpenAI Cookbook
@@ -211,6 +213,7 @@
 - 2026-05-05 · B · [LLMs on the command line](../sources/applied-llms/2026-05-05-llms-on-the-command-line.txt) · Applied LLMs
 - 2026-05-05 · S · [What We’ve Learned From A Year of Building with LLMs](../sources/applied-llms/2026-05-05-what-we-ve-learned-from-a-year-of-building-with-llms.txt) · Applied LLMs
 - 2026-05-03 · A · [How to Work and Compound with AI](../sources/eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan
+- 2026-05-01 · B · [Use memory and compaction to review evidence across agent runs](../sources/openai-cookbook/2026-05-01-use-memory-and-compaction-to-review-evidence-across-agent-runs.txt) · OpenAI Cookbook
 - 2026-04-29 · B · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
 - 2026-04-29 · B · [How Madrigal Built a Flexible and Scalable Multi-Agent Research and Intelligence Platform for Pharma with LangChain and LangSmith](../sources/langchain/2026-04-29-how-madrigal-built-a-flexible-and-scalable-multi-agent-research-and-in.txt) · LangChain
 - 2026-04-27 · B · [Stop Saying RAG Is Dead](../sources/hamel/2026-04-27-stop-saying-rag-is-dead.txt) · Hamel Husain
@@ -228,17 +231,21 @@
 - 2026-03-25 · S · [How we built Claude Code auto mode: a safer way to skip permissions](../sources/anthropic/2026-03-25-how-we-built-claude-code-auto-mode-a-safer-way-to-skip-permissions.txt) · Anthropic Engineering
 - 2026-03-24 · S · [Harness design for long-running application development](../sources/anthropic/2026-03-24-harness-design-for-long-running-application-development.txt) · Anthropic Engineering
 - 2026-03-06 · A · [Eval awareness in Claude Opus 4.6’s BrowseComp performance](../sources/anthropic/2026-03-06-eval-awareness-in-claude-opus-4-6-s-browsecomp-performance.txt) · Anthropic Engineering
+- 2026-03-06 · B · [Read documents and check visual evidence with the Responses API](../sources/openai-cookbook/2026-03-06-read-documents-and-check-visual-evidence-with-the-responses-api.txt) · OpenAI Cookbook
 - 2026-03-05 · A · [Evaluating Skills](../sources/langchain/2026-03-05-evaluating-skills.txt) · LangChain
 - 2026-03-04 · B · [LangSmith CLI & Skills](../sources/langchain/2026-03-04-langsmith-cli-skills.txt) · LangChain
 - 2026-03-02 · B · [Evals Skills for Coding Agents](../sources/hamel/2026-03-02-evals-skills-for-coding-agents.txt) · Hamel Husain
 - 2026-02-26 · A · [How to Monitor AI Agents in Production](../sources/langchain/2026-02-26-how-to-monitor-ai-agents-in-production.txt) · LangChain
 - 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide-1588.txt) · OpenAI Cookbook
+- 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide-1634.txt) · OpenAI Cookbook
 - 2026-02-18 · A · [monday Service + LangSmith: Building a Code-First Evaluation Strategy from Day 1](../sources/langchain/2026-02-18-monday-service-langsmith-building-a-code-first-evaluation-strategy-fro.txt) · LangChain
 - 2026-02-05 · S · [Building a C compiler with a team of parallel Claudes](../sources/anthropic/2026-02-05-building-a-c-compiler-with-a-team-of-parallel-claudes.txt) · Anthropic Engineering
 - 2026-02-05 · A · [Quantifying infrastructure noise in agentic coding evals](../sources/anthropic/2026-02-05-quantifying-infrastructure-noise-in-agentic-coding-evals.txt) · Anthropic Engineering
 - 2026-02-02 · B · [Sunsetting 567 Labs and Open Sourcing the Course Content](../sources/jxnl/2026-02-02-sunsetting-567-labs-and-open-sourcing-the-course-content.txt) · Jason Liu
+- 2026-01-29 · A · [Image Evals for Image Generation and Editing Use Cases](../sources/openai-cookbook/2026-01-29-image-evals-for-image-generation-and-editing-use-cases-1636.txt) · OpenAI Cookbook
 - 2026-01-29 · A · [Image Evals for Image Generation and Editing Use Cases](../sources/openai-cookbook/2026-01-29-image-evals-for-image-generation-and-editing-use-cases.txt) · OpenAI Cookbook
 - 2026-01-28 · S · [How to Debug AI Agents](../sources/langchain/2026-01-28-how-to-debug-ai-agents.txt) · LangChain
+- 2026-01-25 · A · [Realtime Eval Guide](../sources/openai-cookbook/2026-01-25-realtime-eval-guide-1637.txt) · OpenAI Cookbook
 - 2026-01-25 · A · [Realtime Eval Guide](../sources/openai-cookbook/2026-01-25-realtime-eval-guide.txt) · OpenAI Cookbook
 - 2026-01-21 · B · [Designing AI-resistant technical evaluations](../sources/anthropic/2026-01-21-designing-ai-resistant-technical-evaluations.txt) · Anthropic Engineering
 - 2026-01-20 · C · [From Traces to Insights: Understanding Agent Behavior at Scale](../sources/langchain/2026-01-20-from-traces-to-insights-understanding-agent-behavior-at-scale.txt) · LangChain

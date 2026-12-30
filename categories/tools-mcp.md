@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-206 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+211 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-27 · A · [Recover from timeouts and empty searches in an Agents SDK tool](../sources/openai-cookbook/2026-12-27-recover-from-timeouts-and-empty-searches-in-an-agents-sdk-tool.txt) · OpenAI Cookbook
 - 2026-12-18 · A · [Building a CLI for coding agents](../sources/langchain/2026-12-18-building-a-cli-for-coding-agents.txt) · LangChain
@@ -49,6 +49,7 @@
 - 2026-06-30 · A · [How Deep Agents Run Untrusted Code Without a Sandbox](../sources/langchain/2026-06-30-how-deep-agents-run-untrusted-code-without-a-sandbox.txt) · LangChain
 - 2026-06-16 · B · [Three Ways Codex Can Use a Computer](../sources/jxnl/2026-06-16-three-ways-codex-can-use-a-computer.txt) · Jason Liu
 - 2026-06-10 · B · [The Missing Link Between Agents and Applications](../sources/langchain/2026-06-10-the-missing-link-between-agents-and-applications.txt) · LangChain
+- 2026-05-31 · B · [Getting Started with OpenAI Models on Amazon Bedrock](../sources/openai-cookbook/2026-05-31-getting-started-with-openai-models-on-amazon-bedrock-1628.txt) · OpenAI Cookbook
 - 2026-05-31 · B · [Getting Started with OpenAI Models on Amazon Bedrock](../sources/openai-cookbook/2026-05-31-getting-started-with-openai-models-on-amazon-bedrock.txt) · OpenAI Cookbook
 - 2026-05-29 · A · [Interpreter Skills: Building Workflows for Agents](../sources/langchain/2026-05-29-interpreter-skills-building-workflows-for-agents.txt) · LangChain
 - 2026-05-20 · A · [Interpreters in Deep Agents: Code Between Tool Calls and Sandboxes](../sources/langchain/2026-05-20-interpreters-in-deep-agents-code-between-tool-calls-and-sandboxes.txt) · LangChain
@@ -56,6 +57,7 @@
 - 2026-05-10 · B · [Codex-maxxing](../sources/jxnl/2026-05-10-codex-maxxing.txt) · Jason Liu
 - 2026-05-07 · B · [Migrate from the Claude Agent SDK to the OpenAI Agents SDK](../sources/openai-cookbook/2026-05-07-migrate-from-the-claude-agent-sdk-to-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - 2026-05-05 · C · [New: Manus Now Recommends Connectors For You](../sources/manus/2026-05-05-new-manus-now-recommends-connectors-for-you.txt) · Manus
+- 2026-04-22 · B · [Building workspace agents in ChatGPT to complete repeatable, end-to-end work](../sources/openai-cookbook/2026-04-22-building-workspace-agents-in-chatgpt-to-complete-repeatable-end-to-end-1632.txt) · OpenAI Cookbook
 - 2026-04-22 · B · [Building workspace agents in ChatGPT to complete repeatable, end-to-end work](../sources/openai-cookbook/2026-04-22-building-workspace-agents-in-chatgpt-to-complete-repeatable-end-to-end.txt) · OpenAI Cookbook
 - 2026-04-19 · B · [Computer Use Agents in Daytona Sandboxes](../sources/openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes-1608.txt) · OpenAI Cookbook
 - 2026-04-19 · B · [Computer Use Agents in Daytona Sandboxes](../sources/openai-cookbook/2026-04-19-computer-use-agents-in-daytona-sandboxes.txt) · OpenAI Cookbook
@@ -71,9 +73,12 @@
 - 2026-03-11 · A · [The Anatomy of an Agent Harness](../sources/langchain/2026-03-11-the-anatomy-of-an-agent-harness.txt) · LangChain
 - 2026-03-06 · B · [Getting the Most out of GPT-5.4 for Vision and Document Understanding](../sources/openai-cookbook/2026-03-06-getting-the-most-out-of-gpt-5-4-for-vision-and-document-understanding.txt) · OpenAI Cookbook
 - 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide-1588.txt) · OpenAI Cookbook
+- 2026-02-25 · A · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide-1634.txt) · OpenAI Cookbook
 - 2026-02-25 · B · [Codex Prompting Guide](../sources/openai-cookbook/2026-02-25-codex-prompting-guide.txt) · OpenAI Cookbook
+- 2026-02-10 · B · [Run a CSV analysis skill with hosted shell](../sources/openai-cookbook/2026-02-10-run-a-csv-analysis-skill-with-hosted-shell.txt) · OpenAI Cookbook
 - 2026-02-10 · A · [Skills in OpenAI API](../sources/openai-cookbook/2026-02-10-skills-in-openai-api.txt) · OpenAI Cookbook
 - 2026-01-27 · B · [Manus AI Embraces Open Standards: Integrating Agent Skills to Usher in a New Chapter for Agents](../sources/manus/2026-01-27-manus-ai-embraces-open-standards-integrating-agent-skills-to-usher-in.txt) · Manus
+- 2026-01-25 · A · [Realtime Eval Guide](../sources/openai-cookbook/2026-01-25-realtime-eval-guide-1637.txt) · OpenAI Cookbook
 - 2025-12-10 · C · [Introducing LangSmith Fetch: Debug agents from your terminal](../sources/langchain/2025-12-10-introducing-langsmith-fetch-debug-agents-from-your-terminal.txt) · LangChain
 - 2025-11-25 · B · [Using skills with Deep Agents](../sources/langchain/2025-11-25-using-skills-with-deep-agents.txt) · LangChain
 - 2025-11-24 · A · [Introducing advanced tool use on the Claude Developer Platform](../sources/anthropic/2025-11-24-introducing-advanced-tool-use-on-the-claude-developer-platform.txt) · Anthropic Engineering

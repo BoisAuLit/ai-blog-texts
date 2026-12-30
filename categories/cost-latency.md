@@ -1,6 +1,6 @@
 # Cost & Latency（成本与延迟）
 
-165 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+167 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-29 · B · [5 Questions Engineering Leaders Should Ask to Drive ROI](../sources/langchain/2026-12-29-5-questions-engineering-leaders-should-ask-to-drive-roi.txt) · LangChain
 - 2026-12-24 · B · [Give a support ticket a model-token budget](../sources/openai-cookbook/2026-12-24-give-a-support-ticket-a-model-token-budget.txt) · OpenAI Cookbook
@@ -72,6 +72,7 @@
 - 2026-06-04 · B · [Model Neutrality: Why Avoiding AI Vendor Lock-In Matters](../sources/langchain/2026-06-04-model-neutrality-why-avoiding-ai-vendor-lock-in-matters.txt) · LangChain
 - 2026-06-03 · B · [How to Build a Custom Agent Harness](../sources/langchain/2026-06-03-how-to-build-a-custom-agent-harness.txt) · LangChain
 - 2026-06-02 · A · [Designing Efficient Verifiers for Legal Agents](../sources/langchain/2026-06-02-designing-efficient-verifiers-for-legal-agents.txt) · LangChain
+- 2026-05-31 · B · [Getting Started with OpenAI Models on Amazon Bedrock](../sources/openai-cookbook/2026-05-31-getting-started-with-openai-models-on-amazon-bedrock-1628.txt) · OpenAI Cookbook
 - 2026-05-31 · B · [Getting Started with OpenAI Models on Amazon Bedrock](../sources/openai-cookbook/2026-05-31-getting-started-with-openai-models-on-amazon-bedrock.txt) · OpenAI Cookbook
 - 2026-05-13 · B · [New in Deep Agents v0.6](../sources/langchain/2026-05-13-new-in-deep-agents-v0-6.txt) · LangChain
 - 2026-05-13 · B · [LangSmith LLM Gateway: runtime governance built into the agent lifecycle](../sources/langchain/2026-05-13-langsmith-llm-gateway-runtime-governance-built-into-the-agent-lifecycl.txt) · LangChain
@@ -87,6 +88,7 @@
 - 2026-01-14 · A · [Choosing the Right Multi-Agent Architecture](../sources/langchain/2026-01-14-choosing-the-right-multi-agent-architecture.txt) · LangChain
 - 2025-11-24 · A · [Introducing advanced tool use on the Claude Developer Platform](../sources/anthropic/2025-11-24-introducing-advanced-tool-use-on-the-claude-developer-platform.txt) · Anthropic Engineering
 - 2025-11-04 · A · [Code execution with MCP: Building more efficient agents](../sources/anthropic/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.txt) · Anthropic Engineering
+- 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard-1640.txt) · OpenAI Cookbook
 - 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook
 - 2025-09-11 · A · [Data Organization and Query Routing for RAG Systems](../sources/jxnl/2025-09-11-data-organization-and-query-routing-for-rag-systems.txt) · Jason Liu
 - 2025-09-11 · A · [Stop Trusting MTEB Rankings (Kelly Hong, Chroma)](../sources/jxnl/2025-09-11-stop-trusting-mteb-rankings-kelly-hong-chroma.txt) · Jason Liu

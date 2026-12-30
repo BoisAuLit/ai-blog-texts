@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-271 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+275 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-22 · B · [How to build a company coding agent](../sources/langchain/2026-12-22-how-to-build-a-company-coding-agent.txt) · LangChain
 - 2026-12-19 · A · [Patterns for building persistent agents](../sources/langchain/2026-12-19-patterns-for-building-persistent-agents.txt) · LangChain
@@ -88,6 +88,7 @@
 - 2026-06-12 · B · [How Box AI built enterprise content agents with Deep Agents](../sources/langchain/2026-06-12-how-box-ai-built-enterprise-content-agents-with-deep-agents.txt) · LangChain
 - 2026-06-03 · B · [How to Build a Custom Agent Harness](../sources/langchain/2026-06-03-how-to-build-a-custom-agent-harness.txt) · LangChain
 - 2026-06-01 · A · [How Rippling built production AI in 6 months with Deep Agents and LangSmith](../sources/langchain/2026-06-01-how-rippling-built-production-ai-in-6-months-with-deep-agents-and-lang.txt) · LangChain
+- 2026-05-31 · B · [Getting Started with OpenAI Models on Amazon Bedrock](../sources/openai-cookbook/2026-05-31-getting-started-with-openai-models-on-amazon-bedrock-1628.txt) · OpenAI Cookbook
 - 2026-05-29 · A · [Interpreter Skills: Building Workflows for Agents](../sources/langchain/2026-05-29-interpreter-skills-building-workflows-for-agents.txt) · LangChain
 - 2026-05-20 · A · [Interpreters in Deep Agents: Code Between Tool Calls and Sandboxes](../sources/langchain/2026-05-20-interpreters-in-deep-agents-code-between-tool-calls-and-sandboxes.txt) · LangChain
 - 2026-05-18 · B · [Introducing Scheduled Tasks 2.0](../sources/manus/2026-05-18-introducing-scheduled-tasks-2-0.txt) · Manus
@@ -100,6 +101,7 @@
 - 2026-05-06 · B · [New: Projects That Learn From Every Task](../sources/manus/2026-05-06-new-projects-that-learn-from-every-task.txt) · Manus
 - 2026-05-03 · A · [How to Work and Compound with AI](../sources/eugeneyan/2026-05-03-how-to-work-and-compound-with-ai.txt) · Eugene Yan
 - 2026-05-01 · B · [Building Reliable Agents with Memory and Compaction](../sources/openai-cookbook/2026-05-01-building-reliable-agents-with-memory-and-compaction.txt) · OpenAI Cookbook
+- 2026-05-01 · B · [Use memory and compaction to review evidence across agent runs](../sources/openai-cookbook/2026-05-01-use-memory-and-compaction-to-review-evidence-across-agent-runs.txt) · OpenAI Cookbook
 - 2026-04-29 · B · [Tuning Deep Agents to Work Well with Different Models](../sources/langchain/2026-04-29-tuning-deep-agents-to-work-well-with-different-models.txt) · LangChain
 - 2026-04-27 · B · [Stop Saying RAG Is Dead](../sources/hamel/2026-04-27-stop-saying-rag-is-dead.txt) · Hamel Husain
 - 2026-04-27 · B · [ChatGPT Enterprise Prompting Guide](../sources/openai-cookbook/2026-04-27-chatgpt-enterprise-prompting-guide-1607.txt) · OpenAI Cookbook
@@ -131,6 +133,7 @@
 - 2026-01-16 · A · [How we built Agent Builder’s memory | Building memory into your agents](../sources/langchain/2026-01-16-how-we-built-agent-builder-s-memory-building-memory-into-your-agents.txt) · LangChain
 - 2026-01-14 · A · [Choosing the Right Multi-Agent Architecture](../sources/langchain/2026-01-14-choosing-the-right-multi-agent-architecture.txt) · LangChain
 - 2026-01-05 · A · [Context Engineering for Personalization - State Management with Long-Term Memory Notes](../sources/openai-cookbook/2026-01-05-context-engineering-for-personalization-state-management-with-long-ter.txt) · OpenAI Cookbook
+- 2026-01-05 · B · [Context engineering for personalization with a travel agent](../sources/openai-cookbook/2026-01-05-context-engineering-for-personalization-with-a-travel-agent.txt) · OpenAI Cookbook
 - 2026-01-05 · B · [Prompt Personalities](../sources/openai-cookbook/2026-01-05-prompt-personalities-1610.txt) · OpenAI Cookbook
 - 2026-01-05 · B · [Prompt Personalities](../sources/openai-cookbook/2026-01-05-prompt-personalities.txt) · OpenAI Cookbook
 - 2025-11-26 · S · [Effective harnesses for long-running agents](../sources/anthropic/2025-11-26-effective-harnesses-for-long-running-agents.txt) · Anthropic Engineering
@@ -141,6 +144,7 @@
 - 2025-11-04 · A · [Code execution with MCP: Building more efficient agents](../sources/anthropic/2025-11-04-code-execution-with-mcp-building-more-efficient-agents.txt) · Anthropic Engineering
 - 2025-10-30 · B · [Introducing Deep Agents CLI](../sources/langchain/2025-10-30-introducing-deep-agents-cli.txt) · LangChain
 - 2025-10-29 · C · [Wide Research: Beyond the Context Window](../sources/manus/2025-10-29-wide-research-beyond-the-context-window.txt) · Manus
+- 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard-1640.txt) · OpenAI Cookbook
 - 2025-10-29 · A · [User guide for gpt-oss-safeguard](../sources/openai-cookbook/2025-10-29-user-guide-for-gpt-oss-safeguard.txt) · OpenAI Cookbook
 - 2025-10-28 · B · [Doubling down on Deep Agents](../sources/langchain/2025-10-28-doubling-down-on-deep-agents.txt) · LangChain
 - 2025-10-22 · B · [LangChain and LangGraph Agent Frameworks Reach v1.0 Milestones](../sources/langchain/2025-10-22-langchain-and-langgraph-agent-frameworks-reach-v1-0-milestones.txt) · LangChain
