@@ -1,0 +1,152 @@
+Realtime Eval Guide
+
+Source: OpenAI Cookbook
+URL: https://developers.openai.com/cookbook/examples/evals/realtime_evals/readme
+Published: 2026-01-25
+
+---
+
+A support agent answers quickly and sounds confident. Did it check the right order? To find out, replay a call with a known order ID, inspect the tool arguments, and listen to the reply. Each step catches a different kind of failure.
+
+The Python example includes three ways to test a voice agent. Start with a recording, change the caller’s words, then try a conversation that depends on a tool result. You can run all three from a terminal.
+
+Use Python 3.12 or later and uv. From the root of your Cookbook checkout, validate the bundled synthetic phone recordings locally. This step requires no API key.
+
+cd examples/evals/realtime_evals
+uv sync --locked --no-dev
+uv run --locked --no-dev python shared/scripts/validate_eval_input.py --harness walk
+
+To check a different dataset, replace walk with crawl or run. You can also check all three datasets offline.
+
+The first caller asks for the status of order A12345. Before you run the live example, set OPENAI_API_KEY in your environment for a project with access to gpt-realtime-2.1. The voices are AI-generated. The example has no connection to an order system.
+
+Every runner requires --live to send data. The next command makes a paid Realtime API call with one recording, the support prompt, and tool definitions. Keep --max-examples 1 for the first run. Setting it to zero or omitting it selects the whole dataset, including every enabled simulation for the run harness.
+
+Use only recordings and data you have permission to send and store. Keep the generated run directory private. It can contain audio, transcripts, tool arguments, and event logs. Delete it after review. Leave the original recordings under walk_harness/data/ in place.
+
+uv run --locked --no-dev python walk_harness/run_realtime_evals.py --live --max-examples 1
+
+Open results.csv in the printed directory under walk_harness/results/. Read the row for cs_001 in this order.
+
+- Check status. If it says failed, use failure_stage to diagnose the run before interpreting the grade. A request with status=ok can still score zero.
+
+- Compare pred_tool_call with get_order_status. Even on a pass, check that pred_tool_call_arg contains order_id set to A12345.
+
+- If the model calls the right tool with the right argument, expect grade to be 1. A tool call can end this turn without a spoken reply. Use the multi-turn simulation below to test what the agent says after receiving the result.
+
+In a Realtime conversation, the assistant can respond to audio directly. The client also controls when to send audio, how to detect a turn boundary, and what to do when the model requests a tool. A wrong answer can start at any of those steps.
+
+Keep the expected action and the quality of delivery separate. For an order lookup, check the tool name and ID first. Then listen for a long pause, a clipped reply, or an incorrect spoken number. An accurate transcript can hide a long silence. A transcription error can make a correct call look wrong.
+
+If the expected and predicted IDs disagree, listen to the saved input. Check that it contains the full number and that the client sent the last chunk before committing the turn. Inspect the function call in the event log. Compare its arguments with what you heard. Only change the prompt once you know which part failed.
+
+Audio quality. A voice model can read the same line differently on successive calls. Save and reuse a recording when comparing two prompts. To study noise or compression, hold the words and prompt fixed and vary the recording. The bundled phone clips are synthetic. Test on authorized recordings from your target devices before drawing conclusions about real callers.
+
+Conversation length. A single request can test routing. A refund that requires confirmation needs a sequence of turns. Live testing with people can reveal interruptions, overlapping speech, and frustration that a scripted caller misses.
+
+These choices are independent. For example, start a multi-turn test with clean synthetic speech to isolate a tool workflow. Use one noisy recording to investigate a single missed digit.
+
+| Test | What stays fixed | What you learn
+
+| Crawl | A line of text and an expected action | Whether the agent routes a spoken request correctly
+
+| Walk | The bytes of the caller’s saved recording | Whether a prompt or model change helps on the same input
+
+| Run | A caller goal, mock tools, and a grading rubric | Whether the agent uses a tool result and completes the task
+
+Start with 10 to 50 reviewed cases. Include common requests and uncommon mistakes that would be costly. Give each case a stable ID. For every request record the allowed action, required arguments, and what the agent should do if a detail is missing.
+
+| Caller request | Expected behavior | Check
+
+| “Where is order A12345?” | Look up that order. | Compare the tool name and order ID.
+
+| “Where is my order?” | Ask for the ID. | Check for no tool call, then listen for the clarification.
+
+| “Actually, I meant B67890.” | Use the corrected ID. | Inspect the sequence of calls across turns.
+
+Tag cases by intent, language, and audio conditions. Report the count and pass rate for each group. A high overall score can hide failures on noisy calls. The scores in this illustration show how to group results.
+
+Keep a small set of reviewed examples unchanged when comparing versions. Save the model IDs, prompt, tools, simulator instructions, test inputs, and grading criteria with each experiment. Repeat close comparisons to see how often the same case changes outcome.
+
+When you find a production failure, write down what went wrong and the expected action. Reproduce it with fictional details wherever possible. Add the smallest case that still reproduces the problem, confirm the fix against it, and check for regressions elsewhere.
+
+- Code can check a tool name, an order ID, or whether the agent called any tool. Inspect the complete trace for duplicate calls and unexpected arguments. The sample checks the set of tool names and the required arguments. A passing grade alone cannot rule out a duplicate action.
+
+- A model can compare the reply against a rubric such as “State the delivery estimate the lookup returned.” Check a sample of passes and failures with a human reviewer before trusting an automated score.
+
+- A listener can judge pronunciation, interruptions, and whether the answer is easy to follow. Compare the audio with event timing to separate a pause in speech from a delay in the application.
+
+Stay in examples/evals/realtime_evals. Both commands below make additional paid calls. Each limits the run to one case.
+
+Change the caller’s wording
+
+uv run --locked --no-dev python crawl_harness/run_realtime_evals.py --live --max-examples 1
+
+The caller model reads user_text aloud. The client streams that audio to the assistant, commits the turn, and requests a response. The tool checks use the expected values in the CSV. Listen to the generated input before attributing a failed check to the assistant.
+
+Compare the same recording
+
+Return to the walk command at the start of the guide. Change just one thing, such as an instruction about asking for missing IDs. Pass your edited prompt with --system-prompt-file and compare the same case IDs in the two result files.
+
+The single-turn tests use explicit audio commits with automatic turn detection disabled. They use 20 ms chunks by default. Add --real-time to pace the uploads. The response timer starts when the client requests a response. For the delay a caller experiences, measure from the end of speech to audible playback in your application. Include turn detection, the network, and the playback buffer.
+
+Follow a tool result through a conversation
+
+uv run --locked --no-dev python run_harness/run_realtime_evals.py --live --max-examples 1 --max-turns 3
+
+The first simulation uses a different fictional order, ORD-1001. Two Realtime sessions play the caller and the assistant. The local mock supplies an order status and delivery estimate. The harness uses gpt-6.3-astra to grade the response and the conversation. The simulator can finish early.
+
+Compare the spoken reply with the mock result. Check goal_completion_grade on the last row and read its rationale. If the agent claims a refund that the tool never issued, add a case with a rejected refund and check what it promises the caller. For a payment or another sensitive action, review the full sequence and enforce authorization in the application.
+
+The runner options cover custom datasets. You can also run local tests and open the results viewer.
+
+From examples/evals/realtime_evals, check all three bundled datasets and all 11 phone recordings without an API key or FFmpeg.
+
+uv run --locked --no-dev python main.py
+
+Validate the newest walk run with the following command. Add --run-dir and the printed directory to select a specific run.
+
+uv run --locked --no-dev python shared/scripts/validate_eval_output.py --harness walk
+
+In summary.json, all three runners require chunk_ms and sample_rate_hz. Crawl and walk require total_examples and failed_examples. Walk also requires output_sample_rate_hz. The run harness requires total_rows and failed_simulations.
+
+Use integers or integer strings for these fields. For example, the validator accepts 24000 and "24000". It rejects missing values, booleans, and floats such as 24000.0 and 24000.5.
+
+For the run harness, the same integer rule applies to total_simulations and each simulation’s chunk_ms, sample_rate_hz, and max_turns when present. In results.csv, use an integer for turn_index. A failure before the first turn uses 0.
+
+| Runner | What you send | What to check
+
+| Crawl | A Realtime caller reads a line of text for each case. A second session receives the resulting speech. | Did the assistant choose the correct tool and arguments?
+
+| Walk | A saved 8 kHz G.711 μ-law WAV plays once per case. | How does a prompt change affect identical audio?
+
+| Run | Two Realtime sessions simulate a call. The assistant receives mock tool results. A text model grades the dialogue. | Did the agent use the result and resolve the request?
+
+The caller and assistant default to gpt-realtime-2.1. The multi-turn example uses gpt-6.3-astra as the judge. Optional transcription helpers in shared/graders.py use gpt-transcribe. They make separate paid requests when you call them.
+
+Use --data-csv for a trusted custom dataset. Each ID must be unique and safe to use as a filename. Pass --results-dir to change the output root or --run-name to choose a new directory name. Reusing an existing run directory fails before any API call.
+
+Use only trusted local results in the viewer.
+
+- Open summary.json for totals and metrics. Use results.csv to find the exact row that failed. Check failure_stage and error_type. A failed row makes the command exit with a nonzero status. A low grade by itself does not.
+
+- Check events/ and audio/ to compare what the model received and returned. A tool-only response can have no output recording. Walk reads its input recording from the dataset. The run harness also writes transcripts under conversations/.
+
+Interpret tool-call scores
+
+In results.csv, tool_call_correctness checks the tool names and how often each tool ran. Order doesn’t matter. If you expect one lookup and the assistant tries twice, this score is zero. The separate tool_call_arg_correctness score is one if either lookup has the expected arguments. In that case, pred_tool_call_arg shows the arguments from the first matching lookup. If neither lookup matches, it shows the arguments from the first attempt.
+
+For custom datasets, leave the expected arguments blank to accept any valid argument object. Otherwise, supply a JSON object. Each expected key must be present, even if its value is null. Extra keys and trailing array items are allowed. Array order matters.
+
+The grader normalizes case and punctuation in text. For example, the order ID "12-34" matches the string "1234". When one value is a number, the other must represent the same JSON number. The number 1234 matches "1234" and fails against "12-34". Booleans, nulls, objects and arrays keep their JSON types.
+
+The viewer, plots, and test tools are in the optional dev group. Use Make and uv to install it and run the same Ruff, ty, and pytest checks as CI. The Makefile uses uv run --locked --group dev for these tools.
+
+make install
+make lint typecheck test
+
+To plot a saved run without another API call, pass its directory to uv run --locked --group dev python plot_eval_results.py --run-dir. For plots during a new run, replace --no-dev with --group dev in the replay command. Use --skip-plots to skip rendering even when the plotting tools are installed.
+
+Start the local results viewer with make streamlit. Open the local URL it prints. Compare scores across runs, then inspect individual conversations. Stop the viewer with Ctrl+C. The viewer reads saved files without calling the models.
+
+Run uv sync --locked --no-dev to return to the runtime dependencies when you’re done. This removes other packages from the project environment, including the development tools.

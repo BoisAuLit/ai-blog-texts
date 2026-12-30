@@ -1,6 +1,6 @@
 # Context Engineering（上下文工程）
 
-270 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+271 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-22 · B · [How to build a company coding agent](../sources/langchain/2026-12-22-how-to-build-a-company-coding-agent.txt) · LangChain
 - 2026-12-19 · A · [Patterns for building persistent agents](../sources/langchain/2026-12-19-patterns-for-building-persistent-agents.txt) · LangChain
@@ -68,6 +68,7 @@
 - 2026-07-29 · B · [Deep Agents v0.7](../sources/langchain/2026-07-29-deep-agents-v0-7.txt) · LangChain
 - 2026-07-28 · A · [How LangChain Built an Agent-First Data Stack](../sources/langchain/2026-07-28-how-langchain-built-an-agent-first-data-stack.txt) · LangChain
 - 2026-07-16 · B · [OpenWiki 0.2 brings OKF to codebase documentation](../sources/langchain/2026-07-16-openwiki-0-2-brings-okf-to-codebase-documentation.txt) · LangChain
+- 2026-07-16 · B · [Enabling Long-Term Agent Memory with Oracle AI Agent Memory](../sources/openai-cookbook/2026-07-16-enabling-long-term-agent-memory-with-oracle-ai-agent-memory-1626.txt) · OpenAI Cookbook
 - 2026-07-16 · B · [Enabling Long-Term Agent Memory with Oracle AI Agent Memory](../sources/openai-cookbook/2026-07-16-enabling-long-term-agent-memory-with-oracle-ai-agent-memory.txt) · OpenAI Cookbook
 - 2026-07-10 · B · [OpenWiki Brains: Proactive Memory for AI Agents](../sources/langchain/2026-07-10-openwiki-brains-proactive-memory-for-ai-agents.txt) · LangChain
 - 2026-07-09 · B · [Introducing Branch: One Context, Many Parallel Directions](../sources/manus/2026-07-09-introducing-branch-one-context-many-parallel-directions.txt) · Manus

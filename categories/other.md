@@ -1,6 +1,6 @@
 # Other（其他）
 
-467 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+469 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-26 · C · [2026 Year in Review](../sources/eugeneyan/2026-12-26-2026-year-in-review.txt) · Eugene Yan
 - 2026-12-12 · C · [November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents](../sources/langchain/2026-12-12-november-2026-langchain-newsletter-our-300m-series-c-and-what-s-next-f.txt) · LangChain
@@ -31,9 +31,11 @@
 - 2026-08-26 · C · [Qdrant x LangChain: Endgame Performance](../sources/langchain/2026-08-26-qdrant-x-langchain-endgame-performance.txt) · LangChain
 - 2026-08-26 · C · [Xata x LangChain: new vector store and memory store integrations](../sources/langchain/2026-08-26-xata-x-langchain-new-vector-store-and-memory-store-integrations.txt) · LangChain
 - 2026-08-26 · C · [Announcing our $10M seed round led by Benchmark](../sources/langchain/2026-08-26-announcing-our-10m-seed-round-led-by-benchmark.txt) · LangChain
+- 2026-08-20 · C · [Generate and check transparent PNG assets](../sources/openai-cookbook/2026-08-20-generate-and-check-transparent-png-assets.txt) · OpenAI Cookbook
 - 2026-08-20 · C · [Generate Transparent Image Assets for Campaigns and Presentations](../sources/openai-cookbook/2026-08-20-generate-transparent-image-assets-for-campaigns-and-presentations.txt) · OpenAI Cookbook
 - 2026-08-11 · C · [A Note to Our Users](../sources/manus/2026-08-11-a-note-to-our-users.txt) · Manus
 - 2026-08-03 · C · [Introducing ElevenLabs on Manus: Give Your Ideas a Voice From One Chat](../sources/manus/2026-08-03-introducing-elevenlabs-on-manus-give-your-ideas-a-voice-from-one-chat.txt) · Manus
+- 2026-07-28 · C · [Migrate from Whisper to GPT-Transcribe and GPT-Live-Transcribe](../sources/openai-cookbook/2026-07-28-migrate-from-whisper-to-gpt-transcribe-and-gpt-live-transcribe-1624.txt) · OpenAI Cookbook
 - 2026-07-24 · C · [Build, Migrate, and Operate Your Supabase Database with Manus](../sources/manus/2026-07-24-build-migrate-and-operate-your-supabase-database-with-manus.txt) · Manus
 - 2026-07-24 · C · [10 Best AI Agents for Enterprise in 2026: Reviewed and Compared](../sources/manus/2026-07-24-10-best-ai-agents-for-enterprise-in-2026-reviewed-and-compared.txt) · Manus
 - 2026-07-23 · C · [July 2026: LangChain Newsletter — NemoClaw Blueprint, OpenWiki Brains, and More](../sources/langchain/2026-07-23-july-2026-langchain-newsletter-nemoclaw-blueprint-openwiki-brains-and.txt) · LangChain

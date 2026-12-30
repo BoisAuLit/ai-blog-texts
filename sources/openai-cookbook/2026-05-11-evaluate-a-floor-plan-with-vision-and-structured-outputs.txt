@@ -1,0 +1,96 @@
+Evaluate a floor plan with vision and Structured Outputs
+
+Source: OpenAI Cookbook
+URL: https://developers.openai.com/cookbook/examples/multimodal/floorplan/readme
+Published: 2026-05-11
+
+---
+
+A model can produce a convincing office layout with a desk that crosses a wall. It can also place every desk inside a room and still choose the wrong room. To tell these errors apart, ask the model for coordinates and check the answer against the drawing.
+
+This example uses vision inputs to read a study in a synthetic apartment plan. You’ll check a fixed proposal, then try a live one. The office case study below shows how these checks changed a larger experiment.
+
+Find the room labeled Study. Use its printed dimensions because the illustration isn’t to scale. The study is 12 feet wide and 8 feet deep. Along its west wall, a door connects it to the Hall. The drawing supplies those facts. For this exercise, add three rules.
+
+- Place two desks, each 4 feet wide and 2 feet deep, with the long edge running east to west.
+
+- Leave a 3-foot strip clear along the entire wall with the Hall door.
+
+- Keep both desks inside the room. Their edges may touch, but their interiors can’t overlap.
+
+Measure each desk’s northwest corner in whole feet from the study’s northwest corner. The x coordinate increases eastward and y increases southward. This simplified geometry ignores the door to Bedroom 2 and other circulation requirements.
+
+From the root of a Cookbook checkout with Python 3.14 and uv, run the Python example. The first run installs the locked packages and scores a fixed proposal without an API key.
+
+cd examples/multimodal/floorplan
+uv run --no-env-file --python 3.14 --locked python evaluate.py
+
+Expect "source": "fixture" and an empty violations list. The first desk starts at (3, 0) and ends at x = 7. The second starts at (7, 0) and ends at x = 11. They touch along one edge and both clear the door strip.
+
+Try changing the second desk’s position in the fixture. Each of these changes tests a different rule.
+
+| Second corner | Expected result | Reason
+
+| (6, 0) | overlap | Both desks occupy the strip from x = 6 to x = 7.
+
+| (9, 0) | desk_b_bounds | The desk extends a foot beyond the east wall.
+
+| (2, 4) | desk_b_clearance | The desk intrudes into the reserved strip.
+
+| (3, 2) | Pass | The desks share an edge along y = 2.
+
+The tests include a proposal that misreads the room as larger than it is. Always check placement against the reference dimensions. Using the proposed width to score the proposal would let the model make space for an extra desk by moving a wall.
+
+The script uses Structured Outputs to request the dimensions, the wall with the Hall door, and two desk corners. It gives the model the drawing and the placement rules. It withholds the reference measurements and example solution.
+
+Set OPENAI_API_KEY in your environment for a project with access to gpt-6.3-astra. The script checks the image digest before sending the bundled synthetic apartment plan, prompt and schema in one paid Responses API request. It sets store=False and requires no separate file upload or cleanup.
+
+uv run --no-env-file --python 3.14 --locked python evaluate.py --live
+
+Look for "source": "model". A valid response can use different coordinates from the fixture. Use the exit code to decide what to inspect.
+
+- 0 means all checks passed.
+
+- 1 means at least one check failed. For dimensions or hall_door, investigate how the model read the drawing. For bounds, clearance or overlap errors, inspect the two rectangles. For example, desk_b_bounds means the second desk extends outside the labeled room.
+
+- 2 indicates a usage, input, configuration, API or parsing error.
+
+The checks cover the Hall doorway, room bounds and two rectangular desks. They omit other doors, fixtures, seating, accessibility and building codes. A passing result doesn’t establish that you can build the layout.
+
+The original GPT-5.5 case study used larger office plans. The results below came from that experiment. The runnable example above illustrates one part of the evaluation on a different drawing.
+
+The model received an empty plan, a planning brief, and a catalog of furniture dimensions. The furnished reference stayed out of the prompt. The model wrote a layout specification with zones, placements, assumptions, dimensions in inches, and rotations in 90-degree steps. Promptfoo evaluated the saved specification. A render helped reviewers see why a check failed.
+
+The team tracked three signals separately.
+
+| Signal | Question | How the experiment used it
+
+| Physical validity | Do objects fit their zones without crossing walls or each other? | A geometry violation failed the candidate.
+
+| Grounding | Do room assignments match the drawing and brief? | Coverage checks and a model judgment helped diagnose missing or misidentified spaces.
+
+| Reference similarity | How close is this proposal to the human example? | With a reference available, the team compared plans while allowing valid alternatives.
+
+Run 1 exposed a scoring problem
+
+The layout passed the geometry checks but scored just 0.0644 on furniture-mask intersection over union. Moving a desk to another valid position can eliminate most of the pixel overlap with a reference. The team moved comparisons to the structured plan.
+
+Run 2 exposed a room assignment error
+
+Reception landed in the wrong area, and the plan lost the private offices in the south. The team split the request into two calls. First identify the rooms from the image. Then place the furniture using those room assignments and an explicit brief.
+
+Run 8 put 38 workstations in the plan
+
+A rule for workstations applied to too many rooms. The team tied the requirements to specific spaces and left other placement decisions open. A detailed brief helps only if the evaluator can tell which room each rule applies to.
+
+Run 15 separated interpretation from repair
+
+A model revision addressed a zone boundary problem. Code then tried rotations and moved desks and storage to clear collisions. The plan passed the physical checks even though some room assignments still differed from the reference.
+
+When you expand the small example, add reference drawings with different door positions and room sizes. Track reading errors separately from collisions, and keep failed proposals so you can compare changes to the prompt or scorer on the same inputs.
+
+uv run --no-env-file --python 3.14 --locked python -m unittest discover -s . -p test_evaluate.py -v
+uv run --no-env-file --project ../../../ci --locked ruff check --select E4,E7,E9,F,I,B,UP --target-version py314 .
+uv run --no-env-file --project ../../../ci --locked ruff format --check .
+
+Tests exercise the scoring rules and simulate API responses. They also verify the image used in the request. If the image check fails, restore the bundled drawing before running the example.

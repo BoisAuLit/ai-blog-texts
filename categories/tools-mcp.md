@@ -1,6 +1,6 @@
 # Tools & MCP（工具与 MCP）
 
-203 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+206 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-27 · A · [Recover from timeouts and empty searches in an Agents SDK tool](../sources/openai-cookbook/2026-12-27-recover-from-timeouts-and-empty-searches-in-an-agents-sdk-tool.txt) · OpenAI Cookbook
 - 2026-12-18 · A · [Building a CLI for coding agents](../sources/langchain/2026-12-18-building-a-cli-for-coding-agents.txt) · LangChain
@@ -14,6 +14,7 @@
 - 2026-11-09 · A · [What Is Eval-Driven Development? How to Improve AI Agents](../sources/langchain/2026-11-09-what-is-eval-driven-development-how-to-improve-ai-agents.txt) · LangChain
 - 2026-11-05 · B · [Agents Are Going Async](../sources/langchain/2026-11-05-agents-are-going-async.txt) · LangChain
 - 2026-11-03 · A · [How We Optimized Browser Use for Deep Agents](../sources/langchain/2026-11-03-how-we-optimized-browser-use-for-deep-agents.txt) · LangChain
+- 2026-11-03 · A · [Build a voice agent that follows an SOP](../sources/openai-cookbook/2026-11-03-build-a-voice-agent-that-follows-an-sop.txt) · OpenAI Cookbook
 - 2026-10-29 · B · [Browser Use in Managed Deep Agents](../sources/langchain/2026-10-29-browser-use-in-managed-deep-agents.txt) · LangChain
 - 2026-10-29 · A · [How We Built LangChain’s Paid Media Agent](../sources/langchain/2026-10-29-how-we-built-langchain-s-paid-media-agent.txt) · LangChain
 - 2026-10-28 · B · [How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Deep Agents](../sources/langchain/2026-10-28-how-to-build-proactive-always-on-agents-with-the-schedules-sdk-in-mana.txt) · LangChain
@@ -29,6 +30,7 @@
 - 2026-09-10 · B · [Build a data analyst with the Agents API](../sources/openai-cookbook/2026-09-10-build-a-data-analyst-with-the-agents-api.txt) · OpenAI Cookbook
 - 2026-09-10 · B · [Build a Slack bot with the Agents API](../sources/openai-cookbook/2026-09-10-build-a-slack-bot-with-the-agents-api.txt) · OpenAI Cookbook
 - 2026-09-10 · B · [Build an SRE agent for incident response](../sources/openai-cookbook/2026-09-10-build-an-sre-agent-for-incident-response.txt) · OpenAI Cookbook
+- 2026-09-03 · B · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a-1620.txt) · OpenAI Cookbook
 - 2026-09-03 · B · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a.txt) · OpenAI Cookbook
 - 2026-08-26 · A · [Why We Rebuilt LangChain’s Chatbot and What We Learned](../sources/langchain/2026-08-26-why-we-rebuilt-langchain-s-chatbot-and-what-we-learned.txt) · LangChain
 - 2026-08-26 · B · [Building a company due diligence Agent with Deep Agents](../sources/langchain/2026-08-26-building-a-company-due-diligence-agent-with-deep-agents.txt) · LangChain
@@ -42,6 +44,7 @@
 - 2026-08-03 · B · [How Stripe Built Kai on Deep Agents in 1 Week](../sources/langchain/2026-08-03-how-stripe-built-kai-on-deep-agents-in-1-week.txt) · LangChain
 - 2026-07-23 · A · [AML Analysis with the Agents SDK on Amazon Bedrock](../sources/openai-cookbook/2026-07-23-aml-analysis-with-the-agents-sdk-on-amazon-bedrock.txt) · OpenAI Cookbook
 - 2026-07-21 · A · [How Apollo Uses Deep Agents and LangSmith for GTM AI](../sources/langchain/2026-07-21-how-apollo-uses-deep-agents-and-langsmith-for-gtm-ai.txt) · LangChain
+- 2026-07-16 · B · [Enabling Long-Term Agent Memory with Oracle AI Agent Memory](../sources/openai-cookbook/2026-07-16-enabling-long-term-agent-memory-with-oracle-ai-agent-memory-1626.txt) · OpenAI Cookbook
 - 2026-07-16 · B · [Enabling Long-Term Agent Memory with Oracle AI Agent Memory](../sources/openai-cookbook/2026-07-16-enabling-long-term-agent-memory-with-oracle-ai-agent-memory.txt) · OpenAI Cookbook
 - 2026-06-30 · A · [How Deep Agents Run Untrusted Code Without a Sandbox](../sources/langchain/2026-06-30-how-deep-agents-run-untrusted-code-without-a-sandbox.txt) · LangChain
 - 2026-06-16 · B · [Three Ways Codex Can Use a Computer](../sources/jxnl/2026-06-16-three-ways-codex-can-use-a-computer.txt) · Jason Liu

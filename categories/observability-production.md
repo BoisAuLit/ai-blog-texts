@@ -1,7 +1,8 @@
 # Observability & Production（可观测性与上线）
 
-310 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+313 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-29 · B · [5 Questions Engineering Leaders Should Ask to Drive ROI](../sources/langchain/2026-12-29-5-questions-engineering-leaders-should-ask-to-drive-roi.txt) · LangChain
 - 2026-12-23 · A · [Everything you need to take an agent to production](../sources/langchain/2026-12-23-everything-you-need-to-take-an-agent-to-production.txt) · LangChain
 - 2026-12-23 · A · [What classic machine learning finds in your eval scores](../sources/langchain/2026-12-23-what-classic-machine-learning-finds-in-your-eval-scores.txt) · LangChain
 - 2026-12-23 · A · [How current models misbehave](../sources/langchain/2026-12-23-how-current-models-misbehave.txt) · LangChain
@@ -64,8 +65,10 @@
 - 2026-09-14 · A · [Optimizing Customer Support Agents for Cost and Quality](../sources/openai-cookbook/2026-09-14-optimizing-customer-support-agents-for-cost-and-quality.txt) · OpenAI Cookbook
 - 2026-09-13 · A · [Q: How do you review a trace that is really large?](../sources/hamel/2026-09-13-q-how-do-you-review-a-trace-that-is-really-large.txt) · Hamel Husain
 - 2026-09-10 · B · [Build an SRE agent for incident response](../sources/openai-cookbook/2026-09-10-build-an-sre-agent-for-incident-response.txt) · OpenAI Cookbook
+- 2026-09-10 · A · [GPT-Live evaluation guide](../sources/openai-cookbook/2026-09-10-gpt-live-evaluation-guide-1619.txt) · OpenAI Cookbook
 - 2026-09-10 · A · [GPT-Live evaluation guide](../sources/openai-cookbook/2026-09-10-gpt-live-evaluation-guide.txt) · OpenAI Cookbook
 - 2026-09-03 · C · [Agents That Pay | How Nevermined Empowers LangChain Agents to Buy and Sell Services](../sources/langchain/2026-09-03-agents-that-pay-how-nevermined-empowers-langchain-agents-to-buy-and-se.txt) · LangChain
+- 2026-09-03 · B · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a-1620.txt) · OpenAI Cookbook
 - 2026-09-03 · B · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a.txt) · OpenAI Cookbook
 - 2026-08-31 · A · [Inspect AI, An OSS Python Library For LLM Evals](../sources/hamel/2026-08-31-inspect-ai-an-oss-python-library-for-llm-evals.txt) · Hamel Husain
 - 2026-08-26 · B · [Announcing LangGraph v0.1 & LangGraph Cloud: Running agents at scale, reliably](../sources/langchain/2026-08-26-announcing-langgraph-v0-1-langgraph-cloud-running-agents-at-scale-reli.txt) · LangChain

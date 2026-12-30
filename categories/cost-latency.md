@@ -1,7 +1,8 @@
 # Cost & Latency（成本与延迟）
 
-164 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+165 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
+- 2026-12-29 · B · [5 Questions Engineering Leaders Should Ask to Drive ROI](../sources/langchain/2026-12-29-5-questions-engineering-leaders-should-ask-to-drive-roi.txt) · LangChain
 - 2026-12-24 · B · [Give a support ticket a model-token budget](../sources/openai-cookbook/2026-12-24-give-a-support-ticket-a-model-token-budget.txt) · OpenAI Cookbook
 - 2026-12-23 · A · [What classic machine learning finds in your eval scores](../sources/langchain/2026-12-23-what-classic-machine-learning-finds-in-your-eval-scores.txt) · LangChain
 - 2026-12-18 · A · [Building a CLI for coding agents](../sources/langchain/2026-12-18-building-a-cli-for-coding-agents.txt) · LangChain

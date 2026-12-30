@@ -1,8 +1,9 @@
 # Evaluation（评估）
 
-517 articles, newest first. Each line: date · tier · title (link to the text file) · source.
+527 articles, newest first. Each line: date · tier · title (link to the text file) · source.
 
 - 2026-12-27 · A · [Recover from timeouts and empty searches in an Agents SDK tool](../sources/openai-cookbook/2026-12-27-recover-from-timeouts-and-empty-searches-in-an-agents-sdk-tool.txt) · OpenAI Cookbook
+- 2026-12-24 · A · [Turn agent feedback into regression tests for Codex](../sources/openai-cookbook/2026-12-24-turn-agent-feedback-into-regression-tests-for-codex-1615.txt) · OpenAI Cookbook
 - 2026-12-24 · A · [Turn agent feedback into regression tests for Codex](../sources/openai-cookbook/2026-12-24-turn-agent-feedback-into-regression-tests-for-codex.txt) · OpenAI Cookbook
 - 2026-12-23 · A · [Everything you need to take an agent to production](../sources/langchain/2026-12-23-everything-you-need-to-take-an-agent-to-production.txt) · LangChain
 - 2026-12-23 · A · [What classic machine learning finds in your eval scores](../sources/langchain/2026-12-23-what-classic-machine-learning-finds-in-your-eval-scores.txt) · LangChain
@@ -21,7 +22,9 @@
 - 2026-12-12 · A · [What It Actually Takes to Build on the Second Frontier of Intelligence](../sources/langchain/2026-12-12-what-it-actually-takes-to-build-on-the-second-frontier-of-intelligence.txt) · LangChain
 - 2026-12-12 · C · [December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases](../sources/langchain/2026-12-12-december-2026-langchain-newsletter-state-of-agent-engineering-findings.txt) · LangChain
 - 2026-12-11 · B · [Audio Understanding Diarization Cookbook](../sources/openai-cookbook/2026-12-11-audio-understanding-diarization-cookbook.txt) · OpenAI Cookbook
+- 2026-12-11 · A · [Evaluating and tuning GPT-Live voices with Audio Understanding](../sources/openai-cookbook/2026-12-11-evaluating-and-tuning-gpt-live-voices-with-audio-understanding-1617.txt) · OpenAI Cookbook
 - 2026-12-11 · A · [Evaluating and tuning GPT-Live voices with Audio Understanding](../sources/openai-cookbook/2026-12-11-evaluating-and-tuning-gpt-live-voices-with-audio-understanding.txt) · OpenAI Cookbook
+- 2026-12-11 · A · [Guide on Evaluating & Tuning GPT-Live Conversations with Audio Understanding](../sources/openai-cookbook/2026-12-11-guide-on-evaluating-tuning-gpt-live-conversations-with-audio-understan-1616.txt) · OpenAI Cookbook
 - 2026-12-11 · A · [Guide on Evaluating & Tuning GPT-Live Conversations with Audio Understanding](../sources/openai-cookbook/2026-12-11-guide-on-evaluating-tuning-gpt-live-conversations-with-audio-understan.txt) · OpenAI Cookbook
 - 2026-12-11 · B · [Review speaker labels and timing with audio understanding](../sources/openai-cookbook/2026-12-11-review-speaker-labels-and-timing-with-audio-understanding.txt) · OpenAI Cookbook
 - 2026-12-09 · A · [The Citizen Evaluator: the missing half of the Citizen Developer](../sources/langchain/2026-12-09-the-citizen-evaluator-the-missing-half-of-the-citizen-developer.txt) · LangChain
@@ -45,6 +48,7 @@
 - 2026-11-06 · S · [The components of agent memory](../sources/anthropic/2026-11-06-the-components-of-agent-memory.txt) · Anthropic Engineering
 - 2026-11-03 · A · [How We Optimized Browser Use for Deep Agents](../sources/langchain/2026-11-03-how-we-optimized-browser-use-for-deep-agents.txt) · LangChain
 - 2026-11-03 · A · [Why human insight is a strategic advantage for building better agents](../sources/langchain/2026-11-03-why-human-insight-is-a-strategic-advantage-for-building-better-agents.txt) · LangChain
+- 2026-11-03 · A · [Build a voice agent that follows an SOP](../sources/openai-cookbook/2026-11-03-build-a-voice-agent-that-follows-an-sop.txt) · OpenAI Cookbook
 - 2026-10-29 · B · [The Art of Loop Engineering](../sources/langchain/2026-10-29-the-art-of-loop-engineering.txt) · LangChain
 - 2026-10-28 · A · [How to build evidence-grounded agent memory with OpenWiki and Graphs](../sources/langchain/2026-10-28-how-to-build-evidence-grounded-agent-memory-with-openwiki-and-graphs.txt) · LangChain
 - 2026-10-27 · B · [Route customer-support messages with the Decisions API](../sources/openai-cookbook/2026-10-27-route-customer-support-messages-with-the-decisions-api.txt) · OpenAI Cookbook
@@ -99,7 +103,9 @@
 - 2026-09-14 · A · [Measure cost and quality on the same support tickets](../sources/openai-cookbook/2026-09-14-measure-cost-and-quality-on-the-same-support-tickets.txt) · OpenAI Cookbook
 - 2026-09-14 · A · [Optimizing Customer Support Agents for Cost and Quality](../sources/openai-cookbook/2026-09-14-optimizing-customer-support-agents-for-cost-and-quality.txt) · OpenAI Cookbook
 - 2026-09-13 · A · [Q: How do you review a trace that is really large?](../sources/hamel/2026-09-13-q-how-do-you-review-a-trace-that-is-really-large.txt) · Hamel Husain
+- 2026-09-10 · A · [GPT-Live evaluation guide](../sources/openai-cookbook/2026-09-10-gpt-live-evaluation-guide-1619.txt) · OpenAI Cookbook
 - 2026-09-10 · A · [GPT-Live evaluation guide](../sources/openai-cookbook/2026-09-10-gpt-live-evaluation-guide.txt) · OpenAI Cookbook
+- 2026-09-03 · B · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a-1620.txt) · OpenAI Cookbook
 - 2026-09-03 · B · [Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-09-03-build-a-chatgpt-plugin-with-the-openai-agents-sdk-and-amazon-bedrock-a.txt) · OpenAI Cookbook
 - 2026-09-01 · A · [Q: How many examples do I need for an eval?](../sources/hamel/2026-09-01-q-how-many-examples-do-i-need-for-an-eval.txt) · Hamel Husain
 - 2026-08-31 · A · [P4: Late Interaction Models For RAG](../sources/hamel/2026-08-31-p4-late-interaction-models-for-rag.txt) · Hamel Husain
@@ -141,10 +147,12 @@
 - 2026-08-13 · A · [Controlled Agentic Commerce with AgentCore Payments](../sources/openai-cookbook/2026-08-13-controlled-agentic-commerce-with-agentcore-payments-1598.txt) · OpenAI Cookbook
 - 2026-08-12 · A · [Case Study: Putting Evals Into Production](../sources/hamel/2026-08-12-case-study-putting-evals-into-production.txt) · Hamel Husain
 - 2026-08-11 · A · [How many of your agent's calls actually need a frontier model?](../sources/langchain/2026-08-11-how-many-of-your-agent-s-calls-actually-need-a-frontier-model.txt) · LangChain
+- 2026-08-10 · A · [Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-08-10-build-a-prior-authorization-review-assistant-with-the-openai-agents-sd-1622.txt) · OpenAI Cookbook
 - 2026-08-10 · A · [Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore](../sources/openai-cookbook/2026-08-10-build-a-prior-authorization-review-assistant-with-the-openai-agents-sd.txt) · OpenAI Cookbook
 - 2026-08-07 · B · [Managed Deep Agents is now in public beta](../sources/langchain/2026-08-07-managed-deep-agents-is-now-in-public-beta.txt) · LangChain
 - 2026-08-05 · A · [How we built an autonomous SRE agent for Kubernetes](../sources/langchain/2026-08-05-how-we-built-an-autonomous-sre-agent-for-kubernetes.txt) · LangChain
 - 2026-08-05 · A · [Combining security scanners with the Agents SDK](../sources/openai-cookbook/2026-08-05-combining-security-scanners-with-the-agents-sdk.txt) · OpenAI Cookbook
+- 2026-08-05 · A · [Review scanner findings with the OpenAI Agents SDK](../sources/openai-cookbook/2026-08-05-review-scanner-findings-with-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - 2026-08-04 · A · [How to Evaluate Voice Agents with LangSmith](../sources/langchain/2026-08-04-how-to-evaluate-voice-agents-with-langsmith.txt) · LangChain
 - 2026-08-04 · A · [Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines](../sources/langchain/2026-08-04-customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone.txt) · LangChain
 - 2026-08-03 · A · [Iterating Development Workflows with Codex](../sources/openai-cookbook/2026-08-03-iterating-development-workflows-with-codex-1599.txt) · OpenAI Cookbook
@@ -156,6 +164,7 @@
 - 2026-07-28 · B · [Migrate from Whisper to GPT-Transcribe and GPT-Live-Transcribe](../sources/openai-cookbook/2026-07-28-migrate-from-whisper-to-gpt-transcribe-and-gpt-live-transcribe.txt) · OpenAI Cookbook
 - 2026-07-25 · B · [Own Your Intelligence: The Key to Lasting AI Advantage](../sources/langchain/2026-07-25-own-your-intelligence-the-key-to-lasting-ai-advantage.txt) · LangChain
 - 2026-07-23 · A · [How We Benchmark Deep Agents](../sources/langchain/2026-07-23-how-we-benchmark-deep-agents.txt) · LangChain
+- 2026-07-23 · A · [AML Analysis with the Agents SDK on Amazon Bedrock](../sources/openai-cookbook/2026-07-23-aml-analysis-with-the-agents-sdk-on-amazon-bedrock-1625.txt) · OpenAI Cookbook
 - 2026-07-23 · A · [AML Analysis with the Agents SDK on Amazon Bedrock](../sources/openai-cookbook/2026-07-23-aml-analysis-with-the-agents-sdk-on-amazon-bedrock.txt) · OpenAI Cookbook
 - 2026-07-22 · A · [Eval Engineering Skill: Build Evals From Repo Context and Traces](../sources/langchain/2026-07-22-eval-engineering-skill-build-evals-from-repo-context-and-traces.txt) · LangChain
 - 2026-07-21 · A · [How Apollo Uses Deep Agents and LangSmith for GTM AI](../sources/langchain/2026-07-21-how-apollo-uses-deep-agents-and-langsmith-for-gtm-ai.txt) · LangChain
@@ -180,6 +189,7 @@
 - 2026-06-05 · A · [Rehearse a database change with the OpenAI Agents SDK](../sources/openai-cookbook/2026-06-05-rehearse-a-database-change-with-the-openai-agents-sdk.txt) · OpenAI Cookbook
 - 2026-06-05 · B · [SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails](../sources/openai-cookbook/2026-06-05-schemaflow-agentic-database-change-impact-analysis-sql-generation-and.txt) · OpenAI Cookbook
 - 2026-06-03 · B · [Moving from OpenAI Evals to Promptfoo](../sources/openai-cookbook/2026-06-03-moving-from-openai-evals-to-promptfoo.txt) · OpenAI Cookbook
+- 2026-06-03 · B · [Verify an OpenAI Evals migration to Promptfoo](../sources/openai-cookbook/2026-06-03-verify-an-openai-evals-migration-to-promptfoo.txt) · OpenAI Cookbook
 - 2026-06-02 · A · [Designing Efficient Verifiers for Legal Agents](../sources/langchain/2026-06-02-designing-efficient-verifiers-for-legal-agents.txt) · LangChain
 - 2026-06-02 · B · [Introducing Rubrics: Build Agents that Evaluate and Correct Their Work](../sources/langchain/2026-06-02-introducing-rubrics-build-agents-that-evaluate-and-correct-their-work.txt) · LangChain
 - 2026-06-01 · A · [How Rippling built production AI in 6 months with Deep Agents and LangSmith](../sources/langchain/2026-06-01-how-rippling-built-production-ai-in-6-months-with-deep-agents-and-lang.txt) · LangChain

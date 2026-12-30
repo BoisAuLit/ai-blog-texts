@@ -1,0 +1,65 @@
+5 Questions Engineering Leaders Should Ask to Drive ROI
+
+Source: LangChain
+URL: https://www.langchain.com/blog/engineering-leaders-roi
+Published: 2026-12-29
+
+---
+
+Why is our coding agent spend so high? And what did we get for it?
+
+These are questions nearly every engineering leader has heard before. For many teams, coding is the largest enterprise spend, reaching $34B in 2026. But connecting that spend to tangible ROI can be a complex exercise.
+
+Measuring coding agent outcomes happens in two parts. The first is where the money actually went, which you can answer today. The second is whether the spend was worth it in terms of attributed business value like products shipped or contracts won. This part is harder, and many teams aren’t there yet. But at LangChain, we've come up with an approach to connecting our agent coding spend to specific outcomes, and it’s something any engineering team can easily replicate.
+
+It requires understanding two key metrics:
+
+- Cost per completed task
+
+- Cost per merged pull request
+
+These metrics serve as the basis for answering critical questions that can help you understand your ROI. Here are the 5 most important ones.
+
+Five questions every engineering leader should be able to answer
+
+1. Where did the money go?
+
+This is the most basic question everyone starts with. To answer it productively, break down spending by the kind of work it produced. How much went to new features, bug fixes or investigation? How much produced no identifiable outcome at all?
+
+Different types of work have different ROI, so proper attribution and visibility is the pre-requisite for any other spend management questions.
+
+2. What did a merged PR actually cost?
+
+Once you can see where the money went, tie the spend to its corresponding outcome: shipped code via merged PR. While a seemingly simple question, today, coding agents sit in one system and PRs sit in another, with nothing joining them. Accenture found that only 35% of companies can compute cost per business outcome, even for their largest AI use case.
+
+The cost per merged PR within each task type, rather than the average, is today’s closest leading indicator for how much productive work happened.
+
+3. How much of your spend was wasted?
+
+Waste here means spend that produced no tangible outcome. A merged PR delivered approved code. A closed PR was reviewed and rejected, which puts it close to pure waste. In our own engineering org, about half of our Claude Code spend never lands in a PR. While most of that is investigation work like exploring a repo or answering a question, we use this no-PR category and the type of work each thread asks for (feature, bug fix, refactor, investigation, review, or off-topic) to find the best candidates to optimize spend.
+
+We break down unattributed spend, where there’s no PR activity at all, with classifiers for separating investigation from spend with no return. Once you’ve got your sorted buckets, you can also check the unattributed spend for work that contributes toward the company roadmap vs. personal projects.
+
+4. Are people using the right level of model intelligence for each task?
+
+Accenture's analysis of more than 9,000 tasks found that about 90% didn't need a frontier model, and that 54% of requests ran on a more expensive model than the work needed.
+
+We see the same thing internally; engineers reach for the top-tier model for nearly everything. Choosing a model by hand is hard when you can't see the price gap as you work, and most people stay on whatever model is set as the default. That’s why org-level defaults are the most practical lever today. Routing each task to the right model automatically is the next step we’re experimenting with internally.
+
+5. Where is spend concentrating, and who's using coding agents efficiently (or not)?
+
+Attributing spend by team, repo, user, and agent, pulls out the efficient and inefficient usage patterns. When you compare two teams doing work of similar complexity, and one ships as much as the other at three times the cost, it opens the opportunity for coaching. So do outliers, like a PRs that costs over a thousand dollars.
+
+At LangChain, we coach from the prompts behind our cheapest and most expensive PRs. A bounded, well-specified task needs fewer turns and costs less, while open-ended exploration runs up the bill.
+
+Cost per PR is only a starting point
+
+These five questions get you past the cost number to the activity that produced it.
+
+Even the largest engineering organizations are still working this out. Amazon's October 27 guidance to its engineers admits it has fallen back on token, adoption, and code-change metrics because real outcomes are delayed and hard to isolate, and it calls those metrics flawed as targets.
+
+The unit I encourage teams to focus on the most is cost per completed task; cost per merged PR is the closest version you can measure today. Sure, a merged PR is more of a directional indicator of productive spend, but spend that never produces a PR is a yellow flag.
+
+If you are spending on coding agents without this kind of visibility, you are spending without knowing what it buys. Seeing where spend goes and what it produces is today’s baseline. From here the work extends to connecting spend to higher-level business outcomes, judging the quality of what agents produce, and giving the same view to roles beyond engineering.
+
+Connect your coding agents and start measuring spend against work that shipped.
